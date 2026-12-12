@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T16:26:11+00:00",
+  "generated_at": "2026-12-12T16:31:58+00:00",
   "weekend": {
     "fri": "2026-12-11",
     "sat": "2026-12-12",
@@ -25,12 +25,13 @@
       "cost": "Free Admission",
       "url": "https://fun4raleighkids.com/calendar/eventdetail/194640/-/nc-museum-of-natural-sciences-live-animal-feeding-ocean-habitat",
       "source": "fun4raleighkids",
-      "indoor": false,
+      "indoor": true,
       "family_score": 100,
-      "popularity_score": 69,
+      "popularity_score": 64,
       "why": "",
       "tags": [
-        "free"
+        "free",
+        "indoor"
       ]
     },
     {
@@ -49,7 +50,7 @@
       "source": "fun4raleighkids",
       "indoor": false,
       "family_score": 98,
-      "popularity_score": 53,
+      "popularity_score": 48,
       "why": "",
       "tags": [
         "free",
@@ -70,12 +71,13 @@
       "cost": "Free - No Sign-Up Required.",
       "url": "https://fun4raleighkids.com/calendar/eventdetail/194520/-/kids-bible-story-time-at-village-church-rolesville",
       "source": "fun4raleighkids",
-      "indoor": false,
+      "indoor": true,
       "family_score": 97,
-      "popularity_score": 41,
+      "popularity_score": 36,
       "why": "",
       "tags": [
-        "free"
+        "free",
+        "indoor"
       ]
     },
     {
@@ -114,12 +116,13 @@
       "cost": "Free",
       "url": "https://fun4raleighkids.com/calendar/eventdetail/187895/-/wake-county-library-storytimes-and-programs",
       "source": "fun4raleighkids",
-      "indoor": false,
+      "indoor": true,
       "family_score": 91,
       "popularity_score": 41,
       "why": "",
       "tags": [
-        "free"
+        "free",
+        "indoor"
       ]
     },
     {
@@ -225,12 +228,13 @@
       "cost": "$8 - $15 per ticket.  Children 12 & Under are free.  Free Pa",
       "url": "https://fun4raleighkids.com/calendar/eventdetail/197191/-/tidewater-cards-and-colletibles-holiday-classic-sports-card-expo",
       "source": "fun4raleighkids",
-      "indoor": false,
+      "indoor": true,
       "family_score": 85,
       "popularity_score": 73,
       "why": "",
       "tags": [
-        "free"
+        "free",
+        "indoor"
       ]
     },
     {
@@ -291,12 +295,13 @@
       "cost": "Free",
       "url": "https://fun4raleighkids.com/calendar/eventdetail/186307/-/cary-town-band-presents-winterfest",
       "source": "fun4raleighkids",
-      "indoor": false,
+      "indoor": true,
       "family_score": 85,
       "popularity_score": 62,
       "why": "",
       "tags": [
-        "free"
+        "free",
+        "indoor"
       ]
     },
     {
@@ -359,11 +364,12 @@
       "cost": "from $38",
       "url": "https://fun4raleighkids.com/calendar/eventdetail/195905/-/holiday-pops-with-the-nc-symphony-at-martin-marietta-center-for-the-performing-arts",
       "source": "fun4raleighkids",
-      "indoor": false,
+      "indoor": true,
       "family_score": 73,
       "popularity_score": 100,
       "why": "",
       "tags": [
+        "indoor",
         "reddit"
       ]
     },
@@ -381,11 +387,14 @@
       "cost": "from $38",
       "url": "https://fun4raleighkids.com/calendar/eventdetail/195906/-/holiday-pops-with-the-nc-symphony-at-martin-marietta-center-for-the-performing-arts",
       "source": "fun4raleighkids",
-      "indoor": false,
+      "indoor": true,
       "family_score": 73,
-      "popularity_score": 77,
+      "popularity_score": 100,
       "why": "",
-      "tags": []
+      "tags": [
+        "indoor",
+        "reddit"
+      ]
     },
     {
       "id": "christmas-play-musical",
@@ -401,12 +410,13 @@
       "cost": "See listing",
       "url": "https://www.apexnc.org/Calendar.aspx?EID=4769&month=12&year=2026&day=11&calType=0",
       "source": "apex",
-      "indoor": false,
+      "indoor": true,
       "family_score": 62,
       "popularity_score": 94,
       "why": "",
       "tags": [
         "holiday",
+        "indoor",
         "reddit"
       ]
     },
@@ -468,11 +478,12 @@
       "cost": "See listing",
       "url": "https://www.martinmariettacenter.com/events/detail/the-nutcracker",
       "source": "reddit_raleigh",
-      "indoor": false,
+      "indoor": true,
       "family_score": 53,
       "popularity_score": 99,
       "why": "",
       "tags": [
+        "indoor",
         "reddit"
       ]
     },
@@ -490,11 +501,12 @@
       "cost": "See listing",
       "url": "https://www.lenovocenter.com/events/detail/new-york-islanders-vs-carolina-hurricanes-8",
       "source": "reddit_raleigh",
-      "indoor": false,
+      "indoor": true,
       "family_score": 53,
       "popularity_score": 92,
       "why": "",
       "tags": [
+        "indoor",
         "reddit"
       ]
     },
@@ -534,13 +546,14 @@
       "cost": "FREE",
       "url": "https://raleighparent.com/event/6th-annual-holiday-market-photos-with-santa-on-dec-12-2026/",
       "source": "raleighparent",
-      "indoor": false,
+      "indoor": true,
       "family_score": 100,
       "popularity_score": 60,
       "why": "",
       "tags": [
         "free",
-        "holiday"
+        "holiday",
+        "indoor"
       ]
     },
     {
@@ -604,7 +617,7 @@
       "source": "fun4raleighkids",
       "indoor": false,
       "family_score": 100,
-      "popularity_score": 41,
+      "popularity_score": 36,
       "why": "",
       "tags": [
         "free"
@@ -674,11 +687,12 @@
       "source": "fun4raleighkids",
       "indoor": false,
       "family_score": 98,
-      "popularity_score": 60,
+      "popularity_score": 90,
       "why": "",
       "tags": [
         "free",
-        "holiday"
+        "holiday",
+        "reddit"
       ]
     },
     {
@@ -743,7 +757,7 @@
       "source": "fun4raleighkids",
       "indoor": false,
       "family_score": 96,
-      "popularity_score": 59,
+      "popularity_score": 54,
       "why": "",
       "tags": [
         "free",
@@ -794,6 +808,7 @@
       "tags": [
         "free",
         "holiday",
+        "indoor",
         "reddit"
       ]
     },
@@ -925,12 +940,13 @@
       "cost": "FREE",
       "url": "https://raleighparent.com/event/notes-on-view-holiday-special-featuring-united-strings-of-color-on-dec-12-2026/",
       "source": "raleighparent",
-      "indoor": false,
+      "indoor": true,
       "family_score": 91,
       "popularity_score": 91,
       "why": "",
       "tags": [
         "free",
+        "indoor",
         "reddit"
       ]
     },
@@ -948,12 +964,13 @@
       "cost": "Free",
       "url": "https://fun4raleighkids.com/calendar/eventdetail/187896/-/wake-county-library-storytimes-and-programs",
       "source": "fun4raleighkids",
-      "indoor": false,
+      "indoor": true,
       "family_score": 91,
       "popularity_score": 41,
       "why": "",
       "tags": [
-        "free"
+        "free",
+        "indoor"
       ]
     },
     {
@@ -993,12 +1010,13 @@
       "cost": "Free",
       "url": "https://fun4raleighkids.com/calendar/eventdetail/197005/-/holiday-special-featuring-united-strings-of-color-at-nc-museum-of-art",
       "source": "fun4raleighkids",
-      "indoor": false,
+      "indoor": true,
       "family_score": 91,
       "popularity_score": 64,
       "why": "",
       "tags": [
-        "free"
+        "free",
+        "indoor"
       ]
     },
     {
@@ -1015,12 +1033,13 @@
       "cost": "Free",
       "url": "https://fun4raleighkids.com/calendar/eventdetail/197006/-/holiday-special-featuring-united-strings-of-color-at-nc-museum-of-art",
       "source": "fun4raleighkids",
-      "indoor": false,
+      "indoor": true,
       "family_score": 91,
       "popularity_score": 64,
       "why": "",
       "tags": [
-        "free"
+        "free",
+        "indoor"
       ]
     },
     {
@@ -1062,7 +1081,7 @@
       "source": "fun4raleighkids",
       "indoor": false,
       "family_score": 91,
-      "popularity_score": 49,
+      "popularity_score": 44,
       "why": "",
       "tags": [
         "holiday"
@@ -1130,7 +1149,7 @@
       "source": "fun4raleighkids",
       "indoor": false,
       "family_score": 90,
-      "popularity_score": 60,
+      "popularity_score": 55,
       "why": "",
       "tags": [
         "free"
@@ -1152,7 +1171,7 @@
       "source": "fun4raleighkids",
       "indoor": false,
       "family_score": 90,
-      "popularity_score": 76,
+      "popularity_score": 71,
       "why": "",
       "tags": [
         "free"
@@ -1174,7 +1193,7 @@
       "source": "fun4raleighkids",
       "indoor": false,
       "family_score": 90,
-      "popularity_score": 60,
+      "popularity_score": 55,
       "why": "",
       "tags": [
         "free"
@@ -1308,12 +1327,13 @@
       "cost": "FREE",
       "url": "https://raleighparent.com/event/in-motion-in-time-an-homage-to-ancient-nubia-on-dec-12-2026/",
       "source": "raleighparent",
-      "indoor": false,
+      "indoor": true,
       "family_score": 87,
       "popularity_score": 91,
       "why": "",
       "tags": [
         "free",
+        "indoor",
         "reddit"
       ]
     },
@@ -1331,12 +1351,13 @@
       "cost": "Admission is free",
       "url": "https://fun4raleighkids.com/calendar/eventdetail/196215/-/raleigh-fire-museum-is-open",
       "source": "fun4raleighkids",
-      "indoor": false,
+      "indoor": true,
       "family_score": 87,
-      "popularity_score": 53,
+      "popularity_score": 48,
       "why": "",
       "tags": [
-        "free"
+        "free",
+        "indoor"
       ]
     },
     {
@@ -1353,12 +1374,13 @@
       "cost": "Free",
       "url": "https://fun4raleighkids.com/calendar/eventdetail/194863/-/art-on-the-dot-at-nc-museum-of-art",
       "source": "fun4raleighkids",
-      "indoor": false,
+      "indoor": true,
       "family_score": 87,
       "popularity_score": 69,
       "why": "",
       "tags": [
-        "free"
+        "free",
+        "indoor"
       ]
     },
     {
@@ -1399,13 +1421,14 @@
       "cost": "FREE",
       "url": "https://raleighparent.com/event/hoot-n-holler-holiday-market-on-dec-12-2026/",
       "source": "raleighparent",
-      "indoor": false,
+      "indoor": true,
       "family_score": 86,
       "popularity_score": 91,
       "why": "",
       "tags": [
         "free",
         "holiday",
+        "indoor",
         "reddit"
       ]
     },
@@ -1489,11 +1512,12 @@
       "cost": "$18 Member | $20 General Public. All attendees (adults & chi",
       "url": "https://raleighparent.com/event/marbles-gingerbread-jamboree-2026-on-dec-12-2026/",
       "source": "raleighparent",
-      "indoor": false,
+      "indoor": true,
       "family_score": 85,
       "popularity_score": 90,
       "why": "",
       "tags": [
+        "indoor",
         "reddit"
       ]
     },
@@ -1555,34 +1579,13 @@
       "cost": "$8 - $15 per ticket.  Children 12 & Under are free.  Free Pa",
       "url": "https://fun4raleighkids.com/calendar/eventdetail/197192/-/tidewater-cards-and-colletibles-holiday-classic-sports-card-expo",
       "source": "fun4raleighkids",
-      "indoor": false,
+      "indoor": true,
       "family_score": 85,
       "popularity_score": 73,
       "why": "",
       "tags": [
-        "free"
-      ]
-    },
-    {
-      "id": "saturday-morning-magic-with-new-world-toys-and-collectibles",
-      "title": "Saturday Morning Magic with New World Toys and Collectibles",
-      "days": [
-        "sat"
-      ],
-      "date": "2026-12-12",
-      "start": "9:30 am",
-      "end": "",
-      "venue": "164 Bratton Dr., Garner, NC  27529",
-      "city": "Garner",
-      "cost": "Free Admission",
-      "url": "https://fun4raleighkids.com/calendar/eventdetail/195781/-/saturday-morning-magic-with-new-world-toys-and-collectibles",
-      "source": "fun4raleighkids",
-      "indoor": false,
-      "family_score": 85,
-      "popularity_score": 47,
-      "why": "",
-      "tags": [
-        "free"
+        "free",
+        "indoor"
       ]
     },
     {
@@ -1622,12 +1625,13 @@
       "cost": "$20 Adults | $15 12 and under | Free 5 and under",
       "url": "https://raleighparent.com/event/newbreed-raleigh-winter-championship-on-dec-12-2026/",
       "source": "raleighparent",
-      "indoor": false,
+      "indoor": true,
       "family_score": 81,
       "popularity_score": 97,
       "why": "",
       "tags": [
         "free",
+        "indoor",
         "reddit"
       ]
     },
@@ -1669,9 +1673,11 @@
       "source": "raleighparent",
       "indoor": false,
       "family_score": 76,
-      "popularity_score": 77,
+      "popularity_score": 100,
       "why": "",
-      "tags": []
+      "tags": [
+        "reddit"
+      ]
     },
     {
       "id": "holiday-pops-at-meymandi-concert-hall",
@@ -1687,11 +1693,58 @@
       "cost": "See listing",
       "url": "https://raleighparent.com/event/holiday-pops-on-dec-12-2026/",
       "source": "raleighparent",
-      "indoor": false,
+      "indoor": true,
       "family_score": 73,
       "popularity_score": 100,
       "why": "",
       "tags": [
+        "indoor",
+        "reddit"
+      ]
+    },
+    {
+      "id": "holiday-pops-with-the-nc-symphony-at-martin-marietta-center-",
+      "title": "Holiday Pops with The NC Symphony at Martin Marietta Center for the Performing Arts",
+      "days": [
+        "sat"
+      ],
+      "date": "2026-12-12",
+      "start": "3:00 pm",
+      "end": "",
+      "venue": "Meymandi Concert Hall, 2 E South St. Raleigh, NC 27601",
+      "city": "Raleigh",
+      "cost": "from $38",
+      "url": "https://fun4raleighkids.com/calendar/eventdetail/195908/-/holiday-pops-with-the-nc-symphony-at-martin-marietta-center-for-the-performing-arts",
+      "source": "fun4raleighkids",
+      "indoor": true,
+      "family_score": 73,
+      "popularity_score": 100,
+      "why": "",
+      "tags": [
+        "indoor",
+        "reddit"
+      ]
+    },
+    {
+      "id": "holiday-pops-with-the-nc-symphony-at-martin-marietta-center-",
+      "title": "Holiday Pops with The NC Symphony at Martin Marietta Center for the Performing Arts",
+      "days": [
+        "sat"
+      ],
+      "date": "2026-12-12",
+      "start": "7:30 pm",
+      "end": "",
+      "venue": "Meymandi Concert Hall, 2 E South St. Raleigh, NC 27601",
+      "city": "Raleigh",
+      "cost": "from $38",
+      "url": "https://fun4raleighkids.com/calendar/eventdetail/195907/-/holiday-pops-with-the-nc-symphony-at-martin-marietta-center-for-the-performing-arts",
+      "source": "fun4raleighkids",
+      "indoor": true,
+      "family_score": 73,
+      "popularity_score": 100,
+      "why": "",
+      "tags": [
+        "indoor",
         "reddit"
       ]
     },
@@ -1709,11 +1762,12 @@
       "cost": "See listing",
       "url": "https://raleighparent.com/event/carolina-ballet-presents-the-nutcracker-on-dec-12-2026/",
       "source": "raleighparent",
-      "indoor": false,
+      "indoor": true,
       "family_score": 69,
       "popularity_score": 100,
       "why": "",
       "tags": [
+        "indoor",
         "reddit"
       ]
     },
@@ -1731,11 +1785,14 @@
       "cost": "See listing",
       "url": "https://raleighparent.com/event/carolina-ballet-presents-the-nutcracker-on-dec-12-2026-G5eVZ_/",
       "source": "raleighparent",
-      "indoor": false,
+      "indoor": true,
       "family_score": 69,
-      "popularity_score": 77,
+      "popularity_score": 100,
       "why": "",
-      "tags": []
+      "tags": [
+        "indoor",
+        "reddit"
+      ]
     },
     {
       "id": "the-bodyguard-touring",
@@ -1751,11 +1808,12 @@
       "cost": "See listing",
       "url": "https://raleighparent.com/event/the-bodyguard-touring-on-dec-12-2026/",
       "source": "raleighparent",
-      "indoor": false,
+      "indoor": true,
       "family_score": 69,
       "popularity_score": 93,
       "why": "",
       "tags": [
+        "indoor",
         "reddit"
       ]
     },
@@ -1773,11 +1831,14 @@
       "cost": "See listing",
       "url": "https://raleighparent.com/event/the-bodyguard-touring-on-dec-12-2026-G5eVZ_/",
       "source": "raleighparent",
-      "indoor": false,
+      "indoor": true,
       "family_score": 69,
-      "popularity_score": 59,
+      "popularity_score": 93,
       "why": "",
-      "tags": []
+      "tags": [
+        "indoor",
+        "reddit"
+      ]
     },
     {
       "id": "the-durham-symphony-holiday-pops-concert",
@@ -1793,11 +1854,12 @@
       "cost": "See listing",
       "url": "https://therialto.com/event/the-durham-symphony-holiday-pops-concert-2/the-rialto-theatre/",
       "source": "reddit_raleigh",
-      "indoor": false,
+      "indoor": true,
       "family_score": 57,
       "popularity_score": 88,
       "why": "",
       "tags": [
+        "indoor",
         "reddit"
       ]
     },
@@ -1810,16 +1872,18 @@
       "date": "2026-12-12",
       "start": "4:00 PM",
       "end": "",
-      "venue": "",
+      "venue": "Moore Square",
       "city": "Raleigh",
       "cost": "See listing",
       "url": "https://raleighnc.gov/parks-and-recreation/events/moore-square-winterfaire-1",
       "source": "raleighnc",
       "indoor": false,
       "family_score": 53,
-      "popularity_score": 73,
+      "popularity_score": 100,
       "why": "",
-      "tags": []
+      "tags": [
+        "reddit"
+      ]
     },
     {
       "id": "55th-annual-historic-oakwood-candlelight-tour",
@@ -1879,12 +1943,13 @@
       "cost": "Free Admission",
       "url": "https://fun4raleighkids.com/calendar/eventdetail/191983/-/nc-museum-of-natural-sciences-dueling-dinosaurs-sensory-friendly-mornings",
       "source": "fun4raleighkids",
-      "indoor": false,
+      "indoor": true,
       "family_score": 100,
       "popularity_score": 64,
       "why": "",
       "tags": [
-        "free"
+        "free",
+        "indoor"
       ]
     },
     {
@@ -1903,7 +1968,7 @@
       "source": "fun4raleighkids",
       "indoor": false,
       "family_score": 95,
-      "popularity_score": 53,
+      "popularity_score": 48,
       "why": "",
       "tags": [
         "free",
@@ -1947,12 +2012,13 @@
       "cost": "Free",
       "url": "https://fun4raleighkids.com/calendar/eventdetail/195536/-/wake-county-library-storytimes-and-programs",
       "source": "fun4raleighkids",
-      "indoor": false,
+      "indoor": true,
       "family_score": 91,
       "popularity_score": 41,
       "why": "",
       "tags": [
-        "free"
+        "free",
+        "indoor"
       ]
     },
     {
@@ -2059,12 +2125,13 @@
       "cost": "FREE",
       "url": "https://fun4raleighkids.com/calendar/eventdetail/186351/-/nc-museum-of-art-s-pop-up-art-giant-snowflakes",
       "source": "fun4raleighkids",
-      "indoor": false,
+      "indoor": true,
       "family_score": 87,
       "popularity_score": 76,
       "why": "",
       "tags": [
-        "free"
+        "free",
+        "indoor"
       ]
     },
     {
@@ -2081,12 +2148,13 @@
       "cost": "Free Admission",
       "url": "https://fun4raleighkids.com/calendar/eventdetail/164957/-/annual-luisito-s-chocolatada",
       "source": "fun4raleighkids",
-      "indoor": false,
+      "indoor": true,
       "family_score": 87,
       "popularity_score": 48,
       "why": "",
       "tags": [
-        "free"
+        "free",
+        "indoor"
       ]
     },
     {
@@ -2103,12 +2171,13 @@
       "cost": "Free",
       "url": "https://fun4raleighkids.com/calendar/eventdetail/194864/-/art-on-the-dot-at-nc-museum-of-art",
       "source": "fun4raleighkids",
-      "indoor": false,
+      "indoor": true,
       "family_score": 87,
       "popularity_score": 69,
       "why": "",
       "tags": [
-        "free"
+        "free",
+        "indoor"
       ]
     },
     {
@@ -2192,12 +2261,13 @@
       "cost": "Free Admission",
       "url": "https://fun4raleighkids.com/calendar/eventdetail/197126/-/artspace-holiday-mini-mall",
       "source": "fun4raleighkids",
-      "indoor": false,
+      "indoor": true,
       "family_score": 85,
       "popularity_score": 86,
       "why": "",
       "tags": [
         "free",
+        "indoor",
         "reddit"
       ]
     },
@@ -2285,9 +2355,11 @@
       "source": "raleighparent",
       "indoor": false,
       "family_score": 76,
-      "popularity_score": 77,
+      "popularity_score": 100,
       "why": "",
-      "tags": []
+      "tags": [
+        "reddit"
+      ]
     },
     {
       "id": "a-charlie-brown-christmas-at-martin-marietta-center-for-the-",
@@ -2303,12 +2375,13 @@
       "cost": "from $45",
       "url": "https://fun4raleighkids.com/calendar/eventdetail/183766/-/a-charlie-brown-christmas-at-martin-marietta-center-for-the-performing-arts",
       "source": "fun4raleighkids",
-      "indoor": false,
+      "indoor": true,
       "family_score": 74,
       "popularity_score": 94,
       "why": "",
       "tags": [
         "holiday",
+        "indoor",
         "reddit"
       ]
     },
@@ -2326,12 +2399,13 @@
       "cost": "See listing",
       "url": "https://www.apexnc.org/Calendar.aspx?EID=4772&month=12&year=2026&day=13&calType=0",
       "source": "apex",
-      "indoor": false,
+      "indoor": true,
       "family_score": 62,
       "popularity_score": 97,
       "why": "",
       "tags": [
         "holiday",
+        "indoor",
         "reddit"
       ]
     },
@@ -2366,16 +2440,18 @@
       "date": "2026-12-13",
       "start": "3:00 PM",
       "end": "",
-      "venue": "",
+      "venue": "Moore Square",
       "city": "Raleigh",
       "cost": "See listing",
       "url": "https://raleighnc.gov/parks-and-recreation/events/moore-square-winterfaire-2",
       "source": "raleighnc",
       "indoor": false,
       "family_score": 53,
-      "popularity_score": 73,
+      "popularity_score": 100,
       "why": "",
-      "tags": []
+      "tags": [
+        "reddit"
+      ]
     },
     {
       "id": "carolina-ballet-presents-the-nutcracker",
@@ -2391,11 +2467,12 @@
       "cost": "See listing",
       "url": "https://www.martinmariettacenter.com/events/detail/the-nutcracker",
       "source": "reddit_raleigh",
-      "indoor": false,
+      "indoor": true,
       "family_score": 53,
       "popularity_score": 95,
       "why": "",
       "tags": [
+        "indoor",
         "reddit"
       ]
     },
@@ -2413,11 +2490,12 @@
       "cost": "See listing",
       "url": "https://www.lenovocenter.com/events/detail/boston-bruins-vs-carolina-hurricanes-7",
       "source": "reddit_raleigh",
-      "indoor": false,
+      "indoor": true,
       "family_score": 53,
       "popularity_score": 92,
       "why": "",
       "tags": [
+        "indoor",
         "reddit"
       ]
     },
@@ -2455,12 +2533,13 @@
       "cost": "Free Admission",
       "url": "https://fun4raleighkids.com/calendar/eventdetail/194642/-/nc-museum-of-natural-sciences-live-animal-feeding-ocean-habitat",
       "source": "fun4raleighkids",
-      "indoor": false,
+      "indoor": true,
       "family_score": 100,
-      "popularity_score": 69,
+      "popularity_score": 64,
       "why": "",
       "tags": [
-        "free"
+        "free",
+        "indoor"
       ]
     },
     {
@@ -2477,7 +2556,7 @@
       "source": "fun4raleighkids",
       "indoor": false,
       "family_score": 98,
-      "popularity_score": 53,
+      "popularity_score": 48,
       "why": "",
       "tags": [
         "free",
@@ -2496,12 +2575,13 @@
       "cost": "Free - No Sign-Up Required.",
       "url": "https://fun4raleighkids.com/calendar/eventdetail/194521/-/kids-bible-story-time-at-village-church-rolesville",
       "source": "fun4raleighkids",
-      "indoor": false,
+      "indoor": true,
       "family_score": 97,
-      "popularity_score": 41,
+      "popularity_score": 36,
       "why": "",
       "tags": [
-        "free"
+        "free",
+        "indoor"
       ]
     },
     {
@@ -2557,12 +2637,13 @@
       "cost": "Free",
       "url": "https://fun4raleighkids.com/calendar/eventdetail/187901/-/wake-county-library-storytimes-and-programs",
       "source": "fun4raleighkids",
-      "indoor": false,
+      "indoor": true,
       "family_score": 91,
       "popularity_score": 41,
       "why": "",
       "tags": [
-        "free"
+        "free",
+        "indoor"
       ]
     },
     {
@@ -2660,7 +2741,7 @@
       "source": "fun4raleighkids",
       "indoor": false,
       "family_score": 100,
-      "popularity_score": 41,
+      "popularity_score": 36,
       "why": "",
       "tags": [
         "free"
@@ -2701,7 +2782,7 @@
       "source": "fun4raleighkids",
       "indoor": false,
       "family_score": 95,
-      "popularity_score": 53,
+      "popularity_score": 48,
       "why": "",
       "tags": [
         "free",
@@ -2760,12 +2841,13 @@
       "cost": "Free",
       "url": "https://fun4raleighkids.com/calendar/eventdetail/187902/-/wake-county-library-storytimes-and-programs",
       "source": "fun4raleighkids",
-      "indoor": false,
+      "indoor": true,
       "family_score": 91,
       "popularity_score": 41,
       "why": "",
       "tags": [
-        "free"
+        "free",
+        "indoor"
       ]
     },
     {
@@ -2803,7 +2885,7 @@
       "source": "fun4raleighkids",
       "indoor": false,
       "family_score": 91,
-      "popularity_score": 49,
+      "popularity_score": 44,
       "why": "",
       "tags": [
         "holiday"
@@ -2823,7 +2905,7 @@
       "source": "fun4raleighkids",
       "indoor": false,
       "family_score": 90,
-      "popularity_score": 60,
+      "popularity_score": 55,
       "why": "",
       "tags": [
         "free"
@@ -2843,7 +2925,7 @@
       "source": "fun4raleighkids",
       "indoor": false,
       "family_score": 90,
-      "popularity_score": 76,
+      "popularity_score": 71,
       "why": "",
       "tags": [
         "free"
@@ -2863,7 +2945,7 @@
       "source": "fun4raleighkids",
       "indoor": false,
       "family_score": 90,
-      "popularity_score": 60,
+      "popularity_score": 55,
       "why": "",
       "tags": [
         "free"
@@ -2964,12 +3046,13 @@
       "cost": "$15.02 (members get in free)",
       "url": "https://raleighparent.com/event/ncma-loves-anime-winter-bazaar-triangle-choir-club-and-the-last-blossom-on-dec-19-2026/",
       "source": "raleighparent",
-      "indoor": false,
+      "indoor": true,
       "family_score": 87,
       "popularity_score": 64,
       "why": "",
       "tags": [
-        "free"
+        "free",
+        "indoor"
       ]
     },
     {
@@ -2984,12 +3067,13 @@
       "cost": "Free Admission",
       "url": "https://fun4raleighkids.com/calendar/eventdetail/186275/-/nc-museum-of-art-loves-anime-winter-bazaar",
       "source": "fun4raleighkids",
-      "indoor": false,
+      "indoor": true,
       "family_score": 87,
       "popularity_score": 64,
       "why": "",
       "tags": [
-        "free"
+        "free",
+        "indoor"
       ]
     },
     {
@@ -3087,7 +3171,7 @@
       "source": "fun4raleighkids",
       "indoor": false,
       "family_score": 85,
-      "popularity_score": 47,
+      "popularity_score": 42,
       "why": "",
       "tags": [
         "free"
@@ -3105,11 +3189,13 @@
       "cost": "From $9.50 - $12.50 per person over 1yr old.  Under 1yr are ",
       "url": "https://fun4raleighkids.com/calendar/eventdetail/192932/-/marbles-canes-skills-series",
       "source": "fun4raleighkids",
-      "indoor": false,
+      "indoor": true,
       "family_score": 85,
-      "popularity_score": 65,
+      "popularity_score": 60,
       "why": "",
-      "tags": []
+      "tags": [
+        "indoor"
+      ]
     },
     {
       "id": "superfun-saturday-at-halle-cultural-arts-center",
@@ -3123,12 +3209,13 @@
       "cost": "Free Admission",
       "url": "https://fun4raleighkids.com/calendar/eventdetail/192866/-/superfun-saturday-at-halle-cultural-arts-center",
       "source": "fun4raleighkids",
-      "indoor": false,
+      "indoor": true,
       "family_score": 85,
-      "popularity_score": 69,
+      "popularity_score": 64,
       "why": "",
       "tags": [
-        "free"
+        "free",
+        "indoor"
       ]
     },
     {
@@ -3143,12 +3230,13 @@
       "cost": "Free with Registration",
       "url": "https://fun4raleighkids.com/calendar/eventdetail/191596/-/fuquay-varina-arts-center-s-arts-lab",
       "source": "fun4raleighkids",
-      "indoor": false,
+      "indoor": true,
       "family_score": 85,
       "popularity_score": 42,
       "why": "",
       "tags": [
-        "free"
+        "free",
+        "indoor"
       ]
     },
     {
@@ -3185,7 +3273,7 @@
       "source": "fun4raleighkids",
       "indoor": false,
       "family_score": 84,
-      "popularity_score": 65,
+      "popularity_score": 60,
       "why": "",
       "tags": [
         "free",
@@ -3226,7 +3314,7 @@
       "source": "fun4raleighkids",
       "indoor": false,
       "family_score": 82,
-      "popularity_score": 43,
+      "popularity_score": 38,
       "why": "",
       "tags": []
     },
@@ -3264,7 +3352,7 @@
       "source": "fun4raleighkids",
       "indoor": false,
       "family_score": 81,
-      "popularity_score": 43,
+      "popularity_score": 38,
       "why": "",
       "tags": []
     },
@@ -3280,12 +3368,13 @@
       "cost": "Free",
       "url": "https://fun4raleighkids.com/calendar/eventdetail/196973/-/elf-squad-toy-giveaway-at-sgt-courtney-t-johnson-community-center",
       "source": "fun4raleighkids",
-      "indoor": false,
+      "indoor": true,
       "family_score": 81,
       "popularity_score": 42,
       "why": "",
       "tags": [
-        "free"
+        "free",
+        "indoor"
       ]
     },
     {
@@ -3300,13 +3389,14 @@
       "cost": "$80 adults, $80 children 4-12, free under 3",
       "url": "https://fun4raleighkids.com/calendar/eventdetail/195645/-/sold-out-carolina-inn-s-brunch-with-santa",
       "source": "fun4raleighkids",
-      "indoor": false,
+      "indoor": true,
       "family_score": 79,
       "popularity_score": 53,
       "why": "",
       "tags": [
         "free",
-        "holiday"
+        "holiday",
+        "indoor"
       ]
     },
     {
@@ -3321,13 +3411,14 @@
       "cost": "$80 adults, $80 children 4-12, free under 3",
       "url": "https://fun4raleighkids.com/calendar/eventdetail/195657/-/sold-out-carolina-inn-s-brunch-with-santa",
       "source": "fun4raleighkids",
-      "indoor": false,
+      "indoor": true,
       "family_score": 79,
       "popularity_score": 53,
       "why": "",
       "tags": [
         "free",
-        "holiday"
+        "holiday",
+        "indoor"
       ]
     },
     {
@@ -3403,12 +3494,13 @@
       "cost": "Free",
       "url": "https://fun4raleighkids.com/calendar/eventdetail/195537/-/wake-county-library-storytimes-and-programs",
       "source": "fun4raleighkids",
-      "indoor": false,
+      "indoor": true,
       "family_score": 91,
       "popularity_score": 41,
       "why": "",
       "tags": [
-        "free"
+        "free",
+        "indoor"
       ]
     },
     {
@@ -3444,13 +3536,14 @@
       "cost": "Free",
       "url": "https://fun4raleighkids.com/calendar/eventdetail/197157/-/granny-claus-is-coming-to-town-with-santa-s-little-helpers",
       "source": "fun4raleighkids",
-      "indoor": false,
+      "indoor": true,
       "family_score": 91,
       "popularity_score": 48,
       "why": "",
       "tags": [
         "free",
-        "holiday"
+        "holiday",
+        "indoor"
       ]
     },
     {
@@ -3647,12 +3740,13 @@
       "cost": "Free with Registration",
       "url": "https://fun4raleighkids.com/calendar/eventdetail/193117/-/artspace-open-studio",
       "source": "fun4raleighkids",
-      "indoor": false,
+      "indoor": true,
       "family_score": 81,
-      "popularity_score": 57,
+      "popularity_score": 52,
       "why": "",
       "tags": [
-        "free"
+        "free",
+        "indoor"
       ]
     },
     {
@@ -3667,11 +3761,13 @@
       "cost": "$10 per child per session",
       "url": "https://fun4raleighkids.com/calendar/eventdetail/196378/-/sensory-explorers-with-keta-dezi-play-co",
       "source": "fun4raleighkids",
-      "indoor": false,
+      "indoor": true,
       "family_score": 81,
       "popularity_score": 38,
       "why": "",
-      "tags": []
+      "tags": [
+        "indoor"
+      ]
     },
     {
       "id": "sold-out-carolina-inn-s-brunch-with-santa",
@@ -3685,13 +3781,14 @@
       "cost": "$80 adults, $80 children 4-12, free under 3",
       "url": "https://fun4raleighkids.com/calendar/eventdetail/195649/-/sold-out-carolina-inn-s-brunch-with-santa",
       "source": "fun4raleighkids",
-      "indoor": false,
+      "indoor": true,
       "family_score": 79,
       "popularity_score": 53,
       "why": "",
       "tags": [
         "free",
-        "holiday"
+        "holiday",
+        "indoor"
       ]
     },
     {
@@ -3706,13 +3803,14 @@
       "cost": "$80 adults, $80 children 4-12, free under 3",
       "url": "https://fun4raleighkids.com/calendar/eventdetail/195658/-/sold-out-carolina-inn-s-brunch-with-santa",
       "source": "fun4raleighkids",
-      "indoor": false,
+      "indoor": true,
       "family_score": 79,
       "popularity_score": 53,
       "why": "",
       "tags": [
         "free",
-        "holiday"
+        "holiday",
+        "indoor"
       ]
     },
     {
@@ -3749,7 +3847,7 @@
       "source": "fun4raleighkids",
       "indoor": false,
       "family_score": 100,
-      "popularity_score": 41,
+      "popularity_score": 36,
       "why": "",
       "tags": [
         "free"
@@ -3829,7 +3927,7 @@
       "source": "fun4raleighkids",
       "indoor": false,
       "family_score": 85,
-      "popularity_score": 47,
+      "popularity_score": 42,
       "why": "",
       "tags": [
         "free"
@@ -3849,7 +3947,7 @@
       "source": "fun4raleighkids",
       "indoor": false,
       "family_score": 82,
-      "popularity_score": 43,
+      "popularity_score": 38,
       "why": "",
       "tags": []
     },
@@ -3865,11 +3963,13 @@
       "cost": "$14.95 for children 3yrs - 18yrs.  $16.95 per Adult.  Under ",
       "url": "https://fun4raleighkids.com/calendar/eventdetail/196786/-/morehead-planetarium-science-center-s-presents-carolina-skies",
       "source": "fun4raleighkids",
-      "indoor": false,
+      "indoor": true,
       "family_score": 78,
       "popularity_score": 65,
       "why": "",
-      "tags": []
+      "tags": [
+        "indoor"
+      ]
     },
     {
       "id": "planet-peace-farm-club",
@@ -3885,7 +3985,7 @@
       "source": "fun4raleighkids",
       "indoor": false,
       "family_score": 77,
-      "popularity_score": 43,
+      "popularity_score": 38,
       "why": "",
       "tags": []
     },
@@ -3903,7 +4003,7 @@
       "source": "fun4raleighkids",
       "indoor": false,
       "family_score": 76,
-      "popularity_score": 53,
+      "popularity_score": 48,
       "why": "",
       "tags": []
     },
@@ -3941,7 +4041,7 @@
       "source": "fun4raleighkids",
       "indoor": false,
       "family_score": 72,
-      "popularity_score": 43,
+      "popularity_score": 38,
       "why": "",
       "tags": []
     },
@@ -3957,11 +4057,13 @@
       "cost": "See listing",
       "url": "https://marbleskidsmuseum.org/event/48938/",
       "source": "marbles",
-      "indoor": false,
+      "indoor": true,
       "family_score": 51,
       "popularity_score": 49,
       "why": "",
-      "tags": []
+      "tags": [
+        "indoor"
+      ]
     },
     {
       "id": "winter-wonder-weeks",
@@ -4211,12 +4313,13 @@
       "cost": "Free with Registration",
       "url": "https://fun4raleighkids.com/calendar/eventdetail/193118/-/artspace-open-studio",
       "source": "fun4raleighkids",
-      "indoor": false,
+      "indoor": true,
       "family_score": 81,
-      "popularity_score": 57,
+      "popularity_score": 52,
       "why": "",
       "tags": [
-        "free"
+        "free",
+        "indoor"
       ]
     },
     {
@@ -4231,11 +4334,13 @@
       "cost": "$14.95 for children 3yrs - 18yrs.  $16.95 per Adult.  Under ",
       "url": "https://fun4raleighkids.com/calendar/eventdetail/196787/-/morehead-planetarium-science-center-s-presents-carolina-skies",
       "source": "fun4raleighkids",
-      "indoor": false,
+      "indoor": true,
       "family_score": 78,
       "popularity_score": 65,
       "why": "",
-      "tags": []
+      "tags": [
+        "indoor"
+      ]
     },
     {
       "id": "gypsy-jam-with-chris-bennett",
@@ -4307,7 +4412,7 @@
       "source": "fun4raleighkids",
       "indoor": false,
       "family_score": 73,
-      "popularity_score": 43,
+      "popularity_score": 38,
       "why": "",
       "tags": []
     },
@@ -4325,7 +4430,7 @@
       "source": "fun4raleighkids",
       "indoor": false,
       "family_score": 72,
-      "popularity_score": 43,
+      "popularity_score": 38,
       "why": "",
       "tags": []
     },
@@ -4343,7 +4448,7 @@
       "source": "fun4raleighkids",
       "indoor": false,
       "family_score": 72,
-      "popularity_score": 43,
+      "popularity_score": 38,
       "why": "",
       "tags": []
     },
@@ -4359,11 +4464,13 @@
       "cost": "from $53",
       "url": "https://fun4raleighkids.com/calendar/eventdetail/196429/-/dpac-presents-the-hip-hop-nutcracker",
       "source": "fun4raleighkids",
-      "indoor": false,
+      "indoor": true,
       "family_score": 69,
       "popularity_score": 68,
       "why": "",
-      "tags": []
+      "tags": [
+        "indoor"
+      ]
     },
     {
       "id": "museum-admission",
@@ -4377,11 +4484,13 @@
       "cost": "See listing",
       "url": "https://marbleskidsmuseum.org/event/48939/",
       "source": "marbles",
-      "indoor": false,
+      "indoor": true,
       "family_score": 51,
       "popularity_score": 49,
       "why": "",
-      "tags": []
+      "tags": [
+        "indoor"
+      ]
     },
     {
       "id": "pints-at-the-playground-with-glass-jug",
@@ -4493,11 +4602,13 @@
       "cost": "See listing",
       "url": "https://www.wake.gov/events/bingo-books-and-bagels-seniors-33",
       "source": "wakegov",
-      "indoor": false,
+      "indoor": true,
       "family_score": 57,
       "popularity_score": 38,
       "why": "",
-      "tags": []
+      "tags": [
+        "indoor"
+      ]
     },
     {
       "id": "grasshopper-farm-s-christmas-wonderland",
@@ -4533,7 +4644,7 @@
       "source": "fun4raleighkids",
       "indoor": false,
       "family_score": 85,
-      "popularity_score": 47,
+      "popularity_score": 42,
       "why": "",
       "tags": [
         "free"
@@ -4551,12 +4662,13 @@
       "cost": "Free Admission",
       "url": "https://fun4raleighkids.com/calendar/eventdetail/196270/-/superfun-saturday-at-halle-cultural-arts-center",
       "source": "fun4raleighkids",
-      "indoor": false,
+      "indoor": true,
       "family_score": 85,
-      "popularity_score": 57,
+      "popularity_score": 52,
       "why": "",
       "tags": [
-        "free"
+        "free",
+        "indoor"
       ]
     },
     {
@@ -4573,7 +4685,7 @@
       "source": "fun4raleighkids",
       "indoor": false,
       "family_score": 83,
-      "popularity_score": 47,
+      "popularity_score": 42,
       "why": "",
       "tags": [
         "free"
@@ -4593,7 +4705,7 @@
       "source": "fun4raleighkids",
       "indoor": false,
       "family_score": 82,
-      "popularity_score": 43,
+      "popularity_score": 38,
       "why": "",
       "tags": []
     },
@@ -4649,11 +4761,13 @@
       "cost": "$14.95 for children 3yrs - 18yrs.  $16.95 per Adult.  Under ",
       "url": "https://fun4raleighkids.com/calendar/eventdetail/196539/-/morehead-planetarium-science-center-s-presents-carolina-skies",
       "source": "fun4raleighkids",
-      "indoor": false,
+      "indoor": true,
       "family_score": 78,
       "popularity_score": 77,
       "why": "",
-      "tags": []
+      "tags": [
+        "indoor"
+      ]
     },
     {
       "id": "little-fentonians-skate-the-square",
@@ -4669,7 +4783,7 @@
       "source": "fun4raleighkids",
       "indoor": false,
       "family_score": 76,
-      "popularity_score": 53,
+      "popularity_score": 48,
       "why": "",
       "tags": []
     },
@@ -4687,7 +4801,7 @@
       "source": "fun4raleighkids",
       "indoor": false,
       "family_score": 69,
-      "popularity_score": 43,
+      "popularity_score": 38,
       "why": "",
       "tags": []
     },
@@ -4721,11 +4835,13 @@
       "cost": "See listing",
       "url": "https://moreheadplanetarium.org/calendar/magic-tree-house-space-mission-322/",
       "source": "morehead",
-      "indoor": false,
+      "indoor": true,
       "family_score": 59,
-      "popularity_score": 43,
+      "popularity_score": 38,
       "why": "",
-      "tags": []
+      "tags": [
+        "indoor"
+      ]
     },
     {
       "id": "earthquakes-volcanoes-and-tsunamis",
@@ -4739,11 +4855,13 @@
       "cost": "See listing",
       "url": "https://moreheadplanetarium.org/calendar/earthquakes-volcanoes-and-tsunamis-194/",
       "source": "morehead",
-      "indoor": false,
+      "indoor": true,
       "family_score": 59,
-      "popularity_score": 43,
+      "popularity_score": 38,
       "why": "",
-      "tags": []
+      "tags": [
+        "indoor"
+      ]
     },
     {
       "id": "supermassive-black-holes",
@@ -4757,11 +4875,13 @@
       "cost": "See listing",
       "url": "https://moreheadplanetarium.org/calendar/supermassive-black-holes-157/",
       "source": "morehead",
-      "indoor": false,
+      "indoor": true,
       "family_score": 59,
-      "popularity_score": 43,
+      "popularity_score": 38,
       "why": "",
-      "tags": []
+      "tags": [
+        "indoor"
+      ]
     },
     {
       "id": "the-longest-night-a-winter-s-tale",
@@ -4775,11 +4895,13 @@
       "cost": "See listing",
       "url": "https://moreheadplanetarium.org/calendar/the-longest-night-a-winters-tale-152/",
       "source": "morehead",
-      "indoor": false,
+      "indoor": true,
       "family_score": 59,
       "popularity_score": 43,
       "why": "",
-      "tags": []
+      "tags": [
+        "indoor"
+      ]
     },
     {
       "id": "hiit-high-intensity-interval-training",
@@ -4793,11 +4915,13 @@
       "cost": "See listing",
       "url": "https://www.hollyspringsnc.us/Calendar.aspx?EID=15726&month=1&year=2027&day=2&calType=0",
       "source": "hollysprings",
-      "indoor": false,
+      "indoor": true,
       "family_score": 57,
-      "popularity_score": 43,
+      "popularity_score": 38,
       "why": "",
-      "tags": []
+      "tags": [
+        "indoor"
+      ]
     },
     {
       "id": "jc-raulston-arboretum-s-garden-story-walk-at-nc-state-univer",
@@ -4831,12 +4955,13 @@
       "cost": "Free with Registration",
       "url": "https://fun4raleighkids.com/calendar/eventdetail/193119/-/artspace-open-studio",
       "source": "fun4raleighkids",
-      "indoor": false,
+      "indoor": true,
       "family_score": 81,
-      "popularity_score": 57,
+      "popularity_score": 52,
       "why": "",
       "tags": [
-        "free"
+        "free",
+        "indoor"
       ]
     },
     {
@@ -4871,11 +4996,13 @@
       "cost": "$14.95 for children 3yrs - 18yrs.  $16.95 per Adult.  Under ",
       "url": "https://fun4raleighkids.com/calendar/eventdetail/196540/-/morehead-planetarium-science-center-s-presents-carolina-skies",
       "source": "fun4raleighkids",
-      "indoor": false,
+      "indoor": true,
       "family_score": 78,
       "popularity_score": 77,
       "why": "",
-      "tags": []
+      "tags": [
+        "indoor"
+      ]
     },
     {
       "id": "holidays-at-the-crooked-hammock",
@@ -4891,7 +5018,7 @@
       "source": "fun4raleighkids",
       "indoor": false,
       "family_score": 73,
-      "popularity_score": 43,
+      "popularity_score": 38,
       "why": "",
       "tags": []
     },
@@ -4927,7 +5054,7 @@
       "source": "fun4raleighkids",
       "indoor": false,
       "family_score": 72,
-      "popularity_score": 43,
+      "popularity_score": 38,
       "why": "",
       "tags": []
     },
@@ -4945,7 +5072,7 @@
       "source": "fun4raleighkids",
       "indoor": false,
       "family_score": 72,
-      "popularity_score": 43,
+      "popularity_score": 38,
       "why": "",
       "tags": []
     },
@@ -4961,11 +5088,13 @@
       "cost": "See listing",
       "url": "https://moreheadplanetarium.org/calendar/mars-the-ultimate-voyage-231/",
       "source": "morehead",
-      "indoor": false,
+      "indoor": true,
       "family_score": 59,
-      "popularity_score": 43,
+      "popularity_score": 38,
       "why": "",
-      "tags": []
+      "tags": [
+        "indoor"
+      ]
     },
     {
       "id": "the-longest-night-a-winter-s-tale",
@@ -4979,11 +5108,13 @@
       "cost": "See listing",
       "url": "https://moreheadplanetarium.org/calendar/the-longest-night-a-winters-tale-153/",
       "source": "morehead",
-      "indoor": false,
+      "indoor": true,
       "family_score": 59,
       "popularity_score": 43,
       "why": "",
-      "tags": []
+      "tags": [
+        "indoor"
+      ]
     },
     {
       "id": "wake-forest-guild-of-artists-exhibit",
@@ -4997,11 +5128,13 @@
       "cost": "See listing",
       "url": "https://www.wake.gov/events/wake-forest-guild-artists-exhibit",
       "source": "wakegov",
-      "indoor": false,
+      "indoor": true,
       "family_score": 57,
       "popularity_score": 38,
       "why": "",
-      "tags": []
+      "tags": [
+        "indoor"
+      ]
     },
     {
       "id": "nc-museum-of-natural-sciences-live-animal-feeding-ocean-habi",
@@ -5015,12 +5148,13 @@
       "cost": "Free Admission",
       "url": "https://fun4raleighkids.com/calendar/eventdetail/194648/-/nc-museum-of-natural-sciences-live-animal-feeding-ocean-habitat",
       "source": "fun4raleighkids",
-      "indoor": false,
+      "indoor": true,
       "family_score": 100,
-      "popularity_score": 69,
+      "popularity_score": 64,
       "why": "",
       "tags": [
-        "free"
+        "free",
+        "indoor"
       ]
     },
     {
@@ -5057,7 +5191,7 @@
       "source": "fun4raleighkids",
       "indoor": false,
       "family_score": 73,
-      "popularity_score": 43,
+      "popularity_score": 38,
       "why": "",
       "tags": []
     },
@@ -5073,11 +5207,13 @@
       "cost": "See listing",
       "url": "https://raleighparent.com/event/pinecone-presents-michael-cleveland-on-jan-8-2027/",
       "source": "raleighparent",
-      "indoor": false,
+      "indoor": true,
       "family_score": 69,
       "popularity_score": 54,
       "why": "",
-      "tags": []
+      "tags": [
+        "indoor"
+      ]
     },
     {
       "id": "we-are-stars",
@@ -5091,11 +5227,13 @@
       "cost": "See listing",
       "url": "https://moreheadplanetarium.org/calendar/we-are-stars-234/",
       "source": "morehead",
-      "indoor": false,
+      "indoor": true,
       "family_score": 59,
-      "popularity_score": 43,
+      "popularity_score": 38,
       "why": "",
-      "tags": []
+      "tags": [
+        "indoor"
+      ]
     },
     {
       "id": "one-sky-many-eyes",
@@ -5109,11 +5247,13 @@
       "cost": "See listing",
       "url": "https://moreheadplanetarium.org/calendar/one-sky-many-eyes-202/",
       "source": "morehead",
-      "indoor": false,
+      "indoor": true,
       "family_score": 59,
-      "popularity_score": 43,
+      "popularity_score": 38,
       "why": "",
-      "tags": []
+      "tags": [
+        "indoor"
+      ]
     },
     {
       "id": "power-circuit-bootcamp",
@@ -5129,7 +5269,7 @@
       "source": "hollysprings",
       "indoor": false,
       "family_score": 57,
-      "popularity_score": 43,
+      "popularity_score": 38,
       "why": "",
       "tags": []
     },
@@ -5163,12 +5303,13 @@
       "cost": "Free with Registration",
       "url": "https://fun4raleighkids.com/calendar/eventdetail/194569/-/wake-cross-roads-baptist-church-s-kids-open-gym",
       "source": "fun4raleighkids",
-      "indoor": false,
+      "indoor": true,
       "family_score": 91,
       "popularity_score": 42,
       "why": "",
       "tags": [
-        "free"
+        "free",
+        "indoor"
       ]
     },
     {
@@ -5183,12 +5324,13 @@
       "cost": "Admission is free",
       "url": "https://fun4raleighkids.com/calendar/eventdetail/196216/-/raleigh-fire-museum-is-open",
       "source": "fun4raleighkids",
-      "indoor": false,
+      "indoor": true,
       "family_score": 87,
-      "popularity_score": 53,
+      "popularity_score": 48,
       "why": "",
       "tags": [
-        "free"
+        "free",
+        "indoor"
       ]
     },
     {
@@ -5203,12 +5345,13 @@
       "cost": "Free Admission with Registration",
       "url": "https://fun4raleighkids.com/calendar/eventdetail/197004/-/nc-museum-of-art-s-family-friendly-tours",
       "source": "fun4raleighkids",
-      "indoor": false,
+      "indoor": true,
       "family_score": 87,
       "popularity_score": 64,
       "why": "",
       "tags": [
-        "free"
+        "free",
+        "indoor"
       ]
     },
     {
@@ -5223,11 +5366,13 @@
       "cost": "From $9.50 - $12.50 per person over 1yr old.  Under 1yr are ",
       "url": "https://fun4raleighkids.com/calendar/eventdetail/197031/-/marbles-canes-skills-series",
       "source": "fun4raleighkids",
-      "indoor": false,
+      "indoor": true,
       "family_score": 85,
-      "popularity_score": 65,
+      "popularity_score": 60,
       "why": "",
-      "tags": []
+      "tags": [
+        "indoor"
+      ]
     },
     {
       "id": "united-skates-kidz-bop",
@@ -5243,7 +5388,7 @@
       "source": "fun4raleighkids",
       "indoor": false,
       "family_score": 82,
-      "popularity_score": 43,
+      "popularity_score": 38,
       "why": "",
       "tags": []
     },
@@ -5259,12 +5404,13 @@
       "cost": "FREE",
       "url": "https://raleighparent.com/event/closing-reception-behind-the-studio-community-exhibition-on-jan-9-2027/",
       "source": "raleighparent",
-      "indoor": false,
+      "indoor": true,
       "family_score": 81,
       "popularity_score": 42,
       "why": "",
       "tags": [
-        "free"
+        "free",
+        "indoor"
       ]
     },
     {
@@ -5319,11 +5465,13 @@
       "cost": "$14.95 for children 3yrs - 18yrs.  $16.95 per Adult.  Under ",
       "url": "https://fun4raleighkids.com/calendar/eventdetail/196541/-/morehead-planetarium-science-center-s-presents-carolina-skies",
       "source": "fun4raleighkids",
-      "indoor": false,
+      "indoor": true,
       "family_score": 78,
       "popularity_score": 77,
       "why": "",
-      "tags": []
+      "tags": [
+        "indoor"
+      ]
     },
     {
       "id": "little-fentonians-skate-the-square",
@@ -5339,7 +5487,7 @@
       "source": "fun4raleighkids",
       "indoor": false,
       "family_score": 76,
-      "popularity_score": 53,
+      "popularity_score": 48,
       "why": "",
       "tags": []
     },
@@ -5373,11 +5521,13 @@
       "cost": "Residents: $15 | Non-Residents: $30",
       "url": "https://fun4raleighkids.com/calendar/eventdetail/195318/-/robothink-at-knightdale-recreation-center",
       "source": "fun4raleighkids",
-      "indoor": false,
+      "indoor": true,
       "family_score": 73,
       "popularity_score": 38,
       "why": "",
-      "tags": []
+      "tags": [
+        "indoor"
+      ]
     },
     {
       "id": "dry-january-mocktails-experience-at-good-day-good-night",
@@ -5409,11 +5559,13 @@
       "cost": "$55 per Child.  $34 per Adult.",
       "url": "https://fun4raleighkids.com/calendar/eventdetail/196727/-/winter-princess-ball-presented-by-picture-perfect-princess",
       "source": "fun4raleighkids",
-      "indoor": false,
+      "indoor": true,
       "family_score": 69,
       "popularity_score": 38,
       "why": "",
-      "tags": []
+      "tags": [
+        "indoor"
+      ]
     },
     {
       "id": "holly-springs-farmers-market-9-a-m-to-noon",
@@ -5429,7 +5581,7 @@
       "source": "hollysprings",
       "indoor": false,
       "family_score": 62,
-      "popularity_score": 56,
+      "popularity_score": 51,
       "why": "",
       "tags": []
     },
@@ -5445,11 +5597,13 @@
       "cost": "See listing",
       "url": "https://moreheadplanetarium.org/calendar/magic-tree-house-space-mission-323/",
       "source": "morehead",
-      "indoor": false,
+      "indoor": true,
       "family_score": 59,
-      "popularity_score": 43,
+      "popularity_score": 38,
       "why": "",
-      "tags": []
+      "tags": [
+        "indoor"
+      ]
     },
     {
       "id": "messengers-of-time-space",
@@ -5463,11 +5617,13 @@
       "cost": "See listing",
       "url": "https://moreheadplanetarium.org/calendar/messengers-of-time-space-61/",
       "source": "morehead",
-      "indoor": false,
+      "indoor": true,
       "family_score": 59,
-      "popularity_score": 43,
+      "popularity_score": 38,
       "why": "",
-      "tags": []
+      "tags": [
+        "indoor"
+      ]
     },
     {
       "id": "supermassive-black-holes",
@@ -5481,11 +5637,13 @@
       "cost": "See listing",
       "url": "https://moreheadplanetarium.org/calendar/supermassive-black-holes-158/",
       "source": "morehead",
-      "indoor": false,
+      "indoor": true,
       "family_score": 59,
-      "popularity_score": 43,
+      "popularity_score": 38,
       "why": "",
-      "tags": []
+      "tags": [
+        "indoor"
+      ]
     },
     {
       "id": "emancipation-day-trolley-oberlin-village-tour",
@@ -5519,7 +5677,7 @@
       "source": "fun4raleighkids",
       "indoor": false,
       "family_score": 82,
-      "popularity_score": 52,
+      "popularity_score": 47,
       "why": "",
       "tags": [
         "free"
@@ -5557,12 +5715,13 @@
       "cost": "Free with Registration",
       "url": "https://fun4raleighkids.com/calendar/eventdetail/193120/-/artspace-open-studio",
       "source": "fun4raleighkids",
-      "indoor": false,
+      "indoor": true,
       "family_score": 81,
-      "popularity_score": 57,
+      "popularity_score": 52,
       "why": "",
       "tags": [
-        "free"
+        "free",
+        "indoor"
       ]
     },
     {
@@ -5595,11 +5754,13 @@
       "cost": "$14.95 for children 3yrs - 18yrs.  $16.95 per Adult.  Under ",
       "url": "https://fun4raleighkids.com/calendar/eventdetail/196542/-/morehead-planetarium-science-center-s-presents-carolina-skies",
       "source": "fun4raleighkids",
-      "indoor": false,
+      "indoor": true,
       "family_score": 78,
       "popularity_score": 77,
       "why": "",
-      "tags": []
+      "tags": [
+        "indoor"
+      ]
     },
     {
       "id": "holidays-at-the-crooked-hammock",
@@ -5615,7 +5776,7 @@
       "source": "fun4raleighkids",
       "indoor": false,
       "family_score": 73,
-      "popularity_score": 43,
+      "popularity_score": 38,
       "why": "",
       "tags": []
     },
@@ -5633,7 +5794,7 @@
       "source": "fun4raleighkids",
       "indoor": false,
       "family_score": 72,
-      "popularity_score": 43,
+      "popularity_score": 38,
       "why": "",
       "tags": []
     },
@@ -5651,7 +5812,7 @@
       "source": "fun4raleighkids",
       "indoor": false,
       "family_score": 72,
-      "popularity_score": 43,
+      "popularity_score": 38,
       "why": "",
       "tags": []
     },
@@ -5667,12 +5828,13 @@
       "cost": "Free Admission",
       "url": "https://fun4raleighkids.com/calendar/eventdetail/194650/-/nc-museum-of-natural-sciences-live-animal-feeding-ocean-habitat",
       "source": "fun4raleighkids",
-      "indoor": false,
+      "indoor": true,
       "family_score": 100,
-      "popularity_score": 69,
+      "popularity_score": 64,
       "why": "",
       "tags": [
-        "free"
+        "free",
+        "indoor"
       ]
     },
     {
@@ -5709,7 +5871,7 @@
       "source": "fun4raleighkids",
       "indoor": false,
       "family_score": 73,
-      "popularity_score": 43,
+      "popularity_score": 38,
       "why": "",
       "tags": []
     },
@@ -5727,7 +5889,7 @@
       "source": "fun4raleighkids",
       "indoor": false,
       "family_score": 73,
-      "popularity_score": 43,
+      "popularity_score": 38,
       "why": "",
       "tags": []
     },
@@ -5763,12 +5925,13 @@
       "cost": "FREE",
       "url": "https://raleighparent.com/event/donna-washington-one-woman-storytelling-show-on-jan-16-2027/",
       "source": "raleighparent",
-      "indoor": false,
+      "indoor": true,
       "family_score": 85,
       "popularity_score": 52,
       "why": "",
       "tags": [
-        "free"
+        "free",
+        "indoor"
       ]
     },
     {
@@ -5783,11 +5946,13 @@
       "cost": "From $9.50 - $12.50 per person over 1yr old.  Under 1yr are ",
       "url": "https://fun4raleighkids.com/calendar/eventdetail/197032/-/marbles-canes-skills-series",
       "source": "fun4raleighkids",
-      "indoor": false,
+      "indoor": true,
       "family_score": 85,
-      "popularity_score": 65,
+      "popularity_score": 60,
       "why": "",
-      "tags": []
+      "tags": [
+        "indoor"
+      ]
     },
     {
       "id": "superfun-saturday-at-halle-cultural-arts-center",
@@ -5801,12 +5966,13 @@
       "cost": "Free Admission",
       "url": "https://fun4raleighkids.com/calendar/eventdetail/196271/-/superfun-saturday-at-halle-cultural-arts-center",
       "source": "fun4raleighkids",
-      "indoor": false,
+      "indoor": true,
       "family_score": 85,
-      "popularity_score": 57,
+      "popularity_score": 52,
       "why": "",
       "tags": [
-        "free"
+        "free",
+        "indoor"
       ]
     },
     {
@@ -5823,7 +5989,7 @@
       "source": "fun4raleighkids",
       "indoor": false,
       "family_score": 83,
-      "popularity_score": 47,
+      "popularity_score": 42,
       "why": "",
       "tags": [
         "free"
@@ -5843,7 +6009,7 @@
       "source": "fun4raleighkids",
       "indoor": false,
       "family_score": 82,
-      "popularity_score": 43,
+      "popularity_score": 38,
       "why": "",
       "tags": []
     },
@@ -5861,7 +6027,7 @@
       "source": "fun4raleighkids",
       "indoor": false,
       "family_score": 81,
-      "popularity_score": 43,
+      "popularity_score": 38,
       "why": "",
       "tags": []
     },
@@ -5897,11 +6063,13 @@
       "cost": "$14.95 for children 3yrs - 18yrs.  $16.95 per Adult.  Under ",
       "url": "https://fun4raleighkids.com/calendar/eventdetail/196543/-/morehead-planetarium-science-center-s-presents-carolina-skies",
       "source": "fun4raleighkids",
-      "indoor": false,
+      "indoor": true,
       "family_score": 78,
       "popularity_score": 77,
       "why": "",
-      "tags": []
+      "tags": [
+        "indoor"
+      ]
     },
     {
       "id": "little-fentonians-skate-the-square",
@@ -5917,7 +6085,7 @@
       "source": "fun4raleighkids",
       "indoor": false,
       "family_score": 76,
-      "popularity_score": 53,
+      "popularity_score": 48,
       "why": "",
       "tags": []
     },
@@ -5953,7 +6121,7 @@
       "source": "hollysprings",
       "indoor": false,
       "family_score": 62,
-      "popularity_score": 56,
+      "popularity_score": 51,
       "why": "",
       "tags": []
     },
@@ -5969,11 +6137,13 @@
       "cost": "See listing",
       "url": "https://moreheadplanetarium.org/calendar/magic-tree-house-space-mission-324/",
       "source": "morehead",
-      "indoor": false,
+      "indoor": true,
       "family_score": 59,
-      "popularity_score": 43,
+      "popularity_score": 38,
       "why": "",
-      "tags": []
+      "tags": [
+        "indoor"
+      ]
     },
     {
       "id": "earthquakes-volcanoes-and-tsunamis",
@@ -5987,11 +6157,13 @@
       "cost": "See listing",
       "url": "https://moreheadplanetarium.org/calendar/earthquakes-volcanoes-and-tsunamis-195/",
       "source": "morehead",
-      "indoor": false,
+      "indoor": true,
       "family_score": 59,
-      "popularity_score": 43,
+      "popularity_score": 38,
       "why": "",
-      "tags": []
+      "tags": [
+        "indoor"
+      ]
     },
     {
       "id": "supermassive-black-holes",
@@ -6005,11 +6177,13 @@
       "cost": "See listing",
       "url": "https://moreheadplanetarium.org/calendar/supermassive-black-holes-159/",
       "source": "morehead",
-      "indoor": false,
+      "indoor": true,
       "family_score": 59,
-      "popularity_score": 43,
+      "popularity_score": 38,
       "why": "",
-      "tags": []
+      "tags": [
+        "indoor"
+      ]
     },
     {
       "id": "the-longest-night-a-winter-s-tale",
@@ -6023,11 +6197,13 @@
       "cost": "See listing",
       "url": "https://moreheadplanetarium.org/calendar/the-longest-night-a-winters-tale-156/",
       "source": "morehead",
-      "indoor": false,
+      "indoor": true,
       "family_score": 59,
       "popularity_score": 43,
       "why": "",
-      "tags": []
+      "tags": [
+        "indoor"
+      ]
     },
     {
       "id": "there-s-a-yeti-in-the-garden-at-jc-raulston-arboretum",
@@ -6061,12 +6237,13 @@
       "cost": "Free with Registration",
       "url": "https://fun4raleighkids.com/calendar/eventdetail/193121/-/artspace-open-studio",
       "source": "fun4raleighkids",
-      "indoor": false,
+      "indoor": true,
       "family_score": 81,
-      "popularity_score": 57,
+      "popularity_score": 52,
       "why": "",
       "tags": [
-        "free"
+        "free",
+        "indoor"
       ]
     },
     {
@@ -6081,11 +6258,13 @@
       "cost": "$14.95 for children 3yrs - 18yrs.  $16.95 per Adult.  Under ",
       "url": "https://fun4raleighkids.com/calendar/eventdetail/196544/-/morehead-planetarium-science-center-s-presents-carolina-skies",
       "source": "fun4raleighkids",
-      "indoor": false,
+      "indoor": true,
       "family_score": 78,
       "popularity_score": 77,
       "why": "",
-      "tags": []
+      "tags": [
+        "indoor"
+      ]
     },
     {
       "id": "holidays-at-the-crooked-hammock",
@@ -6101,7 +6280,7 @@
       "source": "fun4raleighkids",
       "indoor": false,
       "family_score": 73,
-      "popularity_score": 43,
+      "popularity_score": 38,
       "why": "",
       "tags": []
     },
@@ -6119,7 +6298,7 @@
       "source": "fun4raleighkids",
       "indoor": false,
       "family_score": 72,
-      "popularity_score": 43,
+      "popularity_score": 38,
       "why": "",
       "tags": []
     },
@@ -6137,7 +6316,7 @@
       "source": "fun4raleighkids",
       "indoor": false,
       "family_score": 72,
-      "popularity_score": 43,
+      "popularity_score": 38,
       "why": "",
       "tags": []
     },
@@ -6153,11 +6332,13 @@
       "cost": "$28",
       "url": "https://raleighparent.com/event/triangle-african-american-theatre-preview-2027-on-jan-17-2027/",
       "source": "raleighparent",
-      "indoor": false,
+      "indoor": true,
       "family_score": 69,
       "popularity_score": 48,
       "why": "",
-      "tags": []
+      "tags": [
+        "indoor"
+      ]
     },
     {
       "id": "mars-the-ultimate-voyage",
@@ -6171,11 +6352,13 @@
       "cost": "See listing",
       "url": "https://moreheadplanetarium.org/calendar/mars-the-ultimate-voyage-233/",
       "source": "morehead",
-      "indoor": false,
+      "indoor": true,
       "family_score": 59,
-      "popularity_score": 43,
+      "popularity_score": 38,
       "why": "",
-      "tags": []
+      "tags": [
+        "indoor"
+      ]
     },
     {
       "id": "nc-museum-of-natural-sciences-live-animal-feeding-ocean-habi",
@@ -6189,12 +6372,13 @@
       "cost": "Free Admission",
       "url": "https://fun4raleighkids.com/calendar/eventdetail/194652/-/nc-museum-of-natural-sciences-live-animal-feeding-ocean-habitat",
       "source": "fun4raleighkids",
-      "indoor": false,
+      "indoor": true,
       "family_score": 100,
-      "popularity_score": 69,
+      "popularity_score": 64,
       "why": "",
       "tags": [
-        "free"
+        "free",
+        "indoor"
       ]
     },
     {
@@ -6249,7 +6433,7 @@
       "source": "fun4raleighkids",
       "indoor": false,
       "family_score": 73,
-      "popularity_score": 43,
+      "popularity_score": 38,
       "why": "",
       "tags": []
     },
@@ -6267,7 +6451,7 @@
       "source": "fun4raleighkids",
       "indoor": false,
       "family_score": 73,
-      "popularity_score": 43,
+      "popularity_score": 38,
       "why": "",
       "tags": []
     },
@@ -6283,11 +6467,13 @@
       "cost": "See listing",
       "url": "https://raleighparent.com/event/jonathan-van-ness-on-jan-22-2027/",
       "source": "raleighparent",
-      "indoor": false,
+      "indoor": true,
       "family_score": 69,
       "popularity_score": 38,
       "why": "",
-      "tags": []
+      "tags": [
+        "indoor"
+      ]
     },
     {
       "id": "there-s-a-yeti-in-the-garden-at-jc-raulston-arboretum",
@@ -6321,11 +6507,13 @@
       "cost": "$14.95 for children 3yrs - 18yrs.  $16.95 per Adult.  Under ",
       "url": "https://fun4raleighkids.com/calendar/eventdetail/196545/-/morehead-planetarium-science-center-s-presents-carolina-skies",
       "source": "fun4raleighkids",
-      "indoor": false,
+      "indoor": true,
       "family_score": 78,
       "popularity_score": 77,
       "why": "",
-      "tags": []
+      "tags": [
+        "indoor"
+      ]
     },
     {
       "id": "little-fentonians-skate-the-square",
@@ -6341,7 +6529,7 @@
       "source": "fun4raleighkids",
       "indoor": false,
       "family_score": 76,
-      "popularity_score": 53,
+      "popularity_score": 48,
       "why": "",
       "tags": []
     },
@@ -6377,7 +6565,7 @@
       "source": "hollysprings",
       "indoor": false,
       "family_score": 62,
-      "popularity_score": 56,
+      "popularity_score": 51,
       "why": "",
       "tags": []
     },
@@ -6393,11 +6581,13 @@
       "cost": "See listing",
       "url": "https://moreheadplanetarium.org/calendar/magic-tree-house-space-mission-325/",
       "source": "morehead",
-      "indoor": false,
+      "indoor": true,
       "family_score": 59,
-      "popularity_score": 43,
+      "popularity_score": 38,
       "why": "",
-      "tags": []
+      "tags": [
+        "indoor"
+      ]
     },
     {
       "id": "messengers-of-time-space",
@@ -6411,11 +6601,13 @@
       "cost": "See listing",
       "url": "https://moreheadplanetarium.org/calendar/messengers-of-time-space-62/",
       "source": "morehead",
-      "indoor": false,
+      "indoor": true,
       "family_score": 59,
-      "popularity_score": 43,
+      "popularity_score": 38,
       "why": "",
-      "tags": []
+      "tags": [
+        "indoor"
+      ]
     },
     {
       "id": "supermassive-black-holes",
@@ -6429,11 +6621,13 @@
       "cost": "See listing",
       "url": "https://moreheadplanetarium.org/calendar/supermassive-black-holes-160/",
       "source": "morehead",
-      "indoor": false,
+      "indoor": true,
       "family_score": 59,
-      "popularity_score": 43,
+      "popularity_score": 38,
       "why": "",
-      "tags": []
+      "tags": [
+        "indoor"
+      ]
     },
     {
       "id": "the-longest-night-a-winter-s-tale",
@@ -6447,11 +6641,13 @@
       "cost": "See listing",
       "url": "https://moreheadplanetarium.org/calendar/the-longest-night-a-winters-tale-158/",
       "source": "morehead",
-      "indoor": false,
+      "indoor": true,
       "family_score": 59,
       "popularity_score": 43,
       "why": "",
-      "tags": []
+      "tags": [
+        "indoor"
+      ]
     },
     {
       "id": "hiit-high-intensity-interval-training",
@@ -6465,11 +6661,13 @@
       "cost": "See listing",
       "url": "https://www.hollyspringsnc.us/Calendar.aspx?EID=15729&month=1&year=2027&day=23&calType=0",
       "source": "hollysprings",
-      "indoor": false,
+      "indoor": true,
       "family_score": 57,
-      "popularity_score": 43,
+      "popularity_score": 38,
       "why": "",
-      "tags": []
+      "tags": [
+        "indoor"
+      ]
     },
     {
       "id": "there-s-a-yeti-in-the-garden-at-jc-raulston-arboretum",
@@ -6503,12 +6701,13 @@
       "cost": "Free with Registration",
       "url": "https://fun4raleighkids.com/calendar/eventdetail/193122/-/artspace-open-studio",
       "source": "fun4raleighkids",
-      "indoor": false,
+      "indoor": true,
       "family_score": 81,
-      "popularity_score": 57,
+      "popularity_score": 52,
       "why": "",
       "tags": [
-        "free"
+        "free",
+        "indoor"
       ]
     },
     {
@@ -6523,11 +6722,13 @@
       "cost": "$14.95 for children 3yrs - 18yrs.  $16.95 per Adult.  Under ",
       "url": "https://fun4raleighkids.com/calendar/eventdetail/196788/-/morehead-planetarium-science-center-s-presents-carolina-skies",
       "source": "fun4raleighkids",
-      "indoor": false,
+      "indoor": true,
       "family_score": 78,
       "popularity_score": 77,
       "why": "",
-      "tags": []
+      "tags": [
+        "indoor"
+      ]
     },
     {
       "id": "character-skate-at-united-skates",
@@ -6543,7 +6744,7 @@
       "source": "fun4raleighkids",
       "indoor": false,
       "family_score": 72,
-      "popularity_score": 43,
+      "popularity_score": 38,
       "why": "",
       "tags": []
     },
@@ -6561,7 +6762,7 @@
       "source": "fun4raleighkids",
       "indoor": false,
       "family_score": 72,
-      "popularity_score": 43,
+      "popularity_score": 38,
       "why": "",
       "tags": []
     },
@@ -6577,11 +6778,13 @@
       "cost": "See listing",
       "url": "https://moreheadplanetarium.org/calendar/mars-the-ultimate-voyage-234/",
       "source": "morehead",
-      "indoor": false,
+      "indoor": true,
       "family_score": 59,
-      "popularity_score": 43,
+      "popularity_score": 38,
       "why": "",
-      "tags": []
+      "tags": [
+        "indoor"
+      ]
     },
     {
       "id": "the-longest-night-a-winter-s-tale",
@@ -6595,11 +6798,13 @@
       "cost": "See listing",
       "url": "https://moreheadplanetarium.org/calendar/the-longest-night-a-winters-tale-159/",
       "source": "morehead",
-      "indoor": false,
+      "indoor": true,
       "family_score": 59,
       "popularity_score": 43,
       "why": "",
-      "tags": []
+      "tags": [
+        "indoor"
+      ]
     },
     {
       "id": "freetech-series-1-30-3-30p-hunt-center",
@@ -6613,11 +6818,13 @@
       "cost": "See listing",
       "url": "https://www.hollyspringsnc.us/Calendar.aspx?EID=16304&month=1&year=2027&day=24&calType=0",
       "source": "hollysprings",
-      "indoor": false,
+      "indoor": true,
       "family_score": 57,
-      "popularity_score": 43,
+      "popularity_score": 38,
       "why": "",
-      "tags": []
+      "tags": [
+        "indoor"
+      ]
     },
     {
       "id": "nc-museum-of-natural-sciences-live-animal-feeding-ocean-habi",
@@ -6631,12 +6838,13 @@
       "cost": "Free Admission",
       "url": "https://fun4raleighkids.com/calendar/eventdetail/194654/-/nc-museum-of-natural-sciences-live-animal-feeding-ocean-habitat",
       "source": "fun4raleighkids",
-      "indoor": false,
+      "indoor": true,
       "family_score": 100,
-      "popularity_score": 69,
+      "popularity_score": 64,
       "why": "",
       "tags": [
-        "free"
+        "free",
+        "indoor"
       ]
     },
     {
@@ -6673,7 +6881,7 @@
       "source": "fun4raleighkids",
       "indoor": false,
       "family_score": 73,
-      "popularity_score": 43,
+      "popularity_score": 38,
       "why": "",
       "tags": []
     },
@@ -6691,7 +6899,7 @@
       "source": "fun4raleighkids",
       "indoor": false,
       "family_score": 73,
-      "popularity_score": 43,
+      "popularity_score": 38,
       "why": "",
       "tags": []
     },
@@ -6725,11 +6933,13 @@
       "cost": "See listing",
       "url": "https://moreheadplanetarium.org/calendar/we-are-stars-237/",
       "source": "morehead",
-      "indoor": false,
+      "indoor": true,
       "family_score": 59,
-      "popularity_score": 43,
+      "popularity_score": 38,
       "why": "",
-      "tags": []
+      "tags": [
+        "indoor"
+      ]
     },
     {
       "id": "one-sky-many-eyes",
@@ -6743,11 +6953,13 @@
       "cost": "See listing",
       "url": "https://moreheadplanetarium.org/calendar/one-sky-many-eyes-205/",
       "source": "morehead",
-      "indoor": false,
+      "indoor": true,
       "family_score": 59,
-      "popularity_score": 43,
+      "popularity_score": 38,
       "why": "",
-      "tags": []
+      "tags": [
+        "indoor"
+      ]
     },
     {
       "id": "power-circuit-bootcamp",
@@ -6763,7 +6975,7 @@
       "source": "hollysprings",
       "indoor": false,
       "family_score": 57,
-      "popularity_score": 43,
+      "popularity_score": 38,
       "why": "",
       "tags": []
     },
@@ -6781,7 +6993,7 @@
       "source": "hollysprings",
       "indoor": false,
       "family_score": 57,
-      "popularity_score": 43,
+      "popularity_score": 38,
       "why": "",
       "tags": []
     },
@@ -6797,11 +7009,13 @@
       "cost": "See listing",
       "url": "https://www.hollyspringsnc.us/Calendar.aspx?EID=16223&month=1&year=2027&day=29&calType=0",
       "source": "hollysprings",
-      "indoor": false,
+      "indoor": true,
       "family_score": 57,
-      "popularity_score": 43,
+      "popularity_score": 38,
       "why": "",
-      "tags": []
+      "tags": [
+        "indoor"
+      ]
     },
     {
       "id": "mah-jongg-club-1p-4p-hunt-center",
@@ -6815,11 +7029,13 @@
       "cost": "See listing",
       "url": "https://www.hollyspringsnc.us/Calendar.aspx?EID=16441&month=1&year=2027&day=29&calType=0",
       "source": "hollysprings",
-      "indoor": false,
+      "indoor": true,
       "family_score": 57,
-      "popularity_score": 43,
+      "popularity_score": 38,
       "why": "",
-      "tags": []
+      "tags": [
+        "indoor"
+      ]
     },
     {
       "id": "yoga-with-weights",
@@ -6835,7 +7051,7 @@
       "source": "hollysprings",
       "indoor": false,
       "family_score": 51,
-      "popularity_score": 43,
+      "popularity_score": 38,
       "why": "",
       "tags": []
     },
@@ -6871,11 +7087,13 @@
       "cost": "$14.95 for children 3yrs - 18yrs.  $16.95 per Adult.  Under ",
       "url": "https://fun4raleighkids.com/calendar/eventdetail/196789/-/morehead-planetarium-science-center-s-presents-carolina-skies",
       "source": "fun4raleighkids",
-      "indoor": false,
+      "indoor": true,
       "family_score": 78,
       "popularity_score": 77,
       "why": "",
-      "tags": []
+      "tags": [
+        "indoor"
+      ]
     },
     {
       "id": "little-fentonians-skate-the-square",
@@ -6891,7 +7109,7 @@
       "source": "fun4raleighkids",
       "indoor": false,
       "family_score": 76,
-      "popularity_score": 53,
+      "popularity_score": 48,
       "why": "",
       "tags": []
     },
@@ -6907,11 +7125,13 @@
       "cost": "See listing",
       "url": "https://moreheadplanetarium.org/calendar/sensory-friendly-science-night-2/",
       "source": "morehead",
-      "indoor": false,
+      "indoor": true,
       "family_score": 74,
       "popularity_score": 60,
       "why": "",
-      "tags": []
+      "tags": [
+        "indoor"
+      ]
     },
     {
       "id": "little-wild-ones-at-white-deer-park",
@@ -6945,7 +7165,7 @@
       "source": "hollysprings",
       "indoor": false,
       "family_score": 62,
-      "popularity_score": 56,
+      "popularity_score": 51,
       "why": "",
       "tags": []
     },
@@ -6961,11 +7181,13 @@
       "cost": "See listing",
       "url": "https://moreheadplanetarium.org/calendar/magic-tree-house-space-mission-326/",
       "source": "morehead",
-      "indoor": false,
+      "indoor": true,
       "family_score": 59,
-      "popularity_score": 43,
+      "popularity_score": 38,
       "why": "",
-      "tags": []
+      "tags": [
+        "indoor"
+      ]
     },
     {
       "id": "earthquakes-volcanoes-and-tsunamis",
@@ -6979,11 +7201,13 @@
       "cost": "See listing",
       "url": "https://moreheadplanetarium.org/calendar/earthquakes-volcanoes-and-tsunamis-196/",
       "source": "morehead",
-      "indoor": false,
+      "indoor": true,
       "family_score": 59,
-      "popularity_score": 43,
+      "popularity_score": 38,
       "why": "",
-      "tags": []
+      "tags": [
+        "indoor"
+      ]
     },
     {
       "id": "supermassive-black-holes",
@@ -6997,11 +7221,13 @@
       "cost": "See listing",
       "url": "https://moreheadplanetarium.org/calendar/supermassive-black-holes-161/",
       "source": "morehead",
-      "indoor": false,
+      "indoor": true,
       "family_score": 59,
-      "popularity_score": 43,
+      "popularity_score": 38,
       "why": "",
-      "tags": []
+      "tags": [
+        "indoor"
+      ]
     },
     {
       "id": "the-longest-night-a-winter-s-tale",
@@ -7015,11 +7241,13 @@
       "cost": "See listing",
       "url": "https://moreheadplanetarium.org/calendar/the-longest-night-a-winters-tale-160/",
       "source": "morehead",
-      "indoor": false,
+      "indoor": true,
       "family_score": 59,
       "popularity_score": 43,
       "why": "",
-      "tags": []
+      "tags": [
+        "indoor"
+      ]
     },
     {
       "id": "hiit-high-intensity-interval-training",
@@ -7033,11 +7261,13 @@
       "cost": "See listing",
       "url": "https://www.hollyspringsnc.us/Calendar.aspx?EID=15730&month=1&year=2027&day=30&calType=0",
       "source": "hollysprings",
-      "indoor": false,
+      "indoor": true,
       "family_score": 57,
-      "popularity_score": 43,
+      "popularity_score": 38,
       "why": "",
-      "tags": []
+      "tags": [
+        "indoor"
+      ]
     },
     {
       "id": "birthday-party",
@@ -7179,12 +7409,13 @@
       "cost": "Free with Registration",
       "url": "https://fun4raleighkids.com/calendar/eventdetail/193123/-/artspace-open-studio",
       "source": "fun4raleighkids",
-      "indoor": false,
+      "indoor": true,
       "family_score": 81,
-      "popularity_score": 57,
+      "popularity_score": 52,
       "why": "",
       "tags": [
-        "free"
+        "free",
+        "indoor"
       ]
     },
     {
@@ -7199,11 +7430,13 @@
       "cost": "$14.95 for children 3yrs - 18yrs.  $16.95 per Adult.  Under ",
       "url": "https://fun4raleighkids.com/calendar/eventdetail/196790/-/morehead-planetarium-science-center-s-presents-carolina-skies",
       "source": "fun4raleighkids",
-      "indoor": false,
+      "indoor": true,
       "family_score": 78,
       "popularity_score": 77,
       "why": "",
-      "tags": []
+      "tags": [
+        "indoor"
+      ]
     },
     {
       "id": "character-skate-at-united-skates",
@@ -7219,7 +7452,7 @@
       "source": "fun4raleighkids",
       "indoor": false,
       "family_score": 72,
-      "popularity_score": 43,
+      "popularity_score": 38,
       "why": "",
       "tags": []
     },
@@ -7237,7 +7470,7 @@
       "source": "fun4raleighkids",
       "indoor": false,
       "family_score": 72,
-      "popularity_score": 43,
+      "popularity_score": 38,
       "why": "",
       "tags": []
     },
@@ -7253,11 +7486,13 @@
       "cost": "See listing",
       "url": "https://moreheadplanetarium.org/calendar/mars-the-ultimate-voyage-235/",
       "source": "morehead",
-      "indoor": false,
+      "indoor": true,
       "family_score": 59,
-      "popularity_score": 43,
+      "popularity_score": 38,
       "why": "",
-      "tags": []
+      "tags": [
+        "indoor"
+      ]
     },
     {
       "id": "the-longest-night-a-winter-s-tale",
@@ -7271,11 +7506,13 @@
       "cost": "See listing",
       "url": "https://moreheadplanetarium.org/calendar/the-longest-night-a-winters-tale-161/",
       "source": "morehead",
-      "indoor": false,
+      "indoor": true,
       "family_score": 59,
       "popularity_score": 43,
       "why": "",
-      "tags": []
+      "tags": [
+        "indoor"
+      ]
     },
     {
       "id": "nc-museum-of-natural-sciences-live-animal-feeding-ocean-habi",
@@ -7289,12 +7526,13 @@
       "cost": "Free Admission",
       "url": "https://fun4raleighkids.com/calendar/eventdetail/194656/-/nc-museum-of-natural-sciences-live-animal-feeding-ocean-habitat",
       "source": "fun4raleighkids",
-      "indoor": false,
+      "indoor": true,
       "family_score": 100,
-      "popularity_score": 69,
+      "popularity_score": 64,
       "why": "",
       "tags": [
-        "free"
+        "free",
+        "indoor"
       ]
     },
     {
@@ -7329,12 +7567,13 @@
       "cost": "Free Admission",
       "url": "https://fun4raleighkids.com/calendar/eventdetail/193169/-/artspace-s-first-friday",
       "source": "fun4raleighkids",
-      "indoor": false,
+      "indoor": true,
       "family_score": 81,
-      "popularity_score": 57,
+      "popularity_score": 52,
       "why": "",
       "tags": [
-        "free"
+        "free",
+        "indoor"
       ]
     },
     {
@@ -7351,7 +7590,7 @@
       "source": "fun4raleighkids",
       "indoor": false,
       "family_score": 73,
-      "popularity_score": 43,
+      "popularity_score": 38,
       "why": "",
       "tags": []
     },
@@ -7369,7 +7608,7 @@
       "source": "fun4raleighkids",
       "indoor": false,
       "family_score": 73,
-      "popularity_score": 43,
+      "popularity_score": 38,
       "why": "",
       "tags": []
     },
@@ -7385,11 +7624,13 @@
       "cost": "See listing",
       "url": "https://moreheadplanetarium.org/calendar/we-are-stars-238/",
       "source": "morehead",
-      "indoor": false,
+      "indoor": true,
       "family_score": 59,
-      "popularity_score": 43,
+      "popularity_score": 38,
       "why": "",
-      "tags": []
+      "tags": [
+        "indoor"
+      ]
     },
     {
       "id": "one-sky-many-eyes",
@@ -7403,11 +7644,13 @@
       "cost": "See listing",
       "url": "https://moreheadplanetarium.org/calendar/one-sky-many-eyes-206/",
       "source": "morehead",
-      "indoor": false,
+      "indoor": true,
       "family_score": 59,
-      "popularity_score": 43,
+      "popularity_score": 38,
       "why": "",
-      "tags": []
+      "tags": [
+        "indoor"
+      ]
     },
     {
       "id": "power-circuit-bootcamp",
@@ -7423,7 +7666,7 @@
       "source": "hollysprings",
       "indoor": false,
       "family_score": 57,
-      "popularity_score": 43,
+      "popularity_score": 38,
       "why": "",
       "tags": []
     },
@@ -7439,11 +7682,13 @@
       "cost": "See listing",
       "url": "https://www.hollyspringsnc.us/Calendar.aspx?EID=16228&month=2&year=2027&day=5&calType=0",
       "source": "hollysprings",
-      "indoor": false,
+      "indoor": true,
       "family_score": 57,
-      "popularity_score": 43,
+      "popularity_score": 38,
       "why": "",
-      "tags": []
+      "tags": [
+        "indoor"
+      ]
     },
     {
       "id": "mah-jongg-club-1p-4p-hunt-center",
@@ -7457,11 +7702,13 @@
       "cost": "See listing",
       "url": "https://www.hollyspringsnc.us/Calendar.aspx?EID=16443&month=2&year=2027&day=5&calType=0",
       "source": "hollysprings",
-      "indoor": false,
+      "indoor": true,
       "family_score": 57,
-      "popularity_score": 43,
+      "popularity_score": 38,
       "why": "",
-      "tags": []
+      "tags": [
+        "indoor"
+      ]
     },
     {
       "id": "yoga-with-weights",
@@ -7477,7 +7724,7 @@
       "source": "hollysprings",
       "indoor": false,
       "family_score": 51,
-      "popularity_score": 43,
+      "popularity_score": 38,
       "why": "",
       "tags": []
     },
@@ -7493,12 +7740,13 @@
       "cost": "Free Admission",
       "url": "https://fun4raleighkids.com/calendar/eventdetail/196272/-/superfun-saturday-at-halle-cultural-arts-center",
       "source": "fun4raleighkids",
-      "indoor": false,
+      "indoor": true,
       "family_score": 85,
-      "popularity_score": 57,
+      "popularity_score": 52,
       "why": "",
       "tags": [
-        "free"
+        "free",
+        "indoor"
       ]
     },
     {
@@ -7515,7 +7763,7 @@
       "source": "fun4raleighkids",
       "indoor": false,
       "family_score": 83,
-      "popularity_score": 47,
+      "popularity_score": 42,
       "why": "",
       "tags": [
         "free"
@@ -7553,11 +7801,13 @@
       "cost": "$14.95 for children 3yrs - 18yrs.  $16.95 per Adult.  Under ",
       "url": "https://fun4raleighkids.com/calendar/eventdetail/196791/-/morehead-planetarium-science-center-s-presents-carolina-skies",
       "source": "fun4raleighkids",
-      "indoor": false,
+      "indoor": true,
       "family_score": 78,
       "popularity_score": 77,
       "why": "",
-      "tags": []
+      "tags": [
+        "indoor"
+      ]
     },
     {
       "id": "little-fentonians-skate-the-square",
@@ -7573,7 +7823,7 @@
       "source": "fun4raleighkids",
       "indoor": false,
       "family_score": 76,
-      "popularity_score": 53,
+      "popularity_score": 48,
       "why": "",
       "tags": []
     },
@@ -7591,7 +7841,7 @@
       "source": "fun4raleighkids",
       "indoor": false,
       "family_score": 69,
-      "popularity_score": 43,
+      "popularity_score": 38,
       "why": "",
       "tags": []
     },
@@ -7609,7 +7859,7 @@
       "source": "hollysprings",
       "indoor": false,
       "family_score": 62,
-      "popularity_score": 56,
+      "popularity_score": 51,
       "why": "",
       "tags": []
     },
@@ -7625,11 +7875,13 @@
       "cost": "See listing",
       "url": "https://moreheadplanetarium.org/calendar/magic-tree-house-space-mission-327/",
       "source": "morehead",
-      "indoor": false,
+      "indoor": true,
       "family_score": 59,
-      "popularity_score": 43,
+      "popularity_score": 38,
       "why": "",
-      "tags": []
+      "tags": [
+        "indoor"
+      ]
     },
     {
       "id": "messengers-of-time-space",
@@ -7643,11 +7895,13 @@
       "cost": "See listing",
       "url": "https://moreheadplanetarium.org/calendar/messengers-of-time-space-63/",
       "source": "morehead",
-      "indoor": false,
+      "indoor": true,
       "family_score": 59,
-      "popularity_score": 43,
+      "popularity_score": 38,
       "why": "",
-      "tags": []
+      "tags": [
+        "indoor"
+      ]
     },
     {
       "id": "supermassive-black-holes",
@@ -7661,11 +7915,13 @@
       "cost": "See listing",
       "url": "https://moreheadplanetarium.org/calendar/supermassive-black-holes-162/",
       "source": "morehead",
-      "indoor": false,
+      "indoor": true,
       "family_score": 59,
-      "popularity_score": 43,
+      "popularity_score": 38,
       "why": "",
-      "tags": []
+      "tags": [
+        "indoor"
+      ]
     },
     {
       "id": "the-longest-night-a-winter-s-tale",
@@ -7679,11 +7935,13 @@
       "cost": "See listing",
       "url": "https://moreheadplanetarium.org/calendar/the-longest-night-a-winters-tale-162/",
       "source": "morehead",
-      "indoor": false,
+      "indoor": true,
       "family_score": 59,
       "popularity_score": 43,
       "why": "",
-      "tags": []
+      "tags": [
+        "indoor"
+      ]
     },
     {
       "id": "there-s-a-yeti-in-the-garden-at-jc-raulston-arboretum",
@@ -7717,12 +7975,13 @@
       "cost": "Free with Registration",
       "url": "https://fun4raleighkids.com/calendar/eventdetail/193124/-/artspace-open-studio",
       "source": "fun4raleighkids",
-      "indoor": false,
+      "indoor": true,
       "family_score": 81,
-      "popularity_score": 57,
+      "popularity_score": 52,
       "why": "",
       "tags": [
-        "free"
+        "free",
+        "indoor"
       ]
     },
     {
@@ -7737,11 +7996,13 @@
       "cost": "$14.95 for children 3yrs - 18yrs.  $16.95 per Adult.  Under ",
       "url": "https://fun4raleighkids.com/calendar/eventdetail/196792/-/morehead-planetarium-science-center-s-presents-carolina-skies",
       "source": "fun4raleighkids",
-      "indoor": false,
+      "indoor": true,
       "family_score": 78,
       "popularity_score": 77,
       "why": "",
-      "tags": []
+      "tags": [
+        "indoor"
+      ]
     },
     {
       "id": "character-skate-at-united-skates",
@@ -7757,7 +8018,7 @@
       "source": "fun4raleighkids",
       "indoor": false,
       "family_score": 72,
-      "popularity_score": 43,
+      "popularity_score": 38,
       "why": "",
       "tags": []
     },
@@ -7775,7 +8036,7 @@
       "source": "fun4raleighkids",
       "indoor": false,
       "family_score": 72,
-      "popularity_score": 43,
+      "popularity_score": 38,
       "why": "",
       "tags": []
     },
@@ -7791,11 +8052,13 @@
       "cost": "See listing",
       "url": "https://moreheadplanetarium.org/calendar/mars-the-ultimate-voyage-236/",
       "source": "morehead",
-      "indoor": false,
+      "indoor": true,
       "family_score": 59,
-      "popularity_score": 43,
+      "popularity_score": 38,
       "why": "",
-      "tags": []
+      "tags": [
+        "indoor"
+      ]
     },
     {
       "id": "the-longest-night-a-winter-s-tale",
@@ -7809,11 +8072,13 @@
       "cost": "See listing",
       "url": "https://moreheadplanetarium.org/calendar/the-longest-night-a-winters-tale-163/",
       "source": "morehead",
-      "indoor": false,
+      "indoor": true,
       "family_score": 59,
       "popularity_score": 43,
       "why": "",
-      "tags": []
+      "tags": [
+        "indoor"
+      ]
     },
     {
       "id": "nc-museum-of-natural-sciences-live-animal-feeding-ocean-habi",
@@ -7827,12 +8092,13 @@
       "cost": "Free Admission",
       "url": "https://fun4raleighkids.com/calendar/eventdetail/194658/-/nc-museum-of-natural-sciences-live-animal-feeding-ocean-habitat",
       "source": "fun4raleighkids",
-      "indoor": false,
+      "indoor": true,
       "family_score": 100,
-      "popularity_score": 69,
+      "popularity_score": 64,
       "why": "",
       "tags": [
-        "free"
+        "free",
+        "indoor"
       ]
     },
     {
@@ -7849,7 +8115,7 @@
       "source": "fun4raleighkids",
       "indoor": false,
       "family_score": 73,
-      "popularity_score": 43,
+      "popularity_score": 38,
       "why": "",
       "tags": []
     },
@@ -7867,7 +8133,7 @@
       "source": "fun4raleighkids",
       "indoor": false,
       "family_score": 73,
-      "popularity_score": 43,
+      "popularity_score": 38,
       "why": "",
       "tags": []
     },
@@ -7883,11 +8149,13 @@
       "cost": "See listing",
       "url": "https://raleighparent.com/event/north-carolina-symphony-dancing-in-the-street-the-music-of-motown-on-feb-12-2027/",
       "source": "raleighparent",
-      "indoor": false,
+      "indoor": true,
       "family_score": 69,
       "popularity_score": 69,
       "why": "",
-      "tags": []
+      "tags": [
+        "indoor"
+      ]
     },
     {
       "id": "school-house-of-wonders-discovery-day-camp-at-whispering-pin",
@@ -7919,11 +8187,13 @@
       "cost": "See listing",
       "url": "https://moreheadplanetarium.org/calendar/we-are-stars-239/",
       "source": "morehead",
-      "indoor": false,
+      "indoor": true,
       "family_score": 59,
-      "popularity_score": 43,
+      "popularity_score": 38,
       "why": "",
-      "tags": []
+      "tags": [
+        "indoor"
+      ]
     },
     {
       "id": "one-sky-many-eyes",
@@ -7937,11 +8207,13 @@
       "cost": "See listing",
       "url": "https://moreheadplanetarium.org/calendar/one-sky-many-eyes-207/",
       "source": "morehead",
-      "indoor": false,
+      "indoor": true,
       "family_score": 59,
-      "popularity_score": 43,
+      "popularity_score": 38,
       "why": "",
-      "tags": []
+      "tags": [
+        "indoor"
+      ]
     },
     {
       "id": "raleigh-fire-museum-is-open",
@@ -7955,12 +8227,13 @@
       "cost": "Admission is free",
       "url": "https://fun4raleighkids.com/calendar/eventdetail/196217/-/raleigh-fire-museum-is-open",
       "source": "fun4raleighkids",
-      "indoor": false,
+      "indoor": true,
       "family_score": 87,
-      "popularity_score": 53,
+      "popularity_score": 48,
       "why": "",
       "tags": [
-        "free"
+        "free",
+        "indoor"
       ]
     },
     {
@@ -7975,11 +8248,13 @@
       "cost": "$14.95 for children 3yrs - 18yrs.  $16.95 per Adult.  Under ",
       "url": "https://fun4raleighkids.com/calendar/eventdetail/196793/-/morehead-planetarium-science-center-s-presents-carolina-skies",
       "source": "fun4raleighkids",
-      "indoor": false,
+      "indoor": true,
       "family_score": 78,
       "popularity_score": 77,
       "why": "",
-      "tags": []
+      "tags": [
+        "indoor"
+      ]
     },
     {
       "id": "north-carolina-symphony-dancing-in-the-street-the-music-of-m",
@@ -7993,11 +8268,13 @@
       "cost": "See listing",
       "url": "https://raleighparent.com/event/north-carolina-symphony-dancing-in-the-street-the-music-of-motown-on-feb-13-2027/",
       "source": "raleighparent",
-      "indoor": false,
+      "indoor": true,
       "family_score": 69,
       "popularity_score": 69,
       "why": "",
-      "tags": []
+      "tags": [
+        "indoor"
+      ]
     },
     {
       "id": "north-carolina-symphony-dancing-in-the-street-the-music-of-m",
@@ -8011,11 +8288,13 @@
       "cost": "See listing",
       "url": "https://raleighparent.com/event/north-carolina-symphony-dancing-in-the-street-the-music-of-motown-on-feb-13-2027-G5eVZ_/",
       "source": "raleighparent",
-      "indoor": false,
+      "indoor": true,
       "family_score": 69,
       "popularity_score": 69,
       "why": "",
-      "tags": []
+      "tags": [
+        "indoor"
+      ]
     },
     {
       "id": "all-things-equal-the-life-trials-of-ruth-bader-ginsburg",
@@ -8029,11 +8308,13 @@
       "cost": "See listing",
       "url": "https://raleighparent.com/event/all-things-equal-the-life-trials-of-ruth-bader-ginsburg-on-feb-13-2027/",
       "source": "raleighparent",
-      "indoor": false,
+      "indoor": true,
       "family_score": 69,
       "popularity_score": 54,
       "why": "",
-      "tags": []
+      "tags": [
+        "indoor"
+      ]
     },
     {
       "id": "holly-springs-farmers-market-9-a-m-to-noon",
@@ -8049,7 +8330,7 @@
       "source": "hollysprings",
       "indoor": false,
       "family_score": 62,
-      "popularity_score": 56,
+      "popularity_score": 51,
       "why": "",
       "tags": []
     },
@@ -8065,11 +8346,13 @@
       "cost": "See listing",
       "url": "https://moreheadplanetarium.org/calendar/magic-tree-house-space-mission-328/",
       "source": "morehead",
-      "indoor": false,
+      "indoor": true,
       "family_score": 59,
-      "popularity_score": 43,
+      "popularity_score": 38,
       "why": "",
-      "tags": []
+      "tags": [
+        "indoor"
+      ]
     },
     {
       "id": "earthquakes-volcanoes-and-tsunamis",
@@ -8083,11 +8366,13 @@
       "cost": "See listing",
       "url": "https://moreheadplanetarium.org/calendar/earthquakes-volcanoes-and-tsunamis-197/",
       "source": "morehead",
-      "indoor": false,
+      "indoor": true,
       "family_score": 59,
-      "popularity_score": 43,
+      "popularity_score": 38,
       "why": "",
-      "tags": []
+      "tags": [
+        "indoor"
+      ]
     },
     {
       "id": "supermassive-black-holes",
@@ -8101,11 +8386,13 @@
       "cost": "See listing",
       "url": "https://moreheadplanetarium.org/calendar/supermassive-black-holes-163/",
       "source": "morehead",
-      "indoor": false,
+      "indoor": true,
       "family_score": 59,
-      "popularity_score": 43,
+      "popularity_score": 38,
       "why": "",
-      "tags": []
+      "tags": [
+        "indoor"
+      ]
     },
     {
       "id": "the-longest-night-a-winter-s-tale",
@@ -8119,11 +8406,13 @@
       "cost": "See listing",
       "url": "https://moreheadplanetarium.org/calendar/the-longest-night-a-winters-tale-164/",
       "source": "morehead",
-      "indoor": false,
+      "indoor": true,
       "family_score": 59,
       "popularity_score": 43,
       "why": "",
-      "tags": []
+      "tags": [
+        "indoor"
+      ]
     },
     {
       "id": "carolina-skies-valentine-edition",
@@ -8137,11 +8426,13 @@
       "cost": "See listing",
       "url": "https://moreheadplanetarium.org/calendar/carolina-skies-valentine-edition-21/",
       "source": "morehead",
-      "indoor": false,
+      "indoor": true,
       "family_score": 59,
       "popularity_score": 43,
       "why": "",
-      "tags": []
+      "tags": [
+        "indoor"
+      ]
     },
     {
       "id": "carolina-skies-valentine-edition",
@@ -8155,11 +8446,13 @@
       "cost": "See listing",
       "url": "https://moreheadplanetarium.org/calendar/carolina-skies-valentine-edition-22/",
       "source": "morehead",
-      "indoor": false,
+      "indoor": true,
       "family_score": 59,
       "popularity_score": 43,
       "why": "",
-      "tags": []
+      "tags": [
+        "indoor"
+      ]
     },
     {
       "id": "hiit-high-intensity-interval-training",
@@ -8173,11 +8466,13 @@
       "cost": "See listing",
       "url": "https://www.hollyspringsnc.us/Calendar.aspx?EID=15732&month=2&year=2027&day=13&calType=0",
       "source": "hollysprings",
-      "indoor": false,
+      "indoor": true,
       "family_score": 57,
-      "popularity_score": 43,
+      "popularity_score": 38,
       "why": "",
-      "tags": []
+      "tags": [
+        "indoor"
+      ]
     },
     {
       "id": "raleigh-s-really-really-free-market",
@@ -8193,7 +8488,7 @@
       "source": "fun4raleighkids",
       "indoor": false,
       "family_score": 82,
-      "popularity_score": 52,
+      "popularity_score": 47,
       "why": "",
       "tags": [
         "free"
@@ -8211,12 +8506,13 @@
       "cost": "Free with Registration",
       "url": "https://fun4raleighkids.com/calendar/eventdetail/193125/-/artspace-open-studio",
       "source": "fun4raleighkids",
-      "indoor": false,
+      "indoor": true,
       "family_score": 81,
-      "popularity_score": 57,
+      "popularity_score": 52,
       "why": "",
       "tags": [
-        "free"
+        "free",
+        "indoor"
       ]
     },
     {
@@ -8231,11 +8527,13 @@
       "cost": "$14.95 for children 3yrs - 18yrs.  $16.95 per Adult.  Under ",
       "url": "https://fun4raleighkids.com/calendar/eventdetail/196794/-/morehead-planetarium-science-center-s-presents-carolina-skies",
       "source": "fun4raleighkids",
-      "indoor": false,
+      "indoor": true,
       "family_score": 78,
       "popularity_score": 65,
       "why": "",
-      "tags": []
+      "tags": [
+        "indoor"
+      ]
     },
     {
       "id": "character-skate-at-united-skates",
@@ -8251,7 +8549,7 @@
       "source": "fun4raleighkids",
       "indoor": false,
       "family_score": 72,
-      "popularity_score": 43,
+      "popularity_score": 38,
       "why": "",
       "tags": []
     },
@@ -8269,7 +8567,7 @@
       "source": "fun4raleighkids",
       "indoor": false,
       "family_score": 72,
-      "popularity_score": 43,
+      "popularity_score": 38,
       "why": "",
       "tags": []
     },
@@ -8285,11 +8583,13 @@
       "cost": "See listing",
       "url": "https://raleighparent.com/event/carolina-ballet-presents-giselle-on-feb-14-2027/",
       "source": "raleighparent",
-      "indoor": false,
+      "indoor": true,
       "family_score": 69,
       "popularity_score": 64,
       "why": "",
-      "tags": []
+      "tags": [
+        "indoor"
+      ]
     },
     {
       "id": "mars-the-ultimate-voyage",
@@ -8303,11 +8603,13 @@
       "cost": "See listing",
       "url": "https://moreheadplanetarium.org/calendar/mars-the-ultimate-voyage-237/",
       "source": "morehead",
-      "indoor": false,
+      "indoor": true,
       "family_score": 59,
-      "popularity_score": 43,
+      "popularity_score": 38,
       "why": "",
-      "tags": []
+      "tags": [
+        "indoor"
+      ]
     },
     {
       "id": "the-longest-night-a-winter-s-tale",
@@ -8321,11 +8623,13 @@
       "cost": "See listing",
       "url": "https://moreheadplanetarium.org/calendar/the-longest-night-a-winters-tale-165/",
       "source": "morehead",
-      "indoor": false,
+      "indoor": true,
       "family_score": 59,
       "popularity_score": 43,
       "why": "",
-      "tags": []
+      "tags": [
+        "indoor"
+      ]
     },
     {
       "id": "carolina-skies-valentine-edition",
@@ -8339,11 +8643,13 @@
       "cost": "See listing",
       "url": "https://moreheadplanetarium.org/calendar/carolina-skies-valentine-edition-23/",
       "source": "morehead",
-      "indoor": false,
+      "indoor": true,
       "family_score": 59,
       "popularity_score": 43,
       "why": "",
-      "tags": []
+      "tags": [
+        "indoor"
+      ]
     },
     {
       "id": "nc-museum-of-natural-sciences-live-animal-feeding-ocean-habi",
@@ -8357,12 +8663,13 @@
       "cost": "Free Admission",
       "url": "https://fun4raleighkids.com/calendar/eventdetail/194660/-/nc-museum-of-natural-sciences-live-animal-feeding-ocean-habitat",
       "source": "fun4raleighkids",
-      "indoor": false,
+      "indoor": true,
       "family_score": 100,
-      "popularity_score": 69,
+      "popularity_score": 64,
       "why": "",
       "tags": [
-        "free"
+        "free",
+        "indoor"
       ]
     },
     {
@@ -8379,7 +8686,7 @@
       "source": "fun4raleighkids",
       "indoor": false,
       "family_score": 73,
-      "popularity_score": 43,
+      "popularity_score": 38,
       "why": "",
       "tags": []
     },
@@ -8395,11 +8702,13 @@
       "cost": "$15 - $69 per ticket",
       "url": "https://fun4raleighkids.com/calendar/eventdetail/196762/-/all-together-now-festival",
       "source": "fun4raleighkids",
-      "indoor": false,
+      "indoor": true,
       "family_score": 60,
       "popularity_score": 55,
       "why": "",
-      "tags": []
+      "tags": [
+        "indoor"
+      ]
     },
     {
       "id": "power-circuit-bootcamp",
@@ -8415,7 +8724,7 @@
       "source": "hollysprings",
       "indoor": false,
       "family_score": 57,
-      "popularity_score": 43,
+      "popularity_score": 38,
       "why": "",
       "tags": []
     },
@@ -8431,11 +8740,13 @@
       "cost": "See listing",
       "url": "https://www.hollyspringsnc.us/Calendar.aspx?EID=16238&month=2&year=2027&day=19&calType=0",
       "source": "hollysprings",
-      "indoor": false,
+      "indoor": true,
       "family_score": 57,
-      "popularity_score": 43,
+      "popularity_score": 38,
       "why": "",
-      "tags": []
+      "tags": [
+        "indoor"
+      ]
     },
     {
       "id": "superfun-saturday-at-halle-cultural-arts-center",
@@ -8449,12 +8760,13 @@
       "cost": "Free Admission",
       "url": "https://fun4raleighkids.com/calendar/eventdetail/196273/-/superfun-saturday-at-halle-cultural-arts-center",
       "source": "fun4raleighkids",
-      "indoor": false,
+      "indoor": true,
       "family_score": 85,
-      "popularity_score": 57,
+      "popularity_score": 52,
       "why": "",
       "tags": [
-        "free"
+        "free",
+        "indoor"
       ]
     },
     {
@@ -8471,7 +8783,7 @@
       "source": "fun4raleighkids",
       "indoor": false,
       "family_score": 81,
-      "popularity_score": 43,
+      "popularity_score": 38,
       "why": "",
       "tags": []
     },
@@ -8487,11 +8799,13 @@
       "cost": "$14.95 for children 3yrs - 18yrs.  $16.95 per Adult.  Under ",
       "url": "https://fun4raleighkids.com/calendar/eventdetail/196795/-/morehead-planetarium-science-center-s-presents-carolina-skies",
       "source": "fun4raleighkids",
-      "indoor": false,
+      "indoor": true,
       "family_score": 78,
       "popularity_score": 65,
       "why": "",
-      "tags": []
+      "tags": [
+        "indoor"
+      ]
     },
     {
       "id": "holly-springs-farmers-market-9-a-m-to-noon",
@@ -8507,7 +8821,7 @@
       "source": "hollysprings",
       "indoor": false,
       "family_score": 62,
-      "popularity_score": 56,
+      "popularity_score": 51,
       "why": "",
       "tags": []
     },
@@ -8523,11 +8837,13 @@
       "cost": "$15 - $69 per ticket",
       "url": "https://fun4raleighkids.com/calendar/eventdetail/196763/-/all-together-now-festival",
       "source": "fun4raleighkids",
-      "indoor": false,
+      "indoor": true,
       "family_score": 60,
       "popularity_score": 55,
       "why": "",
-      "tags": []
+      "tags": [
+        "indoor"
+      ]
     },
     {
       "id": "hiit-high-intensity-interval-training",
@@ -8541,11 +8857,13 @@
       "cost": "See listing",
       "url": "https://www.hollyspringsnc.us/Calendar.aspx?EID=15733&month=2&year=2027&day=20&calType=0",
       "source": "hollysprings",
-      "indoor": false,
+      "indoor": true,
       "family_score": 57,
-      "popularity_score": 43,
+      "popularity_score": 38,
       "why": "",
-      "tags": []
+      "tags": [
+        "indoor"
+      ]
     },
     {
       "id": "fairytale-tea",
@@ -8757,12 +9075,13 @@
       "cost": "Free with Registration",
       "url": "https://fun4raleighkids.com/calendar/eventdetail/193126/-/artspace-open-studio",
       "source": "fun4raleighkids",
-      "indoor": false,
+      "indoor": true,
       "family_score": 81,
-      "popularity_score": 57,
+      "popularity_score": 52,
       "why": "",
       "tags": [
-        "free"
+        "free",
+        "indoor"
       ]
     },
     {
@@ -8777,11 +9096,13 @@
       "cost": "$14.95 for children 3yrs - 18yrs.  $16.95 per Adult.  Under ",
       "url": "https://fun4raleighkids.com/calendar/eventdetail/196796/-/morehead-planetarium-science-center-s-presents-carolina-skies",
       "source": "fun4raleighkids",
-      "indoor": false,
+      "indoor": true,
       "family_score": 78,
       "popularity_score": 65,
       "why": "",
-      "tags": []
+      "tags": [
+        "indoor"
+      ]
     },
     {
       "id": "character-skate-at-united-skates",
@@ -8797,7 +9118,7 @@
       "source": "fun4raleighkids",
       "indoor": false,
       "family_score": 72,
-      "popularity_score": 43,
+      "popularity_score": 38,
       "why": "",
       "tags": []
     },
@@ -8815,7 +9136,7 @@
       "source": "fun4raleighkids",
       "indoor": false,
       "family_score": 72,
-      "popularity_score": 43,
+      "popularity_score": 38,
       "why": "",
       "tags": []
     },
@@ -8831,11 +9152,13 @@
       "cost": "$15 - $69 per ticket",
       "url": "https://fun4raleighkids.com/calendar/eventdetail/196764/-/all-together-now-festival",
       "source": "fun4raleighkids",
-      "indoor": false,
+      "indoor": true,
       "family_score": 60,
       "popularity_score": 55,
       "why": "",
-      "tags": []
+      "tags": [
+        "indoor"
+      ]
     },
     {
       "id": "freetech-series-1-30-3-30p-hunt-center",
@@ -8849,11 +9172,13 @@
       "cost": "See listing",
       "url": "https://www.hollyspringsnc.us/Calendar.aspx?EID=16306&month=2&year=2027&day=21&calType=0",
       "source": "hollysprings",
-      "indoor": false,
+      "indoor": true,
       "family_score": 57,
-      "popularity_score": 43,
+      "popularity_score": 38,
       "why": "",
-      "tags": []
+      "tags": [
+        "indoor"
+      ]
     },
     {
       "id": "fairytale-tea",
@@ -9029,12 +9354,13 @@
       "cost": "Free Admission",
       "url": "https://fun4raleighkids.com/calendar/eventdetail/194662/-/nc-museum-of-natural-sciences-live-animal-feeding-ocean-habitat",
       "source": "fun4raleighkids",
-      "indoor": false,
+      "indoor": true,
       "family_score": 100,
-      "popularity_score": 69,
+      "popularity_score": 64,
       "why": "",
       "tags": [
-        "free"
+        "free",
+        "indoor"
       ]
     },
     {
@@ -9051,7 +9377,7 @@
       "source": "fun4raleighkids",
       "indoor": false,
       "family_score": 73,
-      "popularity_score": 43,
+      "popularity_score": 38,
       "why": "",
       "tags": []
     },
@@ -9067,11 +9393,13 @@
       "cost": "See listing",
       "url": "https://moreheadplanetarium.org/calendar/we-are-stars-240/",
       "source": "morehead",
-      "indoor": false,
+      "indoor": true,
       "family_score": 59,
-      "popularity_score": 43,
+      "popularity_score": 38,
       "why": "",
-      "tags": []
+      "tags": [
+        "indoor"
+      ]
     },
     {
       "id": "one-sky-many-eyes",
@@ -9085,11 +9413,13 @@
       "cost": "See listing",
       "url": "https://moreheadplanetarium.org/calendar/one-sky-many-eyes-208/",
       "source": "morehead",
-      "indoor": false,
+      "indoor": true,
       "family_score": 59,
-      "popularity_score": 43,
+      "popularity_score": 38,
       "why": "",
-      "tags": []
+      "tags": [
+        "indoor"
+      ]
     },
     {
       "id": "power-circuit-bootcamp",
@@ -9105,7 +9435,7 @@
       "source": "hollysprings",
       "indoor": false,
       "family_score": 57,
-      "popularity_score": 43,
+      "popularity_score": 38,
       "why": "",
       "tags": []
     },
@@ -9121,11 +9451,13 @@
       "cost": "See listing",
       "url": "https://www.hollyspringsnc.us/Calendar.aspx?EID=16243&month=2&year=2027&day=26&calType=0",
       "source": "hollysprings",
-      "indoor": false,
+      "indoor": true,
       "family_score": 57,
-      "popularity_score": 43,
+      "popularity_score": 38,
       "why": "",
-      "tags": []
+      "tags": [
+        "indoor"
+      ]
     },
     {
       "id": "mah-jongg-club-1p-4p-hunt-center",
@@ -9139,11 +9471,13 @@
       "cost": "See listing",
       "url": "https://www.hollyspringsnc.us/Calendar.aspx?EID=16449&month=2&year=2027&day=26&calType=0",
       "source": "hollysprings",
-      "indoor": false,
+      "indoor": true,
       "family_score": 57,
-      "popularity_score": 43,
+      "popularity_score": 38,
       "why": "",
-      "tags": []
+      "tags": [
+        "indoor"
+      ]
     },
     {
       "id": "yoga-with-weights",
@@ -9159,7 +9493,7 @@
       "source": "hollysprings",
       "indoor": false,
       "family_score": 51,
-      "popularity_score": 43,
+      "popularity_score": 38,
       "why": "",
       "tags": []
     },
@@ -9175,11 +9509,13 @@
       "cost": "$14.95 for children 3yrs - 18yrs.  $16.95 per Adult.  Under ",
       "url": "https://fun4raleighkids.com/calendar/eventdetail/196797/-/morehead-planetarium-science-center-s-presents-carolina-skies",
       "source": "fun4raleighkids",
-      "indoor": false,
+      "indoor": true,
       "family_score": 78,
       "popularity_score": 77,
       "why": "",
-      "tags": []
+      "tags": [
+        "indoor"
+      ]
     },
     {
       "id": "holly-springs-farmers-market-9-a-m-to-noon",
@@ -9195,7 +9531,7 @@
       "source": "hollysprings",
       "indoor": false,
       "family_score": 62,
-      "popularity_score": 56,
+      "popularity_score": 51,
       "why": "",
       "tags": []
     },
@@ -9211,11 +9547,13 @@
       "cost": "See listing",
       "url": "https://moreheadplanetarium.org/calendar/magic-tree-house-space-mission-329/",
       "source": "morehead",
-      "indoor": false,
+      "indoor": true,
       "family_score": 59,
-      "popularity_score": 43,
+      "popularity_score": 38,
       "why": "",
-      "tags": []
+      "tags": [
+        "indoor"
+      ]
     },
     {
       "id": "messengers-of-time-space",
@@ -9229,11 +9567,13 @@
       "cost": "See listing",
       "url": "https://moreheadplanetarium.org/calendar/messengers-of-time-space-64/",
       "source": "morehead",
-      "indoor": false,
+      "indoor": true,
       "family_score": 59,
-      "popularity_score": 43,
+      "popularity_score": 38,
       "why": "",
-      "tags": []
+      "tags": [
+        "indoor"
+      ]
     },
     {
       "id": "supermassive-black-holes",
@@ -9247,29 +9587,13 @@
       "cost": "See listing",
       "url": "https://moreheadplanetarium.org/calendar/supermassive-black-holes-164/",
       "source": "morehead",
-      "indoor": false,
+      "indoor": true,
       "family_score": 59,
-      "popularity_score": 43,
+      "popularity_score": 38,
       "why": "",
-      "tags": []
-    },
-    {
-      "id": "the-longest-night-a-winter-s-tale",
-      "title": "The Longest Night: A Winter’s Tale",
-      "days": [],
-      "date": "2027-02-27",
-      "start": "3:00 PM",
-      "end": "4:00 PM",
-      "venue": "",
-      "city": "",
-      "cost": "See listing",
-      "url": "https://moreheadplanetarium.org/calendar/the-longest-night-a-winters-tale-166/",
-      "source": "morehead",
-      "indoor": false,
-      "family_score": 59,
-      "popularity_score": 43,
-      "why": "",
-      "tags": []
+      "tags": [
+        "indoor"
+      ]
     },
     {
       "id": "artspace-open-studio",
@@ -9283,12 +9607,13 @@
       "cost": "Free with Registration",
       "url": "https://fun4raleighkids.com/calendar/eventdetail/193127/-/artspace-open-studio",
       "source": "fun4raleighkids",
-      "indoor": false,
+      "indoor": true,
       "family_score": 81,
-      "popularity_score": 57,
+      "popularity_score": 52,
       "why": "",
       "tags": [
-        "free"
+        "free",
+        "indoor"
       ]
     },
     {
@@ -9303,11 +9628,13 @@
       "cost": "$14.95 for children 3yrs - 18yrs.  $16.95 per Adult.  Under ",
       "url": "https://fun4raleighkids.com/calendar/eventdetail/196798/-/morehead-planetarium-science-center-s-presents-carolina-skies",
       "source": "fun4raleighkids",
-      "indoor": false,
+      "indoor": true,
       "family_score": 78,
       "popularity_score": 77,
       "why": "",
-      "tags": []
+      "tags": [
+        "indoor"
+      ]
     },
     {
       "id": "character-skate-at-united-skates",
@@ -9323,7 +9650,7 @@
       "source": "fun4raleighkids",
       "indoor": false,
       "family_score": 72,
-      "popularity_score": 43,
+      "popularity_score": 38,
       "why": "",
       "tags": []
     },
@@ -9341,7 +9668,7 @@
       "source": "fun4raleighkids",
       "indoor": false,
       "family_score": 72,
-      "popularity_score": 43,
+      "popularity_score": 38,
       "why": "",
       "tags": []
     },
@@ -9357,12 +9684,13 @@
       "cost": "Free Admission",
       "url": "https://fun4raleighkids.com/calendar/eventdetail/194664/-/nc-museum-of-natural-sciences-live-animal-feeding-ocean-habitat",
       "source": "fun4raleighkids",
-      "indoor": false,
+      "indoor": true,
       "family_score": 100,
-      "popularity_score": 69,
+      "popularity_score": 64,
       "why": "",
       "tags": [
-        "free"
+        "free",
+        "indoor"
       ]
     },
     {
@@ -9377,12 +9705,13 @@
       "cost": "Free Admission",
       "url": "https://fun4raleighkids.com/calendar/eventdetail/193170/-/artspace-s-first-friday",
       "source": "fun4raleighkids",
-      "indoor": false,
+      "indoor": true,
       "family_score": 81,
-      "popularity_score": 57,
+      "popularity_score": 52,
       "why": "",
       "tags": [
-        "free"
+        "free",
+        "indoor"
       ]
     },
     {
@@ -9399,7 +9728,7 @@
       "source": "fun4raleighkids",
       "indoor": false,
       "family_score": 73,
-      "popularity_score": 43,
+      "popularity_score": 38,
       "why": "",
       "tags": []
     }

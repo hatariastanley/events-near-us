@@ -157,6 +157,25 @@ NICHE_POPULARITY_PENALTY = {
     "playgroup", "baby time", "toddler time", "homework help",
 }
 
+INDOOR_VENUE_KEYWORDS = {
+    "lenovo center", "pnc arena", "dorton arena", "arena", "dpac",
+    "performing arts", "martin marietta", "meymandi", "concert hall",
+    "opera theater", "opera theatre", "theater", "theatre", "auditorium",
+    "arts center", "cultural arts", "convention center", "museum",
+    "planetarium", "library", "chapel", "symphony", "ballet",
+    "music hall", "listening room", "artspace", "gathering house",
+    "community center", "recreation center", "ymca", "exposition center",
+    "jim graham building", "kerr scott building", "church",
+}
+
+OUTDOOR_OVERRIDE_KEYWORDS = {
+    "outdoor", "amphitheatre", "amphitheater", "park", "parade",
+    "lantern walk", "art walk", "stroll", "hike", "trail", "farm",
+    "garden", "gardens", "stadium", "soccer park", "ballpark",
+    "winterfaire", "block party", "tree lighting", "fireworks",
+    "bike ride", "reindeer ride", "trolley", "candlelight tour",
+}
+
 DAY_NAMES = {
     "fri": ("fri", "friday"), "sat": ("sat", "saturday"), "sun": ("sun", "sunday"),
 }
@@ -511,6 +530,9 @@ def score(e):
     for tag in ("outdoor", "indoor"):
         if tag in text:
             tags.add(tag)
+    if "indoor" not in tags and "outdoor" not in tags:
+        if any(k in text for k in INDOOR_VENUE_KEYWORDS) and not any(k in text for k in OUTDOOR_OVERRIDE_KEYWORDS):
+            tags.add("indoor")
     if "reddit" in tag_set or e.get("source") == "reddit_raleigh":
         tags.add("reddit")
     return max(0, min(100, round(s))), tags, city.title()
