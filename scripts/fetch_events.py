@@ -15,7 +15,7 @@ import sys
 import time
 from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
-from urllib.parse import urljoin
+from urllib.parse import urljoin, urlparse
 
 try:
     import requests
@@ -707,6 +707,8 @@ def scrape_reddit_raleigh():
             title, url, rest = bm.groups()
             title = title.strip()
             url = url.strip()
+            if urlparse(url).scheme.lower() not in ("http", "https"):
+                url = ""
             if len(title) < 4:
                 continue
 
