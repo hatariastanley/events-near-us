@@ -6,6 +6,8 @@ on:
     - cron: "0 11 * * 1"
     # Thursday 6:00 PM ET (22:00 UTC) — top-up after weekly roundups publish
     - cron: "0 22 * * 4"
+    # Friday 1:00 PM ET (18:00 UTC) — pick up r/raleigh weekly 'Things to do this weekend!' post
+    - cron: "0 18 * * 5"
   workflow_dispatch:
 
 permissions:

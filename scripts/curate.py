@@ -46,10 +46,13 @@ EXCLUDE_ADULT = {
     "21+", "21 and over", "ages 21", "must be 21", "bar", "brewery", "brewpub",
     "wine tasting", "beer tasting", "cocktail", "happy hour", "nightclub",
     "nightlife", "pub crawl", "wine pairing", "spirits", "sommelier",
+    "rooftop lounge", "wine & design", "sip n' stroll", "sip n’ stroll",
     # Dating/singles
     "speed dating", "singles", "singles night", "date night adults only",
-    # Adult entertainment
+    # Adult entertainment & nightlife venues
     "burlesque", "cabaret", "adult comedy", "r-rated", "mature audiences",
+    "drag brunch", "drag show", "comedy club", "raleigh improv", "chapel of bones",
+    "emo night", "gun & knife", "gun show",
 }
 
 EXCLUDE_ACADEMIC = {
@@ -114,6 +117,64 @@ ADULT_SCORE_PENALTY = {
 }
 
 SCARY_KEYWORDS = {"haunt", "haunted", "fear", "panic", "terror", "scream", "horror"}
+
+MAJOR_VENUES = {
+    "lenovo center", "pnc arena", "dpac", "durham performing arts",
+    "martin marietta", "meymandi", "fletcher opera", "raleigh memorial auditorium",
+    "koka booth", "state fairgrounds", "dorton arena", "red hat amphitheater",
+    "coastal credit union music park", "durham bulls athletic park", "dbap",
+    "wakemed soccer park", "kenan memorial stadium", "carter-finley",
+    "museum of art", "museum of natural sciences", "marbles kids museum",
+    "pullen park", "dix park", "moore square", "downtown cary park",
+    "morehead planetarium", "duke gardens", "museum of life and science", "nc zoo",
+}
+
+NOTABLE_VENUES = {
+    "raleigh little theatre", "cary arts center", "the cary theater", "theatre raleigh",
+    "fenton", "city plaza", "raleigh iron works", "durham central park",
+    "mordecai historic park", "bond metro park", "halle cultural arts",
+    "fuquay-varina arts center", "garner performing arts", "artspace",
+    "historic oakwood", "hill ridge farms", "boyette family farms",
+    "downtown raleigh", "downtown cary", "downtown durham", "downtown apex",
+    "downtown holly springs", "carrboro town hall", "duke university chapel",
+}
+
+POPULAR_KEYWORDS = {
+    "chinese lantern": 16, "lantern festival": 16, "lantern walk": 10,
+    "hurricanes": 16, "durham bulls": 14, "college cup": 14, "ncaa": 12,
+    "championship": 12, "parade": 14, "winterfaire": 14, "holiday express": 14,
+    "nutcracker": 14, "fireworks": 14, "festival": 12, "tree lighting": 12,
+    "holiday pops": 12, "symphony": 10, "ballet": 10, "light show": 10,
+    "candlelight tour": 10, "art walk": 10, "holiday market": 10, "block party": 10,
+    "winterfest": 10, "expo": 10, "concert": 8, "musical": 8, "cinderella": 8,
+    "farmers market": 8, "craft market": 8, "caroling": 8, "fair": 8,
+    "christmas": 6, "santa": 6, "lights": 6, "trolley": 6, "market": 5,
+    "zoo": 8, "planetarium": 6, "museum": 6,
+}
+
+NICHE_POPULARITY_PENALTY = {
+    "storytime", "story time", "book club", "mahjong", "knitting",
+    "playgroup", "baby time", "toddler time", "homework help",
+}
+
+INDOOR_VENUE_KEYWORDS = {
+    "lenovo center", "pnc arena", "dorton arena", "arena", "dpac",
+    "performing arts", "martin marietta", "meymandi", "concert hall",
+    "opera theater", "opera theatre", "theater", "theatre", "auditorium",
+    "arts center", "cultural arts", "convention center", "museum",
+    "planetarium", "library", "chapel", "symphony", "ballet",
+    "music hall", "listening room", "artspace", "gathering house",
+    "community center", "recreation center", "ymca", "exposition center",
+    "jim graham building", "kerr scott building", "church",
+}
+
+OUTDOOR_OVERRIDE_KEYWORDS = {
+    "outdoor", "amphitheatre", "amphitheater", "park", "parade",
+    "lantern walk", "art walk", "stroll", "hike", "trail", "farm",
+    "garden", "gardens", "stadium", "soccer park", "ballpark",
+    "winterfaire", "block party", "tree lighting", "fireworks",
+    "bike ride", "reindeer ride", "trolley", "candlelight tour",
+}
 
 DAY_NAMES = {
     "fri": ("fri", "friday"), "sat": ("sat", "saturday"), "sun": ("sun", "sunday"),
@@ -297,57 +358,113 @@ def merge_duplicate_events(events):
                 return False
         return True
 
+    def merge_cluster(cluster):
+        ordered = sorted(
+            cluster,
+            key=lambda i: (
+                0 if time_key(events[i].get("start", "")) else 1,
+                -events[i]["family_score"],
+                len(events[i]["title"]),
+                0 if events[i].get("end") else 1,
+                0 if events[i].get("venue") else 1,
+            ),
+        )
+        primary_idx = ordered[0]
+        primary = dict(events[primary_idx])
+        sources = set(primary.get("_sources") or ([primary["source"]] if primary.get("source") else []))
+        reddit_rank = primary.get("_reddit_rank")
+        reddit_score = primary.get("_reddit_score", 0)
+        for donor_idx in ordered[1:]:
+            donor = events[donor_idx]
+            if donor.get("source"):
+                sources.add(donor["source"])
+            sources.update(donor.get("_sources") or [])
+            if donor.get("_reddit_rank") is not None:
+                if reddit_rank is None or donor["_reddit_rank"] < reddit_rank:
+                    reddit_rank = donor["_reddit_rank"]
+            reddit_score = max(reddit_score, donor.get("_reddit_score", 0))
+            if (not primary.get("start") or primary.get("start") == "See listing") and donor.get("start") and donor.get("start") != "See listing":
+                primary["start"] = donor["start"]
+            if not primary.get("end") and donor.get("end"):
+                primary["end"] = donor["end"]
+            if not primary.get("venue") and donor.get("venue"):
+                primary["venue"] = donor["venue"]
+            if not primary.get("city") and donor.get("city"):
+                primary["city"] = donor["city"]
+            if (not primary.get("cost") or primary.get("cost") == "See listing") and donor.get("cost"):
+                primary["cost"] = donor["cost"]
+            tags = set(primary.get("tags", [])) | set(donor.get("tags", []))
+            if tags:
+                primary["tags"] = sorted(tags)
+        primary["_sources"] = sorted(sources)
+        if reddit_rank is not None:
+            primary["_reddit_rank"] = reddit_rank
+        if reddit_score:
+            primary["_reddit_score"] = reddit_score
+        primary_key = title_key(primary["title"])
+        detail_candidates = []
+        for idx in ordered:
+            raw_title = events[idx]["title"]
+            if "," in raw_title or re.search(r"\b\d{5}\b", raw_title):
+                continue
+            member_key = title_key(raw_title)
+            if len(member_key) > len(primary_key) and meaningful_extra(primary_key, member_key):
+                detail_candidates.append(idx)
+        if detail_candidates:
+            detail_idx = max(detail_candidates, key=lambda i: (events[i]["family_score"], len(title_key(events[i]["title"]))))
+            detail = events[detail_idx]
+            primary["title"] = detail["title"]
+            primary["url"] = detail.get("url", primary.get("url", ""))
+            primary["source"] = detail.get("source", primary.get("source", ""))
+        primary["id"] = re.sub(r"[^a-z0-9]+", "-", norm(primary["title"])).strip("-")[:60]
+        return primary_idx, primary, ordered[1:]
+
     groups = defaultdict(list)
     for idx, e in enumerate(events):
         if e.get("date"):
-            groups[(e["date"], time_key(e.get("start", "")))].append(idx)
+            groups[e["date"]].append(idx)
 
     merged_by_index = {}
     drop_indices = set()
     for members in groups.values():
-        clusters = []
-        for idx in sorted(members, key=lambda i: (-events[i]["family_score"], len(events[i]["title"]))):
-            for cluster in clusters:
+        timed = [i for i in members if time_key(events[i].get("start", ""))]
+        untimed = [i for i in members if not time_key(events[i].get("start", ""))]
+
+        timed_clusters = []
+        for idx in sorted(timed, key=lambda i: (-events[i]["family_score"], len(events[i]["title"]))):
+            t_idx = time_key(events[idx].get("start", ""))
+            for cluster in timed_clusters:
+                t_rep = time_key(events[cluster[0]].get("start", ""))
+                if t_idx == t_rep and city_ok(cluster, idx) and title_similar(events[cluster[0]]["title"], events[idx]["title"]):
+                    cluster.append(idx)
+                    break
+            else:
+                timed_clusters.append([idx])
+
+        untimed_clusters = []
+        for idx in sorted(untimed, key=lambda i: (-events[i]["family_score"], len(events[i]["title"]))):
+            matched_timed = [
+                cluster for cluster in timed_clusters
+                if city_ok(cluster, idx) and title_similar(events[cluster[0]]["title"], events[idx]["title"])
+            ]
+            if matched_timed:
+                for cluster in matched_timed:
+                    cluster.append(idx)
+                drop_indices.add(idx)
+                continue
+            for cluster in untimed_clusters:
                 if city_ok(cluster, idx) and title_similar(events[cluster[0]]["title"], events[idx]["title"]):
                     cluster.append(idx)
                     break
             else:
-                clusters.append([idx])
-        for cluster in clusters:
+                untimed_clusters.append([idx])
+
+        for cluster in timed_clusters + untimed_clusters:
             if len(cluster) == 1:
                 continue
-            ordered = sorted(cluster, key=lambda i: (-events[i]["family_score"], len(events[i]["title"]), 0 if events[i].get("end") else 1, 0 if events[i].get("venue") else 1))
-            primary_idx = ordered[0]
-            primary = dict(events[primary_idx])
-            for donor_idx in ordered[1:]:
-                donor = events[donor_idx]
-                if not primary.get("end") and donor.get("end"):
-                    primary["end"] = donor["end"]
-                if not primary.get("venue") and donor.get("venue"):
-                    primary["venue"] = donor["venue"]
-                if (not primary.get("cost") or primary.get("cost") == "See listing") and donor.get("cost"):
-                    primary["cost"] = donor["cost"]
-                tags = set(primary.get("tags", [])) | set(donor.get("tags", []))
-                if tags:
-                    primary["tags"] = sorted(tags)
-            primary_key = title_key(primary["title"])
-            detail_candidates = []
-            for idx in ordered:
-                raw_title = events[idx]["title"]
-                if "," in raw_title or re.search(r"\b\d{5}\b", raw_title):
-                    continue
-                member_key = title_key(raw_title)
-                if len(member_key) > len(primary_key) and meaningful_extra(primary_key, member_key):
-                    detail_candidates.append(idx)
-            if detail_candidates:
-                detail_idx = max(detail_candidates, key=lambda i: (events[i]["family_score"], len(title_key(events[i]["title"]))))
-                detail = events[detail_idx]
-                primary["title"] = detail["title"]
-                primary["url"] = detail.get("url", primary.get("url", ""))
-                primary["source"] = detail.get("source", primary.get("source", ""))
-            primary["id"] = re.sub(r"[^a-z0-9]+", "-", norm(primary["title"])).strip("-")[:60]
+            primary_idx, primary, dropped = merge_cluster(cluster)
             merged_by_index[primary_idx] = primary
-            drop_indices.update(ordered[1:])
+            drop_indices.update(dropped)
 
     if not merged_by_index:
         return events
@@ -413,7 +530,93 @@ def score(e):
     for tag in ("outdoor", "indoor"):
         if tag in text:
             tags.add(tag)
+    if "indoor" not in tags and "outdoor" not in tags:
+        if any(k in text for k in INDOOR_VENUE_KEYWORDS) and not any(k in text for k in OUTDOOR_OVERRIDE_KEYWORDS):
+            tags.add("indoor")
+    if "reddit" in tag_set or e.get("source") == "reddit_raleigh":
+        tags.add("reddit")
     return max(0, min(100, round(s))), tags, city.title()
+
+
+def compute_popularity_scores(events):
+    """Assign popularity_score (0-100) based on cross-source buzz, r/raleigh prominence,
+    venue scale, event type, and multi-day weekend runs."""
+    # Count distinct dates per normalized title within the same ISO week (multi-day weekend runs)
+    title_week_dates = defaultdict(set)
+    for e in events:
+        tk = title_key(e.get("title", ""))
+        d_str = e.get("date")
+        if tk and d_str:
+            try:
+                iso_yr, iso_wk, _ = date.fromisoformat(d_str).isocalendar()
+                title_week_dates[(tk, iso_yr, iso_wk)].add(d_str)
+            except ValueError:
+                pass
+
+    for e in events:
+        text = norm(" ".join([
+            e.get("title", ""),
+            e.get("venue", ""),
+            e.get("city", ""),
+            " ".join(e.get("tags", [])),
+        ]))
+        text = text.replace("’", "").replace("'", "")
+        p = 38.0
+
+        # 1. Cross-source coverage (strongest independent buzz signal)
+        sources = e.get("_sources") or ([e["source"]] if e.get("source") else [])
+        extra_sources = max(0, len(set(sources)) - 1)
+        p += min(extra_sources * 12, 24)
+
+        # 2. r/raleigh weekly roundup prominence & community engagement
+        is_reddit = "reddit_raleigh" in sources or e.get("source") == "reddit_raleigh" or "reddit" in (e.get("tags") or [])
+        if is_reddit:
+            p += 10
+            rank = e.get("_reddit_rank")
+            if isinstance(rank, int):
+                if rank <= 10:
+                    p += 10
+                elif rank <= 25:
+                    p += 6
+                elif rank <= 45:
+                    p += 3
+            if (e.get("_reddit_score") or 0) >= 30:
+                p += 2
+
+        # 3. Landmark / high-attendance Triangle venues
+        if any(v in text for v in MAJOR_VENUES):
+            p += 16
+        elif any(v in text for v in NOTABLE_VENUES):
+            p += 10
+
+        # 4. Event scale & public draw
+        pop_hits = keyword_hits(text, POPULAR_KEYWORDS)
+        p += min(pop_hits, 18)
+
+        # Small/niche recurring sessions have high family fit but smaller crowds
+        if pop_hits < 10 and any(k in text for k in NICHE_POPULARITY_PENALTY):
+            p -= 6
+
+        # 5. Multi-day run across the same weekend (same ISO week)
+        tk = title_key(e.get("title", ""))
+        d_str = e.get("date")
+        if tk and d_str:
+            try:
+                iso_yr, iso_wk, _ = date.fromisoformat(d_str).isocalendar()
+                if len(title_week_dates.get((tk, iso_yr, iso_wk), ())) >= 2:
+                    p += 5
+            except ValueError:
+                pass
+
+        # 6. Free / open-admission accessibility
+        if "free" in (e.get("tags") or []) or "free" in norm(e.get("cost", "")):
+            p += 4
+
+        e["popularity_score"] = max(0, min(100, round(p)))
+        # Clean internal merge metadata before serialization
+        e.pop("_sources", None)
+        e.pop("_reddit_rank", None)
+        e.pop("_reddit_score", None)
 
 
 def get_week_key(event_date_str, today):
@@ -428,19 +631,20 @@ def get_week_key(event_date_str, today):
         return 0
 
 
-def distribute_by_week(events, today, max_total=400):
+def distribute_by_week(events, today, max_total=480):
     """Select events with per-week quotas to spread across the 90-day window.
     
     Strategy:
-    - Week 0-1 (this week + next): up to 60 events each (most relevant)
-    - Week 2-3: up to 40 events each
-    - Week 4-7: up to 25 events each
-    - Week 8-12: up to 15 events each
+    - Week 0 (this week): up to 110 events (covers weekend + r/raleigh roundup)
+    - Week 1 (next week): up to 50 events
+    - Week 2-3: up to 35 events each
+    - Week 4-7: up to 30 events each
+    - Week 8-12: up to 25 events each
     
-    Within each week, take highest-scored events first.
+    Within each week, take highest-scored events first (by family fit or popularity).
     """
     WEEK_QUOTAS = {
-        0: 50, 1: 50,  # This week and next
+        0: 110, 1: 50,  # This week and next
         2: 35, 3: 35,  # 2-3 weeks out
         4: 30, 5: 30, 6: 30, 7: 30,  # Month 2
         8: 25, 9: 25, 10: 25, 11: 25, 12: 25,  # Month 3
@@ -464,7 +668,10 @@ def distribute_by_week(events, today, max_total=400):
         groups = defaultdict(list)
         for e in by_week[week]:
             groups[occurrence_key(e)].append(e)
-        ordered = sorted(groups.values(), key=lambda g: -max(x["family_score"] for x in g))
+        ordered = sorted(
+            groups.values(),
+            key=lambda g: -max(max(x["family_score"], x.get("popularity_score", 0)) for x in g),
+        )
         week_groups = 0
         for group in ordered:
             if week_groups >= quota:
@@ -566,11 +773,16 @@ def main():
                 "source": e.get("source", ""),
                 "indoor": "indoor" in tags,
                 "family_score": s,
+                "popularity_score": 0,
                 "why": "",
                 "tags": sorted(tags),
+                "_sources": [e.get("source", "")] if e.get("source") else [],
+                "_reddit_rank": e.get("reddit_rank"),
+                "_reddit_score": e.get("reddit_score", 0),
             })
 
     events = merge_duplicate_events(events)
+    compute_popularity_scores(events)
 
     feed_dates = set()
     wk = raw.get("weekend", {})
@@ -592,7 +804,7 @@ def main():
     # Apply week-based distribution for extended ranges
     range_info = raw.get("range", {})
     if "days" in range_info.get("mode", ""):
-        events = distribute_by_week(events, today, max_total=400)
+        events = distribute_by_week(events, today, max_total=480)
     else:
         events.sort(key=lambda e: -e["family_score"])
         events = events[:100]

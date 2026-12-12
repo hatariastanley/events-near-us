@@ -73,17 +73,37 @@ async function loadWoodcreekEvents() {
   return res.json();
 }
 
-function scoreBadge(score) {
-  const top = score >= 85 ? " top" : "";
-  return `<div class="score" title="Family-fit score">
-    <span class="score-num${top}">${score}</span>
-    <span class="score-label">family fit</span>
+function scoreBadges(e) {
+  const familyScore = e.family_score ?? 0;
+  const top = familyScore >= 85 ? " top" : "";
+  const hasPop = typeof e.popularity_score === "number";
+  const popScore = hasPop ? e.popularity_score : null;
+  const hot = hasPop && popScore >= 80 ? " hot" : "";
+  const popBadge = hasPop
+    ? `<div class="score score-popularity" title="Popularity score (cross-source coverage, r/raleigh buzz, venue &amp; event scale)">
+    <span class="score-num${hot}">${popScore}</span>
+    <span class="score-label">popularity</span>
+  </div>`
+    : "";
+  return `<div class="scores">
+    <div class="score" title="Family-fit score">
+      <span class="score-num${top}">${familyScore}</span>
+      <span class="score-label">family fit</span>
+    </div>
+    ${popBadge}
   </div>`;
 }
 
 function tagChip(tag) {
-  const cls = tag === "free" ? " free" : tag === "scary" || tag === "21+" ? " caution" : "";
-  return `<span class="tag${cls}">${escapeHtml(tag)}</span>`;
+  const cls = tag === "free"
+    ? " free"
+    : tag === "scary" || tag === "21+"
+      ? " caution"
+      : tag === "reddit"
+        ? " reddit"
+        : "";
+  const label = tag === "reddit" ? "r/raleigh" : tag;
+  return `<span class="tag${cls}">${escapeHtml(label)}</span>`;
 }
 
 function cardHtml(e, dateStr, showDate = false) {
@@ -98,7 +118,7 @@ function cardHtml(e, dateStr, showDate = false) {
   window._evtMap[evtKey] = e;
   const dateLabel = showDate && dateStr ? `${escapeHtml(fmtCardDate(dateStr))} · ` : "";
   return `<article class="card">
-    ${scoreBadge(e.family_score)}
+    ${scoreBadges(e)}
     <div class="card-body">
       <h3>${escapeHtml(e.title)}</h3>
       <p class="meta">${dateLabel}<strong>${escapeHtml(time)}</strong>${place ? ` · ${escapeHtml(place)}` : ""}${e.cost ? ` · ${escapeHtml(e.cost)}` : ""}</p>
@@ -396,9 +416,29 @@ function weekendOptionLabel(offset, dates) {
   return `Weekend of ${range}`;
 }
 
-function sortEventsForFilter(events, filter) {
+let activeSort = "family";
+
+function sortEventsForFilter(events, filter, sortBy = activeSort) {
   return events.sort((a, b) => {
-    if (b.family_score !== a.family_score) return b.family_score - a.family_score;
+    const aFam = a.family_score ?? 0;
+    const bFam = b.family_score ?? 0;
+    const aPop = a.popularity_score ?? 0;
+    const bPop = b.popularity_score ?? 0;
+    if (sortBy === "popularity") {
+      if (bPop !== aPop) return bPop - aPop;
+      if (bFam !== aFam) return bFam - aFam;
+    } else if (sortBy === "combined") {
+      const diff = (bFam + bPop) - (aFam + aPop);
+      if (diff !== 0) return diff;
+      if (bFam !== aFam) return bFam - aFam;
+    } else {
+      if (bFam !== aFam) return bFam - aFam;
+      if (filter === "nearby" && home) {
+        const dDiff = (eventDistanceMi(a) ?? 9999) - (eventDistanceMi(b) ?? 9999);
+        if (dDiff !== 0) return dDiff;
+      }
+      if (bPop !== aPop) return bPop - aPop;
+    }
     if (filter === "nearby" && home) {
       return (eventDistanceMi(a) ?? 9999) - (eventDistanceMi(b) ?? 9999);
     }
@@ -563,6 +603,13 @@ function bindRangeSelector() {
     activeWeekend = parseInt(select.value, 10) || 0;
     renderWeekend(activeWeekend, activeFilter);
   });
+  const sortSelect = document.getElementById("sort-select");
+  if (sortSelect) {
+    sortSelect.addEventListener("change", () => {
+      activeSort = sortSelect.value || "family";
+      renderWeekend(activeWeekend, activeFilter);
+    });
+  }
 }
 
 function bindFilters() {

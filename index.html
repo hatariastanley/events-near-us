@@ -31,9 +31,19 @@
     <button type="button" class="tab" data-tab="woodcreek">Woodcreek</button>
   </nav>
 
-  <nav class="range-selector" id="range-selector" aria-label="Weekend">
-    <span class="range-label">Weekend:</span>
-    <select id="range-select" class="range-select" aria-label="Choose weekend"></select>
+  <nav class="range-selector" id="range-selector" aria-label="Weekend and sorting">
+    <div class="selector-group">
+      <label class="range-label" for="range-select">Weekend:</label>
+      <select id="range-select" class="range-select" aria-label="Choose weekend"></select>
+    </div>
+    <div class="selector-group">
+      <label class="range-label" for="sort-select">Sort:</label>
+      <select id="sort-select" class="range-select" aria-label="Sort events">
+        <option value="family">Family fit</option>
+        <option value="popularity">Popularity</option>
+        <option value="combined">Family fit + Popularity</option>
+      </select>
+    </div>
   </nav>
 
   <nav class="filters" id="filters" aria-label="Event filters">
@@ -79,6 +89,7 @@
 
   <footer class="site-footer">
     <p class="footnote">Events gathered from
+      <a href="https://www.reddit.com/r/raleigh/">r/raleigh</a>,
       <a href="https://stufftodoinrdu.com/">Stuff To Do in RDU</a>,
       <a href="https://rt.kidsoutandabout.com/">Kids Out and About</a>,
       <a href="https://raleighparent.com/">Raleigh Parent</a>,

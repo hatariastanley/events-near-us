@@ -9,9 +9,9 @@ Fetches `data/events.json` and renders ranked event cards grouped by day, with f
 ## What It Does
 
 - Loads events.json; stamps header with `generated_at` + event count; fills day dates.
-- Renders each event under every day in its `days` array (multi-day events repeat).
-- Sorts by `family_score` desc; score ≥85 gets the accent "top" badge color.
-- Filters: all / free / outdoor / indoor / nearby / gentle (excludes `scary`/`21+` tags).
+- Renders each event under every day in its `days` array (multi-day events repeat) with both `family fit` and `popularity` score badges.
+- Sort selector (`#sort-select`): `family` (default, `family_score` desc), `popularity` (`popularity_score` desc), or `combined` (`family_score + popularity_score` desc). Score ≥85 gets accent `top` on family fit; popularity ≥80 gets `hot`.
+- Filters: all / free / outdoor / indoor / nearby / gentle (excludes `scary`/`21+` tags). `reddit` tag renders as `r/raleigh`.
 - ZIP box: geocodes via api.zippopotam.us (no key), persists to localStorage `home`. With a ZIP set, "nearby" shows ALL events sorted by haversine distance (TOWN_COORDS lookup, town-name fallback scan) and cards get a `{n} mi` badge. Without a ZIP, "nearby" falls back to the NEARBY_TOWNS town-list filter.
 
 ## Important Notes / NEVER Change

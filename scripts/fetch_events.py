@@ -12,9 +12,10 @@ Deps:   pip install -r requirements.txt
 import json
 import re
 import sys
-from datetime import date, datetime, timedelta
+import time
+from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
-from urllib.parse import urljoin
+from urllib.parse import urljoin, urlparse
 
 try:
     import requests
@@ -41,17 +42,21 @@ FETCH_DAYS = 3  # default, overridden by --days
 def upcoming_weekend(today=None):
     """Return (fri, sun) date objects for the coming/current weekend."""
     today = today or date.today()
-    days_to_fri = (4 - today.weekday()) % 7
-    fri = today + timedelta(days=days_to_fri)
+    if today.weekday() >= 4:
+        fri = today - timedelta(days=today.weekday() - 4)
+    else:
+        fri = today + timedelta(days=4 - today.weekday())
     return fri, fri + timedelta(days=2)
 
 
 def get_date_range():
     """Return (start_date, end_date) based on FETCH_DAYS."""
     today = date.today()
+    fri, sun = upcoming_weekend(today)
     if FETCH_DAYS <= 3:
-        return upcoming_weekend()
-    return today, today + timedelta(days=FETCH_DAYS)
+        return fri, sun
+    start = min(today, fri)
+    return start, today + timedelta(days=FETCH_DAYS)
 
 
 def get(url):
@@ -602,6 +607,146 @@ def scrape_raleigh_api():
     return events
 
 
+def _fetch_reddit_raleigh_posts():
+    """Fetch recent u/Thingstodo919 posts via Arctic Shift API with Reddit JSON fallback."""
+    # Primary: Arctic Shift (works from cloud/CI IPs without OAuth)
+    arctic_url = "https://arctic-shift.photon-reddit.com/api/posts/search"
+    after_ts = int(time.time()) - 21 * 86400
+    for attempt in range(3):
+        try:
+            r = requests.get(
+                arctic_url,
+                params={
+                    "author": "Thingstodo919",
+                    "subreddit": "raleigh",
+                    "after": after_ts,
+                    "limit": 5,
+                },
+                headers={"User-Agent": "events-near-us/1.0 (+https://github.com/hatariastanley/events-near-us)"},
+                timeout=30,
+            )
+            r.raise_for_status()
+            payload = r.json()
+            posts = payload.get("data")
+            if isinstance(posts, list) and posts:
+                return posts
+        except Exception:
+            pass
+        if attempt < 2:
+            time.sleep(2 * (attempt + 1))
+
+    # Fallback: Reddit public JSON API
+    r = requests.get(
+        "https://www.reddit.com/user/Thingstodo919/submitted.json",
+        params={"limit": 5},
+        headers={"User-Agent": "python:events-near-us:v1.0 (Triangle weekend aggregator)"},
+        timeout=TIMEOUT,
+    )
+    r.raise_for_status()
+    children = r.json().get("data", {}).get("children", [])
+    return [c.get("data", {}) for c in children if isinstance(c, dict) and c.get("data")]
+
+
+def scrape_reddit_raleigh():
+    """r/raleigh weekly 'Things to do this weekend!' thread by u/Thingstodo919."""
+    start_date, end_date = get_date_range()
+    posts = _fetch_reddit_raleigh_posts()
+
+    day_header_re = re.compile(r"^[#*\s_]*(friday|saturday|sunday)[#*\s_:]*$", re.I)
+    bullet_re = re.compile(r"^[*-]\s*\[([^\]]+)\]\(([^)]+)\)\s*(?:,\s*(.*))?$")
+
+    events = []
+    for post in posts:
+        if (post.get("subreddit") or "").lower() != "raleigh":
+            continue
+        if "things to do" not in (post.get("title") or "").lower():
+            continue
+        selftext = post.get("selftext") or ""
+        if not selftext:
+            continue
+
+        created_utc = post.get("created_utc")
+        if not created_utc:
+            continue
+        post_dt = datetime.fromtimestamp(float(created_utc), timezone.utc) - timedelta(hours=5)
+        post_fri, _ = upcoming_weekend(post_dt.date())
+        day_dates = {
+            "fri": post_fri,
+            "sat": post_fri + timedelta(days=1),
+            "sun": post_fri + timedelta(days=2),
+        }
+        if not any(_day_in_range(d, start_date, end_date) for d in day_dates.values()):
+            continue
+
+        permalink = post.get("permalink") or ""
+        post_url = f"https://www.reddit.com{permalink}" if permalink else ""
+        reddit_score = int(post.get("score") or 0)
+        reddit_comments = int(post.get("num_comments") or 0)
+
+        current_day = None
+        day_rank = 0
+        for raw_line in selftext.splitlines():
+            line = raw_line.replace("\xa0", " ").strip()
+            if not line:
+                continue
+            hm = day_header_re.match(line)
+            if hm:
+                current_day = hm.group(1).lower()[:3]
+                day_rank = 0
+                continue
+            if not current_day:
+                continue
+            bm = bullet_re.match(line)
+            if not bm:
+                continue
+            day_rank += 1
+            ev_date = day_dates[current_day]
+            if not _day_in_range(ev_date, start_date, end_date):
+                continue
+
+            title, url, rest = bm.groups()
+            title = title.strip()
+            url = url.strip()
+            if urlparse(url).scheme.lower() not in ("http", "https"):
+                url = ""
+            if len(title) < 4:
+                continue
+
+            venue, city = "", ""
+            if rest:
+                parts = [p.strip() for p in rest.split(",") if p.strip()]
+                if len(parts) >= 2:
+                    city = parts[-1]
+                    venue = ", ".join(parts[:-1])
+                elif len(parts) == 1:
+                    venue = parts[0]
+
+            events.append({
+                "title": title,
+                "url": url,
+                "venue": venue,
+                "city": city,
+                "time_hint": "",
+                "time_end": "",
+                "cost": "Free" if re.search(r"\bfree\b", title, re.I) else "",
+                "source": "reddit_raleigh",
+                "tags": ["reddit"],
+                "day_hint": current_day,
+                "date_hint": _date_hint(ev_date),
+                "event_date": ev_date.isoformat(),
+                "reddit_score": reddit_score,
+                "reddit_comments": reddit_comments,
+                "reddit_rank": day_rank,
+                "reddit_post_url": post_url,
+            })
+
+        # Use the most recent in-range weekly thread
+        if events:
+            break
+
+    return events
+
+
 # ============================================================================
 # Source registry
 # ============================================================================
@@ -638,6 +783,9 @@ def _tec(name):
 
 
 SOURCES = {
+    # Community-curated weekly roundup
+    "reddit_raleigh": scrape_reddit_raleigh,
+
     # Family-focused aggregator sites
     "stufftodoinrdu": scrape_stufftodoinrdu,
     "kidsoutandabout": scrape_kidsoutandabout,

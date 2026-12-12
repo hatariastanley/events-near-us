@@ -8,7 +8,7 @@ THE contract between the refresh pipeline and the frontend — the curated, rank
 
 ## What It Does
 
-`generated_at`, `weekend {fri,sun}`, `events[]` with `days` array, `family_score` (0–100), `why`, `tags`, `cost`, `indoor`, `city`, `venue`, `url`, `source`.
+`generated_at`, `weekend {fri,sat,sun}`, `range {start,end,mode}`, `events[]` with `days` array, `date`, `family_score` (0–100), `popularity_score` (0–100), `why`, `tags`, `cost`, `indoor`, `city`, `venue`, `url`, `source`.
 
 ## Important Notes / NEVER Change
 
