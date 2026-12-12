@@ -408,26 +408,39 @@ def merge_duplicate_events(events):
     merged_by_index = {}
     drop_indices = set()
     for members in groups.values():
-        clusters = []
-        for idx in sorted(
-            members,
-            key=lambda i: (
-                0 if time_key(events[i].get("start", "")) else 1,
-                -events[i]["family_score"],
-                len(events[i]["title"]),
-            ),
-        ):
+        timed = [i for i in members if time_key(events[i].get("start", ""))]
+        untimed = [i for i in members if not time_key(events[i].get("start", ""))]
+
+        timed_clusters = []
+        for idx in sorted(timed, key=lambda i: (-events[i]["family_score"], len(events[i]["title"]))):
             t_idx = time_key(events[idx].get("start", ""))
-            for cluster in clusters:
+            for cluster in timed_clusters:
                 t_rep = time_key(events[cluster[0]].get("start", ""))
-                # Merge if same start time, or if one listing omits start time (e.g., Reddit roundup)
-                time_compat = (t_idx == t_rep) or (not t_idx) or (not t_rep)
-                if time_compat and city_ok(cluster, idx) and title_similar(events[cluster[0]]["title"], events[idx]["title"]):
+                if t_idx == t_rep and city_ok(cluster, idx) and title_similar(events[cluster[0]]["title"], events[idx]["title"]):
                     cluster.append(idx)
                     break
             else:
-                clusters.append([idx])
-        for cluster in clusters:
+                timed_clusters.append([idx])
+
+        untimed_clusters = []
+        for idx in sorted(untimed, key=lambda i: (-events[i]["family_score"], len(events[i]["title"]))):
+            matched_timed = [
+                cluster for cluster in timed_clusters
+                if city_ok(cluster, idx) and title_similar(events[cluster[0]]["title"], events[idx]["title"])
+            ]
+            if matched_timed:
+                for cluster in matched_timed:
+                    cluster.append(idx)
+                drop_indices.add(idx)
+                continue
+            for cluster in untimed_clusters:
+                if city_ok(cluster, idx) and title_similar(events[cluster[0]]["title"], events[idx]["title"]):
+                    cluster.append(idx)
+                    break
+            else:
+                untimed_clusters.append([idx])
+
+        for cluster in timed_clusters + untimed_clusters:
             if len(cluster) == 1:
                 continue
             primary_idx, primary, dropped = merge_cluster(cluster)
