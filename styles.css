@@ -118,6 +118,10 @@ body {
   margin-right: 4px;
 }
 
+.sort-label {
+  margin-left: 12px;
+}
+
 .range-select {
   font: inherit;
   font-size: 0.85rem;
@@ -261,7 +265,7 @@ main {
 
 .card {
   display: grid;
-  grid-template-columns: 64px 1fr;
+  grid-template-columns: 72px 1fr;
   gap: 18px;
   padding: 20px;
   background: #fffdf8;
@@ -281,23 +285,29 @@ main {
   to { opacity: 1; transform: none; }
 }
 
-.score {
+.scores {
   align-self: start;
   display: flex;
   flex-direction: column;
+  gap: 8px;
+}
+
+.score {
+  display: flex;
+  flex-direction: column;
   align-items: center;
-  padding: 10px 0 8px;
+  padding: 9px 4px 7px;
   border-radius: 12px;
   background: var(--paper-deep);
   border: 1px solid var(--line);
   transition: transform 0.15s;
 }
 
-.card:hover .score { transform: scale(1.06); }
+.card:hover .score { transform: scale(1.04); }
 
 .score-num {
   font-family: "Fraunces", serif;
-  font-size: 1.5rem;
+  font-size: 1.45rem;
   font-weight: 900;
   line-height: 1;
   color: var(--score-good);
@@ -305,13 +315,27 @@ main {
 
 .score-num.top { color: var(--accent); }
 
+.score-popularity {
+  background: #eef3f8;
+  border-color: #d4e0ec;
+}
+
+.score-popularity .score-num {
+  color: #2b5c8f;
+}
+
+.score-popularity .score-num.hot {
+  color: #b45309;
+}
+
 .score-label {
-  font-size: 0.6rem;
+  font-size: 0.58rem;
   font-weight: 700;
-  letter-spacing: 0.08em;
+  letter-spacing: 0.06em;
   text-transform: uppercase;
   color: var(--ink-soft);
   margin-top: 4px;
+  text-align: center;
 }
 
 .card-body h3 {
@@ -354,6 +378,7 @@ main {
 .tag.free { background: #e3efe0; color: var(--score-good); }
 .tag.caution { background: #f6e3d4; color: var(--accent-deep); }
 .tag.distance { background: #dfe8f2; color: #33506e; font-weight: 700; }
+.tag.reddit { background: #fbe8df; color: #b84214; }
 
 .event-link {
   margin-left: auto;
@@ -475,7 +500,9 @@ main {
   .range-btn { font-size: 0.75rem; padding: 4px 10px; }
   .filters { padding: 10px 20px 4px; }
   main { padding: 8px 20px 48px; }
-  .card { grid-template-columns: 52px 1fr; gap: 12px; padding: 16px; }
-  .score-num { font-size: 1.25rem; }
+  .card { grid-template-columns: 60px 1fr; gap: 12px; padding: 16px; }
+  .score-num { font-size: 1.2rem; }
+  .score-label { font-size: 0.52rem; }
+  .sort-label { margin-left: 4px; }
   .cal-links { flex-wrap: wrap; }
 }

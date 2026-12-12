@@ -2,7 +2,7 @@
 
 Two refresh tiers:
 
-1. **Automatic (baseline):** `.github/workflows/refresh.yml` runs the scraper + `scripts/curate.py` on GitHub Actions every **Mon 7am + Thu 6pm ET** and commits `data/events.json`. Deterministic ranking — decent, not great.
+1. **Automatic (baseline):** `.github/workflows/refresh.yml` runs the scraper + `scripts/curate.py` on GitHub Actions every **Mon 7am + Thu 6pm + Fri 1pm ET** and commits `data/events.json`. Deterministic ranking — decent, not great.
 2. **Agent pass (better):** the runbook below. An LLM curation run produces real `why` text, accurate day assignments, and better dedupe. Run it whenever you want a better list — it overwrites the Actions output.
 
 ## Agent runbook (the LLM pass)
@@ -25,8 +25,9 @@ Two refresh tiers:
    - `days` — array subset of `["fri","sat","sun"]` for weekend events; use `[]` for dated events outside this weekend
    - `date` — ISO `YYYY-MM-DD` for every event with a known date (required for the upcoming-weekend views)
    - `family_score` — per the rubric in `docs/brainstorms/` (kid appeal ~5–10: 35, whole-family appeal: 20, cost: 15, ease/drop-in: 15, proximity to Holly Springs/Apex/Cary: 15)
+   - `popularity_score` — 0–100 measure of community draw/buzz (cross-source coverage, `r/raleigh` weekly roundup prominence, major Triangle venues, public spectacle/event scale, multi-day weekend run)
    - `why` — one sentence, the honest family sell (mention trade-offs: cost, scare factor, crowds)
-   - `tags` — include `scary` for haunts/spooky events and `free` where applicable
+   - `tags` — include `scary` for haunts/spooky events, `free` where applicable, and `reddit` for `r/raleigh` picks
    - Scary/adult events stay in the list but score low — parents want to know they exist, not have them hidden.
 
 5. **Write `data/events.json`** with fresh `generated_at` (local ISO time), `weekend` dates (next Fri–Sun), and `range` covering the next 90 days.
