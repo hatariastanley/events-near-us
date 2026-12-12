@@ -32,14 +32,18 @@
   </nav>
 
   <nav class="range-selector" id="range-selector" aria-label="Weekend and sorting">
-    <span class="range-label">Weekend:</span>
-    <select id="range-select" class="range-select" aria-label="Choose weekend"></select>
-    <span class="range-label sort-label">Sort:</span>
-    <select id="sort-select" class="range-select" aria-label="Sort events">
-      <option value="family">Family fit</option>
-      <option value="popularity">Popularity</option>
-      <option value="combined">Family fit + Popularity</option>
-    </select>
+    <div class="selector-group">
+      <label class="range-label" for="range-select">Weekend:</label>
+      <select id="range-select" class="range-select" aria-label="Choose weekend"></select>
+    </div>
+    <div class="selector-group">
+      <label class="range-label" for="sort-select">Sort:</label>
+      <select id="sort-select" class="range-select" aria-label="Sort events">
+        <option value="family">Family fit</option>
+        <option value="popularity">Popularity</option>
+        <option value="combined">Family fit + Popularity</option>
+      </select>
+    </div>
   </nav>
 
   <nav class="filters" id="filters" aria-label="Event filters">
