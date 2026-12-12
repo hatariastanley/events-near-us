@@ -506,12 +506,17 @@ def score(e):
 def compute_popularity_scores(events):
     """Assign popularity_score (0-100) based on cross-source buzz, r/raleigh prominence,
     venue scale, event type, and multi-day weekend runs."""
-    # Count distinct dates per normalized title within the same week (multi-day runs)
-    title_dates = defaultdict(set)
+    # Count distinct dates per normalized title within the same ISO week (multi-day weekend runs)
+    title_week_dates = defaultdict(set)
     for e in events:
         tk = title_key(e.get("title", ""))
-        if tk and e.get("date"):
-            title_dates[tk].add(e["date"])
+        d_str = e.get("date")
+        if tk and d_str:
+            try:
+                iso_yr, iso_wk, _ = date.fromisoformat(d_str).isocalendar()
+                title_week_dates[(tk, iso_yr, iso_wk)].add(d_str)
+            except ValueError:
+                pass
 
     for e in events:
         text = norm(" ".join([
@@ -557,10 +562,16 @@ def compute_popularity_scores(events):
         if pop_hits < 10 and any(k in text for k in NICHE_POPULARITY_PENALTY):
             p -= 6
 
-        # 5. Multi-day run across a weekend
+        # 5. Multi-day run across the same weekend (same ISO week)
         tk = title_key(e.get("title", ""))
-        if tk and len(title_dates.get(tk, ())) >= 2:
-            p += 5
+        d_str = e.get("date")
+        if tk and d_str:
+            try:
+                iso_yr, iso_wk, _ = date.fromisoformat(d_str).isocalendar()
+                if len(title_week_dates.get((tk, iso_yr, iso_wk), ())) >= 2:
+                    p += 5
+            except ValueError:
+                pass
 
         # 6. Free / open-admission accessibility
         if "free" in (e.get("tags") or []) or "free" in norm(e.get("cost", "")):
