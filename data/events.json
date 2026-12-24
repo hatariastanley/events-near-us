@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T00:38:50-05:00",
+  "generated_at": "2026-12-24T00:40:06-05:00",
   "weekend": {
     "fri": "2026-12-25",
     "sat": "2026-12-26",
@@ -525,30 +525,7 @@
       "source": "raleighparent",
       "indoor": true,
       "family_score": 69,
-      "why": "NHL hockey — big crowd energy; mind ticket prices and game length for little fans.",
-      "tags": [
-        "indoor",
-        "sports"
-      ]
-    },
-    {
-      "id": "carolina-hurricanes-vs-pittsburgh-penguins",
-      "title": "Carolina Hurricanes vs. Pittsburgh Penguins",
-      "days": [
-        "sat"
-      ],
-      "date": "2026-12-26",
-      "start": "7:00 PM",
-      "end": "",
-      "venue": "Lenovo Center, Raleigh",
-      "city": "Raleigh",
-      "cost": "",
-      "cost_condition": "",
-      "url": "https://raleighparent.com/event/carolina-hurricanes-vs-pittsburgh-penguins-on-dec-26-2026/",
-      "source": "raleighparent",
-      "indoor": true,
-      "family_score": 69,
-      "why": "NHL hockey — big crowd energy; mind ticket prices and game length for little fans.",
+      "why": "The Hurricanes host Pittsburgh at Lenovo Center in Raleigh on December 26 at 7:00 PM, with this second entry leaving pricing to its listing.",
       "tags": [
         "indoor",
         "sports"
@@ -8477,6 +8454,27 @@
         "arts & crafts",
         "free",
         "indoor"
+      ]
+    },
+    {
+      "id": "character-skate-at-united-skates",
+      "title": "Character Skate at United Skates",
+      "days": [],
+      "date": "2027-03-21",
+      "start": "1:00 PM",
+      "end": "",
+      "venue": "2901 Trawick Rd, Raleigh, NC 27604",
+      "city": "Raleigh",
+      "cost": "Admission $14 online or $16 at the door. Non Skating Chaperone Admission $4.",
+      "cost_condition": "",
+      "url": "https://fun4raleighkids.com/calendar/eventdetail/192624/-/character-skate-at-united-skates",
+      "source": "fun4raleighkids",
+      "indoor": true,
+      "family_score": 72,
+      "why": "Skating with costumed characters — the rink plus a photo op.",
+      "tags": [
+        "indoor",
+        "skating"
       ]
     }
   ]

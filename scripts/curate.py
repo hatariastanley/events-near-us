@@ -306,10 +306,25 @@ def merge_duplicate_events(events):
     def meaningful_extra(short_key, long_key):
         return clean_tokens(long_key) - clean_tokens(short_key)
 
+    def venue_key(e):
+        """Drop a trailing venue segment that just restates the city —
+        'Lenovo Center, West Raleigh' and 'Lenovo Center, Raleigh' are the
+        same room."""
+        v = norm(e.get("venue")).strip()
+        city = norm(e.get("city")).strip()
+        if city:
+            parts = [p.strip() for p in v.split(",")]
+            if len(parts) > 1 and (city in parts[-1] or parts[-1] in city):
+                v = ",".join(parts[:-1]).strip()
+        return v
+
+    def field_key(e, field):
+        return venue_key(e) if field == "venue" else norm(e.get(field)).strip()
+
     def location_ok(indices, idx):
         for field in ("city", "venue"):
-            value = norm(events[idx].get(field)).strip()
-            if value and any(norm(events[j].get(field)).strip() not in ("", value) for j in indices):
+            value = field_key(events[idx], field)
+            if value and any(field_key(events[j], field) not in ("", value) for j in indices):
                 return False
         return True
 
