@@ -1,61 +1,35 @@
 {
-  "generated_at": "2026-12-24T00:45:20-05:00",
+  "generated_at": "2026-12-24T00:44:47-05:00",
   "weekend": {
     "fri": "2026-12-25",
     "sat": "2026-12-26",
     "sun": "2026-12-27"
   },
   "range": {
-    "start": "2026-12-24",
-    "end": "2027-03-24",
+    "start": "2026-12-21",
+    "end": "2027-03-21",
     "mode": "90days"
   },
   "events": [
     {
-      "id": "christmas-day-dinner",
-      "title": "Christmas Day Dinner",
+      "id": "events-next-weekend",
+      "title": "Events next weekend",
       "days": [
-        "fri"
+        "sat"
       ],
-      "date": "2026-12-25",
-      "start": "3:00 PM",
-      "end": "9:00 PM",
-      "venue": "the JB Duke Hotel 230 Science Dr, Durham, NC 27708",
-      "city": "Durham",
+      "date": "",
+      "start": "Time TBA",
+      "end": "",
+      "venue": "",
+      "city": "",
       "cost": "",
       "cost_condition": "",
-      "url": "https://raleighparent.com/event/christmas-day-dinner-at-the-jb-duke-hotel-on-dec-25-2026/",
-      "source": "raleighparent",
-      "indoor": true,
-      "family_score": 81,
-      "why": "A holiday-season outing — festive and family-friendly; check the listing for what's included.",
-      "tags": [
-        "holiday",
-        "indoor",
-        "museum"
-      ]
-    },
-    {
-      "id": "bussin-pizza-is-open-christmas-eve-and-christmas-day",
-      "title": "Bussin' Pizza is Open Christmas Eve and Christmas Day",
-      "days": [
-        "fri"
-      ],
-      "date": "2026-12-25",
-      "start": "10:30 AM",
-      "end": "",
-      "venue": "3209 Hillsborough St, Raleigh, NC  27607",
-      "city": "Hillsborough",
-      "cost": "See Menu",
-      "cost_condition": "",
-      "url": "https://fun4raleighkids.com/calendar/eventdetail/197416/-/bussin-pizza-is-open-christmas-eve-and-christmas-day",
-      "source": "fun4raleighkids",
+      "url": "https://rt.kidsoutandabout.com/view/events/next-weekend-view",
+      "source": "kidsoutandabout",
       "indoor": null,
-      "family_score": 62,
-      "why": "A holiday-season outing — festive and family-friendly; check the listing for what's included.",
-      "tags": [
-        "holiday"
-      ]
+      "family_score": 61,
+      "why": "A roundup link to next weekend's listings — a handy fallback when this list runs thin.",
+      "tags": []
     },
     {
       "id": "dune-part-three",
@@ -120,7 +94,7 @@
       "source": "fun4raleighkids",
       "indoor": true,
       "family_score": 100,
-      "why": "Page 158 Books in Wake Forest hosts a free storytime Saturday, December 26 at 11:00 AM, an easy low-cost start to the weekend.",
+      "why": "Free storytime built for wiggly little listeners — an easy, low-commitment outing.",
       "tags": [
         "free",
         "indoor",
@@ -144,34 +118,11 @@
       "source": "fun4raleighkids",
       "indoor": true,
       "family_score": 94,
-      "why": "Free admission at the NC Museum of Natural Sciences in Raleigh on Saturday, December 26 at 12:30 PM makes Incredible Science an affordable afternoon choice.",
+      "why": "Hands-on science — indoor learning that doesn't feel like school.",
       "tags": [
         "free",
         "indoor",
         "museum"
-      ]
-    },
-    {
-      "id": "animal-encounters-and-open-play",
-      "title": "Animal Encounters and Open Play",
-      "days": [
-        "sat"
-      ],
-      "date": "2026-12-26",
-      "start": "11:00 AM",
-      "end": "",
-      "venue": "The Feathered Farm, 3620 Rosinburg Rd., Zebulon, NC  27597",
-      "city": "",
-      "cost": "$15 for 2yrs+",
-      "cost_condition": "Children under age 2 are Free",
-      "url": "https://fun4raleighkids.com/calendar/eventdetail/197417/-/animal-encounters-and-open-play",
-      "source": "fun4raleighkids",
-      "indoor": false,
-      "family_score": 88,
-      "why": "Outdoor nature programming for kids — check the listing for ages and weather plans.",
-      "tags": [
-        "animals",
-        "outdoor"
       ]
     },
     {
@@ -191,7 +142,7 @@
       "source": "fun4raleighkids",
       "indoor": false,
       "family_score": 86,
-      "why": "At Walnut Street Park in Cary on Saturday, December 26 at 2:00 PM, the Really Really Free Market lets families take items without paying.",
+      "why": "A community giveaway market — everything's free, and the best finds go early.",
       "tags": [
         "free",
         "outdoor"
@@ -236,7 +187,7 @@
       "source": "fun4raleighkids",
       "indoor": false,
       "family_score": 86,
-      "why": "Knightdale's Grasshopper Farm Christmas Wonderland opens at 5:30 PM on Saturday, December 26, with $15.99 admission and tickets required from age 3.",
+      "why": "A big-ticket Christmas outing — lights, Santa, and farm fun bundled into one evening.",
       "tags": [
         "holiday",
         "outdoor"
@@ -266,6 +217,29 @@
       ]
     },
     {
+      "id": "united-skates-kidz-bop",
+      "title": "United Skates Kidz Bop",
+      "days": [
+        "sat"
+      ],
+      "date": "2026-12-26",
+      "start": "10:00 AM",
+      "end": "",
+      "venue": "2901 Trawick Rd, Raleigh, NC 27604",
+      "city": "Raleigh",
+      "cost": "Admission $14 when purchased online in advance …",
+      "cost_condition": "",
+      "url": "https://fun4raleighkids.com/calendar/eventdetail/187221/-/united-skates-kidz-bop",
+      "source": "fun4raleighkids",
+      "indoor": true,
+      "family_score": 82,
+      "why": "Kid-pop on the rink — loud, fast fun for confident skaters.",
+      "tags": [
+        "indoor",
+        "skating"
+      ]
+    },
+    {
       "id": "ethan-bagwell-live-performance",
       "title": "Ethan Bagwell Live Performance",
       "days": [
@@ -280,9 +254,9 @@
       "cost_condition": "",
       "url": "https://raleighparent.com/event/ethan-bagwell-live-performance-on-dec-26-2026/",
       "source": "raleighparent",
-      "indoor": false,
+      "indoor": null,
       "family_score": 81,
-      "why": "Ethan Bagwell plays free at Tin Roof Raleigh in downtown Raleigh on December 26 at 3:00 PM, though the listing gives no age guidance.",
+      "why": "A live-music outing — grown-up-leaning; fine for kids who enjoy shows.",
       "tags": [
         "free"
       ]
@@ -302,11 +276,35 @@
       "cost_condition": "",
       "url": "https://raleighparent.com/event/k-bomb-the-kool-whips-on-dec-26-2026/",
       "source": "raleighparent",
-      "indoor": false,
+      "indoor": null,
       "family_score": 81,
-      "why": "K Bomb and The Kool Whips play free at Tin Roof Raleigh on December 26 at 6:30 PM, again with no age details listed.",
+      "why": "Free and family-forward — an easy yes if the timing works.",
       "tags": [
         "free"
+      ]
+    },
+    {
+      "id": "morehead-planetarium-science-center-s-presents-carolina-skie",
+      "title": "Morehead Planetarium & Science Center's presents Carolina Skies",
+      "days": [
+        "sat"
+      ],
+      "date": "2026-12-26",
+      "start": "4:30 PM",
+      "end": "",
+      "venue": "250 East Franklin Street, Chapel Hill, NC 27514",
+      "city": "Chapel Hill",
+      "cost": "$14.95 for children 3yrs - 18yrs. $16.95 per Adult. …",
+      "cost_condition": "",
+      "url": "https://fun4raleighkids.com/calendar/eventdetail/196786/-/morehead-planetarium-science-center-s-presents-carolina-skies",
+      "source": "fun4raleighkids",
+      "indoor": true,
+      "family_score": 78,
+      "why": "A planetarium show under the dome — a wow for space-curious kids; the dark can spook the littlest viewers.",
+      "tags": [
+        "indoor",
+        "museum",
+        "planetarium"
       ]
     },
     {
@@ -320,13 +318,13 @@
       "end": "",
       "venue": "6121 Forestville Rd., Raleigh NC, 27604",
       "city": "Raleigh",
-      "cost": "$15 per session. Discount for multiple children available. Need-based scholarships available.",
+      "cost": "$15 per session. Discount for multiple children available.",
       "cost_condition": "",
       "url": "https://fun4raleighkids.com/calendar/eventdetail/195891/-/planet-peace-farm-club",
       "source": "fun4raleighkids",
       "indoor": false,
       "family_score": 77,
-      "why": "Planet Peace Farm Club in Raleigh meets Saturday, December 26 at 10:30 AM for $15 per session, with a discount noted for multiple children.",
+      "why": "Outdoor nature programming for kids — check the listing for ages and weather plans.",
       "tags": [
         "outdoor"
       ]
@@ -390,7 +388,7 @@
       "cost_condition": "",
       "url": "https://fun4raleighkids.com/calendar/eventdetail/195815/-/little-fentonians-skate-the-square",
       "source": "fun4raleighkids",
-      "indoor": false,
+      "indoor": null,
       "family_score": 76,
       "why": "Outdoor skating on the square — festive but chilly; check whether rentals are included.",
       "tags": [
@@ -408,7 +406,7 @@
       "end": "3:00 PM",
       "venue": "Craft Habit, East Raleigh",
       "city": "Raleigh",
-      "cost": "$45, 12+ years of age. Bring a friend - we have a 4 person minimum for a class to take place!",
+      "cost": "$45, 12+ years of age. Bring a friend …",
       "cost_condition": "",
       "url": "https://raleighparent.com/event/sewing-level-1-get-to-know-your-sewing-machine-on-dec-26-2026/",
       "source": "raleighparent",
@@ -434,9 +432,9 @@
       "cost_condition": "",
       "url": "https://raleighparent.com/event/holiday-hangover-vii-everything-yes-sweet-dream-and-liam-trawick-on-dec-26-2026/",
       "source": "raleighparent",
-      "indoor": false,
+      "indoor": null,
       "family_score": 73,
-      "why": "Holiday Hangover VII at The Pour House Music Hall in downtown Raleigh on December 26 at 9:00 PM is an adults-only night, listed 18+.",
+      "why": "Adults only per the listing — one for the sitter list.",
       "tags": [
         "music"
       ]
@@ -482,7 +480,7 @@
       "source": "fun4raleighkids",
       "indoor": true,
       "family_score": 72,
-      "why": "United Skates' Saturday Afternoon Family Skate in Raleigh on December 26 at 1:00 PM costs $14 online in advance or $16 at the door.",
+      "why": "A roller-rink session — loud, fast fun; newer skaters do best at the family sessions.",
       "tags": [
         "indoor",
         "skating"
@@ -525,7 +523,7 @@
       "source": "raleighparent",
       "indoor": true,
       "family_score": 69,
-      "why": "The Hurricanes host Pittsburgh at Lenovo Center in Raleigh on December 26 at 7:00 PM — listed at $94, a splurge for hockey fans.",
+      "why": "NHL hockey — big crowd energy; mind ticket prices and game length for little fans.",
       "tags": [
         "indoor",
         "sports"
@@ -548,7 +546,7 @@
       "source": "raleighparent",
       "indoor": null,
       "family_score": 68,
-      "why": "R&B Bingo: The Day After Christmas at Goodnights Comedy Club in Raleigh on December 26 at 4:00 PM ranges from $32.99 to $184.99, age unspecified.",
+      "why": "An adults' show — date-night material, not a family outing.",
       "tags": [
         "holiday"
       ]
@@ -594,6 +592,190 @@
       "indoor": true,
       "family_score": 45,
       "why": "A museum visit — indoor, hands-on, and easy to stretch or shorten.",
+      "tags": [
+        "indoor",
+        "museum"
+      ]
+    },
+    {
+      "id": "birthday-party",
+      "title": "Birthday Party",
+      "days": [
+        "sat"
+      ],
+      "date": "2026-12-26",
+      "start": "9:30 AM",
+      "end": "10:30 AM",
+      "venue": "Marbles Kids Museum",
+      "city": "Raleigh",
+      "cost": "",
+      "cost_condition": "",
+      "url": "https://marbleskidsmuseum.org/event/48576/",
+      "source": "marbles",
+      "indoor": true,
+      "family_score": 45,
+      "why": "A party-booking slot at the museum, not a drop-in event — keep scrolling unless you're planning one.",
+      "tags": [
+        "indoor",
+        "museum"
+      ]
+    },
+    {
+      "id": "birthday-party",
+      "title": "Birthday Party",
+      "days": [
+        "sat"
+      ],
+      "date": "2026-12-26",
+      "start": "10:00 AM",
+      "end": "11:00 AM",
+      "venue": "Marbles Kids Museum",
+      "city": "Raleigh",
+      "cost": "",
+      "cost_condition": "",
+      "url": "https://marbleskidsmuseum.org/event/48577/",
+      "source": "marbles",
+      "indoor": true,
+      "family_score": 45,
+      "why": "A party-booking slot at the museum, not a drop-in event — keep scrolling unless you're planning one.",
+      "tags": [
+        "indoor",
+        "museum"
+      ]
+    },
+    {
+      "id": "birthday-party",
+      "title": "Birthday Party",
+      "days": [
+        "sat"
+      ],
+      "date": "2026-12-26",
+      "start": "12:00 PM",
+      "end": "1:00 PM",
+      "venue": "Marbles Kids Museum",
+      "city": "Raleigh",
+      "cost": "",
+      "cost_condition": "",
+      "url": "https://marbleskidsmuseum.org/event/48578/",
+      "source": "marbles",
+      "indoor": true,
+      "family_score": 45,
+      "why": "A party-booking slot at the museum, not a drop-in event — keep scrolling unless you're planning one.",
+      "tags": [
+        "indoor",
+        "museum"
+      ]
+    },
+    {
+      "id": "birthday-party",
+      "title": "Birthday Party",
+      "days": [
+        "sat"
+      ],
+      "date": "2026-12-26",
+      "start": "12:30 PM",
+      "end": "1:30 PM",
+      "venue": "Marbles Kids Museum",
+      "city": "Raleigh",
+      "cost": "",
+      "cost_condition": "",
+      "url": "https://marbleskidsmuseum.org/event/48579/",
+      "source": "marbles",
+      "indoor": true,
+      "family_score": 45,
+      "why": "A party-booking slot at the museum, not a drop-in event — keep scrolling unless you're planning one.",
+      "tags": [
+        "indoor",
+        "museum"
+      ]
+    },
+    {
+      "id": "birthday-party",
+      "title": "Birthday Party",
+      "days": [
+        "sat"
+      ],
+      "date": "2026-12-26",
+      "start": "2:30 PM",
+      "end": "3:30 PM",
+      "venue": "Marbles Kids Museum",
+      "city": "Raleigh",
+      "cost": "",
+      "cost_condition": "",
+      "url": "https://marbleskidsmuseum.org/event/48580/",
+      "source": "marbles",
+      "indoor": true,
+      "family_score": 45,
+      "why": "A party-booking slot at the museum, not a drop-in event — keep scrolling unless you're planning one.",
+      "tags": [
+        "indoor",
+        "museum"
+      ]
+    },
+    {
+      "id": "birthday-party",
+      "title": "Birthday Party",
+      "days": [
+        "sat"
+      ],
+      "date": "2026-12-26",
+      "start": "3:00 PM",
+      "end": "4:00 PM",
+      "venue": "Marbles Kids Museum",
+      "city": "Raleigh",
+      "cost": "",
+      "cost_condition": "",
+      "url": "https://marbleskidsmuseum.org/event/48581/",
+      "source": "marbles",
+      "indoor": true,
+      "family_score": 45,
+      "why": "A party-booking slot at the museum, not a drop-in event — keep scrolling unless you're planning one.",
+      "tags": [
+        "indoor",
+        "museum"
+      ]
+    },
+    {
+      "id": "mini-birthday-party",
+      "title": "Mini Birthday Party",
+      "days": [
+        "sat"
+      ],
+      "date": "2026-12-26",
+      "start": "10:30 AM",
+      "end": "11:30 AM",
+      "venue": "Marbles Kids Museum",
+      "city": "Raleigh",
+      "cost": "",
+      "cost_condition": "",
+      "url": "https://marbleskidsmuseum.org/event/48600/",
+      "source": "marbles",
+      "indoor": true,
+      "family_score": 45,
+      "why": "A party-booking slot at the museum, not a drop-in event — keep scrolling unless you're planning one.",
+      "tags": [
+        "indoor",
+        "museum"
+      ]
+    },
+    {
+      "id": "mini-birthday-party",
+      "title": "Mini Birthday Party",
+      "days": [
+        "sat"
+      ],
+      "date": "2026-12-26",
+      "start": "1:30 PM",
+      "end": "2:30 PM",
+      "venue": "Marbles Kids Museum",
+      "city": "Raleigh",
+      "cost": "",
+      "cost_condition": "",
+      "url": "https://marbleskidsmuseum.org/event/48602/",
+      "source": "marbles",
+      "indoor": true,
+      "family_score": 45,
+      "why": "A party-booking slot at the museum, not a drop-in event — keep scrolling unless you're planning one.",
       "tags": [
         "indoor",
         "museum"
@@ -838,7 +1020,7 @@
         "sun"
       ],
       "date": "2026-12-27",
-      "start": "3:00 PM",
+      "start": "2:00 PM",
       "end": "",
       "venue": "4200 Lake Ridge Drive, Raleigh, NC, 27604",
       "city": "Raleigh",
@@ -848,7 +1030,7 @@
       "source": "fun4raleighkids",
       "indoor": false,
       "family_score": 81,
-      "why": "The annual Kwanzaa celebration at Fruit of Labor World Cultural Center in Raleigh on December 27 at 2:00 PM is free with RSVP, donations appreciated.",
+      "why": "A free community Kwanzaa celebration — music, tradition, and all ages welcome.",
       "tags": [
         "free"
       ]
@@ -870,54 +1052,34 @@
       "source": "raleighparent",
       "indoor": null,
       "family_score": 79,
-      "why": "The Sparkly New Year DIY Nail Polish Workshop at Bear Hands in Apex on December 27 at 3:00 PM costs $54 per person.",
+      "why": "Hands-on make-and-take — kids leave with something they made; check for a supply fee or signup.",
       "tags": [
         "arts & crafts",
         "class"
       ]
     },
     {
-      "id": "north-carolina-chinese-lantern-festival-at-koka-booth-amphit",
-      "title": "North Carolina Chinese Lantern Festival at Koka Booth Amphitheatre",
+      "id": "morehead-planetarium-science-center-s-presents-carolina-skie",
+      "title": "Morehead Planetarium & Science Center's presents Carolina Skies",
       "days": [
         "sun"
       ],
       "date": "2026-12-27",
       "start": "4:30 PM",
       "end": "",
-      "venue": "Regency Park, Cary",
-      "city": "Cary",
-      "cost": "",
+      "venue": "250 East Franklin Street, Chapel Hill, NC 27514",
+      "city": "Chapel Hill",
+      "cost": "$14.95 for children 3yrs - 18yrs. $16.95 per Adult. …",
       "cost_condition": "",
-      "url": "https://raleighparent.com/event/north-carolina-chinese-lantern-festival-on-dec-27-2026/",
-      "source": "raleighparent",
-      "indoor": null,
-      "family_score": 76,
-      "why": "A walk-through lantern festival — gorgeous after dark; it's ticketed and it draws crowds.",
+      "url": "https://fun4raleighkids.com/calendar/eventdetail/196787/-/morehead-planetarium-science-center-s-presents-carolina-skies",
+      "source": "fun4raleighkids",
+      "indoor": true,
+      "family_score": 78,
+      "why": "A planetarium show under the dome — a wow for space-curious kids; the dark can spook the littlest viewers.",
       "tags": [
-        "theater"
-      ]
-    },
-    {
-      "id": "north-carolina-chinese-lantern-festival-at-koka-booth-amphit",
-      "title": "North Carolina Chinese Lantern Festival at Koka Booth Amphitheatre",
-      "days": [
-        "sun"
-      ],
-      "date": "2026-12-27",
-      "start": "6:00 PM",
-      "end": "",
-      "venue": "Regency Park, Cary",
-      "city": "Cary",
-      "cost": "",
-      "cost_condition": "",
-      "url": "https://raleighparent.com/event/north-carolina-chinese-lantern-festival-on-dec-27-2026-Z7r9jZ/",
-      "source": "raleighparent",
-      "indoor": null,
-      "family_score": 76,
-      "why": "A walk-through lantern festival — gorgeous after dark; it's ticketed and it draws crowds.",
-      "tags": [
-        "theater"
+        "indoor",
+        "museum",
+        "planetarium"
       ]
     },
     {
@@ -937,7 +1099,7 @@
       "source": "raleighparent",
       "indoor": null,
       "family_score": 73,
-      "why": "Gypsy Jam with Chris Bennett at Peak of the Vine in Apex on December 27, 4:00 to 6:00 PM offers a music option that afternoon.",
+      "why": "A live-music outing — grown-up-leaning; fine for kids who enjoy shows.",
       "tags": [
         "music"
       ]
@@ -949,17 +1111,17 @@
         "sun"
       ],
       "date": "2026-12-27",
-      "start": "7:30 AM",
+      "start": "6:30 AM",
       "end": "",
-      "venue": "Challenge Course Shelter - Fred G. Bond Metro Park, 801 High House Rd., Cary, NC  27513",
-      "city": "Cary",
+      "venue": "Lake Crabtree County Park, 1400 Aviation Parkway, Morrisville, NC  27560",
+      "city": "Morrisville",
       "cost": "Starting at $30. Kids in Strollers $5.",
       "cost_condition": "",
       "url": "https://fun4raleighkids.com/calendar/eventdetail/179254/-/last-mile",
       "source": "fun4raleighkids",
       "indoor": false,
       "family_score": 73,
-      "why": "Last Mile at Lake Crabtree County Park in Morrisville starts 6:30 AM Sunday, December 27, starting at $30, with kids in strollers at $5.",
+      "why": "Worth a look if it fits your crew — details and pricing are on the listing.",
       "tags": []
     },
     {
@@ -1017,7 +1179,7 @@
       "end": "",
       "venue": "2901 Trawick Rd, Raleigh, NC 27604",
       "city": "Raleigh",
-      "cost": "Admission $14 online or $16 at the door. Non Skating Chaperone Admission $4.",
+      "cost": "Admission $14 online or $16 at the door. …",
       "cost_condition": "",
       "url": "https://fun4raleighkids.com/calendar/eventdetail/192612/-/character-skate-at-united-skates",
       "source": "fun4raleighkids",
@@ -1040,7 +1202,7 @@
       "end": "",
       "venue": "2901 Trawick Rd, Raleigh, NC 27604",
       "city": "Raleigh",
-      "cost": "Admission $14 online or $16 at the door. Spectator Admission $4 Online or $5 at the door.",
+      "cost": "Admission $14 online or $16 at the door. …",
       "cost_condition": "",
       "url": "https://fun4raleighkids.com/calendar/eventdetail/192710/-/united-skates-sunday-funday",
       "source": "fun4raleighkids",
@@ -1051,69 +1213,6 @@
         "indoor",
         "skating"
       ]
-    },
-    {
-      "id": "festibull-of-lights",
-      "title": "FestiBull of Lights",
-      "days": [
-        "sun"
-      ],
-      "date": "2026-12-27",
-      "start": "5:30 PM",
-      "end": "",
-      "venue": "Durham Bulls Athletic Park, Durham",
-      "city": "Durham",
-      "cost": "",
-      "cost_condition": "",
-      "url": "https://raleighparent.com/event/festibull-of-lights-on-dec-27-2026/",
-      "source": "raleighparent",
-      "indoor": false,
-      "family_score": 69,
-      "why": "A holiday-season outing — festive and family-friendly; check the listing for what's included.",
-      "tags": []
-    },
-    {
-      "id": "the-hip-hop-nutcracker-touring",
-      "title": "The Hip Hop Nutcracker (Touring)",
-      "days": [
-        "sun"
-      ],
-      "date": "2026-12-27",
-      "start": "7:00 PM",
-      "end": "",
-      "venue": "DPAC, Durham",
-      "city": "Durham",
-      "cost": "",
-      "cost_condition": "",
-      "url": "https://raleighparent.com/event/the-hip-hop-nutcracker-touring-on-dec-27-2026/",
-      "source": "raleighparent",
-      "indoor": true,
-      "family_score": 69,
-      "why": "The Nutcracker remixed as a hip-hop show — big energy, friendlier to wigglier kids than the ballet.",
-      "tags": [
-        "indoor",
-        "theater"
-      ]
-    },
-    {
-      "id": "candlelight-tribute-to-dolly-parton",
-      "title": "Candlelight: Tribute to Dolly Parton",
-      "days": [
-        "sun"
-      ],
-      "date": "2026-12-27",
-      "start": "6:30 PM",
-      "end": "",
-      "venue": "Merrimon-Wynne House, Downtown Raleigh",
-      "city": "Raleigh",
-      "cost": "$61+",
-      "cost_condition": "",
-      "url": "https://raleighparent.com/event/candlelight-tribute-to-dolly-parton-on-dec-27-2026/",
-      "source": "raleighparent",
-      "indoor": false,
-      "family_score": 69,
-      "why": "Worth a look if it fits your crew — details and pricing are on the listing.",
-      "tags": []
     },
     {
       "id": "dpac-presents-the-hip-hop-nutcracker",
@@ -1132,7 +1231,7 @@
       "source": "fun4raleighkids",
       "indoor": true,
       "family_score": 69,
-      "why": "DPAC in Durham presents The Hip Hop Nutcracker on December 27 at 7:00 PM, tickets from $53, a different take on a familiar holiday ballet.",
+      "why": "The Nutcracker remixed as a hip-hop show — big energy, friendlier to wigglier kids than the ballet.",
       "tags": [
         "indoor",
         "theater"
@@ -1179,6 +1278,190 @@
       "indoor": true,
       "family_score": 45,
       "why": "A museum visit — indoor, hands-on, and easy to stretch or shorten.",
+      "tags": [
+        "indoor",
+        "museum"
+      ]
+    },
+    {
+      "id": "birthday-party",
+      "title": "Birthday Party",
+      "days": [
+        "sun"
+      ],
+      "date": "2026-12-27",
+      "start": "9:30 AM",
+      "end": "10:30 AM",
+      "venue": "Marbles Kids Museum",
+      "city": "Raleigh",
+      "cost": "",
+      "cost_condition": "",
+      "url": "https://marbleskidsmuseum.org/event/48582/",
+      "source": "marbles",
+      "indoor": true,
+      "family_score": 45,
+      "why": "A party-booking slot at the museum, not a drop-in event — keep scrolling unless you're planning one.",
+      "tags": [
+        "indoor",
+        "museum"
+      ]
+    },
+    {
+      "id": "birthday-party",
+      "title": "Birthday Party",
+      "days": [
+        "sun"
+      ],
+      "date": "2026-12-27",
+      "start": "10:00 AM",
+      "end": "11:00 AM",
+      "venue": "Marbles Kids Museum",
+      "city": "Raleigh",
+      "cost": "",
+      "cost_condition": "",
+      "url": "https://marbleskidsmuseum.org/event/48583/",
+      "source": "marbles",
+      "indoor": true,
+      "family_score": 45,
+      "why": "A party-booking slot at the museum, not a drop-in event — keep scrolling unless you're planning one.",
+      "tags": [
+        "indoor",
+        "museum"
+      ]
+    },
+    {
+      "id": "birthday-party",
+      "title": "Birthday Party",
+      "days": [
+        "sun"
+      ],
+      "date": "2026-12-27",
+      "start": "12:00 PM",
+      "end": "1:00 PM",
+      "venue": "Marbles Kids Museum",
+      "city": "Raleigh",
+      "cost": "",
+      "cost_condition": "",
+      "url": "https://marbleskidsmuseum.org/event/48584/",
+      "source": "marbles",
+      "indoor": true,
+      "family_score": 45,
+      "why": "A party-booking slot at the museum, not a drop-in event — keep scrolling unless you're planning one.",
+      "tags": [
+        "indoor",
+        "museum"
+      ]
+    },
+    {
+      "id": "birthday-party",
+      "title": "Birthday Party",
+      "days": [
+        "sun"
+      ],
+      "date": "2026-12-27",
+      "start": "12:30 PM",
+      "end": "1:30 PM",
+      "venue": "Marbles Kids Museum",
+      "city": "Raleigh",
+      "cost": "",
+      "cost_condition": "",
+      "url": "https://marbleskidsmuseum.org/event/48585/",
+      "source": "marbles",
+      "indoor": true,
+      "family_score": 45,
+      "why": "A party-booking slot at the museum, not a drop-in event — keep scrolling unless you're planning one.",
+      "tags": [
+        "indoor",
+        "museum"
+      ]
+    },
+    {
+      "id": "birthday-party",
+      "title": "Birthday Party",
+      "days": [
+        "sun"
+      ],
+      "date": "2026-12-27",
+      "start": "2:30 PM",
+      "end": "3:30 PM",
+      "venue": "Marbles Kids Museum",
+      "city": "Raleigh",
+      "cost": "",
+      "cost_condition": "",
+      "url": "https://marbleskidsmuseum.org/event/48586/",
+      "source": "marbles",
+      "indoor": true,
+      "family_score": 45,
+      "why": "A party-booking slot at the museum, not a drop-in event — keep scrolling unless you're planning one.",
+      "tags": [
+        "indoor",
+        "museum"
+      ]
+    },
+    {
+      "id": "birthday-party",
+      "title": "Birthday Party",
+      "days": [
+        "sun"
+      ],
+      "date": "2026-12-27",
+      "start": "3:00 PM",
+      "end": "4:00 PM",
+      "venue": "Marbles Kids Museum",
+      "city": "Raleigh",
+      "cost": "",
+      "cost_condition": "",
+      "url": "https://marbleskidsmuseum.org/event/48587/",
+      "source": "marbles",
+      "indoor": true,
+      "family_score": 45,
+      "why": "A party-booking slot at the museum, not a drop-in event — keep scrolling unless you're planning one.",
+      "tags": [
+        "indoor",
+        "museum"
+      ]
+    },
+    {
+      "id": "mini-birthday-party",
+      "title": "Mini Birthday Party",
+      "days": [
+        "sun"
+      ],
+      "date": "2026-12-27",
+      "start": "10:30 AM",
+      "end": "11:30 AM",
+      "venue": "Marbles Kids Museum",
+      "city": "Raleigh",
+      "cost": "",
+      "cost_condition": "",
+      "url": "https://marbleskidsmuseum.org/event/48603/",
+      "source": "marbles",
+      "indoor": true,
+      "family_score": 45,
+      "why": "A party-booking slot at the museum, not a drop-in event — keep scrolling unless you're planning one.",
+      "tags": [
+        "indoor",
+        "museum"
+      ]
+    },
+    {
+      "id": "mini-birthday-party",
+      "title": "Mini Birthday Party",
+      "days": [
+        "sun"
+      ],
+      "date": "2026-12-27",
+      "start": "1:30 PM",
+      "end": "2:30 PM",
+      "venue": "Marbles Kids Museum",
+      "city": "Raleigh",
+      "cost": "",
+      "cost_condition": "",
+      "url": "https://marbleskidsmuseum.org/event/48604/",
+      "source": "marbles",
+      "indoor": true,
+      "family_score": 45,
+      "why": "A party-booking slot at the museum, not a drop-in event — keep scrolling unless you're planning one.",
       "tags": [
         "indoor",
         "museum"
@@ -1233,29 +1516,6 @@
       ]
     },
     {
-      "id": "secrets-of-great-salt-lake",
-      "title": "Secrets of Great Salt Lake",
-      "days": [
-        "sun"
-      ],
-      "date": "2026-12-27",
-      "start": "1:00 PM",
-      "end": "1:45 PM",
-      "venue": "Marbles Kids Museum",
-      "city": "Raleigh",
-      "cost": "",
-      "cost_condition": "",
-      "url": "https://marbleskidsmuseum.org/event/49186/",
-      "source": "marbles",
-      "indoor": true,
-      "family_score": 45,
-      "why": "A museum visit — indoor, hands-on, and easy to stretch or shorten.",
-      "tags": [
-        "indoor",
-        "museum"
-      ]
-    },
-    {
       "id": "community-lantern-parade-2027",
       "title": "Community Lantern Parade 2027",
       "days": [],
@@ -1270,7 +1530,7 @@
       "source": "raleighparent",
       "indoor": false,
       "family_score": 93,
-      "why": "The free Community Lantern Parade 2027 gathers at Downtown Cary Park on January 1 from 6:00 to 7:00 PM to start the year outdoors.",
+      "why": "A glowing community walk after dark — free spectacle; bundle up and arrive early.",
       "tags": [
         "free",
         "outdoor"
@@ -1291,7 +1551,7 @@
       "source": "fun4raleighkids",
       "indoor": false,
       "family_score": 91,
-      "why": "Pints at the Playground with Glass Jug in Durham on January 1 at 2:00 PM is free with a menu, pairing playground time with drinks.",
+      "why": "A parents' hangout where kids can play — the drinks are for the grown-ups.",
       "tags": [
         "free"
       ]
@@ -1311,7 +1571,7 @@
       "source": "fun4raleighkids",
       "indoor": false,
       "family_score": 86,
-      "why": "Jordan Lake's free First Day Hike at Ebenezer Church in Apex on January 1 at 9:00 AM offers a simple outdoor start to the year.",
+      "why": "A free New Year's Day walk in the fresh air — bundle up and expect company on the trail.",
       "tags": [
         "free",
         "outdoor"
@@ -1332,7 +1592,7 @@
       "source": "raleighparent",
       "indoor": false,
       "family_score": 85,
-      "why": "First Walk 2027 meets at the Cary Parkway Pedestrian Bridge in Midtown on January 1 from 10:00 to 11:15 AM and is free.",
+      "why": "A free New Year's Day walk in the fresh air — bundle up and expect company on the trail.",
       "tags": [
         "free",
         "outdoor"
@@ -1353,7 +1613,7 @@
       "source": "fun4raleighkids",
       "indoor": null,
       "family_score": 83,
-      "why": "Mad Splatter's Drop N Paint Kids Day in Apex on January 1 at 9:00 AM costs $35 per person for a paint-focused kids session.",
+      "why": "Hands-on make-and-take — kids leave with something they made; check for a supply fee or signup.",
       "tags": [
         "arts & crafts"
       ]
@@ -1373,7 +1633,7 @@
       "source": "fun4raleighkids",
       "indoor": false,
       "family_score": 82,
-      "why": "Umstead State Park's free First Day Hike starts January 1 at 8:00 AM from the Crabtree Creek entrance and visitor center in Raleigh.",
+      "why": "A free New Year's Day walk in the fresh air — bundle up and expect company on the trail.",
       "tags": [
         "free",
         "outdoor"
@@ -1394,7 +1654,7 @@
       "source": "fun4raleighkids",
       "indoor": false,
       "family_score": 82,
-      "why": "Falls Lake State Park's free First Day Hike meets January 1 at 9:30 AM at Rolling View Shelter 13 in Durham.",
+      "why": "A free New Year's Day walk in the fresh air — bundle up and expect company on the trail.",
       "tags": [
         "free",
         "outdoor"
@@ -1415,7 +1675,7 @@
       "source": "fun4raleighkids",
       "indoor": false,
       "family_score": 82,
-      "why": "Eno River State Park's free First Day Hike starts January 1 at 2:00 PM at the Fews Ford Access loop parking lot in Durham.",
+      "why": "A free New Year's Day walk in the fresh air — bundle up and expect company on the trail.",
       "tags": [
         "free",
         "outdoor"
@@ -1436,7 +1696,7 @@
       "source": "fun4raleighkids",
       "indoor": null,
       "family_score": 81,
-      "why": "Kwanzaa Fest at Durham Armory on January 1 at noon is free admission, giving Durham families a midday New Year's Day option.",
+      "why": "A free community Kwanzaa celebration — music, tradition, and all ages welcome.",
       "tags": [
         "free"
       ]
@@ -1454,7 +1714,7 @@
       "cost_condition": "",
       "url": "https://fun4raleighkids.com/calendar/eventdetail/196942/-/last-weekend-of-downtown-raleigh-s-illuminate-art-walk",
       "source": "fun4raleighkids",
-      "indoor": false,
+      "indoor": null,
       "family_score": 81,
       "why": "A free downtown art walk — light installations and easy stroller strolling after dark.",
       "tags": [
@@ -1477,52 +1737,10 @@
       "source": "fun4raleighkids",
       "indoor": false,
       "family_score": 74,
-      "why": "Kerr Lake's free First Day Hike starts January 1 at 10:00 AM at Satterwhite Point in Henderson, city field blank.",
+      "why": "A free New Year's Day walk in the fresh air — bundle up and expect company on the trail.",
       "tags": [
         "free",
         "outdoor"
-      ]
-    },
-    {
-      "id": "united-skates-new-year-s-day-skate-party",
-      "title": "United Skates' New Year's Day Skate Party",
-      "days": [],
-      "date": "2027-01-01",
-      "start": "12:00 PM",
-      "end": "",
-      "venue": "2901 Trawick Rd., Raleigh, NC 27604",
-      "city": "Raleigh",
-      "cost": "Admission $6 Online or $8 at the door",
-      "cost_condition": "",
-      "url": "https://fun4raleighkids.com/calendar/eventdetail/138483/-/united-skates-new-year-s-day-skate-party",
-      "source": "fun4raleighkids",
-      "indoor": true,
-      "family_score": 72,
-      "why": "A roller-rink session — loud, fast fun; newer skaters do best at the family sessions.",
-      "tags": [
-        "indoor",
-        "skating"
-      ]
-    },
-    {
-      "id": "united-skates-friday-night-lights-glow-skate",
-      "title": "United Skates Friday Night Lights Glow Skate",
-      "days": [],
-      "date": "2027-01-01",
-      "start": "6:00 PM",
-      "end": "",
-      "venue": "2901 Trawick Rd, Raleigh, NC 27604",
-      "city": "Raleigh",
-      "cost": "Admission: $14 Online. $16 at the Door.",
-      "cost_condition": "",
-      "url": "https://fun4raleighkids.com/calendar/eventdetail/197436/-/united-skates-friday-night-lights-glow-skate",
-      "source": "fun4raleighkids",
-      "indoor": true,
-      "family_score": 72,
-      "why": "A holiday-season outing — festive and family-friendly; check the listing for what's included.",
-      "tags": [
-        "indoor",
-        "skating"
       ]
     },
     {
@@ -1547,21 +1765,21 @@
       ]
     },
     {
-      "id": "galaxy-fun-park-discounted-days",
-      "title": "Galaxy Fun Park Discounted Days",
+      "id": "red-grant",
+      "title": "Red Grant",
       "days": [],
       "date": "2027-01-01",
-      "start": "10:00 AM",
+      "start": "6:30 PM",
       "end": "",
-      "venue": "14460 Falls of Neuse Rd., Raleigh, NC 27614",
+      "venue": "Raleigh Improv, Cary",
       "city": "Raleigh",
-      "cost": "$6 - $39 - See Menu",
+      "cost": "$5.00 - $82.16",
       "cost_condition": "",
-      "url": "https://fun4raleighkids.com/calendar/eventdetail/197435/-/galaxy-fun-park-discounted-days",
-      "source": "fun4raleighkids",
-      "indoor": false,
+      "url": "https://raleighparent.com/event/red-grant-on-jan-1-2027/",
+      "source": "raleighparent",
+      "indoor": null,
       "family_score": 63,
-      "why": "Worth a look if it fits your crew — details and pricing are on the listing.",
+      "why": "An adults' show — date-night material, not a family outing.",
       "tags": []
     },
     {
@@ -1579,31 +1797,90 @@
       "source": "wakegov",
       "indoor": true,
       "family_score": 57,
-      "why": "Bingo, Books and Bagels for Seniors in Morrisville on January 1 at 10:00 AM is aimed at seniors, not an activity planned for children.",
+      "why": "Programming aimed at older adults — not a kids' outing.",
       "tags": [
         "indoor"
       ]
     },
     {
-      "id": "morehead-planetarium-science-center-s-presents-carolina-skie",
-      "title": "Morehead Planetarium & Science Center's presents Carolina Skies",
+      "id": "new-year-s-day",
+      "title": "New Year's Day",
       "days": [],
-      "date": "2027-01-02",
-      "start": "4:30 PM",
+      "date": "2027-01-01",
+      "start": "5:00 AM",
       "end": "",
-      "venue": "250 East Franklin Street, Chapel Hill, NC 27514",
-      "city": "Chapel Hill",
-      "cost": "$14.95 for children 3yrs - 18yrs, $16.95 per Adult",
-      "cost_condition": "Under 3yrs are free",
-      "url": "https://fun4raleighkids.com/calendar/eventdetail/196539/-/morehead-planetarium-science-center-s-presents-carolina-skies",
-      "source": "fun4raleighkids",
+      "venue": "",
+      "city": "Raleigh",
+      "cost": "",
+      "cost_condition": "",
+      "url": "https://raleighnc.gov/engage-city/events/new-years-day-1",
+      "source": "raleighnc",
+      "indoor": null,
+      "family_score": 53,
+      "why": "Worth a look if it fits your crew — details and pricing are on the listing.",
+      "tags": []
+    },
+    {
+      "id": "dune-part-three",
+      "title": "Dune: Part Three",
+      "days": [],
+      "date": "2027-01-01",
+      "start": "2:30 PM",
+      "end": "4:50 PM",
+      "venue": "Marbles Kids Museum",
+      "city": "Raleigh",
+      "cost": "",
+      "cost_condition": "",
+      "url": "https://marbleskidsmuseum.org/event/47986/",
+      "source": "marbles",
       "indoor": true,
-      "family_score": 90,
-      "why": "A planetarium show under the dome — a wow for space-curious kids; the dark can spook the littlest viewers.",
+      "family_score": 45,
+      "why": "A full-length feature film — check the rating and runtime before bringing little kids.",
       "tags": [
         "indoor",
-        "museum",
-        "planetarium"
+        "museum"
+      ]
+    },
+    {
+      "id": "dune-part-three",
+      "title": "Dune: Part Three",
+      "days": [],
+      "date": "2027-01-01",
+      "start": "5:40 PM",
+      "end": "8:00 PM",
+      "venue": "Marbles Kids Museum",
+      "city": "Raleigh",
+      "cost": "",
+      "cost_condition": "",
+      "url": "https://marbleskidsmuseum.org/event/47987/",
+      "source": "marbles",
+      "indoor": true,
+      "family_score": 45,
+      "why": "A full-length feature film — check the rating and runtime before bringing little kids.",
+      "tags": [
+        "indoor",
+        "museum"
+      ]
+    },
+    {
+      "id": "dune-part-three",
+      "title": "Dune: Part Three",
+      "days": [],
+      "date": "2027-01-01",
+      "start": "8:50 PM",
+      "end": "11:10 PM",
+      "venue": "Marbles Kids Museum",
+      "city": "Raleigh",
+      "cost": "",
+      "cost_condition": "",
+      "url": "https://marbleskidsmuseum.org/event/47988/",
+      "source": "marbles",
+      "indoor": true,
+      "family_score": 45,
+      "why": "A full-length feature film — check the rating and runtime before bringing little kids.",
+      "tags": [
+        "indoor",
+        "museum"
       ]
     },
     {
@@ -1672,6 +1949,27 @@
       ]
     },
     {
+      "id": "united-skates-kidz-bop",
+      "title": "United Skates Kidz Bop",
+      "days": [],
+      "date": "2027-01-02",
+      "start": "10:00 AM",
+      "end": "",
+      "venue": "2901 Trawick Rd, Raleigh, NC 27604",
+      "city": "Raleigh",
+      "cost": "Admission $14 when purchased online in advance …",
+      "cost_condition": "",
+      "url": "https://fun4raleighkids.com/calendar/eventdetail/187222/-/united-skates-kidz-bop",
+      "source": "fun4raleighkids",
+      "indoor": true,
+      "family_score": 82,
+      "why": "Kid-pop on the rink — loud, fast fun for confident skaters.",
+      "tags": [
+        "indoor",
+        "skating"
+      ]
+    },
+    {
       "id": "jc-raulston-arboretum-s-garden-story-walk-at-nc-state-univer",
       "title": "JC Raulston Arboretum's Garden Story Walk at NC State University",
       "days": [],
@@ -1706,12 +2004,34 @@
       "cost_condition": "",
       "url": "https://fun4raleighkids.com/calendar/eventdetail/196943/-/last-weekend-of-downtown-raleigh-s-illuminate-art-walk",
       "source": "fun4raleighkids",
-      "indoor": false,
+      "indoor": null,
       "family_score": 81,
       "why": "A free downtown art walk — light installations and easy stroller strolling after dark.",
       "tags": [
         "arts & crafts",
         "free"
+      ]
+    },
+    {
+      "id": "morehead-planetarium-science-center-s-presents-carolina-skie",
+      "title": "Morehead Planetarium & Science Center's presents Carolina Skies",
+      "days": [],
+      "date": "2027-01-02",
+      "start": "4:30 PM",
+      "end": "5:30 PM",
+      "venue": "250 East Franklin Street, Chapel Hill, NC 27514",
+      "city": "Chapel Hill",
+      "cost": "$14.95 for children 3yrs - 18yrs. $16.95 per Adult. …",
+      "cost_condition": "",
+      "url": "https://fun4raleighkids.com/calendar/eventdetail/196539/-/morehead-planetarium-science-center-s-presents-carolina-skies",
+      "source": "fun4raleighkids",
+      "indoor": true,
+      "family_score": 78,
+      "why": "A planetarium show under the dome — a wow for space-curious kids; the dark can spook the littlest viewers.",
+      "tags": [
+        "indoor",
+        "museum",
+        "planetarium"
       ]
     },
     {
@@ -1727,52 +2047,11 @@
       "cost_condition": "",
       "url": "https://fun4raleighkids.com/calendar/eventdetail/195816/-/little-fentonians-skate-the-square",
       "source": "fun4raleighkids",
-      "indoor": false,
+      "indoor": null,
       "family_score": 76,
       "why": "Outdoor skating on the square — festive but chilly; check whether rentals are included.",
       "tags": [
         "skating"
-      ]
-    },
-    {
-      "id": "sewing-level-1-get-to-know-your-sewing-machine",
-      "title": "Sewing Level 1: Get to Know Your Sewing Machine",
-      "days": [],
-      "date": "2027-01-02",
-      "start": "10:15 AM",
-      "end": "12:15 PM",
-      "venue": "Craft Habit, East Raleigh",
-      "city": "Raleigh",
-      "cost": "$45, 12+ years of age. Bring a friend - we have a 4 person minimum for a class to take place!",
-      "cost_condition": "",
-      "url": "https://raleighparent.com/event/sewing-level-1-get-to-know-your-sewing-machine-on-jan-2-2027/",
-      "source": "raleighparent",
-      "indoor": null,
-      "family_score": 75,
-      "why": "Hands-on make-and-take — kids leave with something they made; check for a supply fee or signup.",
-      "tags": [
-        "arts & crafts"
-      ]
-    },
-    {
-      "id": "clemson-tigers-mens-basketball-vs-north-carolina-state-wolfp",
-      "title": "Clemson Tigers Mens Basketball vs. North Carolina State Wolfpack Mens Basketball",
-      "days": [],
-      "date": "2027-01-02",
-      "start": "1:00 PM",
-      "end": "",
-      "venue": "Lenovo Center, Raleigh",
-      "city": "Raleigh",
-      "cost": "",
-      "cost_condition": "",
-      "url": "https://raleighparent.com/event/north-carolina-state-wolfpack-mens-basketball-vs-clemson-tigers-mens-basketball-on-jan-2-2027/",
-      "source": "raleighparent",
-      "indoor": true,
-      "family_score": 69,
-      "why": "A live game — crowd energy on a budget; check the start time for school nights.",
-      "tags": [
-        "indoor",
-        "sports"
       ]
     },
     {
@@ -1850,7 +2129,7 @@
       "source": "hollysprings",
       "indoor": false,
       "family_score": 62,
-      "why": "Holly Springs Farmers Market at the Cultural Center on January 2 from 9:00 AM to noon welcomes the new year with a fitness theme.",
+      "why": "The weekend farmers market — low-key browsing, snacks, and room for strollers.",
       "tags": [
         "outdoor"
       ]
@@ -1944,28 +2223,6 @@
       ]
     },
     {
-      "id": "carolina-skies",
-      "title": "Carolina Skies",
-      "days": [],
-      "date": "2027-01-02",
-      "start": "4:30 PM",
-      "end": "5:30 PM",
-      "venue": "Morehead Planetarium & Science Center",
-      "city": "Chapel Hill",
-      "cost": "",
-      "cost_condition": "",
-      "url": "https://moreheadplanetarium.org/calendar/carolina-skies-558/",
-      "source": "morehead",
-      "indoor": true,
-      "family_score": 59,
-      "why": "A planetarium show under the dome — a wow for space-curious kids; the dark can spook the littlest viewers.",
-      "tags": [
-        "indoor",
-        "museum",
-        "planetarium"
-      ]
-    },
-    {
       "id": "hiit-high-intensity-interval-training",
       "title": "HIIT: High Intensity Interval Training",
       "days": [],
@@ -1986,25 +2243,86 @@
       ]
     },
     {
-      "id": "morehead-planetarium-science-center-s-presents-carolina-skie",
-      "title": "Morehead Planetarium & Science Center's presents Carolina Skies",
+      "id": "zumba",
+      "title": "Zumba",
       "days": [],
-      "date": "2027-01-03",
-      "start": "4:30 PM",
-      "end": "",
-      "venue": "250 East Franklin Street, Chapel Hill, NC 27514",
-      "city": "Chapel Hill",
-      "cost": "$14.95 for children 3yrs - 18yrs, $16.95 per Adult",
-      "cost_condition": "Under 3yrs are free",
-      "url": "https://fun4raleighkids.com/calendar/eventdetail/196540/-/morehead-planetarium-science-center-s-presents-carolina-skies",
-      "source": "fun4raleighkids",
+      "date": "2027-01-02",
+      "start": "10:00 AM",
+      "end": "11:00 AM",
+      "venue": "W.E. Hunt Recreation Center",
+      "city": "Holly Springs",
+      "cost": "",
+      "cost_condition": "",
+      "url": "https://www.hollyspringsnc.us/Calendar.aspx?EID=16786&month=1&year=2027&day=2&calType=0",
+      "source": "hollysprings",
       "indoor": true,
-      "family_score": 90,
-      "why": "A planetarium show under the dome — a wow for space-curious kids; the dark can spook the littlest viewers.",
+      "family_score": 57,
+      "why": "An adult fitness class — a workout for parents, not a kids' outing.",
+      "tags": [
+        "indoor"
+      ]
+    },
+    {
+      "id": "museum-admission",
+      "title": "Museum Admission",
+      "days": [],
+      "date": "2027-01-02",
+      "start": "All day",
+      "end": "",
+      "venue": "Marbles Kids Museum",
+      "city": "Raleigh",
+      "cost": "",
+      "cost_condition": "",
+      "url": "https://marbleskidsmuseum.org/event/48940/",
+      "source": "marbles",
+      "indoor": true,
+      "family_score": 51,
+      "why": "Straight-up admission to Marbles Kids Museum — no special program, just hands-on exhibits all day.",
       "tags": [
         "indoor",
-        "museum",
-        "planetarium"
+        "museum"
+      ]
+    },
+    {
+      "id": "circle-and-square-theatre-performance",
+      "title": "Circle and Square Theatre Performance",
+      "days": [],
+      "date": "2027-01-02",
+      "start": "10:00 AM",
+      "end": "",
+      "venue": "",
+      "city": "",
+      "cost": "",
+      "cost_condition": "",
+      "url": "https://www.wake.gov/events/circle-and-square-theatre-performance",
+      "source": "wakegov",
+      "indoor": true,
+      "family_score": 45,
+      "why": "A kids' stage show — sized for young audiences and shorter attention spans.",
+      "tags": [
+        "indoor",
+        "theater"
+      ]
+    },
+    {
+      "id": "circle-and-square-theatre-performance",
+      "title": "Circle and Square Theatre Performance",
+      "days": [],
+      "date": "2027-01-02",
+      "start": "11:30 AM",
+      "end": "",
+      "venue": "",
+      "city": "",
+      "cost": "",
+      "cost_condition": "",
+      "url": "https://www.wake.gov/events/circle-and-square-theatre-performance-0",
+      "source": "wakegov",
+      "indoor": true,
+      "family_score": 45,
+      "why": "A kids' stage show — sized for young audiences and shorter attention spans.",
+      "tags": [
+        "indoor",
+        "theater"
       ]
     },
     {
@@ -2022,7 +2340,7 @@
       "source": "raleighparent",
       "indoor": null,
       "family_score": 87,
-      "why": "Yarn Habit at Craft Habit in East Raleigh on January 3 from 2:30 to 5:30 PM is free for ages 18 and up, RSVP requested.",
+      "why": "Adults only per the listing — one for the sitter list.",
       "tags": [
         "arts & crafts",
         "free"
@@ -2085,12 +2403,34 @@
       "cost_condition": "",
       "url": "https://fun4raleighkids.com/calendar/eventdetail/196944/-/last-weekend-of-downtown-raleigh-s-illuminate-art-walk",
       "source": "fun4raleighkids",
-      "indoor": false,
+      "indoor": null,
       "family_score": 81,
       "why": "A free downtown art walk — light installations and easy stroller strolling after dark.",
       "tags": [
         "arts & crafts",
         "free"
+      ]
+    },
+    {
+      "id": "morehead-planetarium-science-center-s-presents-carolina-skie",
+      "title": "Morehead Planetarium & Science Center's presents Carolina Skies",
+      "days": [],
+      "date": "2027-01-03",
+      "start": "4:30 PM",
+      "end": "5:30 PM",
+      "venue": "250 East Franklin Street, Chapel Hill, NC 27514",
+      "city": "Chapel Hill",
+      "cost": "$14.95 for children 3yrs - 18yrs. $16.95 per Adult. …",
+      "cost_condition": "",
+      "url": "https://fun4raleighkids.com/calendar/eventdetail/196540/-/morehead-planetarium-science-center-s-presents-carolina-skies",
+      "source": "fun4raleighkids",
+      "indoor": true,
+      "family_score": 78,
+      "why": "A planetarium show under the dome — a wow for space-curious kids; the dark can spook the littlest viewers.",
+      "tags": [
+        "indoor",
+        "museum",
+        "planetarium"
       ]
     },
     {
@@ -2126,7 +2466,7 @@
       "source": "fun4raleighkids",
       "indoor": null,
       "family_score": 73,
-      "why": "The Carolina ONE Triangle Girls Basketball Winter Skills and Competition Clinic at Cary Academy on January 3 at 2:00 PM costs $40 per player.",
+      "why": "A skills clinic for kids who play — instruction more than spectacle.",
       "tags": [
         "sports"
       ]
@@ -2140,7 +2480,7 @@
       "end": "",
       "venue": "2901 Trawick Rd, Raleigh, NC 27604",
       "city": "Raleigh",
-      "cost": "Admission $14 online or $16 at the door. Non Skating Chaperone Admission $4.",
+      "cost": "Admission $14 online or $16 at the door. …",
       "cost_condition": "",
       "url": "https://fun4raleighkids.com/calendar/eventdetail/192613/-/character-skate-at-united-skates",
       "source": "fun4raleighkids",
@@ -2161,7 +2501,7 @@
       "end": "",
       "venue": "2901 Trawick Rd, Raleigh, NC 27604",
       "city": "Raleigh",
-      "cost": "Admission $14 online or $16 at the door. Spectator Admission $4 Online or $5 at the door.",
+      "cost": "Admission $14 online or $16 at the door. …",
       "cost_condition": "",
       "url": "https://fun4raleighkids.com/calendar/eventdetail/192711/-/united-skates-sunday-funday",
       "source": "fun4raleighkids",
@@ -2171,88 +2511,6 @@
       "tags": [
         "indoor",
         "skating"
-      ]
-    },
-    {
-      "id": "mamma-mia-touring",
-      "title": "Mamma Mia! (Touring)",
-      "days": [],
-      "date": "2027-01-03",
-      "start": "1:00 PM",
-      "end": "",
-      "venue": "DPAC, Durham",
-      "city": "Durham",
-      "cost": "",
-      "cost_condition": "",
-      "url": "https://raleighparent.com/event/mamma-mia-touring-on-jan-3-2027/",
-      "source": "raleighparent",
-      "indoor": true,
-      "family_score": 69,
-      "why": "A real stage production — plan-ahead tickets and a sit-still runtime; best for theater-age kids.",
-      "tags": [
-        "indoor",
-        "theater"
-      ]
-    },
-    {
-      "id": "mamma-mia-touring",
-      "title": "Mamma Mia! (Touring)",
-      "days": [],
-      "date": "2027-01-03",
-      "start": "6:30 PM",
-      "end": "",
-      "venue": "DPAC, Durham",
-      "city": "Durham",
-      "cost": "",
-      "cost_condition": "",
-      "url": "https://raleighparent.com/event/mamma-mia-touring-on-jan-3-2027-G5eVZ_/",
-      "source": "raleighparent",
-      "indoor": true,
-      "family_score": 69,
-      "why": "A real stage production — plan-ahead tickets and a sit-still runtime; best for theater-age kids.",
-      "tags": [
-        "indoor",
-        "theater"
-      ]
-    },
-    {
-      "id": "abc-craft-and-learn",
-      "title": "ABC Craft and Learn",
-      "days": [],
-      "date": "2027-01-03",
-      "start": "2:00 PM",
-      "end": "",
-      "venue": "",
-      "city": "Holly Springs",
-      "cost": "",
-      "cost_condition": "",
-      "url": "https://www.wake.gov/events/abc-craft-and-learn-697",
-      "source": "wakegov",
-      "indoor": null,
-      "family_score": 63,
-      "why": "ABC Craft and Learn on January 3 at 2:00 PM gives no venue or city in its listing, limiting how families can plan around it.",
-      "tags": [
-        "arts & crafts"
-      ]
-    },
-    {
-      "id": "paint-and-sip-starry-night",
-      "title": "Paint and Sip: Starry Night",
-      "days": [],
-      "date": "2027-01-03",
-      "start": "1:00 PM",
-      "end": "3:00 PM",
-      "venue": "House of Hops, RDU/Brier Creek",
-      "city": "",
-      "cost": "$43.99",
-      "cost_condition": "",
-      "url": "https://raleighparent.com/event/paint-and-sip-starry-night-on-jan-3-2027/",
-      "source": "raleighparent",
-      "indoor": null,
-      "family_score": 61,
-      "why": "Hands-on make-and-take — kids leave with something they made; check for a supply fee or signup.",
-      "tags": [
-        "arts & crafts"
       ]
     },
     {
@@ -2300,28 +2558,6 @@
       ]
     },
     {
-      "id": "carolina-skies",
-      "title": "Carolina Skies",
-      "days": [],
-      "date": "2027-01-03",
-      "start": "4:30 PM",
-      "end": "5:30 PM",
-      "venue": "Morehead Planetarium & Science Center",
-      "city": "Chapel Hill",
-      "cost": "",
-      "cost_condition": "",
-      "url": "https://moreheadplanetarium.org/calendar/carolina-skies-559/",
-      "source": "morehead",
-      "indoor": true,
-      "family_score": 59,
-      "why": "A planetarium show under the dome — a wow for space-curious kids; the dark can spook the littlest viewers.",
-      "tags": [
-        "indoor",
-        "museum",
-        "planetarium"
-      ]
-    },
-    {
       "id": "wake-forest-guild-of-artists-exhibit",
       "title": "Wake Forest Guild of Artists Exhibit",
       "days": [],
@@ -2336,9 +2572,70 @@
       "source": "wakegov",
       "indoor": null,
       "family_score": 57,
-      "why": "Wake Forest Guild of Artists Exhibit on January 3 at 9:00 AM lists no venue beyond Wake Forest, so check ahead before going.",
+      "why": "Art browsing — best for kids who like to look and wander; check admission on the listing.",
       "tags": [
         "arts & crafts"
+      ]
+    },
+    {
+      "id": "abc-craft-and-learn",
+      "title": "ABC Craft and Learn",
+      "days": [],
+      "date": "2027-01-03",
+      "start": "2:00 PM",
+      "end": "",
+      "venue": "",
+      "city": "",
+      "cost": "",
+      "cost_condition": "",
+      "url": "https://www.wake.gov/events/abc-craft-and-learn-665",
+      "source": "wakegov",
+      "indoor": null,
+      "family_score": 51,
+      "why": "Hands-on make-and-take — kids leave with something they made; check for a supply fee or signup.",
+      "tags": [
+        "arts & crafts"
+      ]
+    },
+    {
+      "id": "craft-it-paint-a-birdhouse",
+      "title": "Craft It: Paint a Birdhouse",
+      "days": [],
+      "date": "2027-01-03",
+      "start": "2:30 PM",
+      "end": "",
+      "venue": "",
+      "city": "",
+      "cost": "",
+      "cost_condition": "",
+      "url": "https://www.wake.gov/events/craft-it-paint-birdhouse",
+      "source": "wakegov",
+      "indoor": null,
+      "family_score": 51,
+      "why": "Hands-on make-and-take — kids leave with something they made; check for a supply fee or signup.",
+      "tags": [
+        "arts & crafts"
+      ]
+    },
+    {
+      "id": "museum-admission",
+      "title": "Museum Admission",
+      "days": [],
+      "date": "2027-01-03",
+      "start": "All day",
+      "end": "",
+      "venue": "Marbles Kids Museum",
+      "city": "Raleigh",
+      "cost": "",
+      "cost_condition": "",
+      "url": "https://marbleskidsmuseum.org/event/48941/",
+      "source": "marbles",
+      "indoor": true,
+      "family_score": 51,
+      "why": "Straight-up admission to Marbles Kids Museum — no special program, just hands-on exhibits all day.",
+      "tags": [
+        "indoor",
+        "museum"
       ]
     },
     {
@@ -2379,7 +2676,7 @@
       "source": "raleighparent",
       "indoor": true,
       "family_score": 85,
-      "why": "Milestone Moves at Hunt Recreation Center in Holly Springs on January 8, 1:00 to 2:30 PM, is free for ages 55 and up with registration.",
+      "why": "Programming aimed at older adults — not a kids' outing.",
       "tags": [
         "free",
         "indoor"
@@ -2416,7 +2713,7 @@
       "end": "",
       "venue": "102 Pheasant Wood Court, Morrisville, NC  27560",
       "city": "Morrisville",
-      "cost": "$30 for members. $35 for non-members. Siblings receive a $5 discount.",
+      "cost": "$30 for members. $35 for non-members. …",
       "cost_condition": "",
       "url": "https://fun4raleighkids.com/calendar/eventdetail/193788/-/parents-night-out-with-triangle-rock-club-morrisville",
       "source": "fun4raleighkids",
@@ -2424,27 +2721,6 @@
       "family_score": 73,
       "why": "Drop-off kids' fun — games and supervision while parents get a night off; register ahead.",
       "tags": []
-    },
-    {
-      "id": "united-skates-friday-night-lights-glow-skate",
-      "title": "United Skates Friday Night Lights Glow Skate",
-      "days": [],
-      "date": "2027-01-08",
-      "start": "6:00 PM",
-      "end": "",
-      "venue": "2901 Trawick Rd, Raleigh, NC 27604",
-      "city": "Raleigh",
-      "cost": "Admission: $14 Online. $16 at the Door.",
-      "cost_condition": "",
-      "url": "https://fun4raleighkids.com/calendar/eventdetail/197437/-/united-skates-friday-night-lights-glow-skate",
-      "source": "fun4raleighkids",
-      "indoor": true,
-      "family_score": 72,
-      "why": "A holiday-season outing — festive and family-friendly; check the listing for what's included.",
-      "tags": [
-        "indoor",
-        "skating"
-      ]
     },
     {
       "id": "pinecone-presents-michael-cleveland",
@@ -2461,7 +2737,7 @@
       "source": "raleighparent",
       "indoor": true,
       "family_score": 69,
-      "why": "PineCone presents Michael Cleveland at Martin Marietta Center for the Performing Arts in Raleigh on January 8 at 7:30 PM, pricing left to the listing.",
+      "why": "A traditional-music concert — calm, seated, and lovely for music kids.",
       "tags": [
         "indoor",
         "theater"
@@ -2490,47 +2766,25 @@
       ]
     },
     {
-      "id": "sensory-storytime-at-north-regional-library",
-      "title": "Sensory Storytime at North Regional Library",
+      "id": "one-sky-many-eyes",
+      "title": "One Sky, Many Eyes",
       "days": [],
-      "date": "2027-01-09",
-      "start": "3:00 PM",
-      "end": "",
-      "venue": "7009 Harps Mill Road, Raleigh, NC 27615",
-      "city": "Raleigh",
-      "cost": "Free Admission",
+      "date": "2027-01-08",
+      "start": "4:30 PM",
+      "end": "5:30 PM",
+      "venue": "Morehead Planetarium & Science Center",
+      "city": "Chapel Hill",
+      "cost": "",
       "cost_condition": "",
-      "url": "https://fun4raleighkids.com/calendar/eventdetail/197331/-/sensory-storytime-at-north-regional-library",
-      "source": "fun4raleighkids",
+      "url": "https://moreheadplanetarium.org/calendar/one-sky-many-eyes-202/",
+      "source": "morehead",
       "indoor": true,
-      "family_score": 100,
-      "why": "Free storytime built for wiggly little listeners — an easy, low-commitment outing.",
-      "tags": [
-        "free",
-        "indoor",
-        "storytime"
-      ]
-    },
-    {
-      "id": "marbles-canes-skills-series",
-      "title": "Marbles Canes Skills Series",
-      "days": [],
-      "date": "2027-01-09",
-      "start": "10:00 AM",
-      "end": "",
-      "venue": "Marbles Kids Museum, 201 East Hargett Street Raleigh, NC 27601",
-      "city": "Raleigh",
-      "cost": "From $9.50 - $12.50 per person over 1yr old",
-      "cost_condition": "Under 1yr are free; Free with Membership",
-      "url": "https://fun4raleighkids.com/calendar/eventdetail/197031/-/marbles-canes-skills-series",
-      "source": "fun4raleighkids",
-      "indoor": true,
-      "family_score": 97,
-      "why": "A skills clinic for kids who play — instruction more than spectacle.",
+      "family_score": 59,
+      "why": "A planetarium show under the dome — a wow for space-curious kids; the dark can spook the littlest viewers.",
       "tags": [
         "indoor",
         "museum",
-        "sports"
+        "planetarium"
       ]
     },
     {
@@ -2548,33 +2802,11 @@
       "source": "fun4raleighkids",
       "indoor": true,
       "family_score": 91,
-      "why": "Wake Cross Roads Baptist Church's free Kids Open Gym in Raleigh on January 9 at 10:00 AM requires registration, according to the listing.",
+      "why": "Open-gym time on real equipment — a great energy burn; check the age window.",
       "tags": [
         "class",
         "free",
         "indoor"
-      ]
-    },
-    {
-      "id": "morehead-planetarium-science-center-s-presents-carolina-skie",
-      "title": "Morehead Planetarium & Science Center's presents Carolina Skies",
-      "days": [],
-      "date": "2027-01-09",
-      "start": "4:30 PM",
-      "end": "",
-      "venue": "250 East Franklin Street, Chapel Hill, NC 27514",
-      "city": "Chapel Hill",
-      "cost": "$14.95 for children 3yrs - 18yrs, $16.95 per Adult",
-      "cost_condition": "Under 3yrs are free",
-      "url": "https://fun4raleighkids.com/calendar/eventdetail/196541/-/morehead-planetarium-science-center-s-presents-carolina-skies",
-      "source": "fun4raleighkids",
-      "indoor": true,
-      "family_score": 90,
-      "why": "A planetarium show under the dome — a wow for space-curious kids; the dark can spook the littlest viewers.",
-      "tags": [
-        "indoor",
-        "museum",
-        "planetarium"
       ]
     },
     {
@@ -2614,12 +2846,55 @@
       "source": "fun4raleighkids",
       "indoor": true,
       "family_score": 87,
-      "why": "NC Museum of Art's free Family Friendly Tours at the West Building in Raleigh on January 9 at 10:30 AM require registration.",
+      "why": "A guided family tour of the art museum — calm, free, and sized for kids.",
       "tags": [
         "arts & crafts",
         "free",
         "indoor",
         "museum"
+      ]
+    },
+    {
+      "id": "marbles-canes-skills-series",
+      "title": "Marbles Canes Skills Series",
+      "days": [],
+      "date": "2027-01-09",
+      "start": "10:00 AM",
+      "end": "",
+      "venue": "Marbles Kids Museum, 201 East Hargett Street Raleigh, NC 27601",
+      "city": "Raleigh",
+      "cost": "From $9.50 - $12.50 per person over 1yr old. …",
+      "cost_condition": "",
+      "url": "https://fun4raleighkids.com/calendar/eventdetail/197031/-/marbles-canes-skills-series",
+      "source": "fun4raleighkids",
+      "indoor": true,
+      "family_score": 85,
+      "why": "A skills clinic for kids who play — instruction more than spectacle.",
+      "tags": [
+        "indoor",
+        "museum",
+        "sports"
+      ]
+    },
+    {
+      "id": "united-skates-kidz-bop",
+      "title": "United Skates Kidz Bop",
+      "days": [],
+      "date": "2027-01-09",
+      "start": "10:00 AM",
+      "end": "",
+      "venue": "2901 Trawick Rd, Raleigh, NC 27604",
+      "city": "Raleigh",
+      "cost": "Admission $14 when purchased online in advance …",
+      "cost_condition": "",
+      "url": "https://fun4raleighkids.com/calendar/eventdetail/187223/-/united-skates-kidz-bop",
+      "source": "fun4raleighkids",
+      "indoor": true,
+      "family_score": 82,
+      "why": "Kid-pop on the rink — loud, fast fun for confident skaters.",
+      "tags": [
+        "indoor",
+        "skating"
       ]
     },
     {
@@ -2637,7 +2912,7 @@
       "source": "raleighparent",
       "indoor": null,
       "family_score": 81,
-      "why": "The closing reception for Behind the Studio Community Exhibition at Pullen Arts Center in Raleigh on January 9 from 2:30 to 4:00 PM is free.",
+      "why": "Art browsing — free and pretty; best for kids who like to look and wander.",
       "tags": [
         "arts & crafts",
         "free"
@@ -2680,9 +2955,31 @@
       "source": "fun4raleighkids",
       "indoor": null,
       "family_score": 81,
-      "why": "Registration is free for an open house at WorldKids School on Horizon Drive in North Raleigh at 10 on January 9.",
+      "why": "A school open house — mainly useful if you're shopping for schools.",
       "tags": [
         "free"
+      ]
+    },
+    {
+      "id": "morehead-planetarium-science-center-s-presents-carolina-skie",
+      "title": "Morehead Planetarium & Science Center's presents Carolina Skies",
+      "days": [],
+      "date": "2027-01-09",
+      "start": "4:30 PM",
+      "end": "5:30 PM",
+      "venue": "250 East Franklin Street, Chapel Hill, NC 27514",
+      "city": "Chapel Hill",
+      "cost": "$14.95 for children 3yrs - 18yrs. $16.95 per Adult. …",
+      "cost_condition": "",
+      "url": "https://fun4raleighkids.com/calendar/eventdetail/196541/-/morehead-planetarium-science-center-s-presents-carolina-skies",
+      "source": "fun4raleighkids",
+      "indoor": true,
+      "family_score": 78,
+      "why": "A planetarium show under the dome — a wow for space-curious kids; the dark can spook the littlest viewers.",
+      "tags": [
+        "indoor",
+        "museum",
+        "planetarium"
       ]
     },
     {
@@ -2698,7 +2995,7 @@
       "cost_condition": "",
       "url": "https://fun4raleighkids.com/calendar/eventdetail/195817/-/little-fentonians-skate-the-square",
       "source": "fun4raleighkids",
-      "indoor": false,
+      "indoor": null,
       "family_score": 76,
       "why": "Outdoor skating on the square — festive but chilly; check whether rentals are included.",
       "tags": [
@@ -2740,7 +3037,7 @@
       "source": "fun4raleighkids",
       "indoor": true,
       "family_score": 73,
-      "why": "RoboThink at Knightdale Recreation Center on Lawson Ridge Road on January 9 at 2 in the afternoon costs residents $15 and non-residents $30.",
+      "why": "A hands-on robotics session — great for builders; check the age range and registration.",
       "tags": [
         "indoor"
       ]
@@ -2760,7 +3057,7 @@
       "source": "raleighparent",
       "indoor": true,
       "family_score": 69,
-      "why": "Donna The Buffalo plays the Lincoln Theatre in Midtown Raleigh on January 9 at 8, with tickets from $34.95 to $49.05.",
+      "why": "A live-music outing — grown-up-leaning; fine for kids who enjoy shows.",
       "tags": [
         "indoor",
         "theater"
@@ -2779,9 +3076,9 @@
       "cost_condition": "",
       "url": "https://raleighparent.com/event/let-them-eat-a-birthday-benefit-bash-for-anova-nicole-smith-on-jan-9-2027/",
       "source": "raleighparent",
-      "indoor": false,
+      "indoor": null,
       "family_score": 69,
-      "why": "For adults 21+, the Let Them Eat benefit bash for ANOVA Nicole Smith runs January 9, 7 to 11, at Bitter Social.",
+      "why": "Adults only per the listing — one for the sitter list.",
       "tags": []
     },
     {
@@ -2797,9 +3094,9 @@
       "cost_condition": "",
       "url": "https://raleighparent.com/event/dry-january-mocktails-experience-at-good-day-good-night-on-jan-9-2027/",
       "source": "raleighparent",
-      "indoor": false,
+      "indoor": null,
       "family_score": 69,
-      "why": "Good Day Good Night downtown hosts a Dry January Mocktails Experience on January 9 from 3 to 5, priced at $65 per person.",
+      "why": "Grown-up recharge time, not a kids' event.",
       "tags": []
     },
     {
@@ -2815,9 +3112,9 @@
       "cost_condition": "",
       "url": "https://raleighparent.com/event/find-your-kind-of-wellness-on-jan-9-2027/",
       "source": "raleighparent",
-      "indoor": false,
+      "indoor": null,
       "family_score": 69,
-      "why": "Find Your Kind of Wellness runs at Current Wellness in downtown Raleigh on January 9, 11:30 to 12:45, for $28.",
+      "why": "Grown-up recharge time, not a kids' event.",
       "tags": []
     },
     {
@@ -2835,7 +3132,7 @@
       "source": "fun4raleighkids",
       "indoor": true,
       "family_score": 69,
-      "why": "Winter Princess Ball at John Chavis Community Center on January 9 costs $55 per child, $34 per adult.",
+      "why": "A dress-up princess event — magical for fans, priced like a specialty party.",
       "tags": [
         "indoor"
       ]
@@ -2861,6 +3158,28 @@
       ]
     },
     {
+      "id": "magic-tree-house-space-mission",
+      "title": "Magic Tree House Space Mission",
+      "days": [],
+      "date": "2027-01-09",
+      "start": "10:30 AM",
+      "end": "11:30 AM",
+      "venue": "Morehead Planetarium & Science Center",
+      "city": "Chapel Hill",
+      "cost": "",
+      "cost_condition": "",
+      "url": "https://moreheadplanetarium.org/calendar/magic-tree-house-space-mission-323/",
+      "source": "morehead",
+      "indoor": true,
+      "family_score": 59,
+      "why": "A planetarium show under the dome — a wow for space-curious kids; the dark can spook the littlest viewers.",
+      "tags": [
+        "indoor",
+        "museum",
+        "planetarium"
+      ]
+    },
+    {
       "id": "emancipation-day-trolley-oberlin-village-tour",
       "title": "Emancipation Day Trolley: Oberlin Village Tour",
       "days": [],
@@ -2877,28 +3196,6 @@
       "family_score": 53,
       "why": "A guided local-history tour — best for kids old enough to enjoy the stories.",
       "tags": []
-    },
-    {
-      "id": "morehead-planetarium-science-center-s-presents-carolina-skie",
-      "title": "Morehead Planetarium & Science Center's presents Carolina Skies",
-      "days": [],
-      "date": "2027-01-10",
-      "start": "4:30 PM",
-      "end": "",
-      "venue": "250 East Franklin Street, Chapel Hill, NC 27514",
-      "city": "Chapel Hill",
-      "cost": "$14.95 for children 3yrs - 18yrs, $16.95 per Adult",
-      "cost_condition": "Under 3yrs are free",
-      "url": "https://fun4raleighkids.com/calendar/eventdetail/196542/-/morehead-planetarium-science-center-s-presents-carolina-skies",
-      "source": "fun4raleighkids",
-      "indoor": true,
-      "family_score": 90,
-      "why": "A planetarium show under the dome — a wow for space-curious kids; the dark can spook the littlest viewers.",
-      "tags": [
-        "indoor",
-        "museum",
-        "planetarium"
-      ]
     },
     {
       "id": "raleigh-s-really-really-free-market",
@@ -2919,27 +3216,6 @@
       "tags": [
         "free",
         "outdoor"
-      ]
-    },
-    {
-      "id": "original-artwork-reveal-at-saint-andrews-presbyterian-church",
-      "title": "Original Artwork Reveal at Saint Andrews Presbyterian Church",
-      "days": [],
-      "date": "2027-01-10",
-      "start": "10:30 AM",
-      "end": "11:30 AM",
-      "venue": "Saint Andrews Presbyterian Church, North Raleigh",
-      "city": "Raleigh",
-      "cost": "FREE",
-      "cost_condition": "",
-      "url": "https://raleighparent.com/event/original-artwork-reveal-at-saint-andrews-presbyterian-church-on-jan-10-2027/",
-      "source": "raleighparent",
-      "indoor": true,
-      "family_score": 81,
-      "why": "Free and family-forward — an easy yes if the timing works.",
-      "tags": [
-        "free",
-        "indoor"
       ]
     },
     {
@@ -3019,11 +3295,33 @@
       "cost_condition": "",
       "url": "https://fun4raleighkids.com/calendar/eventdetail/195917/-/valentine-s-day-clay-party-with-children-s-art-classes-raleigh",
       "source": "fun4raleighkids",
-      "indoor": false,
+      "indoor": null,
       "family_score": 79,
-      "why": "Children's Art Classes Raleigh hosts a Valentine's Day Clay Party at Triangle Plaza on Capital Boulevard on January 10 at 2, for $45.",
+      "why": "Hands-on make-and-take — kids leave with something they made; check for a supply fee or signup.",
       "tags": [
         "arts & crafts"
+      ]
+    },
+    {
+      "id": "morehead-planetarium-science-center-s-presents-carolina-skie",
+      "title": "Morehead Planetarium & Science Center's presents Carolina Skies",
+      "days": [],
+      "date": "2027-01-10",
+      "start": "4:30 PM",
+      "end": "5:30 PM",
+      "venue": "250 East Franklin Street, Chapel Hill, NC 27514",
+      "city": "Chapel Hill",
+      "cost": "$14.95 for children 3yrs - 18yrs. $16.95 per Adult. …",
+      "cost_condition": "",
+      "url": "https://fun4raleighkids.com/calendar/eventdetail/196542/-/morehead-planetarium-science-center-s-presents-carolina-skies",
+      "source": "fun4raleighkids",
+      "indoor": true,
+      "family_score": 78,
+      "why": "A planetarium show under the dome — a wow for space-curious kids; the dark can spook the littlest viewers.",
+      "tags": [
+        "indoor",
+        "museum",
+        "planetarium"
       ]
     },
     {
@@ -3053,7 +3351,7 @@
       "end": "",
       "venue": "2901 Trawick Rd, Raleigh, NC 27604",
       "city": "Raleigh",
-      "cost": "Admission $14 online or $16 at the door. Non Skating Chaperone Admission $4.",
+      "cost": "Admission $14 online or $16 at the door. …",
       "cost_condition": "",
       "url": "https://fun4raleighkids.com/calendar/eventdetail/192614/-/character-skate-at-united-skates",
       "source": "fun4raleighkids",
@@ -3074,7 +3372,7 @@
       "end": "",
       "venue": "2901 Trawick Rd, Raleigh, NC 27604",
       "city": "Raleigh",
-      "cost": "Admission $14 online or $16 at the door. Spectator Admission $4 Online or $5 at the door.",
+      "cost": "Admission $14 online or $16 at the door. …",
       "cost_condition": "",
       "url": "https://fun4raleighkids.com/calendar/eventdetail/192712/-/united-skates-sunday-funday",
       "source": "fun4raleighkids",
@@ -3160,52 +3458,13 @@
       "end": "",
       "venue": "102 Pheasant Wood Court, Morrisville, NC  27560",
       "city": "Morrisville",
-      "cost": "$30 for members. $35 for non-members. Siblings receive a $5 discount.",
+      "cost": "$30 for members. $35 for non-members. …",
       "cost_condition": "",
       "url": "https://fun4raleighkids.com/calendar/eventdetail/193789/-/parents-night-out-with-triangle-rock-club-morrisville",
       "source": "fun4raleighkids",
       "indoor": null,
       "family_score": 73,
       "why": "Drop-off kids' fun — games and supervision while parents get a night off; register ahead.",
-      "tags": []
-    },
-    {
-      "id": "united-skates-friday-night-lights-glow-skate",
-      "title": "United Skates Friday Night Lights Glow Skate",
-      "days": [],
-      "date": "2027-01-15",
-      "start": "6:00 PM",
-      "end": "",
-      "venue": "2901 Trawick Rd, Raleigh, NC 27604",
-      "city": "Raleigh",
-      "cost": "Admission: $14 Online. $16 at the Door.",
-      "cost_condition": "",
-      "url": "https://fun4raleighkids.com/calendar/eventdetail/197438/-/united-skates-friday-night-lights-glow-skate",
-      "source": "fun4raleighkids",
-      "indoor": true,
-      "family_score": 72,
-      "why": "A holiday-season outing — festive and family-friendly; check the listing for what's included.",
-      "tags": [
-        "indoor",
-        "skating"
-      ]
-    },
-    {
-      "id": "house-party-rave-18",
-      "title": "House Party Rave (18+)",
-      "days": [],
-      "date": "2027-01-15",
-      "start": "7:00 PM",
-      "end": "",
-      "venue": "The Ritz, Raleigh",
-      "city": "Raleigh",
-      "cost": "",
-      "cost_condition": "",
-      "url": "https://raleighparent.com/event/house-party-rave-18-on-jan-15-2027/",
-      "source": "raleighparent",
-      "indoor": null,
-      "family_score": 69,
-      "why": "Adults only per the listing — one for the sitter list.",
       "tags": []
     },
     {
@@ -3253,25 +3512,83 @@
       ]
     },
     {
-      "id": "marbles-canes-skills-series",
-      "title": "Marbles Canes Skills Series",
+      "id": "power-circuit-bootcamp",
+      "title": "Power Circuit Bootcamp",
       "days": [],
-      "date": "2027-01-16",
-      "start": "10:00 AM",
-      "end": "",
-      "venue": "Marbles Kids Museum, 201 East Hargett Street Raleigh, NC 27601",
-      "city": "Raleigh",
-      "cost": "From $9.50 - $12.50 per person over 1yr old",
-      "cost_condition": "Under 1yr are free; Free with Membership",
-      "url": "https://fun4raleighkids.com/calendar/eventdetail/197032/-/marbles-canes-skills-series",
-      "source": "fun4raleighkids",
-      "indoor": true,
-      "family_score": 97,
-      "why": "A skills clinic for kids who play — instruction more than spectacle.",
+      "date": "2027-01-15",
+      "start": "5:15 AM",
+      "end": "6:15 AM",
+      "venue": "",
+      "city": "Holly Springs",
+      "cost": "",
+      "cost_condition": "",
+      "url": "https://www.hollyspringsnc.us/Calendar.aspx?EID=15283&month=1&year=2027&day=15&calType=0",
+      "source": "hollysprings",
+      "indoor": null,
+      "family_score": 57,
+      "why": "An adult fitness class — a workout for parents, not a kids' outing.",
       "tags": [
-        "indoor",
-        "museum",
-        "sports"
+        "class"
+      ]
+    },
+    {
+      "id": "fitness",
+      "title": "Fitness +",
+      "days": [],
+      "date": "2027-01-15",
+      "start": "8:00 AM",
+      "end": "8:45 AM",
+      "venue": "W.E. Hunt Recreation Center",
+      "city": "Holly Springs",
+      "cost": "",
+      "cost_condition": "",
+      "url": "https://www.hollyspringsnc.us/Calendar.aspx?EID=17672&month=1&year=2027&day=15&calType=0",
+      "source": "hollysprings",
+      "indoor": true,
+      "family_score": 57,
+      "why": "An adult fitness class — a workout for parents, not a kids' outing.",
+      "tags": [
+        "indoor"
+      ]
+    },
+    {
+      "id": "super-circuit",
+      "title": "Super Circuit",
+      "days": [],
+      "date": "2027-01-15",
+      "start": "9:00 AM",
+      "end": "9:45 AM",
+      "venue": "W.E. Hunt Recreation Center",
+      "city": "Holly Springs",
+      "cost": "",
+      "cost_condition": "",
+      "url": "https://www.hollyspringsnc.us/Calendar.aspx?EID=17777&month=1&year=2027&day=15&calType=0",
+      "source": "hollysprings",
+      "indoor": true,
+      "family_score": 57,
+      "why": "An adult fitness class — a workout for parents, not a kids' outing.",
+      "tags": [
+        "indoor"
+      ]
+    },
+    {
+      "id": "fit-advantage-10a-10-45a-hunt-center",
+      "title": "Fit Advantage, 10A-10:45A, Hunt Center",
+      "days": [],
+      "date": "2027-01-15",
+      "start": "10:00 AM",
+      "end": "10:45 AM",
+      "venue": "W.E. Hunt Recreation Center",
+      "city": "Holly Springs",
+      "cost": "",
+      "cost_condition": "",
+      "url": "https://www.hollyspringsnc.us/Calendar.aspx?EID=16213&month=1&year=2027&day=15&calType=0",
+      "source": "hollysprings",
+      "indoor": true,
+      "family_score": 57,
+      "why": "An adult fitness class — a workout for parents, not a kids' outing.",
+      "tags": [
+        "indoor"
       ]
     },
     {
@@ -3297,28 +3614,6 @@
       ]
     },
     {
-      "id": "morehead-planetarium-science-center-s-presents-carolina-skie",
-      "title": "Morehead Planetarium & Science Center's presents Carolina Skies",
-      "days": [],
-      "date": "2027-01-16",
-      "start": "4:30 PM",
-      "end": "",
-      "venue": "250 East Franklin Street, Chapel Hill, NC 27514",
-      "city": "Chapel Hill",
-      "cost": "$14.95 for children 3yrs - 18yrs, $16.95 per Adult",
-      "cost_condition": "Under 3yrs are free",
-      "url": "https://fun4raleighkids.com/calendar/eventdetail/196543/-/morehead-planetarium-science-center-s-presents-carolina-skies",
-      "source": "fun4raleighkids",
-      "indoor": true,
-      "family_score": 90,
-      "why": "A planetarium show under the dome — a wow for space-curious kids; the dark can spook the littlest viewers.",
-      "tags": [
-        "indoor",
-        "museum",
-        "planetarium"
-      ]
-    },
-    {
       "id": "mlk-dreamfest-tellebration",
       "title": "MLK Dreamfest: Tellebration",
       "days": [],
@@ -3333,7 +3628,7 @@
       "source": "raleighparent",
       "indoor": null,
       "family_score": 85,
-      "why": "MLK Dreamfest's Tellebration takes place free of charge at Page-Walker Arts and History Center in Cary on January 16 at noon.",
+      "why": "A live storytelling show — quiet, captivating, and best for kids who love a good tale.",
       "tags": [
         "free",
         "storytime"
@@ -3354,11 +3649,33 @@
       "source": "raleighparent",
       "indoor": null,
       "family_score": 85,
-      "why": "Storyteller Donna Washington performs a one-woman show free at Cary Arts Center on January 16 at 5 in the evening.",
+      "why": "A live storytelling show — quiet, captivating, and best for kids who love a good tale.",
       "tags": [
         "arts & crafts",
         "free",
         "storytime"
+      ]
+    },
+    {
+      "id": "marbles-canes-skills-series",
+      "title": "Marbles Canes Skills Series",
+      "days": [],
+      "date": "2027-01-16",
+      "start": "10:00 AM",
+      "end": "",
+      "venue": "Marbles Kids Museum, 201 East Hargett Street Raleigh, NC 27601",
+      "city": "Raleigh",
+      "cost": "From $9.50 - $12.50 per person over 1yr old. …",
+      "cost_condition": "",
+      "url": "https://fun4raleighkids.com/calendar/eventdetail/197032/-/marbles-canes-skills-series",
+      "source": "fun4raleighkids",
+      "indoor": true,
+      "family_score": 85,
+      "why": "A skills clinic for kids who play — instruction more than spectacle.",
+      "tags": [
+        "indoor",
+        "museum",
+        "sports"
       ]
     },
     {
@@ -3398,11 +3715,32 @@
       "source": "fun4raleighkids",
       "indoor": true,
       "family_score": 83,
-      "why": "MyLowe's Rewards Kids Club Workshops are free with registration on January 16 at 10, held at a Lowe's store near you.",
+      "why": "A free kids' building workshop — real tools and a take-home project; spots fill, so register.",
       "tags": [
         "class",
         "free",
         "indoor"
+      ]
+    },
+    {
+      "id": "united-skates-kidz-bop",
+      "title": "United Skates Kidz Bop",
+      "days": [],
+      "date": "2027-01-16",
+      "start": "10:00 AM",
+      "end": "",
+      "venue": "2901 Trawick Rd, Raleigh, NC 27604",
+      "city": "Raleigh",
+      "cost": "Admission $14 when purchased online in advance …",
+      "cost_condition": "",
+      "url": "https://fun4raleighkids.com/calendar/eventdetail/187224/-/united-skates-kidz-bop",
+      "source": "fun4raleighkids",
+      "indoor": true,
+      "family_score": 82,
+      "why": "Kid-pop on the rink — loud, fast fun for confident skaters.",
+      "tags": [
+        "indoor",
+        "skating"
       ]
     },
     {
@@ -3427,6 +3765,28 @@
       ]
     },
     {
+      "id": "morehead-planetarium-science-center-s-presents-carolina-skie",
+      "title": "Morehead Planetarium & Science Center's presents Carolina Skies",
+      "days": [],
+      "date": "2027-01-16",
+      "start": "4:30 PM",
+      "end": "5:30 PM",
+      "venue": "250 East Franklin Street, Chapel Hill, NC 27514",
+      "city": "Chapel Hill",
+      "cost": "$14.95 for children 3yrs - 18yrs. $16.95 per Adult. …",
+      "cost_condition": "",
+      "url": "https://fun4raleighkids.com/calendar/eventdetail/196543/-/morehead-planetarium-science-center-s-presents-carolina-skies",
+      "source": "fun4raleighkids",
+      "indoor": true,
+      "family_score": 78,
+      "why": "A planetarium show under the dome — a wow for space-curious kids; the dark can spook the littlest viewers.",
+      "tags": [
+        "indoor",
+        "museum",
+        "planetarium"
+      ]
+    },
+    {
       "id": "little-fentonians-skate-the-square",
       "title": "Little Fentonians Skate the Square",
       "days": [],
@@ -3439,7 +3799,7 @@
       "cost_condition": "",
       "url": "https://fun4raleighkids.com/calendar/eventdetail/195818/-/little-fentonians-skate-the-square",
       "source": "fun4raleighkids",
-      "indoor": false,
+      "indoor": null,
       "family_score": 76,
       "why": "Outdoor skating on the square — festive but chilly; check whether rentals are included.",
       "tags": [
@@ -3455,57 +3815,15 @@
       "end": "",
       "venue": "224 Sunnybrook Rd., Raleigh, NC  27610",
       "city": "Raleigh",
-      "cost": "$45 per adult and child pair. Additional participants are $20 each.",
+      "cost": "$45 per adult and child pair. …",
       "cost_condition": "",
       "url": "https://fun4raleighkids.com/calendar/eventdetail/196771/-/poe-center-presents-guy-talk-puberty-workshop-for-sons-and-their-parent-trusted-adult",
       "source": "fun4raleighkids",
       "indoor": null,
       "family_score": 69,
-      "why": "Poe Center pairs sons with a parent or trusted adult for Guy Talk, a puberty workshop on January 16 at 9 for $45.",
+      "why": "A parent-and-kid health workshop — useful stuff, but it's a talk, not playtime.",
       "tags": [
         "class"
-      ]
-    },
-    {
-      "id": "martin-marietta-center-for-the-performing-arts-presents-paw-",
-      "title": "Martin Marietta Center for the Performing Arts presents PAW Patrol Live! “A Mighty Adventure”",
-      "days": [],
-      "date": "2027-01-16",
-      "start": "10:00 AM",
-      "end": "",
-      "venue": "2 E South St., Raleigh, NC  27601",
-      "city": "Raleigh",
-      "cost": "Tickets starting at $35",
-      "cost_condition": "",
-      "url": "https://fun4raleighkids.com/calendar/eventdetail/197309/-/martin-marietta-center-for-the-performing-arts-presents-paw-patrol-live-a-mighty-adventure",
-      "source": "fun4raleighkids",
-      "indoor": true,
-      "family_score": 69,
-      "why": "A live-music outing — grown-up-leaning; fine for kids who enjoy shows.",
-      "tags": [
-        "indoor",
-        "theater"
-      ]
-    },
-    {
-      "id": "martin-marietta-center-for-the-performing-arts-presents-paw-",
-      "title": "Martin Marietta Center for the Performing Arts presents PAW Patrol Live! “A Mighty Adventure”",
-      "days": [],
-      "date": "2027-01-16",
-      "start": "2:00 PM",
-      "end": "",
-      "venue": "2 E South St., Raleigh, NC  27601",
-      "city": "Raleigh",
-      "cost": "Tickets starting at $35",
-      "cost_condition": "",
-      "url": "https://fun4raleighkids.com/calendar/eventdetail/197409/-/martin-marietta-center-for-the-performing-arts-presents-paw-patrol-live-a-mighty-adventure",
-      "source": "fun4raleighkids",
-      "indoor": true,
-      "family_score": 69,
-      "why": "A live-music outing — grown-up-leaning; fine for kids who enjoy shows.",
-      "tags": [
-        "indoor",
-        "theater"
       ]
     },
     {
@@ -3617,50 +3935,6 @@
       ]
     },
     {
-      "id": "carolina-skies",
-      "title": "Carolina Skies",
-      "days": [],
-      "date": "2027-01-16",
-      "start": "4:30 PM",
-      "end": "5:30 PM",
-      "venue": "Morehead Planetarium & Science Center",
-      "city": "Chapel Hill",
-      "cost": "",
-      "cost_condition": "",
-      "url": "https://moreheadplanetarium.org/calendar/carolina-skies-562/",
-      "source": "morehead",
-      "indoor": true,
-      "family_score": 59,
-      "why": "A planetarium show under the dome — a wow for space-curious kids; the dark can spook the littlest viewers.",
-      "tags": [
-        "indoor",
-        "museum",
-        "planetarium"
-      ]
-    },
-    {
-      "id": "morehead-planetarium-science-center-s-presents-carolina-skie",
-      "title": "Morehead Planetarium & Science Center's presents Carolina Skies",
-      "days": [],
-      "date": "2027-01-17",
-      "start": "4:30 PM",
-      "end": "",
-      "venue": "250 East Franklin Street, Chapel Hill, NC 27514",
-      "city": "Chapel Hill",
-      "cost": "$14.95 for children 3yrs - 18yrs, $16.95 per Adult",
-      "cost_condition": "Under 3yrs are free",
-      "url": "https://fun4raleighkids.com/calendar/eventdetail/196544/-/morehead-planetarium-science-center-s-presents-carolina-skies",
-      "source": "fun4raleighkids",
-      "indoor": true,
-      "family_score": 90,
-      "why": "A planetarium show under the dome — a wow for space-curious kids; the dark can spook the littlest viewers.",
-      "tags": [
-        "indoor",
-        "museum",
-        "planetarium"
-      ]
-    },
-    {
       "id": "there-s-a-yeti-in-the-garden-at-jc-raulston-arboretum",
       "title": "There's a Yeti in the Garden at JC Raulston Arboretum",
       "days": [],
@@ -3704,6 +3978,28 @@
       ]
     },
     {
+      "id": "morehead-planetarium-science-center-s-presents-carolina-skie",
+      "title": "Morehead Planetarium & Science Center's presents Carolina Skies",
+      "days": [],
+      "date": "2027-01-17",
+      "start": "4:30 PM",
+      "end": "5:30 PM",
+      "venue": "250 East Franklin Street, Chapel Hill, NC 27514",
+      "city": "Chapel Hill",
+      "cost": "$14.95 for children 3yrs - 18yrs. $16.95 per Adult. …",
+      "cost_condition": "",
+      "url": "https://fun4raleighkids.com/calendar/eventdetail/196544/-/morehead-planetarium-science-center-s-presents-carolina-skies",
+      "source": "fun4raleighkids",
+      "indoor": true,
+      "family_score": 78,
+      "why": "A planetarium show under the dome — a wow for space-curious kids; the dark can spook the littlest viewers.",
+      "tags": [
+        "indoor",
+        "museum",
+        "planetarium"
+      ]
+    },
+    {
       "id": "holidays-at-the-crooked-hammock",
       "title": "Holidays at the Crooked Hammock",
       "days": [],
@@ -3730,7 +4026,7 @@
       "end": "",
       "venue": "2901 Trawick Rd, Raleigh, NC 27604",
       "city": "Raleigh",
-      "cost": "Admission $14 online or $16 at the door. Non Skating Chaperone Admission $4.",
+      "cost": "Admission $14 online or $16 at the door. …",
       "cost_condition": "",
       "url": "https://fun4raleighkids.com/calendar/eventdetail/192615/-/character-skate-at-united-skates",
       "source": "fun4raleighkids",
@@ -3751,7 +4047,7 @@
       "end": "",
       "venue": "2901 Trawick Rd, Raleigh, NC 27604",
       "city": "Raleigh",
-      "cost": "Admission $14 online or $16 at the door. Spectator Admission $4 Online or $5 at the door.",
+      "cost": "Admission $14 online or $16 at the door. …",
       "cost_condition": "",
       "url": "https://fun4raleighkids.com/calendar/eventdetail/192713/-/united-skates-sunday-funday",
       "source": "fun4raleighkids",
@@ -3778,49 +4074,7 @@
       "source": "raleighparent",
       "indoor": true,
       "family_score": 69,
-      "why": "Triangle African American Theatre Preview 2027 is held at Raleigh Little Theatre in West Raleigh on January 17 at 7, costing $28.",
-      "tags": [
-        "indoor",
-        "theater"
-      ]
-    },
-    {
-      "id": "martin-marietta-center-for-the-performing-arts-presents-paw-",
-      "title": "Martin Marietta Center for the Performing Arts presents PAW Patrol Live! “A Mighty Adventure”",
-      "days": [],
-      "date": "2027-01-17",
-      "start": "11:00 AM",
-      "end": "",
-      "venue": "2 E South St., Raleigh, NC  27601",
-      "city": "Raleigh",
-      "cost": "Tickets starting at $35",
-      "cost_condition": "",
-      "url": "https://fun4raleighkids.com/calendar/eventdetail/197411/-/martin-marietta-center-for-the-performing-arts-presents-paw-patrol-live-a-mighty-adventure",
-      "source": "fun4raleighkids",
-      "indoor": true,
-      "family_score": 69,
-      "why": "A live-music outing — grown-up-leaning; fine for kids who enjoy shows.",
-      "tags": [
-        "indoor",
-        "theater"
-      ]
-    },
-    {
-      "id": "martin-marietta-center-for-the-performing-arts-presents-paw-",
-      "title": "Martin Marietta Center for the Performing Arts presents PAW Patrol Live! “A Mighty Adventure”",
-      "days": [],
-      "date": "2027-01-17",
-      "start": "3:00 PM",
-      "end": "",
-      "venue": "2 E South St., Raleigh, NC  27601",
-      "city": "Raleigh",
-      "cost": "Tickets starting at $35",
-      "cost_condition": "",
-      "url": "https://fun4raleighkids.com/calendar/eventdetail/197410/-/martin-marietta-center-for-the-performing-arts-presents-paw-patrol-live-a-mighty-adventure",
-      "source": "fun4raleighkids",
-      "indoor": true,
-      "family_score": 69,
-      "why": "A live-music outing — grown-up-leaning; fine for kids who enjoy shows.",
+      "why": "A real stage production — plan-ahead tickets and a sit-still runtime; best for theater-age kids.",
       "tags": [
         "indoor",
         "theater"
@@ -3929,7 +4183,7 @@
       "source": "fun4raleighkids",
       "indoor": null,
       "family_score": 73,
-      "why": "Dandelion Learning Collaborative Day Camp meets in Wake Forest on January 22 at 10 on East Holding Avenue, costing $50 per child.",
+      "why": "A school-break day camp — drop-off coverage with activities; registration required.",
       "tags": [
         "class"
       ]
@@ -3964,7 +4218,7 @@
       "end": "",
       "venue": "102 Pheasant Wood Court, Morrisville, NC  27560",
       "city": "Morrisville",
-      "cost": "$30 for members. $35 for non-members. Siblings receive a $5 discount.",
+      "cost": "$30 for members. $35 for non-members. …",
       "cost_condition": "",
       "url": "https://fun4raleighkids.com/calendar/eventdetail/193790/-/parents-night-out-with-triangle-rock-club-morrisville",
       "source": "fun4raleighkids",
@@ -3972,27 +4226,6 @@
       "family_score": 73,
       "why": "Drop-off kids' fun — games and supervision while parents get a night off; register ahead.",
       "tags": []
-    },
-    {
-      "id": "united-skates-friday-night-lights-glow-skate",
-      "title": "United Skates Friday Night Lights Glow Skate",
-      "days": [],
-      "date": "2027-01-22",
-      "start": "6:00 PM",
-      "end": "",
-      "venue": "2901 Trawick Rd, Raleigh, NC 27604",
-      "city": "Raleigh",
-      "cost": "Admission: $14 Online. $16 at the Door.",
-      "cost_condition": "",
-      "url": "https://fun4raleighkids.com/calendar/eventdetail/197439/-/united-skates-friday-night-lights-glow-skate",
-      "source": "fun4raleighkids",
-      "indoor": true,
-      "family_score": 72,
-      "why": "A holiday-season outing — festive and family-friendly; check the listing for what's included.",
-      "tags": [
-        "indoor",
-        "skating"
-      ]
     },
     {
       "id": "broughton-play4kay-10th-annual-game-benefiting-the-kay-yow-c",
@@ -4009,7 +4242,7 @@
       "source": "raleighparent",
       "indoor": null,
       "family_score": 69,
-      "why": "Broughton's 10th Play4Kay game benefiting the Kay Yow Cancer Fund runs January 22 from 3:30 to 9:30 at Holliday Gym, with $10 tickets.",
+      "why": "A live game — crowd energy on a budget; check the start time for school nights.",
       "tags": [
         "class"
       ]
@@ -4029,7 +4262,7 @@
       "source": "raleighparent",
       "indoor": true,
       "family_score": 69,
-      "why": "Lenovo Center in Raleigh hosts The Red Clay Strays on January 22 at 7, with prices in the listing.",
+      "why": "A live-music outing — grown-up-leaning; fine for kids who enjoy shows.",
       "tags": [
         "arts & crafts",
         "indoor"
@@ -4050,7 +4283,7 @@
       "source": "raleighparent",
       "indoor": true,
       "family_score": 69,
-      "why": "Jonathan Van Ness appears at Carolina Theatre in Durham on January 22 at 8 in the evening.",
+      "why": "An adults' show — date-night material, not a family outing.",
       "tags": [
         "indoor",
         "theater"
@@ -4101,28 +4334,6 @@
       ]
     },
     {
-      "id": "morehead-planetarium-science-center-s-presents-carolina-skie",
-      "title": "Morehead Planetarium & Science Center's presents Carolina Skies",
-      "days": [],
-      "date": "2027-01-23",
-      "start": "4:30 PM",
-      "end": "",
-      "venue": "250 East Franklin Street, Chapel Hill, NC 27514",
-      "city": "Chapel Hill",
-      "cost": "$14.95 for children 3yrs - 18yrs, $16.95 per Adult",
-      "cost_condition": "Under 3yrs are free",
-      "url": "https://fun4raleighkids.com/calendar/eventdetail/196545/-/morehead-planetarium-science-center-s-presents-carolina-skies",
-      "source": "fun4raleighkids",
-      "indoor": true,
-      "family_score": 90,
-      "why": "A planetarium show under the dome — a wow for space-curious kids; the dark can spook the littlest viewers.",
-      "tags": [
-        "indoor",
-        "museum",
-        "planetarium"
-      ]
-    },
-    {
       "id": "knitted-knockers-volunteer-knitting-class",
       "title": "Knitted Knockers Volunteer Knitting Class",
       "days": [],
@@ -4137,7 +4348,7 @@
       "source": "raleighparent",
       "indoor": null,
       "family_score": 87,
-      "why": "Craft Habit in East Raleigh hosts a free Knitted Knockers volunteer knitting class on January 23 from 3 to 5.",
+      "why": "A volunteer crafting circle — for grown-ups who knit, not a kids' class.",
       "tags": [
         "arts & crafts",
         "class",
@@ -4159,7 +4370,7 @@
       "source": "raleighparent",
       "indoor": false,
       "family_score": 85,
-      "why": "Dungeons and Dragons in the Park runs January 23 from 6 to 10 at DCP Academy Pavilion in Cary, free for ages 18+.",
+      "why": "Adults only per the listing — one for the sitter list.",
       "tags": [
         "free"
       ]
@@ -4186,6 +4397,28 @@
       ]
     },
     {
+      "id": "morehead-planetarium-science-center-s-presents-carolina-skie",
+      "title": "Morehead Planetarium & Science Center's presents Carolina Skies",
+      "days": [],
+      "date": "2027-01-23",
+      "start": "4:30 PM",
+      "end": "5:30 PM",
+      "venue": "250 East Franklin Street, Chapel Hill, NC 27514",
+      "city": "Chapel Hill",
+      "cost": "$14.95 for children 3yrs - 18yrs. $16.95 per Adult. …",
+      "cost_condition": "",
+      "url": "https://fun4raleighkids.com/calendar/eventdetail/196545/-/morehead-planetarium-science-center-s-presents-carolina-skies",
+      "source": "fun4raleighkids",
+      "indoor": true,
+      "family_score": 78,
+      "why": "A planetarium show under the dome — a wow for space-curious kids; the dark can spook the littlest viewers.",
+      "tags": [
+        "indoor",
+        "museum",
+        "planetarium"
+      ]
+    },
+    {
       "id": "little-fentonians-skate-the-square",
       "title": "Little Fentonians Skate the Square",
       "days": [],
@@ -4198,7 +4431,7 @@
       "cost_condition": "",
       "url": "https://fun4raleighkids.com/calendar/eventdetail/195819/-/little-fentonians-skate-the-square",
       "source": "fun4raleighkids",
-      "indoor": false,
+      "indoor": null,
       "family_score": 76,
       "why": "Outdoor skating on the square — festive but chilly; check whether rentals are included.",
       "tags": [
@@ -4220,7 +4453,7 @@
       "source": "raleighparent",
       "indoor": true,
       "family_score": 69,
-      "why": "Triangle Wedding Show takes over the NC State Fairgrounds in West Raleigh on January 23 at noon, with $15 general admission.",
+      "why": "A grown-up expo — booths and browsing more than a kids' day out.",
       "tags": [
         "indoor"
       ]
@@ -4240,7 +4473,7 @@
       "source": "raleighparent",
       "indoor": true,
       "family_score": 69,
-      "why": "Chamber Pops 2027 plays at the Rialto Theatre in Midtown Raleigh on January 23 at 7, with tickets priced $12 to $20.",
+      "why": "A pops concert — recognizable tunes, more fun for kids than a straight classical night.",
       "tags": [
         "indoor",
         "theater"
@@ -4255,13 +4488,13 @@
       "end": "",
       "venue": "224 Sunnybrook Rd., Raleigh, NC  27610",
       "city": "Raleigh",
-      "cost": "$45 per adult and child pair. Additional participants are $20 each.",
+      "cost": "$45 per adult and child pair. …",
       "cost_condition": "",
       "url": "https://fun4raleighkids.com/calendar/eventdetail/196770/-/poe-center-presents-vaping-101-family-edition",
       "source": "fun4raleighkids",
       "indoor": null,
       "family_score": 69,
-      "why": "Families learn about vaping at Poe Center's Vaping 101 Family Edition on January 23 at 9, costing $45 per adult and child pair.",
+      "why": "A parent-and-kid health workshop — useful stuff, but it's a talk, not playtime.",
       "tags": []
     },
     {
@@ -4373,28 +4606,6 @@
       ]
     },
     {
-      "id": "morehead-planetarium-science-center-s-presents-carolina-skie",
-      "title": "Morehead Planetarium & Science Center's presents Carolina Skies",
-      "days": [],
-      "date": "2027-01-24",
-      "start": "4:30 PM",
-      "end": "",
-      "venue": "250 East Franklin Street, Chapel Hill, NC 27514",
-      "city": "Chapel Hill",
-      "cost": "$14.95 for children 3yrs - 18yrs, $16.95 per Adult",
-      "cost_condition": "Under 3yrs are free",
-      "url": "https://fun4raleighkids.com/calendar/eventdetail/196788/-/morehead-planetarium-science-center-s-presents-carolina-skies",
-      "source": "fun4raleighkids",
-      "indoor": true,
-      "family_score": 90,
-      "why": "A planetarium show under the dome — a wow for space-curious kids; the dark can spook the littlest viewers.",
-      "tags": [
-        "indoor",
-        "museum",
-        "planetarium"
-      ]
-    },
-    {
       "id": "there-s-a-yeti-in-the-garden-at-jc-raulston-arboretum",
       "title": "There's a Yeti in the Garden at JC Raulston Arboretum",
       "days": [],
@@ -4438,6 +4649,28 @@
       ]
     },
     {
+      "id": "morehead-planetarium-science-center-s-presents-carolina-skie",
+      "title": "Morehead Planetarium & Science Center's presents Carolina Skies",
+      "days": [],
+      "date": "2027-01-24",
+      "start": "4:30 PM",
+      "end": "5:30 PM",
+      "venue": "250 East Franklin Street, Chapel Hill, NC 27514",
+      "city": "Chapel Hill",
+      "cost": "$14.95 for children 3yrs - 18yrs. $16.95 per Adult. …",
+      "cost_condition": "",
+      "url": "https://fun4raleighkids.com/calendar/eventdetail/196788/-/morehead-planetarium-science-center-s-presents-carolina-skies",
+      "source": "fun4raleighkids",
+      "indoor": true,
+      "family_score": 78,
+      "why": "A planetarium show under the dome — a wow for space-curious kids; the dark can spook the littlest viewers.",
+      "tags": [
+        "indoor",
+        "museum",
+        "planetarium"
+      ]
+    },
+    {
       "id": "character-skate-at-united-skates",
       "title": "Character Skate at United Skates",
       "days": [],
@@ -4446,7 +4679,7 @@
       "end": "",
       "venue": "2901 Trawick Rd, Raleigh, NC 27604",
       "city": "Raleigh",
-      "cost": "Admission $14 online or $16 at the door. Non Skating Chaperone Admission $4.",
+      "cost": "Admission $14 online or $16 at the door. …",
       "cost_condition": "",
       "url": "https://fun4raleighkids.com/calendar/eventdetail/192616/-/character-skate-at-united-skates",
       "source": "fun4raleighkids",
@@ -4467,7 +4700,7 @@
       "end": "",
       "venue": "2901 Trawick Rd, Raleigh, NC 27604",
       "city": "Raleigh",
-      "cost": "Admission $14 online or $16 at the door. Spectator Admission $4 Online or $5 at the door.",
+      "cost": "Admission $14 online or $16 at the door. …",
       "cost_condition": "",
       "url": "https://fun4raleighkids.com/calendar/eventdetail/192714/-/united-skates-sunday-funday",
       "source": "fun4raleighkids",
@@ -4494,8 +4727,30 @@
       "source": "raleighparent",
       "indoor": null,
       "family_score": 63,
-      "why": "Golden Girls Drag Brunch lands at Raleigh Improv in Cary on January 24 at 1, with tickets from $32.95 to $108.18.",
+      "why": "An adults' show — date-night material, not a family outing.",
       "tags": []
+    },
+    {
+      "id": "mars-the-ultimate-voyage",
+      "title": "Mars: The Ultimate Voyage",
+      "days": [],
+      "date": "2027-01-24",
+      "start": "1:30 PM",
+      "end": "2:30 PM",
+      "venue": "Morehead Planetarium & Science Center",
+      "city": "Chapel Hill",
+      "cost": "",
+      "cost_condition": "",
+      "url": "https://moreheadplanetarium.org/calendar/mars-the-ultimate-voyage-234/",
+      "source": "morehead",
+      "indoor": true,
+      "family_score": 59,
+      "why": "A planetarium show under the dome — a wow for space-curious kids; the dark can spook the littlest viewers.",
+      "tags": [
+        "indoor",
+        "museum",
+        "planetarium"
+      ]
     },
     {
       "id": "nc-museum-of-natural-sciences-live-animal-feeding-ocean-habi",
@@ -4518,27 +4773,6 @@
         "free",
         "indoor",
         "museum"
-      ]
-    },
-    {
-      "id": "jc-raulston-arboretum-at-nc-state-university-s-winter-storyt",
-      "title": "JC Raulston Arboretum at NC State University's Winter Storytime",
-      "days": [],
-      "date": "2027-01-29",
-      "start": "10:00 AM",
-      "end": "",
-      "venue": "4415 Beryl Road, Raleigh, NC  27606",
-      "city": "Raleigh",
-      "cost": "$5",
-      "cost_condition": "",
-      "url": "https://fun4raleighkids.com/calendar/eventdetail/197203/-/jc-raulston-arboretum-at-nc-state-university-s-winter-storytime",
-      "source": "fun4raleighkids",
-      "indoor": false,
-      "family_score": 87,
-      "why": "Storytime for young readers — calm, short, and made for little listeners.",
-      "tags": [
-        "outdoor",
-        "storytime"
       ]
     },
     {
@@ -4577,7 +4811,7 @@
       "source": "raleighparent",
       "indoor": null,
       "family_score": 73,
-      "why": "An Evening with Tanasi takes place at the Wake Forest Listening Room on January 29 at 7:30, with tickets at $22.60.",
+      "why": "A live-music outing — grown-up-leaning; fine for kids who enjoy shows.",
       "tags": []
     },
     {
@@ -4610,7 +4844,7 @@
       "end": "",
       "venue": "102 Pheasant Wood Court, Morrisville, NC  27560",
       "city": "Morrisville",
-      "cost": "$30 for members. $35 for non-members. Siblings receive a $5 discount.",
+      "cost": "$30 for members. $35 for non-members. …",
       "cost_condition": "",
       "url": "https://fun4raleighkids.com/calendar/eventdetail/193791/-/parents-night-out-with-triangle-rock-club-morrisville",
       "source": "fun4raleighkids",
@@ -4618,27 +4852,6 @@
       "family_score": 73,
       "why": "Drop-off kids' fun — games and supervision while parents get a night off; register ahead.",
       "tags": []
-    },
-    {
-      "id": "united-skates-friday-night-lights-glow-skate",
-      "title": "United Skates Friday Night Lights Glow Skate",
-      "days": [],
-      "date": "2027-01-29",
-      "start": "6:00 PM",
-      "end": "",
-      "venue": "2901 Trawick Rd, Raleigh, NC 27604",
-      "city": "Raleigh",
-      "cost": "Admission: $14 Online. $16 at the Door.",
-      "cost_condition": "",
-      "url": "https://fun4raleighkids.com/calendar/eventdetail/197440/-/united-skates-friday-night-lights-glow-skate",
-      "source": "fun4raleighkids",
-      "indoor": true,
-      "family_score": 72,
-      "why": "A holiday-season outing — festive and family-friendly; check the listing for what's included.",
-      "tags": [
-        "indoor",
-        "skating"
-      ]
     },
     {
       "id": "harry-potter-and-the-prisoner-of-azkaban-tm-in-concert",
@@ -4678,7 +4891,7 @@
       "source": "raleighparent",
       "indoor": null,
       "family_score": 69,
-      "why": "Gasolina Party, billed 18+, starts at The Ritz in Raleigh on January 29 at 7, with details and prices in the listing.",
+      "why": "Adults only per the listing — one for the sitter list.",
       "tags": []
     },
     {
@@ -4726,45 +4939,63 @@
       ]
     },
     {
-      "id": "morehead-planetarium-science-center-s-presents-carolina-skie",
-      "title": "Morehead Planetarium & Science Center's presents Carolina Skies",
+      "id": "power-circuit-bootcamp",
+      "title": "Power Circuit Bootcamp",
       "days": [],
-      "date": "2027-01-30",
-      "start": "4:30 PM",
-      "end": "",
-      "venue": "250 East Franklin Street, Chapel Hill, NC 27514",
-      "city": "Chapel Hill",
-      "cost": "$14.95 for children 3yrs - 18yrs, $16.95 per Adult",
-      "cost_condition": "Under 3yrs are free",
-      "url": "https://fun4raleighkids.com/calendar/eventdetail/196789/-/morehead-planetarium-science-center-s-presents-carolina-skies",
-      "source": "fun4raleighkids",
-      "indoor": true,
-      "family_score": 90,
-      "why": "A planetarium show under the dome — a wow for space-curious kids; the dark can spook the littlest viewers.",
+      "date": "2027-01-29",
+      "start": "5:15 AM",
+      "end": "6:15 AM",
+      "venue": "",
+      "city": "Holly Springs",
+      "cost": "",
+      "cost_condition": "",
+      "url": "https://www.hollyspringsnc.us/Calendar.aspx?EID=15285&month=1&year=2027&day=29&calType=0",
+      "source": "hollysprings",
+      "indoor": null,
+      "family_score": 57,
+      "why": "An adult fitness class — a workout for parents, not a kids' outing.",
       "tags": [
-        "indoor",
-        "museum",
-        "planetarium"
+        "class"
       ]
     },
     {
-      "id": "26th-annual-african-american-cultural-celebration-2110-blue-",
-      "title": "26th Annual African American Cultural Celebration 2110 Blue Ridge Rd., Raleigh, NC 27607",
+      "id": "fitness",
+      "title": "Fitness +",
       "days": [],
-      "date": "2027-01-30",
-      "start": "10:30 AM",
-      "end": "4:00 PM",
-      "venue": "",
-      "city": "Raleigh",
-      "cost": "FREE",
+      "date": "2027-01-29",
+      "start": "8:00 AM",
+      "end": "8:45 AM",
+      "venue": "W.E. Hunt Recreation Center",
+      "city": "Holly Springs",
+      "cost": "",
       "cost_condition": "",
-      "url": "https://raleighparent.com/event/26th-annual-african-american-cultural-celebration-on-jan-30-2027/",
-      "source": "raleighparent",
-      "indoor": null,
-      "family_score": 81,
-      "why": "Free and family-forward — an easy yes if the timing works.",
+      "url": "https://www.hollyspringsnc.us/Calendar.aspx?EID=17674&month=1&year=2027&day=29&calType=0",
+      "source": "hollysprings",
+      "indoor": true,
+      "family_score": 57,
+      "why": "An adult fitness class — a workout for parents, not a kids' outing.",
       "tags": [
-        "free"
+        "indoor"
+      ]
+    },
+    {
+      "id": "super-circuit",
+      "title": "Super Circuit",
+      "days": [],
+      "date": "2027-01-29",
+      "start": "9:00 AM",
+      "end": "9:45 AM",
+      "venue": "W.E. Hunt Recreation Center",
+      "city": "Holly Springs",
+      "cost": "",
+      "cost_condition": "",
+      "url": "https://www.hollyspringsnc.us/Calendar.aspx?EID=17779&month=1&year=2027&day=29&calType=0",
+      "source": "hollysprings",
+      "indoor": true,
+      "family_score": 57,
+      "why": "An adult fitness class — a workout for parents, not a kids' outing.",
+      "tags": [
+        "indoor"
       ]
     },
     {
@@ -4789,6 +5020,28 @@
       ]
     },
     {
+      "id": "morehead-planetarium-science-center-s-presents-carolina-skie",
+      "title": "Morehead Planetarium & Science Center's presents Carolina Skies",
+      "days": [],
+      "date": "2027-01-30",
+      "start": "4:30 PM",
+      "end": "5:30 PM",
+      "venue": "250 East Franklin Street, Chapel Hill, NC 27514",
+      "city": "Chapel Hill",
+      "cost": "$14.95 for children 3yrs - 18yrs. $16.95 per Adult. …",
+      "cost_condition": "",
+      "url": "https://fun4raleighkids.com/calendar/eventdetail/196789/-/morehead-planetarium-science-center-s-presents-carolina-skies",
+      "source": "fun4raleighkids",
+      "indoor": true,
+      "family_score": 78,
+      "why": "A planetarium show under the dome — a wow for space-curious kids; the dark can spook the littlest viewers.",
+      "tags": [
+        "indoor",
+        "museum",
+        "planetarium"
+      ]
+    },
+    {
       "id": "little-fentonians-skate-the-square",
       "title": "Little Fentonians Skate the Square",
       "days": [],
@@ -4801,7 +5054,7 @@
       "cost_condition": "",
       "url": "https://fun4raleighkids.com/calendar/eventdetail/195820/-/little-fentonians-skate-the-square",
       "source": "fun4raleighkids",
-      "indoor": false,
+      "indoor": null,
       "family_score": 76,
       "why": "Outdoor skating on the square — festive but chilly; check whether rentals are included.",
       "tags": [
@@ -4823,30 +5076,12 @@
       "source": "morehead",
       "indoor": true,
       "family_score": 74,
-      "why": "Sensory-Friendly Science Night runs at Morehead Planetarium in Chapel Hill on January 30 from 6 to 8.",
+      "why": "A sensory-friendly session — quieter, smaller, and built for kids who need that.",
       "tags": [
         "indoor",
         "museum",
         "planetarium"
       ]
-    },
-    {
-      "id": "wfpd-polar-plunge-2027",
-      "title": "WFPD Polar Plunge 2027",
-      "days": [],
-      "date": "2027-01-30",
-      "start": "9:00 AM",
-      "end": "11:00 AM",
-      "venue": "Heritage Lake Pool, Wake Forest",
-      "city": "Wake Forest",
-      "cost": "",
-      "cost_condition": "",
-      "url": "https://raleighparent.com/event/wfpd-polar-plunge-2027-on-jan-30-2027/",
-      "source": "raleighparent",
-      "indoor": false,
-      "family_score": 73,
-      "why": "Worth a look if it fits your crew — details and pricing are on the listing.",
-      "tags": []
     },
     {
       "id": "little-wild-ones-at-white-deer-park",
@@ -4863,7 +5098,7 @@
       "source": "fun4raleighkids",
       "indoor": false,
       "family_score": 73,
-      "why": "White Deer Park's classroom in Garner hosts Little Wild Ones on January 30 at 10, costing $6 for residents and $8 for non-residents.",
+      "why": "Outdoor nature programming for kids — check the listing for ages and weather plans.",
       "tags": []
     },
     {
@@ -4887,26 +5122,6 @@
         "movies",
         "music",
         "theater"
-      ]
-    },
-    {
-      "id": "jc-raulston-arboretum-at-nc-state-university-s-budding-explo",
-      "title": "JC Raulston Arboretum at NC State University's Budding Explorers",
-      "days": [],
-      "date": "2027-01-30",
-      "start": "10:00 AM",
-      "end": "",
-      "venue": "Bobby G. Wilder Visitor Center at JCRA, 4415 Beryl Road, Raleigh, NC  27606",
-      "city": "Raleigh",
-      "cost": "$8",
-      "cost_condition": "",
-      "url": "https://fun4raleighkids.com/calendar/eventdetail/197204/-/jc-raulston-arboretum-at-nc-state-university-s-budding-explorers",
-      "source": "fun4raleighkids",
-      "indoor": false,
-      "family_score": 69,
-      "why": "A wander through the gardens — outdoors, unhurried, and kind to strollers.",
-      "tags": [
-        "outdoor"
       ]
     },
     {
@@ -5018,28 +5233,6 @@
       ]
     },
     {
-      "id": "morehead-planetarium-science-center-s-presents-carolina-skie",
-      "title": "Morehead Planetarium & Science Center's presents Carolina Skies",
-      "days": [],
-      "date": "2027-01-31",
-      "start": "4:30 PM",
-      "end": "",
-      "venue": "250 East Franklin Street, Chapel Hill, NC 27514",
-      "city": "Chapel Hill",
-      "cost": "$14.95 for children 3yrs - 18yrs, $16.95 per Adult",
-      "cost_condition": "Under 3yrs are free",
-      "url": "https://fun4raleighkids.com/calendar/eventdetail/196790/-/morehead-planetarium-science-center-s-presents-carolina-skies",
-      "source": "fun4raleighkids",
-      "indoor": true,
-      "family_score": 90,
-      "why": "A planetarium show under the dome — a wow for space-curious kids; the dark can spook the littlest viewers.",
-      "tags": [
-        "indoor",
-        "museum",
-        "planetarium"
-      ]
-    },
-    {
       "id": "there-s-a-yeti-in-the-garden-at-jc-raulston-arboretum",
       "title": "There's a Yeti in the Garden at JC Raulston Arboretum",
       "days": [],
@@ -5083,6 +5276,28 @@
       ]
     },
     {
+      "id": "morehead-planetarium-science-center-s-presents-carolina-skie",
+      "title": "Morehead Planetarium & Science Center's presents Carolina Skies",
+      "days": [],
+      "date": "2027-01-31",
+      "start": "4:30 PM",
+      "end": "5:30 PM",
+      "venue": "250 East Franklin Street, Chapel Hill, NC 27514",
+      "city": "Chapel Hill",
+      "cost": "$14.95 for children 3yrs - 18yrs. $16.95 per Adult. …",
+      "cost_condition": "",
+      "url": "https://fun4raleighkids.com/calendar/eventdetail/196790/-/morehead-planetarium-science-center-s-presents-carolina-skies",
+      "source": "fun4raleighkids",
+      "indoor": true,
+      "family_score": 78,
+      "why": "A planetarium show under the dome — a wow for space-curious kids; the dark can spook the littlest viewers.",
+      "tags": [
+        "indoor",
+        "museum",
+        "planetarium"
+      ]
+    },
+    {
       "id": "character-skate-at-united-skates",
       "title": "Character Skate at United Skates",
       "days": [],
@@ -5091,7 +5306,7 @@
       "end": "",
       "venue": "2901 Trawick Rd, Raleigh, NC 27604",
       "city": "Raleigh",
-      "cost": "Admission $14 online or $16 at the door. Non Skating Chaperone Admission $4.",
+      "cost": "Admission $14 online or $16 at the door. …",
       "cost_condition": "",
       "url": "https://fun4raleighkids.com/calendar/eventdetail/192617/-/character-skate-at-united-skates",
       "source": "fun4raleighkids",
@@ -5112,7 +5327,7 @@
       "end": "",
       "venue": "2901 Trawick Rd, Raleigh, NC 27604",
       "city": "Raleigh",
-      "cost": "Admission $14 online or $16 at the door. Spectator Admission $4 Online or $5 at the door.",
+      "cost": "Admission $14 online or $16 at the door. …",
       "cost_condition": "",
       "url": "https://fun4raleighkids.com/calendar/eventdetail/192715/-/united-skates-sunday-funday",
       "source": "fun4raleighkids",
@@ -5122,6 +5337,50 @@
       "tags": [
         "indoor",
         "skating"
+      ]
+    },
+    {
+      "id": "mars-the-ultimate-voyage",
+      "title": "Mars: The Ultimate Voyage",
+      "days": [],
+      "date": "2027-01-31",
+      "start": "1:30 PM",
+      "end": "2:30 PM",
+      "venue": "Morehead Planetarium & Science Center",
+      "city": "Chapel Hill",
+      "cost": "",
+      "cost_condition": "",
+      "url": "https://moreheadplanetarium.org/calendar/mars-the-ultimate-voyage-235/",
+      "source": "morehead",
+      "indoor": true,
+      "family_score": 59,
+      "why": "A planetarium show under the dome — a wow for space-curious kids; the dark can spook the littlest viewers.",
+      "tags": [
+        "indoor",
+        "museum",
+        "planetarium"
+      ]
+    },
+    {
+      "id": "the-longest-night-a-winter-s-tale",
+      "title": "The Longest Night: A Winter’s Tale",
+      "days": [],
+      "date": "2027-01-31",
+      "start": "3:00 PM",
+      "end": "4:00 PM",
+      "venue": "Morehead Planetarium & Science Center",
+      "city": "Chapel Hill",
+      "cost": "",
+      "cost_condition": "",
+      "url": "https://moreheadplanetarium.org/calendar/the-longest-night-a-winters-tale-161/",
+      "source": "morehead",
+      "indoor": true,
+      "family_score": 59,
+      "why": "A planetarium show under the dome — a wow for space-curious kids; the dark can spook the littlest viewers.",
+      "tags": [
+        "indoor",
+        "museum",
+        "planetarium"
       ]
     },
     {
@@ -5219,7 +5478,7 @@
       "end": "",
       "venue": "102 Pheasant Wood Court, Morrisville, NC  27560",
       "city": "Morrisville",
-      "cost": "$30 for members. $35 for non-members. Siblings receive a $5 discount.",
+      "cost": "$30 for members. $35 for non-members. …",
       "cost_condition": "",
       "url": "https://fun4raleighkids.com/calendar/eventdetail/193792/-/parents-night-out-with-triangle-rock-club-morrisville",
       "source": "fun4raleighkids",
@@ -5227,27 +5486,6 @@
       "family_score": 73,
       "why": "Drop-off kids' fun — games and supervision while parents get a night off; register ahead.",
       "tags": []
-    },
-    {
-      "id": "united-skates-friday-night-lights-glow-skate",
-      "title": "United Skates Friday Night Lights Glow Skate",
-      "days": [],
-      "date": "2027-02-05",
-      "start": "6:00 PM",
-      "end": "",
-      "venue": "2901 Trawick Rd, Raleigh, NC 27604",
-      "city": "Raleigh",
-      "cost": "Admission: $14 Online. $16 at the Door.",
-      "cost_condition": "",
-      "url": "https://fun4raleighkids.com/calendar/eventdetail/197441/-/united-skates-friday-night-lights-glow-skate",
-      "source": "fun4raleighkids",
-      "indoor": true,
-      "family_score": 72,
-      "why": "A holiday-season outing — festive and family-friendly; check the listing for what's included.",
-      "tags": [
-        "indoor",
-        "skating"
-      ]
     },
     {
       "id": "we-are-stars",
@@ -5334,25 +5572,63 @@
       ]
     },
     {
-      "id": "morehead-planetarium-science-center-s-presents-carolina-skie",
-      "title": "Morehead Planetarium & Science Center's presents Carolina Skies",
+      "id": "super-circuit",
+      "title": "Super Circuit",
       "days": [],
-      "date": "2027-02-06",
-      "start": "4:30 PM",
-      "end": "",
-      "venue": "250 East Franklin Street, Chapel Hill, NC 27514",
-      "city": "Chapel Hill",
-      "cost": "$14.95 for children 3yrs - 18yrs, $16.95 per Adult",
-      "cost_condition": "Under 3yrs are free",
-      "url": "https://fun4raleighkids.com/calendar/eventdetail/196791/-/morehead-planetarium-science-center-s-presents-carolina-skies",
-      "source": "fun4raleighkids",
+      "date": "2027-02-05",
+      "start": "9:00 AM",
+      "end": "9:45 AM",
+      "venue": "W.E. Hunt Recreation Center",
+      "city": "Holly Springs",
+      "cost": "",
+      "cost_condition": "",
+      "url": "https://www.hollyspringsnc.us/Calendar.aspx?EID=17780&month=2&year=2027&day=5&calType=0",
+      "source": "hollysprings",
       "indoor": true,
-      "family_score": 90,
-      "why": "A planetarium show under the dome — a wow for space-curious kids; the dark can spook the littlest viewers.",
+      "family_score": 57,
+      "why": "An adult fitness class — a workout for parents, not a kids' outing.",
       "tags": [
-        "indoor",
-        "museum",
-        "planetarium"
+        "indoor"
+      ]
+    },
+    {
+      "id": "fit-advantage-10a-10-45a-hunt-center",
+      "title": "Fit Advantage, 10A-10:45A, Hunt Center",
+      "days": [],
+      "date": "2027-02-05",
+      "start": "10:00 AM",
+      "end": "10:45 AM",
+      "venue": "W.E. Hunt Recreation Center",
+      "city": "Holly Springs",
+      "cost": "",
+      "cost_condition": "",
+      "url": "https://www.hollyspringsnc.us/Calendar.aspx?EID=16228&month=2&year=2027&day=5&calType=0",
+      "source": "hollysprings",
+      "indoor": true,
+      "family_score": 57,
+      "why": "An adult fitness class — a workout for parents, not a kids' outing.",
+      "tags": [
+        "indoor"
+      ]
+    },
+    {
+      "id": "mah-jongg-club-1p-4p-hunt-center",
+      "title": "Mah Jongg Club, 1P-4P, Hunt Center",
+      "days": [],
+      "date": "2027-02-05",
+      "start": "1:00 PM",
+      "end": "4:00 PM",
+      "venue": "W.E. Hunt Recreation Center | Community Room",
+      "city": "Holly Springs",
+      "cost": "",
+      "cost_condition": "",
+      "url": "https://www.hollyspringsnc.us/Calendar.aspx?EID=16443&month=2&year=2027&day=5&calType=0",
+      "source": "hollysprings",
+      "indoor": true,
+      "family_score": 57,
+      "why": "Skews grown-up — teens might enjoy it; little kids will be bored.",
+      "tags": [
+        "indoor"
       ]
     },
     {
@@ -5421,6 +5697,28 @@
       ]
     },
     {
+      "id": "morehead-planetarium-science-center-s-presents-carolina-skie",
+      "title": "Morehead Planetarium & Science Center's presents Carolina Skies",
+      "days": [],
+      "date": "2027-02-06",
+      "start": "4:30 PM",
+      "end": "5:30 PM",
+      "venue": "250 East Franklin Street, Chapel Hill, NC 27514",
+      "city": "Chapel Hill",
+      "cost": "$14.95 for children 3yrs - 18yrs. $16.95 per Adult. …",
+      "cost_condition": "",
+      "url": "https://fun4raleighkids.com/calendar/eventdetail/196791/-/morehead-planetarium-science-center-s-presents-carolina-skies",
+      "source": "fun4raleighkids",
+      "indoor": true,
+      "family_score": 78,
+      "why": "A planetarium show under the dome — a wow for space-curious kids; the dark can spook the littlest viewers.",
+      "tags": [
+        "indoor",
+        "museum",
+        "planetarium"
+      ]
+    },
+    {
       "id": "little-fentonians-skate-the-square",
       "title": "Little Fentonians Skate the Square",
       "days": [],
@@ -5433,7 +5731,7 @@
       "cost_condition": "",
       "url": "https://fun4raleighkids.com/calendar/eventdetail/195821/-/little-fentonians-skate-the-square",
       "source": "fun4raleighkids",
-      "indoor": false,
+      "indoor": null,
       "family_score": 76,
       "why": "Outdoor skating on the square — festive but chilly; check whether rentals are included.",
       "tags": [
@@ -5567,50 +5865,6 @@
       ]
     },
     {
-      "id": "carolina-skies",
-      "title": "Carolina Skies",
-      "days": [],
-      "date": "2027-02-06",
-      "start": "4:30 PM",
-      "end": "5:30 PM",
-      "venue": "Morehead Planetarium & Science Center",
-      "city": "Chapel Hill",
-      "cost": "",
-      "cost_condition": "",
-      "url": "https://moreheadplanetarium.org/calendar/carolina-skies-568/",
-      "source": "morehead",
-      "indoor": true,
-      "family_score": 59,
-      "why": "A planetarium show under the dome — a wow for space-curious kids; the dark can spook the littlest viewers.",
-      "tags": [
-        "indoor",
-        "museum",
-        "planetarium"
-      ]
-    },
-    {
-      "id": "morehead-planetarium-science-center-s-presents-carolina-skie",
-      "title": "Morehead Planetarium & Science Center's presents Carolina Skies",
-      "days": [],
-      "date": "2027-02-07",
-      "start": "4:30 PM",
-      "end": "",
-      "venue": "250 East Franklin Street, Chapel Hill, NC 27514",
-      "city": "Chapel Hill",
-      "cost": "$14.95 for children 3yrs - 18yrs, $16.95 per Adult",
-      "cost_condition": "Under 3yrs are free",
-      "url": "https://fun4raleighkids.com/calendar/eventdetail/196792/-/morehead-planetarium-science-center-s-presents-carolina-skies",
-      "source": "fun4raleighkids",
-      "indoor": true,
-      "family_score": 90,
-      "why": "A planetarium show under the dome — a wow for space-curious kids; the dark can spook the littlest viewers.",
-      "tags": [
-        "indoor",
-        "museum",
-        "planetarium"
-      ]
-    },
-    {
       "id": "there-s-a-yeti-in-the-garden-at-jc-raulston-arboretum",
       "title": "There's a Yeti in the Garden at JC Raulston Arboretum",
       "days": [],
@@ -5654,6 +5908,28 @@
       ]
     },
     {
+      "id": "morehead-planetarium-science-center-s-presents-carolina-skie",
+      "title": "Morehead Planetarium & Science Center's presents Carolina Skies",
+      "days": [],
+      "date": "2027-02-07",
+      "start": "4:30 PM",
+      "end": "5:30 PM",
+      "venue": "250 East Franklin Street, Chapel Hill, NC 27514",
+      "city": "Chapel Hill",
+      "cost": "$14.95 for children 3yrs - 18yrs. $16.95 per Adult. …",
+      "cost_condition": "",
+      "url": "https://fun4raleighkids.com/calendar/eventdetail/196792/-/morehead-planetarium-science-center-s-presents-carolina-skies",
+      "source": "fun4raleighkids",
+      "indoor": true,
+      "family_score": 78,
+      "why": "A planetarium show under the dome — a wow for space-curious kids; the dark can spook the littlest viewers.",
+      "tags": [
+        "indoor",
+        "museum",
+        "planetarium"
+      ]
+    },
+    {
       "id": "character-skate-at-united-skates",
       "title": "Character Skate at United Skates",
       "days": [],
@@ -5662,7 +5938,7 @@
       "end": "",
       "venue": "2901 Trawick Rd, Raleigh, NC 27604",
       "city": "Raleigh",
-      "cost": "Admission $14 online or $16 at the door. Non Skating Chaperone Admission $4.",
+      "cost": "Admission $14 online or $16 at the door. …",
       "cost_condition": "",
       "url": "https://fun4raleighkids.com/calendar/eventdetail/192618/-/character-skate-at-united-skates",
       "source": "fun4raleighkids",
@@ -5683,7 +5959,7 @@
       "end": "",
       "venue": "2901 Trawick Rd, Raleigh, NC 27604",
       "city": "Raleigh",
-      "cost": "Admission $14 online or $16 at the door. Spectator Admission $4 Online or $5 at the door.",
+      "cost": "Admission $14 online or $16 at the door. …",
       "cost_condition": "",
       "url": "https://fun4raleighkids.com/calendar/eventdetail/192716/-/united-skates-sunday-funday",
       "source": "fun4raleighkids",
@@ -5729,28 +6005,6 @@
       "cost": "",
       "cost_condition": "",
       "url": "https://moreheadplanetarium.org/calendar/the-longest-night-a-winters-tale-163/",
-      "source": "morehead",
-      "indoor": true,
-      "family_score": 59,
-      "why": "A planetarium show under the dome — a wow for space-curious kids; the dark can spook the littlest viewers.",
-      "tags": [
-        "indoor",
-        "museum",
-        "planetarium"
-      ]
-    },
-    {
-      "id": "carolina-skies",
-      "title": "Carolina Skies",
-      "days": [],
-      "date": "2027-02-07",
-      "start": "4:30 PM",
-      "end": "5:30 PM",
-      "venue": "Morehead Planetarium & Science Center",
-      "city": "Chapel Hill",
-      "cost": "",
-      "cost_condition": "",
-      "url": "https://moreheadplanetarium.org/calendar/carolina-skies-569/",
       "source": "morehead",
       "indoor": true,
       "family_score": 59,
@@ -5814,7 +6068,7 @@
       "end": "",
       "venue": "102 Pheasant Wood Court, Morrisville, NC  27560",
       "city": "Morrisville",
-      "cost": "$30 for members. $35 for non-members. Siblings receive a $5 discount.",
+      "cost": "$30 for members. $35 for non-members. …",
       "cost_condition": "",
       "url": "https://fun4raleighkids.com/calendar/eventdetail/193793/-/parents-night-out-with-triangle-rock-club-morrisville",
       "source": "fun4raleighkids",
@@ -5822,27 +6076,6 @@
       "family_score": 73,
       "why": "Drop-off kids' fun — games and supervision while parents get a night off; register ahead.",
       "tags": []
-    },
-    {
-      "id": "united-skates-friday-night-lights-glow-skate",
-      "title": "United Skates Friday Night Lights Glow Skate",
-      "days": [],
-      "date": "2027-02-12",
-      "start": "6:00 PM",
-      "end": "",
-      "venue": "2901 Trawick Rd, Raleigh, NC 27604",
-      "city": "Raleigh",
-      "cost": "Admission: $14 Online. $16 at the Door.",
-      "cost_condition": "",
-      "url": "https://fun4raleighkids.com/calendar/eventdetail/197442/-/united-skates-friday-night-lights-glow-skate",
-      "source": "fun4raleighkids",
-      "indoor": true,
-      "family_score": 72,
-      "why": "A holiday-season outing — festive and family-friendly; check the listing for what's included.",
-      "tags": [
-        "indoor",
-        "skating"
-      ]
     },
     {
       "id": "north-carolina-symphony-dancing-in-the-street-the-music-of-m",
@@ -5881,7 +6114,7 @@
       "source": "fun4raleighkids",
       "indoor": null,
       "family_score": 67,
-      "why": "School House of Wonders' Discovery Day Camp at Whispering Pines in Cary costs $109 per child on February 12.",
+      "why": "A school-break day camp — drop-off coverage with activities; registration required.",
       "tags": [
         "class"
       ]
@@ -5973,25 +6206,43 @@
       ]
     },
     {
-      "id": "morehead-planetarium-science-center-s-presents-carolina-skie",
-      "title": "Morehead Planetarium & Science Center's presents Carolina Skies",
+      "id": "fitness",
+      "title": "Fitness +",
       "days": [],
-      "date": "2027-02-13",
-      "start": "4:30 PM",
-      "end": "",
-      "venue": "250 East Franklin Street, Chapel Hill, NC 27514",
-      "city": "Chapel Hill",
-      "cost": "$14.95 for children 3yrs - 18yrs, $16.95 per Adult",
-      "cost_condition": "Under 3yrs are free",
-      "url": "https://fun4raleighkids.com/calendar/eventdetail/196793/-/morehead-planetarium-science-center-s-presents-carolina-skies",
-      "source": "fun4raleighkids",
+      "date": "2027-02-12",
+      "start": "8:00 AM",
+      "end": "8:45 AM",
+      "venue": "W.E. Hunt Recreation Center",
+      "city": "Holly Springs",
+      "cost": "",
+      "cost_condition": "",
+      "url": "https://www.hollyspringsnc.us/Calendar.aspx?EID=17676&month=2&year=2027&day=12&calType=0",
+      "source": "hollysprings",
       "indoor": true,
-      "family_score": 90,
-      "why": "A planetarium show under the dome — a wow for space-curious kids; the dark can spook the littlest viewers.",
+      "family_score": 57,
+      "why": "An adult fitness class — a workout for parents, not a kids' outing.",
       "tags": [
-        "indoor",
-        "museum",
-        "planetarium"
+        "indoor"
+      ]
+    },
+    {
+      "id": "super-circuit",
+      "title": "Super Circuit",
+      "days": [],
+      "date": "2027-02-12",
+      "start": "9:00 AM",
+      "end": "9:45 AM",
+      "venue": "W.E. Hunt Recreation Center",
+      "city": "Holly Springs",
+      "cost": "",
+      "cost_condition": "",
+      "url": "https://www.hollyspringsnc.us/Calendar.aspx?EID=17781&month=2&year=2027&day=12&calType=0",
+      "source": "hollysprings",
+      "indoor": true,
+      "family_score": 57,
+      "why": "An adult fitness class — a workout for parents, not a kids' outing.",
+      "tags": [
+        "indoor"
       ]
     },
     {
@@ -6017,6 +6268,28 @@
       ]
     },
     {
+      "id": "morehead-planetarium-science-center-s-presents-carolina-skie",
+      "title": "Morehead Planetarium & Science Center's presents Carolina Skies",
+      "days": [],
+      "date": "2027-02-13",
+      "start": "4:30 PM",
+      "end": "5:30 PM",
+      "venue": "250 East Franklin Street, Chapel Hill, NC 27514",
+      "city": "Chapel Hill",
+      "cost": "$14.95 for children 3yrs - 18yrs. $16.95 per Adult. …",
+      "cost_condition": "",
+      "url": "https://fun4raleighkids.com/calendar/eventdetail/196793/-/morehead-planetarium-science-center-s-presents-carolina-skies",
+      "source": "fun4raleighkids",
+      "indoor": true,
+      "family_score": 78,
+      "why": "A planetarium show under the dome — a wow for space-curious kids; the dark can spook the littlest viewers.",
+      "tags": [
+        "indoor",
+        "museum",
+        "planetarium"
+      ]
+    },
+    {
       "id": "all-things-equal-the-life-trials-of-ruth-bader-ginsburg",
       "title": "All Things Equal: The Life & Trials of Ruth Bader Ginsburg",
       "days": [],
@@ -6031,7 +6304,7 @@
       "source": "raleighparent",
       "indoor": true,
       "family_score": 69,
-      "why": "On February 13 at 8:00, Martin Marietta Center in Raleigh presents All Things Equal: The Life and Trials of Ruth Bader Ginsburg.",
+      "why": "A real stage production — plan-ahead tickets and a sit-still runtime; best for theater-age kids.",
       "tags": [
         "indoor",
         "theater"
@@ -6190,28 +6463,6 @@
       ]
     },
     {
-      "id": "carolina-skies",
-      "title": "Carolina Skies",
-      "days": [],
-      "date": "2027-02-13",
-      "start": "4:30 PM",
-      "end": "5:30 PM",
-      "venue": "Morehead Planetarium & Science Center",
-      "city": "Chapel Hill",
-      "cost": "",
-      "cost_condition": "",
-      "url": "https://moreheadplanetarium.org/calendar/carolina-skies-570/",
-      "source": "morehead",
-      "indoor": true,
-      "family_score": 59,
-      "why": "A planetarium show under the dome — a wow for space-curious kids; the dark can spook the littlest viewers.",
-      "tags": [
-        "indoor",
-        "museum",
-        "planetarium"
-      ]
-    },
-    {
       "id": "carolina-skies-valentine-edition",
       "title": "Carolina Skies: Valentine Edition",
       "days": [],
@@ -6248,28 +6499,6 @@
       "source": "morehead",
       "indoor": true,
       "family_score": 59,
-      "why": "A planetarium show under the dome — a wow for space-curious kids; the dark can spook the littlest viewers.",
-      "tags": [
-        "indoor",
-        "museum",
-        "planetarium"
-      ]
-    },
-    {
-      "id": "morehead-planetarium-science-center-s-presents-carolina-skie",
-      "title": "Morehead Planetarium & Science Center's presents Carolina Skies",
-      "days": [],
-      "date": "2027-02-14",
-      "start": "4:30 PM",
-      "end": "",
-      "venue": "250 East Franklin Street, Chapel Hill, NC 27514",
-      "city": "Chapel Hill",
-      "cost": "$14.95 for children 3yrs - 18yrs, $16.95 per Adult",
-      "cost_condition": "Under 3yrs are free",
-      "url": "https://fun4raleighkids.com/calendar/eventdetail/196794/-/morehead-planetarium-science-center-s-presents-carolina-skies",
-      "source": "fun4raleighkids",
-      "indoor": true,
-      "family_score": 90,
       "why": "A planetarium show under the dome — a wow for space-curious kids; the dark can spook the littlest viewers.",
       "tags": [
         "indoor",
@@ -6321,6 +6550,28 @@
       ]
     },
     {
+      "id": "morehead-planetarium-science-center-s-presents-carolina-skie",
+      "title": "Morehead Planetarium & Science Center's presents Carolina Skies",
+      "days": [],
+      "date": "2027-02-14",
+      "start": "4:30 PM",
+      "end": "",
+      "venue": "250 East Franklin Street, Chapel Hill, NC 27514",
+      "city": "Chapel Hill",
+      "cost": "$14.95 for children 3yrs - 18yrs. $16.95 per Adult. …",
+      "cost_condition": "",
+      "url": "https://fun4raleighkids.com/calendar/eventdetail/196794/-/morehead-planetarium-science-center-s-presents-carolina-skies",
+      "source": "fun4raleighkids",
+      "indoor": true,
+      "family_score": 78,
+      "why": "A planetarium show under the dome — a wow for space-curious kids; the dark can spook the littlest viewers.",
+      "tags": [
+        "indoor",
+        "museum",
+        "planetarium"
+      ]
+    },
+    {
       "id": "character-skate-at-united-skates",
       "title": "Character Skate at United Skates",
       "days": [],
@@ -6329,7 +6580,7 @@
       "end": "",
       "venue": "2901 Trawick Rd, Raleigh, NC 27604",
       "city": "Raleigh",
-      "cost": "Admission $14 online or $16 at the door. Non Skating Chaperone Admission $4.",
+      "cost": "Admission $14 online or $16 at the door. …",
       "cost_condition": "",
       "url": "https://fun4raleighkids.com/calendar/eventdetail/192619/-/character-skate-at-united-skates",
       "source": "fun4raleighkids",
@@ -6350,7 +6601,7 @@
       "end": "",
       "venue": "2901 Trawick Rd, Raleigh, NC 27604",
       "city": "Raleigh",
-      "cost": "Admission $14 online or $16 at the door. Spectator Admission $4 Online or $5 at the door.",
+      "cost": "Admission $14 online or $16 at the door. …",
       "cost_condition": "",
       "url": "https://fun4raleighkids.com/calendar/eventdetail/192717/-/united-skates-sunday-funday",
       "source": "fun4raleighkids",
@@ -6377,7 +6628,7 @@
       "source": "raleighparent",
       "indoor": true,
       "family_score": 69,
-      "why": "Carolina Ballet presents Giselle at Martin Marietta Center in Raleigh on Valentine's afternoon, Sunday, February 14 at 2:00.",
+      "why": "A real stage production — plan-ahead tickets and a sit-still runtime; best for theater-age kids.",
       "tags": [
         "indoor",
         "theater"
@@ -6494,27 +6745,6 @@
       ]
     },
     {
-      "id": "united-skates-friday-night-lights-glow-skate",
-      "title": "United Skates Friday Night Lights Glow Skate",
-      "days": [],
-      "date": "2027-02-19",
-      "start": "6:00 PM",
-      "end": "",
-      "venue": "2901 Trawick Rd, Raleigh, NC 27604",
-      "city": "Raleigh",
-      "cost": "Admission: $14 Online. $16 at the Door.",
-      "cost_condition": "",
-      "url": "https://fun4raleighkids.com/calendar/eventdetail/197443/-/united-skates-friday-night-lights-glow-skate",
-      "source": "fun4raleighkids",
-      "indoor": true,
-      "family_score": 72,
-      "why": "A holiday-season outing — festive and family-friendly; check the listing for what's included.",
-      "tags": [
-        "indoor",
-        "skating"
-      ]
-    },
-    {
       "id": "all-together-now-festival",
       "title": "All. Together. Now. Festival",
       "days": [],
@@ -6527,7 +6757,7 @@
       "cost_condition": "",
       "url": "https://fun4raleighkids.com/calendar/eventdetail/196762/-/all-together-now-festival",
       "source": "fun4raleighkids",
-      "indoor": false,
+      "indoor": null,
       "family_score": 60,
       "why": "Worth a look if it fits your crew — details and pricing are on the listing.",
       "tags": []
@@ -6607,7 +6837,7 @@
       "source": "hollysprings",
       "indoor": null,
       "family_score": 57,
-      "why": "Black Expressions is listed at the Holly Springs Cultural Center at 6:00 on Friday, February 19, with few details in the listing.",
+      "why": "Worth a look if it fits your crew — details and pricing are on the listing.",
       "tags": []
     },
     {
@@ -6693,28 +6923,6 @@
       ]
     },
     {
-      "id": "morehead-planetarium-science-center-s-presents-carolina-skie",
-      "title": "Morehead Planetarium & Science Center's presents Carolina Skies",
-      "days": [],
-      "date": "2027-02-20",
-      "start": "4:30 PM",
-      "end": "",
-      "venue": "250 East Franklin Street, Chapel Hill, NC 27514",
-      "city": "Chapel Hill",
-      "cost": "$14.95 for children 3yrs - 18yrs, $16.95 per Adult",
-      "cost_condition": "Under 3yrs are free",
-      "url": "https://fun4raleighkids.com/calendar/eventdetail/196795/-/morehead-planetarium-science-center-s-presents-carolina-skies",
-      "source": "fun4raleighkids",
-      "indoor": true,
-      "family_score": 90,
-      "why": "A planetarium show under the dome — a wow for space-curious kids; the dark can spook the littlest viewers.",
-      "tags": [
-        "indoor",
-        "museum",
-        "planetarium"
-      ]
-    },
-    {
       "id": "superfun-saturday-at-halle-cultural-arts-center",
       "title": "SuperFun Saturday at Halle Cultural Arts Center",
       "days": [],
@@ -6734,6 +6942,28 @@
         "arts & crafts",
         "free",
         "indoor"
+      ]
+    },
+    {
+      "id": "morehead-planetarium-science-center-s-presents-carolina-skie",
+      "title": "Morehead Planetarium & Science Center's presents Carolina Skies",
+      "days": [],
+      "date": "2027-02-20",
+      "start": "4:30 PM",
+      "end": "",
+      "venue": "250 East Franklin Street, Chapel Hill, NC 27514",
+      "city": "Chapel Hill",
+      "cost": "$14.95 for children 3yrs - 18yrs. $16.95 per Adult. …",
+      "cost_condition": "",
+      "url": "https://fun4raleighkids.com/calendar/eventdetail/196795/-/morehead-planetarium-science-center-s-presents-carolina-skies",
+      "source": "fun4raleighkids",
+      "indoor": true,
+      "family_score": 78,
+      "why": "A planetarium show under the dome — a wow for space-curious kids; the dark can spook the littlest viewers.",
+      "tags": [
+        "indoor",
+        "museum",
+        "planetarium"
       ]
     },
     {
@@ -6769,7 +6999,7 @@
       "cost_condition": "",
       "url": "https://fun4raleighkids.com/calendar/eventdetail/196763/-/all-together-now-festival",
       "source": "fun4raleighkids",
-      "indoor": false,
+      "indoor": null,
       "family_score": 60,
       "why": "Worth a look if it fits your crew — details and pricing are on the listing.",
       "tags": []
@@ -6789,7 +7019,7 @@
       "source": "hollysprings",
       "indoor": false,
       "family_score": 57,
-      "why": "Veterans Park Pavilion in Holly Springs hosts a Tree Pruning Workshop at 10:00 on Saturday, February 20.",
+      "why": "A practical workshop — check whether it's hands-on and which ages it suits.",
       "tags": [
         "class"
       ]
@@ -6835,25 +7065,66 @@
       ]
     },
     {
-      "id": "morehead-planetarium-science-center-s-presents-carolina-skie",
-      "title": "Morehead Planetarium & Science Center's presents Carolina Skies",
+      "id": "fairytale-tea",
+      "title": "FairyTale Tea",
       "days": [],
-      "date": "2027-02-21",
-      "start": "4:30 PM",
-      "end": "",
-      "venue": "250 East Franklin Street, Chapel Hill, NC 27514",
-      "city": "Chapel Hill",
-      "cost": "$14.95 for children 3yrs - 18yrs, $16.95 per Adult",
-      "cost_condition": "Under 3yrs are free",
-      "url": "https://fun4raleighkids.com/calendar/eventdetail/196796/-/morehead-planetarium-science-center-s-presents-carolina-skies",
-      "source": "fun4raleighkids",
+      "date": "2027-02-20",
+      "start": "9:30 AM",
+      "end": "11:00 AM",
+      "venue": "Marbles Kids Museum",
+      "city": "Raleigh",
+      "cost": "",
+      "cost_condition": "",
+      "url": "https://marbleskidsmuseum.org/event/49122/",
+      "source": "marbles",
       "indoor": true,
-      "family_score": 90,
-      "why": "A planetarium show under the dome — a wow for space-curious kids; the dark can spook the littlest viewers.",
+      "family_score": 49,
+      "why": "A fancy tea with storybook characters — sweet for little kids; mind the per-seat price.",
       "tags": [
         "indoor",
-        "museum",
-        "planetarium"
+        "museum"
+      ]
+    },
+    {
+      "id": "fairytale-tea",
+      "title": "FairyTale Tea",
+      "days": [],
+      "date": "2027-02-20",
+      "start": "12:30 PM",
+      "end": "2:00 PM",
+      "venue": "Marbles Kids Museum",
+      "city": "Raleigh",
+      "cost": "",
+      "cost_condition": "",
+      "url": "https://marbleskidsmuseum.org/event/49123/",
+      "source": "marbles",
+      "indoor": true,
+      "family_score": 49,
+      "why": "A fancy tea with storybook characters — sweet for little kids; mind the per-seat price.",
+      "tags": [
+        "indoor",
+        "museum"
+      ]
+    },
+    {
+      "id": "fairytale-tea",
+      "title": "FairyTale Tea",
+      "days": [],
+      "date": "2027-02-20",
+      "start": "3:30 PM",
+      "end": "5:00 PM",
+      "venue": "Marbles Kids Museum",
+      "city": "Raleigh",
+      "cost": "",
+      "cost_condition": "",
+      "url": "https://marbleskidsmuseum.org/event/49124/",
+      "source": "marbles",
+      "indoor": true,
+      "family_score": 49,
+      "why": "A fancy tea with storybook characters — sweet for little kids; mind the per-seat price.",
+      "tags": [
+        "indoor",
+        "museum"
       ]
     },
     {
@@ -6879,6 +7150,28 @@
       ]
     },
     {
+      "id": "morehead-planetarium-science-center-s-presents-carolina-skie",
+      "title": "Morehead Planetarium & Science Center's presents Carolina Skies",
+      "days": [],
+      "date": "2027-02-21",
+      "start": "4:30 PM",
+      "end": "",
+      "venue": "250 East Franklin Street, Chapel Hill, NC 27514",
+      "city": "Chapel Hill",
+      "cost": "$14.95 for children 3yrs - 18yrs. $16.95 per Adult. …",
+      "cost_condition": "",
+      "url": "https://fun4raleighkids.com/calendar/eventdetail/196796/-/morehead-planetarium-science-center-s-presents-carolina-skies",
+      "source": "fun4raleighkids",
+      "indoor": true,
+      "family_score": 78,
+      "why": "A planetarium show under the dome — a wow for space-curious kids; the dark can spook the littlest viewers.",
+      "tags": [
+        "indoor",
+        "museum",
+        "planetarium"
+      ]
+    },
+    {
       "id": "character-skate-at-united-skates",
       "title": "Character Skate at United Skates",
       "days": [],
@@ -6887,7 +7180,7 @@
       "end": "",
       "venue": "2901 Trawick Rd, Raleigh, NC 27604",
       "city": "Raleigh",
-      "cost": "Admission $14 online or $16 at the door. Non Skating Chaperone Admission $4.",
+      "cost": "Admission $14 online or $16 at the door. …",
       "cost_condition": "",
       "url": "https://fun4raleighkids.com/calendar/eventdetail/192620/-/character-skate-at-united-skates",
       "source": "fun4raleighkids",
@@ -6908,7 +7201,7 @@
       "end": "",
       "venue": "2901 Trawick Rd, Raleigh, NC 27604",
       "city": "Raleigh",
-      "cost": "Admission $14 online or $16 at the door. Spectator Admission $4 Online or $5 at the door.",
+      "cost": "Admission $14 online or $16 at the door. …",
       "cost_condition": "",
       "url": "https://fun4raleighkids.com/calendar/eventdetail/192718/-/united-skates-sunday-funday",
       "source": "fun4raleighkids",
@@ -6933,7 +7226,7 @@
       "cost_condition": "",
       "url": "https://fun4raleighkids.com/calendar/eventdetail/196764/-/all-together-now-festival",
       "source": "fun4raleighkids",
-      "indoor": false,
+      "indoor": null,
       "family_score": 60,
       "why": "Worth a look if it fits your crew — details and pricing are on the listing.",
       "tags": []
@@ -6953,7 +7246,7 @@
       "source": "hollysprings",
       "indoor": true,
       "family_score": 57,
-      "why": "Hunt Recreation Center in Holly Springs lists the FreeTech Series on Sunday, February 21 from 1:30 to 3:30.",
+      "why": "Worth a look if it fits your crew — details and pricing are on the listing.",
       "tags": [
         "indoor"
       ]
@@ -7000,27 +7293,6 @@
       "tags": [
         "class",
         "indoor"
-      ]
-    },
-    {
-      "id": "united-skates-friday-night-lights-glow-skate",
-      "title": "United Skates Friday Night Lights Glow Skate",
-      "days": [],
-      "date": "2027-02-26",
-      "start": "6:00 PM",
-      "end": "",
-      "venue": "2901 Trawick Rd, Raleigh, NC 27604",
-      "city": "Raleigh",
-      "cost": "Admission: $14 Online. $16 at the Door.",
-      "cost_condition": "",
-      "url": "https://fun4raleighkids.com/calendar/eventdetail/197444/-/united-skates-friday-night-lights-glow-skate",
-      "source": "fun4raleighkids",
-      "indoor": true,
-      "family_score": 72,
-      "why": "A holiday-season outing — festive and family-friendly; check the listing for what's included.",
-      "tags": [
-        "indoor",
-        "skating"
       ]
     },
     {
@@ -7173,15 +7445,15 @@
       "days": [],
       "date": "2027-02-27",
       "start": "4:30 PM",
-      "end": "",
+      "end": "5:30 PM",
       "venue": "250 East Franklin Street, Chapel Hill, NC 27514",
       "city": "Chapel Hill",
-      "cost": "$14.95 for children 3yrs - 18yrs, $16.95 per Adult",
-      "cost_condition": "Under 3yrs are free",
+      "cost": "$14.95 for children 3yrs - 18yrs. $16.95 per Adult. …",
+      "cost_condition": "",
       "url": "https://fun4raleighkids.com/calendar/eventdetail/196797/-/morehead-planetarium-science-center-s-presents-carolina-skies",
       "source": "fun4raleighkids",
       "indoor": true,
-      "family_score": 90,
+      "family_score": 78,
       "why": "A planetarium show under the dome — a wow for space-curious kids; the dark can spook the littlest viewers.",
       "tags": [
         "indoor",
@@ -7224,7 +7496,7 @@
       "source": "morehead",
       "indoor": true,
       "family_score": 62,
-      "why": "February 27 brings the Science for All Youth Summit to Morehead Planetarium in Chapel Hill from 9:00 to 1:00 for $10.",
+      "why": "A planetarium show under the dome — a wow for space-curious kids; the dark can spook the littlest viewers.",
       "tags": [
         "indoor",
         "museum",
@@ -7320,47 +7592,63 @@
       ]
     },
     {
-      "id": "carolina-skies",
-      "title": "Carolina Skies",
+      "id": "hiit-high-intensity-interval-training",
+      "title": "HIIT: High Intensity Interval Training",
       "days": [],
       "date": "2027-02-27",
-      "start": "4:30 PM",
-      "end": "5:30 PM",
-      "venue": "Morehead Planetarium & Science Center",
-      "city": "Chapel Hill",
+      "start": "9:00 AM",
+      "end": "9:45 AM",
+      "venue": "W.E. Hunt Recreation Center",
+      "city": "Holly Springs",
       "cost": "",
       "cost_condition": "",
-      "url": "https://moreheadplanetarium.org/calendar/carolina-skies-571/",
-      "source": "morehead",
+      "url": "https://www.hollyspringsnc.us/Calendar.aspx?EID=15734&month=2&year=2027&day=27&calType=0",
+      "source": "hollysprings",
       "indoor": true,
-      "family_score": 59,
-      "why": "A planetarium show under the dome — a wow for space-curious kids; the dark can spook the littlest viewers.",
+      "family_score": 57,
+      "why": "An adult fitness class — a workout for parents, not a kids' outing.",
       "tags": [
-        "indoor",
-        "museum",
-        "planetarium"
+        "indoor"
       ]
     },
     {
-      "id": "morehead-planetarium-science-center-s-presents-carolina-skie",
-      "title": "Morehead Planetarium & Science Center's presents Carolina Skies",
+      "id": "zumba",
+      "title": "Zumba",
       "days": [],
-      "date": "2027-02-28",
-      "start": "4:30 PM",
-      "end": "",
-      "venue": "250 East Franklin Street, Chapel Hill, NC 27514",
-      "city": "Chapel Hill",
-      "cost": "$14.95 for children 3yrs - 18yrs, $16.95 per Adult",
-      "cost_condition": "Under 3yrs are free",
-      "url": "https://fun4raleighkids.com/calendar/eventdetail/196798/-/morehead-planetarium-science-center-s-presents-carolina-skies",
-      "source": "fun4raleighkids",
+      "date": "2027-02-27",
+      "start": "10:00 AM",
+      "end": "11:00 AM",
+      "venue": "W.E. Hunt Recreation Center",
+      "city": "Holly Springs",
+      "cost": "",
+      "cost_condition": "",
+      "url": "https://www.hollyspringsnc.us/Calendar.aspx?EID=16794&month=2&year=2027&day=27&calType=0",
+      "source": "hollysprings",
       "indoor": true,
-      "family_score": 90,
-      "why": "A planetarium show under the dome — a wow for space-curious kids; the dark can spook the littlest viewers.",
+      "family_score": 57,
+      "why": "An adult fitness class — a workout for parents, not a kids' outing.",
       "tags": [
-        "indoor",
-        "museum",
-        "planetarium"
+        "indoor"
+      ]
+    },
+    {
+      "id": "healthy-springs",
+      "title": "Healthy Springs",
+      "days": [],
+      "date": "2027-02-27",
+      "start": "10:00 AM",
+      "end": "2:00 PM",
+      "venue": "Hunt Recreation Center",
+      "city": "Holly Springs",
+      "cost": "",
+      "cost_condition": "",
+      "url": "https://www.hollyspringsnc.us/Calendar.aspx?EID=16560&month=2&year=2027&day=27&calType=0",
+      "source": "hollysprings",
+      "indoor": true,
+      "family_score": 57,
+      "why": "Worth a look if it fits your crew — details and pricing are on the listing.",
+      "tags": [
+        "indoor"
       ]
     },
     {
@@ -7386,6 +7674,28 @@
       ]
     },
     {
+      "id": "morehead-planetarium-science-center-s-presents-carolina-skie",
+      "title": "Morehead Planetarium & Science Center's presents Carolina Skies",
+      "days": [],
+      "date": "2027-02-28",
+      "start": "4:30 PM",
+      "end": "5:30 PM",
+      "venue": "250 East Franklin Street, Chapel Hill, NC 27514",
+      "city": "Chapel Hill",
+      "cost": "$14.95 for children 3yrs - 18yrs. $16.95 per Adult. …",
+      "cost_condition": "",
+      "url": "https://fun4raleighkids.com/calendar/eventdetail/196798/-/morehead-planetarium-science-center-s-presents-carolina-skies",
+      "source": "fun4raleighkids",
+      "indoor": true,
+      "family_score": 78,
+      "why": "A planetarium show under the dome — a wow for space-curious kids; the dark can spook the littlest viewers.",
+      "tags": [
+        "indoor",
+        "museum",
+        "planetarium"
+      ]
+    },
+    {
       "id": "character-skate-at-united-skates",
       "title": "Character Skate at United Skates",
       "days": [],
@@ -7394,7 +7704,7 @@
       "end": "",
       "venue": "2901 Trawick Rd, Raleigh, NC 27604",
       "city": "Raleigh",
-      "cost": "Admission $14 online or $16 at the door. Non Skating Chaperone Admission $4.",
+      "cost": "Admission $14 online or $16 at the door. …",
       "cost_condition": "",
       "url": "https://fun4raleighkids.com/calendar/eventdetail/192621/-/character-skate-at-united-skates",
       "source": "fun4raleighkids",
@@ -7415,7 +7725,7 @@
       "end": "",
       "venue": "2901 Trawick Rd, Raleigh, NC 27604",
       "city": "Raleigh",
-      "cost": "Admission $14 online or $16 at the door. Spectator Admission $4 Online or $5 at the door.",
+      "cost": "Admission $14 online or $16 at the door. …",
       "cost_condition": "",
       "url": "https://fun4raleighkids.com/calendar/eventdetail/192719/-/united-skates-sunday-funday",
       "source": "fun4raleighkids",
@@ -7461,28 +7771,6 @@
       "cost": "",
       "cost_condition": "",
       "url": "https://moreheadplanetarium.org/calendar/the-longest-night-a-winters-tale-167/",
-      "source": "morehead",
-      "indoor": true,
-      "family_score": 59,
-      "why": "A planetarium show under the dome — a wow for space-curious kids; the dark can spook the littlest viewers.",
-      "tags": [
-        "indoor",
-        "museum",
-        "planetarium"
-      ]
-    },
-    {
-      "id": "carolina-skies",
-      "title": "Carolina Skies",
-      "days": [],
-      "date": "2027-02-28",
-      "start": "4:30 PM",
-      "end": "5:30 PM",
-      "venue": "Morehead Planetarium & Science Center",
-      "city": "Chapel Hill",
-      "cost": "",
-      "cost_condition": "",
-      "url": "https://moreheadplanetarium.org/calendar/carolina-skies-572/",
       "source": "morehead",
       "indoor": true,
       "family_score": 59,
@@ -7556,27 +7844,6 @@
       "tags": [
         "class",
         "indoor"
-      ]
-    },
-    {
-      "id": "united-skates-friday-night-lights-glow-skate",
-      "title": "United Skates Friday Night Lights Glow Skate",
-      "days": [],
-      "date": "2027-03-05",
-      "start": "6:00 PM",
-      "end": "",
-      "venue": "2901 Trawick Rd, Raleigh, NC 27604",
-      "city": "Raleigh",
-      "cost": "Admission: $14 Online. $16 at the Door.",
-      "cost_condition": "",
-      "url": "https://fun4raleighkids.com/calendar/eventdetail/197445/-/united-skates-friday-night-lights-glow-skate",
-      "source": "fun4raleighkids",
-      "indoor": true,
-      "family_score": 72,
-      "why": "A holiday-season outing — festive and family-friendly; check the listing for what's included.",
-      "tags": [
-        "indoor",
-        "skating"
       ]
     },
     {
@@ -7654,7 +7921,7 @@
       "source": "hollysprings",
       "indoor": null,
       "family_score": 57,
-      "why": "Holly Springs Cultural Center hosts comedian Aaron Naylor at 7:30 on Friday, March 5.",
+      "why": "An adults' show — date-night material, not a family outing.",
       "tags": []
     },
     {
@@ -7754,47 +8021,11 @@
       "source": "raleighparent",
       "indoor": true,
       "family_score": 81,
-      "why": "Expo visitors in Raleigh get free admission to the fifth annual Women's Day Expo on Saturday, March 6.",
+      "why": "A grown-up expo — booths and browsing more than a kids' day out.",
       "tags": [
         "free",
         "indoor"
       ]
-    },
-    {
-      "id": "owl-pellet-study-at-annie-louise-wilkerson-nature-preserve",
-      "title": "Owl Pellet Study at Annie Louise Wilkerson Nature Preserve",
-      "days": [],
-      "date": "2027-03-06",
-      "start": "1:00 PM",
-      "end": "",
-      "venue": "5229 Awls Haven Drive, Raleigh, NC  27614",
-      "city": "Raleigh",
-      "cost": "$6",
-      "cost_condition": "",
-      "url": "https://fun4raleighkids.com/calendar/eventdetail/197351/-/owl-pellet-study-at-annie-louise-wilkerson-nature-preserve",
-      "source": "fun4raleighkids",
-      "indoor": null,
-      "family_score": 71,
-      "why": "Outdoor nature programming for kids — check the listing for ages and weather plans.",
-      "tags": []
-    },
-    {
-      "id": "twilight-walk-at-annie-louise-wilkerson-nature-preserve",
-      "title": "Twilight Walk at Annie Louise Wilkerson Nature Preserve",
-      "days": [],
-      "date": "2027-03-06",
-      "start": "6:30 PM",
-      "end": "",
-      "venue": "5229 Awls Haven Drive, Raleigh, NC  27614",
-      "city": "Raleigh",
-      "cost": "$3",
-      "cost_condition": "",
-      "url": "https://fun4raleighkids.com/calendar/eventdetail/197352/-/twilight-walk-at-annie-louise-wilkerson-nature-preserve",
-      "source": "fun4raleighkids",
-      "indoor": null,
-      "family_score": 71,
-      "why": "Outdoor nature programming for kids — check the listing for ages and weather plans.",
-      "tags": []
     },
     {
       "id": "cirque-de-vol-s-parents-night-out",
@@ -7905,7 +8136,7 @@
       "end": "",
       "venue": "2901 Trawick Rd, Raleigh, NC 27604",
       "city": "Raleigh",
-      "cost": "Admission $14 online or $16 at the door. Non Skating Chaperone Admission $4.",
+      "cost": "Admission $14 online or $16 at the door. …",
       "cost_condition": "",
       "url": "https://fun4raleighkids.com/calendar/eventdetail/192622/-/character-skate-at-united-skates",
       "source": "fun4raleighkids",
@@ -7926,7 +8157,7 @@
       "end": "",
       "venue": "2901 Trawick Rd, Raleigh, NC 27604",
       "city": "Raleigh",
-      "cost": "Admission $14 online or $16 at the door. Spectator Admission $4 Online or $5 at the door.",
+      "cost": "Admission $14 online or $16 at the door. …",
       "cost_condition": "",
       "url": "https://fun4raleighkids.com/calendar/eventdetail/192720/-/united-skates-sunday-funday",
       "source": "fun4raleighkids",
@@ -7983,27 +8214,6 @@
       ]
     },
     {
-      "id": "united-skates-friday-night-lights-glow-skate",
-      "title": "United Skates Friday Night Lights Glow Skate",
-      "days": [],
-      "date": "2027-03-12",
-      "start": "6:00 PM",
-      "end": "",
-      "venue": "2901 Trawick Rd, Raleigh, NC 27604",
-      "city": "Raleigh",
-      "cost": "Admission: $14 Online. $16 at the Door.",
-      "cost_condition": "",
-      "url": "https://fun4raleighkids.com/calendar/eventdetail/197446/-/united-skates-friday-night-lights-glow-skate",
-      "source": "fun4raleighkids",
-      "indoor": true,
-      "family_score": 72,
-      "why": "A holiday-season outing — festive and family-friendly; check the listing for what's included.",
-      "tags": [
-        "indoor",
-        "skating"
-      ]
-    },
-    {
       "id": "nashville-songwriters-at-dpac",
       "title": "Nashville Songwriters at DPAC",
       "days": [],
@@ -8018,7 +8228,7 @@
       "source": "raleighparent",
       "indoor": true,
       "family_score": 69,
-      "why": "Nashville Songwriters comes to DPAC in Durham at 7:30 on Friday, March 12 for an evening built around songwriters.",
+      "why": "A live-music outing — grown-up-leaning; fine for kids who enjoy shows.",
       "tags": [
         "indoor",
         "music",
@@ -8158,48 +8368,10 @@
       "source": "hollysprings",
       "indoor": true,
       "family_score": 57,
-      "why": "Milestone Moves is listed at the Hunt Recreation Center in Holly Springs on Friday, March 12 from 1:00 to 2:30.",
+      "why": "Programming aimed at older adults — not a kids' outing.",
       "tags": [
         "indoor"
       ]
-    },
-    {
-      "id": "yoga-with-weights",
-      "title": "Yoga with Weights",
-      "days": [],
-      "date": "2027-03-12",
-      "start": "12:00 PM",
-      "end": "1:00 PM",
-      "venue": "W.E. Hunt Center",
-      "city": "Holly Springs",
-      "cost": "",
-      "cost_condition": "",
-      "url": "https://www.hollyspringsnc.us/Calendar.aspx?EID=15344&month=3&year=2027&day=12&calType=0",
-      "source": "hollysprings",
-      "indoor": true,
-      "family_score": 51,
-      "why": "An adult fitness class — a workout for parents, not a kids' outing.",
-      "tags": [
-        "indoor"
-      ]
-    },
-    {
-      "id": "nature-journaling-in-nature-at-a-l-wilkerson-nature-preserve",
-      "title": "Nature Journaling in Nature at A.L. Wilkerson Nature Preserve",
-      "days": [],
-      "date": "2027-03-13",
-      "start": "10:00 AM",
-      "end": "",
-      "venue": "5229 Awls Haven Drive, Raleigh, NC  27614",
-      "city": "Raleigh",
-      "cost": "$4",
-      "cost_condition": "",
-      "url": "https://fun4raleighkids.com/calendar/eventdetail/197358/-/nature-journaling-in-nature-at-a-l-wilkerson-nature-preserve",
-      "source": "fun4raleighkids",
-      "indoor": null,
-      "family_score": 71,
-      "why": "Outdoor nature programming for kids — check the listing for ages and weather plans.",
-      "tags": []
     },
     {
       "id": "holly-springs-farmers-market-9-a-m-to-noon",
@@ -8292,7 +8464,7 @@
       "end": "",
       "venue": "2901 Trawick Rd, Raleigh, NC 27604",
       "city": "Raleigh",
-      "cost": "Admission $14 online or $16 at the door. Non Skating Chaperone Admission $4.",
+      "cost": "Admission $14 online or $16 at the door. …",
       "cost_condition": "",
       "url": "https://fun4raleighkids.com/calendar/eventdetail/192623/-/character-skate-at-united-skates",
       "source": "fun4raleighkids",
@@ -8313,165 +8485,13 @@
       "end": "",
       "venue": "2901 Trawick Rd, Raleigh, NC 27604",
       "city": "Raleigh",
-      "cost": "Admission $14 online or $16 at the door. Spectator Admission $4 Online or $5 at the door.",
+      "cost": "Admission $14 online or $16 at the door. …",
       "cost_condition": "",
       "url": "https://fun4raleighkids.com/calendar/eventdetail/192721/-/united-skates-sunday-funday",
       "source": "fun4raleighkids",
       "indoor": true,
       "family_score": 72,
       "why": "A roller-rink session — loud, fast fun; newer skaters do best at the family sessions.",
-      "tags": [
-        "indoor",
-        "skating"
-      ]
-    },
-    {
-      "id": "nc-museum-of-natural-sciences-live-animal-feeding-ocean-habi",
-      "title": "NC Museum of Natural Sciences Live Animal Feeding - Ocean Habitat",
-      "days": [],
-      "date": "2027-03-19",
-      "start": "10:45 AM",
-      "end": "",
-      "venue": "11 West Jones Street, Raleigh, NC 27601",
-      "city": "Raleigh",
-      "cost": "Free Admission",
-      "cost_condition": "",
-      "url": "https://fun4raleighkids.com/calendar/eventdetail/194668/-/nc-museum-of-natural-sciences-live-animal-feeding-ocean-habitat",
-      "source": "fun4raleighkids",
-      "indoor": true,
-      "family_score": 100,
-      "why": "Animals up close — short, free, and reliably a hit.",
-      "tags": [
-        "animals",
-        "free",
-        "indoor",
-        "museum"
-      ]
-    },
-    {
-      "id": "mini-mites-open-gym-at-peak-gymnastics",
-      "title": "Mini Mites Open Gym at Peak Gymnastics",
-      "days": [],
-      "date": "2027-03-19",
-      "start": "10:00 AM",
-      "end": "",
-      "venue": "6003 Old Jenks Road Apex, NC  27523",
-      "city": "Apex",
-      "cost": "$5",
-      "cost_condition": "",
-      "url": "https://fun4raleighkids.com/calendar/eventdetail/196499/-/mini-mites-open-gym-at-peak-gymnastics",
-      "source": "fun4raleighkids",
-      "indoor": true,
-      "family_score": 73,
-      "why": "Open-gym time on real equipment — a great energy burn; check the age window.",
-      "tags": [
-        "class",
-        "indoor"
-      ]
-    },
-    {
-      "id": "united-skates-friday-night-lights-glow-skate",
-      "title": "United Skates Friday Night Lights Glow Skate",
-      "days": [],
-      "date": "2027-03-19",
-      "start": "6:00 PM",
-      "end": "",
-      "venue": "2901 Trawick Rd, Raleigh, NC 27604",
-      "city": "Raleigh",
-      "cost": "Admission: $14 Online. $16 at the Door.",
-      "cost_condition": "",
-      "url": "https://fun4raleighkids.com/calendar/eventdetail/197447/-/united-skates-friday-night-lights-glow-skate",
-      "source": "fun4raleighkids",
-      "indoor": true,
-      "family_score": 72,
-      "why": "A holiday-season outing — festive and family-friendly; check the listing for what's included.",
-      "tags": [
-        "indoor",
-        "skating"
-      ]
-    },
-    {
-      "id": "super-rad-retro-lounge-s-kids-craft-event",
-      "title": "Super Rad Retro Lounge's Kids Craft Event",
-      "days": [],
-      "date": "2027-03-20",
-      "start": "12:00 PM",
-      "end": "",
-      "venue": "106 Glenwood Avenue, Raleigh, NC  27603",
-      "city": "Raleigh",
-      "cost": "Free Admission",
-      "cost_condition": "",
-      "url": "https://fun4raleighkids.com/calendar/eventdetail/197255/-/super-rad-retro-lounge-s-kids-craft-event",
-      "source": "fun4raleighkids",
-      "indoor": true,
-      "family_score": 97,
-      "why": "Hands-on make-and-take — kids leave with something they made; check for a supply fee or signup.",
-      "tags": [
-        "arts & crafts",
-        "free",
-        "indoor"
-      ]
-    },
-    {
-      "id": "superfun-saturday-at-halle-cultural-arts-center",
-      "title": "SuperFun Saturday at Halle Cultural Arts Center",
-      "days": [],
-      "date": "2027-03-20",
-      "start": "10:30 AM",
-      "end": "",
-      "venue": "237 N. Salem Street, Apex, NC 27502",
-      "city": "Apex",
-      "cost": "Free Admission",
-      "cost_condition": "",
-      "url": "https://fun4raleighkids.com/calendar/eventdetail/196275/-/superfun-saturday-at-halle-cultural-arts-center",
-      "source": "fun4raleighkids",
-      "indoor": true,
-      "family_score": 85,
-      "why": "Art browsing — free and pretty; best for kids who like to look and wander.",
-      "tags": [
-        "arts & crafts",
-        "free",
-        "indoor"
-      ]
-    },
-    {
-      "id": "artspace-open-studio",
-      "title": "Artspace Open Studio",
-      "days": [],
-      "date": "2027-03-21",
-      "start": "1:30 PM",
-      "end": "",
-      "venue": "201 East Davie Street, Raleigh, NC 27601",
-      "city": "Raleigh",
-      "cost": "Free with Registration",
-      "cost_condition": "",
-      "url": "https://fun4raleighkids.com/calendar/eventdetail/193130/-/artspace-open-studio",
-      "source": "fun4raleighkids",
-      "indoor": true,
-      "family_score": 81,
-      "why": "Art browsing — free and pretty; best for kids who like to look and wander.",
-      "tags": [
-        "arts & crafts",
-        "free",
-        "indoor"
-      ]
-    },
-    {
-      "id": "character-skate-at-united-skates",
-      "title": "Character Skate at United Skates",
-      "days": [],
-      "date": "2027-03-21",
-      "start": "1:00 PM",
-      "end": "",
-      "venue": "2901 Trawick Rd, Raleigh, NC 27604",
-      "city": "Raleigh",
-      "cost": "Admission $14 online or $16 at the door. Non Skating Chaperone Admission $4.",
-      "cost_condition": "",
-      "url": "https://fun4raleighkids.com/calendar/eventdetail/192624/-/character-skate-at-united-skates",
-      "source": "fun4raleighkids",
-      "indoor": true,
-      "family_score": 72,
-      "why": "Skating with costumed characters — the rink plus a photo op.",
       "tags": [
         "indoor",
         "skating"

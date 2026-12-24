@@ -68,7 +68,9 @@ revisiting sources or adding town-parks calendars.
   (outdoor evidence), None (none or conflicting) — app.js's strict
   `===` filters keep unknowns out of both Indoors and Outdoors.
   "church" requires word boundary minus address suffixes (CHURCH_RE) —
-  "Good Hope Church Rd" isn't a church.
+  "Good Hope Church Rd" isn't a church. OUTDOOR_HINTS are explicit
+  evidence only (park/trail/lake/farm/parade/amphitheatre/outdoor…) —
+  location words "downtown"/"plaza"/"the square" are not evidence.
 - `is_unconditional_free(cost)` — free only when every attendee is free:
   any `$>0`, fee/charge/price, or member/infant/under-N carve-out kills
   the `free` tag and free-claims in `why`. Condition text stays in `cost`.
