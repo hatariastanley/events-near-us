@@ -79,3 +79,9 @@ revisiting sources or adding town-parks calendars.
 - `clean_cost()` closes the scraper's 60-char mid-word truncations on a
   clause boundary with " …" (detect on raw length before whitespace
   collapse); "See listing" → empty cost / "Time TBA" start.
+- `split_cost_condition()` — pulls conditional-admission clauses
+  ("members are free", "free under 3") out of `cost` into the new
+  `cost_condition` field so the frontend renders a condition chip
+  (field name agreed with UX stream; key emitted on every event,
+  empty when unconditional). Clause split must not break `$18.62`
+  decimals — period boundary requires non-digit lookahead.

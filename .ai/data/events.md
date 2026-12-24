@@ -22,4 +22,8 @@ THE contract between the refresh pipeline and the frontend — the curated, rank
   (kept out of BOTH Indoors and Outdoors filters by app.js's `===` tests).
   `start:"All day"` marks true all-day events (was a 4AM→3:59AM sentinel).
   The `free` tag is only set when every attendee is free — conditional
-  admission keeps its condition text in `cost` but gets no tag.
+  admission gets no tag, and its carve-out text ("free under 3",
+  "members are free") lives in `cost_condition` (new field, emitted on
+  every event, empty string when unconditional) while `cost` keeps the
+  display price. Frontend chip fallbacks: `condition`, `admission_note`,
+  `charge_conditions`.

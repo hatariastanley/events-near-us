@@ -549,6 +549,26 @@ def is_unconditional_free(cost):
     return True
 
 
+def split_cost_condition(cost):
+    """Separate conditional-admission carve-outs ("members are free",
+    "free under 3") from the display price so the card can show a
+    condition chip. Returns (display_cost, condition)."""
+    c = (cost or "").strip()
+    if not c or is_unconditional_free(c) or "free" not in norm(c):
+        return c, ""
+    conds, rest = [], []
+    for part in re.split(r";\s*|,\s*|\.\s*(?!\d)", c):
+        part = part.strip()
+        if not part:
+            continue
+        (conds if "free" in norm(part) else rest).append(part)
+    if not conds:
+        return c, ""
+    display = ", ".join(rest)
+    condition = "; ".join(p[0].upper() + p[1:] for p in conds).rstrip(" .")
+    return display, condition
+
+
 def make_why(e):
     """One-sentence honest family sell for the card — names the real trade-off
     (cost, crowds, age fit, grown-up skew) rather than empty cheerleading.
@@ -881,6 +901,8 @@ def main():
             end = fmt_time(e.get("time_end", ""))
             if is_all_day_span(start, end):
                 start, end = "All day", ""  # sentinel window, not a real 4AM session
+            cost = clean_cost(e.get("cost", "")) or ("Free" if "free" in tags else "")
+            cost, cost_condition = split_cost_condition(cost)
             evt = {
                 "id": re.sub(r"[^a-z0-9]+", "-", norm(title)).strip("-")[:60],
                 "title": title,
@@ -890,7 +912,8 @@ def main():
                 "end": end,
                 "venue": e.get("venue", "") or info.get("venue", ""),
                 "city": e.get("city") or city or info.get("city", ""),
-                "cost": clean_cost(e.get("cost", "")) or ("Free" if "free" in tags else ""),
+                "cost": cost,
+                "cost_condition": cost_condition,
                 "url": e.get("url", ""),
                 "source": e.get("source", ""),
                 "indoor": False,
