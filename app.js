@@ -53,9 +53,8 @@ const FILTERS = {
   free: (e) => /free/i.test(e.cost || ""),
   outdoor: (e) => e.indoor === false,
   indoor: (e) => e.indoor === true,
-  // With a ZIP set, "nearby" shows all events; distance breaks score ties.
+  // With a ZIP set, "nearby" shows all events sorted by distance.
   nearby: (e) => home ? true : NEARBY_TOWNS.includes(e.city),
-  gentle: (e) => !(e.tags || []).includes("scary") && !(e.tags || []).includes("21+"),
 };
 
 let allEvents = [];
@@ -116,6 +115,10 @@ function cardHtml(e, dateStr, showDate = false) {
   const hasFreeTag = (e.tags || []).some((t) => /free/i.test(t));
   const costChip = e.cost && !(/free/i.test(e.cost) && hasFreeTag)
     ? `<span class="tag cost">${escapeHtml(e.cost)}</span>` : "";
+  // Admission conditions (membership/registration/etc.) — keep whatever the
+  // pipeline supplies under any of the condition field names.
+  const cond = e.cost_condition || e.condition || e.admission_note || e.charge_conditions || "";
+  const condChip = cond ? `<span class="tag condition">${escapeHtml(cond)}</span>` : "";
   const evtKey = eventKey(e, dateStr);
   window._evtMap[evtKey] = e;
   const dateLabel = showDate && dateStr ? `${escapeHtml(fmtCardDate(dateStr))} · ` : "";
@@ -125,7 +128,7 @@ function cardHtml(e, dateStr, showDate = false) {
       <h3>${escapeHtml(e.title)}</h3>
       <p class="meta">${dateLabel}<strong>${escapeHtml(time)}</strong>${place ? ` · ${escapeHtml(place)}` : ""}</p>
       ${e.why ? `<p class="why">${escapeHtml(e.why)}</p>` : ""}
-      <div class="tags">${distChip}${costChip}${(e.tags || []).map(tagChip).join("")}${link}</div>
+      <div class="tags">${distChip}${costChip}${condChip}${(e.tags || []).map(tagChip).join("")}${link}</div>
       ${calendarLinks(e, dateStr, evtKey)}
     </div>
   </article>`;
@@ -322,9 +325,14 @@ function downloadIcs(event, dateStr) {
 }
 
 function calendarLinks(event, dateStr, evtKey) {
+  const key = evtKey || eventKey(event, dateStr);
+  const times = event._showtimes && event._showtimes.length > 1 ? event._showtimes : null;
+  if (times) {
+    return `<div class="cal-links"><span class="cal-label">Save a showtime:</span>${times.map((t, i) =>
+      `<button type="button" class="cal-btn ics" data-evt-key="${escapeAttr(key)}" data-date="${escapeAttr(dateStr)}" data-slot="${i}" title="Download .ics for the ${escapeAttr(t.start || "TBA")} showing">📥 ${escapeHtml(t.start || "TBA")}</button>`).join("")}</div>`;
+  }
   const gcalUrl = buildGoogleCalUrl(event, dateStr);
   if (!gcalUrl) return "";
-  const key = evtKey || eventKey(event, dateStr);
   return `<div class="cal-links">
     <a href="${escapeAttr(gcalUrl)}" target="_blank" rel="noopener" class="cal-btn gcal" title="Add to Google Calendar">📅 Google</a>
     <button type="button" class="cal-btn ics" data-evt-key="${escapeAttr(key)}" data-date="${escapeAttr(dateStr)}" title="Download .ics for Apple/Outlook">📥 .ics</button>
@@ -336,8 +344,13 @@ window._evtMap = {};
 document.addEventListener("click", (ev) => {
   const btn = ev.target.closest(".cal-btn.ics[data-evt-key]");
   if (!btn) return;
-  const e = window._evtMap[btn.dataset.evtKey];
-  if (e) downloadIcs(e, btn.dataset.date);
+  let e = window._evtMap[btn.dataset.evtKey];
+  if (!e) return;
+  const slot = btn.dataset.slot;
+  if (slot != null && e._showtimes && e._showtimes[slot]) {
+    e = Object.assign({}, e, e._showtimes[slot]);
+  }
+  downloadIcs(e, btn.dataset.date);
 });
 
 function fmtDate(iso) {
@@ -438,11 +451,12 @@ function weekendOptionLabel(offset, dates) {
 
 function sortEventsForFilter(events, filter) {
   return events.sort((a, b) => {
-    if (b.family_score !== a.family_score) return b.family_score - a.family_score;
+    // Setting a ZIP is a distance-sort request — distance leads, score breaks ties.
     if (filter === "nearby" && home) {
-      return (eventDistanceMi(a) ?? 9999) - (eventDistanceMi(b) ?? 9999);
+      const d = (eventDistanceMi(a) ?? 9999) - (eventDistanceMi(b) ?? 9999);
+      if (d !== 0) return d;
     }
-    return 0;
+    return b.family_score - a.family_score;
   });
 }
 
@@ -495,9 +509,7 @@ function renderWeekend(offset, filter = "all") {
   empty.hidden = shown > 0;
   const count = document.getElementById("result-count");
   if (count) {
-    count.textContent = shown
-      ? `${shown} event${shown === 1 ? "" : "s"}${activeQuery ? ` matching “${activeQuery}”` : ""}`
-      : "";
+    count.textContent = `${shown} event${shown === 1 ? "" : "s"}${activeQuery ? ` matching “${activeQuery}”` : ""}`;
   }
 }
 
@@ -630,6 +642,10 @@ function bindRangeSelector() {
   select.addEventListener("change", () => {
     activeWeekend = parseInt(select.value, 10) || 0;
     renderWeekend(activeWeekend, activeFilter);
+    const bar = document.getElementById("control-bar");
+    const top = document.getElementById("events-root").getBoundingClientRect().top
+      + window.scrollY - (bar ? bar.offsetHeight : 0) - 8;
+    window.scrollTo(0, Math.max(0, top));
   });
 }
 
@@ -642,12 +658,22 @@ function setActiveChip(filter) {
   });
 }
 
+function clearZipState() {
+  home = null;
+  localStorage.removeItem("home");
+  document.getElementById("zip-input").value = "";
+  document.getElementById("zip-status").textContent = "";
+  document.getElementById("zip-clear").hidden = true;
+}
+
 function bindFilters() {
   document.getElementById("filters").addEventListener("click", (ev) => {
     const btn = ev.target.closest(".chip");
     if (!btn || btn.classList.contains("zip-btn")) return;
     setActiveChip(btn.dataset.filter);
     activeFilter = btn.dataset.filter;
+    // Leaving the distance view: drop the stored ZIP and stale sort text.
+    if (activeFilter !== "nearby" && home) clearZipState();
     renderWeekend(activeWeekend, activeFilter);
   });
 
@@ -684,11 +710,7 @@ function bindFilters() {
   });
 
   document.getElementById("zip-clear").addEventListener("click", () => {
-    home = null;
-    localStorage.removeItem("home");
-    document.getElementById("zip-input").value = "";
-    document.getElementById("zip-status").textContent = "";
-    document.getElementById("zip-clear").hidden = true;
+    clearZipState();
     renderWeekend(activeWeekend, activeFilter);
   });
 }
@@ -749,6 +771,12 @@ async function main() {
     } catch {
       woodcreekData = { events: [] };
     }
+    // Hide the Woodcreek tab entirely when nothing is upcoming (stale data).
+    const todayStart = new Date();
+    todayStart.setHours(0, 0, 0, 0);
+    const wcUpcoming = (woodcreekData.events || []).some(
+      (e) => e.date && new Date(e.date + "T23:59:59") >= todayStart);
+    document.querySelector('.tab[data-tab="woodcreek"]').hidden = !wcUpcoming;
 
     injectEventJsonLd();
     bindTabs();

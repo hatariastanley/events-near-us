@@ -148,6 +148,7 @@ body {
   font-size: 0.78rem;
   font-weight: 600;
   color: var(--ink-soft);
+  max-width: 360px;
 }
 
 /* ---------- Range selector ---------- */
@@ -410,6 +411,7 @@ main,
 .tag.caution { background: var(--tag-caution-bg); color: var(--tag-caution-ink); }
 .tag.distance { background: var(--tag-dist-bg); color: var(--tag-dist-ink); font-weight: 700; }
 .tag.cost { background: var(--tag-cost-bg); color: var(--tag-cost-ink); font-weight: 700; }
+.tag.condition { background: var(--paper-deep); color: var(--ink); }
 
 .event-link {
   margin-left: auto;
@@ -417,10 +419,11 @@ main,
   font-weight: 700;
   color: var(--accent);
   text-decoration: none;
-  border-bottom: 2px solid transparent;
+  padding-bottom: 1px;
+  border-bottom: 2px solid var(--accent);
 }
 
-.event-link:hover { border-bottom-color: var(--accent); }
+.event-link:hover { color: var(--accent-deep); border-bottom-color: var(--accent-deep); }
 .event-link:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
 
 .empty-state,
@@ -428,10 +431,13 @@ main,
   padding: 48px 0;
   text-align: center;
   color: var(--ink-soft);
+  max-width: 360px;
+  margin-inline: auto;
 }
 
 .day-empty {
-  margin: 0;
+  margin: 0 auto;
+  max-width: 360px;
   padding: 18px;
   border: 1px dashed var(--line);
   border-radius: var(--radius);
@@ -481,10 +487,18 @@ main,
 
 .cal-links {
   display: flex;
+  flex-wrap: wrap;
+  align-items: center;
   gap: 8px;
   margin-top: 10px;
   padding-top: 10px;
   border-top: 1px solid var(--line);
+}
+
+.cal-label {
+  font-size: 0.72rem;
+  font-weight: 600;
+  color: var(--ink-soft);
 }
 
 .cal-btn {
