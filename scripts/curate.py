@@ -162,7 +162,12 @@ def clean_title(t):
     t = re.sub(r"^\d{1,2}:\d{2}\s*[AP]M(\s*-\s*\d{1,2}:\d{2}\s*[AP]M)?\s*", "", t, flags=re.I)
     t = re.sub(r"\s*\d+(\.\d+)?\s*mi away.*$", "", t, flags=re.I)
     t = re.split(r"\s[•�]\s", t)[0]
-    return re.sub(r"\s+", " ", t).strip(" -–•")
+    t = re.sub(r"\s+", " ", t).strip(" -–•")
+    # Canonicalize "A vs. B" so reversed-source titles merge as one event.
+    m = re.match(r"^(.+?)\s+vs\.?\s+(.+)$", t, flags=re.I)
+    if m and m.group(2).lower() < m.group(1).lower():
+        t = f"{m.group(2).strip()} vs. {m.group(1).strip()}"
+    return t
 
 
 MONTHS = {m: i + 1 for i, m in enumerate(
@@ -437,8 +442,12 @@ INDOOR_HINTS = (
     "recreation center", "senior center", "cultural arts", "hunt center",
     "convention center", "exposition center", "open gym", "gymnastics",
     "united skates", "books", "home depot", "lowe", "collectibles",
-    "church", "dpac", "artspace", "in-store", "lounge",
+    "dpac", "artspace", "in-store", "lounge", "arena",
+    "lenovo center", "pnc arena",
 )
+# "church" alone also matches street addresses ("Good Hope Church Rd") —
+# require it not be followed by an address suffix.
+CHURCH_RE = re.compile(r"\bchurch\b(?!\s*(rd|road|ave|st|blvd|dr|drive|lane|area)\b)")
 OUTDOOR_HINTS = (
     " park", "hike", "trail", "lake", " farm", "parade", "garden",
     "arboretum", "amphitheatre", "amphitheater", "outdoor", "downtown",
@@ -448,13 +457,19 @@ OUTDOOR_HINTS = (
 
 
 def detect_indoor(e, source_info):
-    """True when the event is clearly indoors; used for the Indoors filter."""
+    """True when clearly indoors, False when clearly outdoors, None when
+    unknown — the Outdoors/Indoors filters only claim evidence either way."""
     if source_info.get("indoor"):
         return True
     text = norm(" ".join([e.get("title", ""), e.get("venue", ""), " ".join(e.get("tags", []))]))
-    if "indoor" in text:
+    has_in = ("indoor" in text or any(h in text for h in INDOOR_HINTS)
+              or bool(CHURCH_RE.search(text)))
+    has_out = "outdoor" in text or any(h in text for h in OUTDOOR_HINTS)
+    if has_in and not has_out:
         return True
-    return any(h in text for h in INDOOR_HINTS) and not any(h in text for h in OUTDOOR_HINTS)
+    if has_out and not has_in:
+        return False
+    return None
 
 
 # Descriptive tags added on top of the score-derived ones (display + future filters).
@@ -487,6 +502,18 @@ def fmt_time(value):
     return value
 
 
+def is_all_day_span(start, end):
+    """Detect 'all day' sentinel times like 4:00 AM -> 3:59 AM (a ~24h window
+    where the end wraps past midnight), which otherwise render as fake
+    4AM-to-4AM sessions."""
+    s, en = time_key(start), time_key(end)
+    if not s or not en:
+        return False
+    sm = int(s[:2]) * 60 + int(s[3:])
+    em = int(en[:2]) * 60 + int(en[3:])
+    return em <= sm and sm <= 6 * 60
+
+
 def clean_cost(s):
     """Tidy the cost string for display: fix the scraper's common typo and
     close its 60-char hard truncations on a clause boundary with an ellipsis.
@@ -508,6 +535,20 @@ def clean_cost(s):
     return s + " …"
 
 
+def is_unconditional_free(cost):
+    """True only when every attendee gets in free — "members are free" or
+    "free under 3" next to a real charge is admission, not free."""
+    c = norm(cost)
+    if "free" not in c:
+        return False
+    if re.search(r"\$\s*(?!0+(?:\.0+)?\b)\d|\bfee\b|\bcharge\b|\bprice\b|\bpaid\b", c):
+        return False
+    if re.search(r"(members?|non-members?|infants?|babies|kids?|children|adults?|military|seniors?|lap|paying)\b[^.;:!?]*\bfree\b"
+                 r"|\bfree\b[^.;:!?]*(under|members?|infants?|babies|lap|paying|with membership)", c):
+        return False
+    return True
+
+
 def make_why(e):
     """One-sentence honest family sell for the card — names the real trade-off
     (cost, crowds, age fit, grown-up skew) rather than empty cheerleading.
@@ -517,7 +558,7 @@ def make_why(e):
     text = norm(" ".join([e.get("title", ""), e.get("venue", "")]))
     cost = norm(e.get("cost", ""))
     tag_set = {norm(t) for t in e.get("tags", [])}
-    free = "free" in cost or "free" in tag_set
+    free = is_unconditional_free(e.get("cost", "")) or "free" in tag_set
     src = e.get("source", "")
 
     def has(*pats):
@@ -529,7 +570,7 @@ def make_why(e):
     if has(r"^(mini )?birthday party"):
         return "A party-booking slot at the museum, not a drop-in event — keep scrolling unless you're planning one."
     if has(r"museum admission"):
-        return "Straight-up admission to the kids' museum — no special program, just hands-on exhibits all day."
+        return f"Straight-up admission to {e.get('venue') or 'the museum'} — no special program, just hands-on exhibits all day."
 
     # Hard age gates in title, cost, or tags
     if "21+" in tag_set or re.search(r"(18|21)\s*\+|ages?\s*(18|21)", text) or re.search(r"(18|21)\s*\+|ages?\s*(18|21)", cost):
@@ -673,7 +714,8 @@ def make_why(e):
     if has(r"science"):
         return "Hands-on science — indoor learning that doesn't feel like school."
     if has(r"\barts?\b|exhibit|gallery|open studio|reception"):
-        return "Art browsing — free and pretty; best for kids who like to look and wander."
+        return "Art browsing — free and pretty; best for kids who like to look and wander." if free else \
+            "Art browsing — best for kids who like to look and wander; check admission on the listing."
     if has(r"museum"):
         return "A museum visit — indoor, hands-on, and easy to stretch or shorten."
     if has(r"workshop|class"):
@@ -835,13 +877,17 @@ def main():
                 continue
             seen.add(key)
             info = SOURCE_VENUE_INFO.get(e.get("source", ""), {})
+            start = fmt_time(e.get("time_hint", ""))
+            end = fmt_time(e.get("time_end", ""))
+            if is_all_day_span(start, end):
+                start, end = "All day", ""  # sentinel window, not a real 4AM session
             evt = {
                 "id": re.sub(r"[^a-z0-9]+", "-", norm(title)).strip("-")[:60],
                 "title": title,
                 "days": day_list,
                 "date": date_iso,
-                "start": fmt_time(e.get("time_hint", "")) or "Time TBA",
-                "end": fmt_time(e.get("time_end", "")),
+                "start": start or "Time TBA",
+                "end": end,
                 "venue": e.get("venue", "") or info.get("venue", ""),
                 "city": e.get("city") or city or info.get("city", ""),
                 "cost": clean_cost(e.get("cost", "")) or ("Free" if "free" in tags else ""),
@@ -853,6 +899,8 @@ def main():
                 "tags": sorted(tags),
             }
             evt["tags"] = sorted(set(evt["tags"]) | extra_tags(evt))
+            if "free" in evt["tags"] and not is_unconditional_free(evt["cost"]):
+                evt["tags"] = sorted(set(evt["tags"]) - {"free"})
             evt["indoor"] = detect_indoor(evt, info)
             if evt["indoor"]:
                 evt["tags"] = sorted(set(evt["tags"]) | {"indoor"})

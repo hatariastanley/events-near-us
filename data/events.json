@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T00:14:35-05:00",
+  "generated_at": "2026-12-24T00:32:06-05:00",
   "weekend": {
     "fri": "2026-12-25",
     "sat": "2026-12-26",
@@ -25,7 +25,7 @@
       "cost": "",
       "url": "https://rt.kidsoutandabout.com/view/events/next-weekend-view",
       "source": "kidsoutandabout",
-      "indoor": false,
+      "indoor": null,
       "family_score": 61,
       "why": "A roundup link to next weekend's listings — a handy fallback when this list runs thin.",
       "tags": []
@@ -329,7 +329,7 @@
       "cost": "",
       "url": "https://raleighparent.com/event/north-carolina-chinese-lantern-festival-on-dec-26-2026/",
       "source": "raleighparent",
-      "indoor": false,
+      "indoor": null,
       "family_score": 76,
       "why": "A walk-through lantern festival — gorgeous after dark; it's ticketed and it draws crowds.",
       "tags": [
@@ -350,7 +350,7 @@
       "cost": "",
       "url": "https://raleighparent.com/event/north-carolina-chinese-lantern-festival-on-dec-26-2026-Z7r9jZ/",
       "source": "raleighparent",
-      "indoor": false,
+      "indoor": null,
       "family_score": 76,
       "why": "A walk-through lantern festival — gorgeous after dark; it's ticketed and it draws crowds.",
       "tags": [
@@ -392,7 +392,7 @@
       "cost": "$45, 12+ years of age. Bring a friend …",
       "url": "https://raleighparent.com/event/sewing-level-1-get-to-know-your-sewing-machine-on-dec-26-2026/",
       "source": "raleighparent",
-      "indoor": false,
+      "indoor": null,
       "family_score": 75,
       "why": "Hands-on make-and-take — kids leave with something they made; check for a supply fee or signup.",
       "tags": [
@@ -485,8 +485,8 @@
       "tags": []
     },
     {
-      "id": "pittsburgh-penguins-vs-carolina-hurricanes",
-      "title": "Pittsburgh Penguins vs. Carolina Hurricanes",
+      "id": "carolina-hurricanes-vs-pittsburgh-penguins",
+      "title": "Carolina Hurricanes vs. Pittsburgh Penguins",
       "days": [
         "sat"
       ],
@@ -498,31 +498,11 @@
       "cost": "$94",
       "url": "https://raleighparent.com/event/pittsburgh-penguins-vs-carolina-hurricanes-on-dec-26-2026/",
       "source": "raleighparent",
-      "indoor": false,
+      "indoor": true,
       "family_score": 69,
       "why": "NHL hockey — big crowd energy; mind ticket prices and game length for little fans.",
       "tags": [
-        "sports"
-      ]
-    },
-    {
-      "id": "carolina-hurricanes-vs-pittsburgh-penguins",
-      "title": "Carolina Hurricanes vs. Pittsburgh Penguins",
-      "days": [
-        "sat"
-      ],
-      "date": "2026-12-26",
-      "start": "7:00 PM",
-      "end": "",
-      "venue": "Lenovo Center, Raleigh",
-      "city": "Raleigh",
-      "cost": "",
-      "url": "https://raleighparent.com/event/carolina-hurricanes-vs-pittsburgh-penguins-on-dec-26-2026/",
-      "source": "raleighparent",
-      "indoor": false,
-      "family_score": 69,
-      "why": "NHL hockey — big crowd energy; mind ticket prices and game length for little fans.",
-      "tags": [
+        "indoor",
         "sports"
       ]
     },
@@ -540,7 +520,7 @@
       "cost": "$32.99 - $184.99",
       "url": "https://raleighparent.com/event/rb-bingo-the-day-after-christmas-on-dec-26-2026/",
       "source": "raleighparent",
-      "indoor": false,
+      "indoor": null,
       "family_score": 68,
       "why": "An adults' show — date-night material, not a family outing.",
       "tags": [
@@ -554,8 +534,8 @@
         "sat"
       ],
       "date": "2026-12-26",
-      "start": "4:00 AM",
-      "end": "3:59 AM",
+      "start": "All day",
+      "end": "",
       "venue": "Marbles Kids Museum",
       "city": "Raleigh",
       "cost": "",
@@ -563,7 +543,7 @@
       "source": "marbles",
       "indoor": true,
       "family_score": 51,
-      "why": "Straight-up admission to the kids' museum — no special program, just hands-on exhibits all day.",
+      "why": "Straight-up admission to Marbles Kids Museum — no special program, just hands-on exhibits all day.",
       "tags": [
         "indoor",
         "museum"
@@ -576,8 +556,8 @@
         "sat"
       ],
       "date": "2026-12-26",
-      "start": "4:00 AM",
-      "end": "3:59 AM",
+      "start": "All day",
+      "end": "",
       "venue": "Marbles Kids Museum",
       "city": "Raleigh",
       "cost": "",
@@ -1024,7 +1004,7 @@
       "cost": "$54",
       "url": "https://raleighparent.com/event/sparkly-new-year-diy-nail-polish-workshop-on-dec-27-2026/",
       "source": "raleighparent",
-      "indoor": false,
+      "indoor": null,
       "family_score": 79,
       "why": "Hands-on make-and-take — kids leave with something they made; check for a supply fee or signup.",
       "tags": [
@@ -1069,7 +1049,7 @@
       "cost": "",
       "url": "https://raleighparent.com/event/gypsy-jam-with-chris-bennett-on-dec-27-2026/",
       "source": "raleighparent",
-      "indoor": false,
+      "indoor": null,
       "family_score": 73,
       "why": "A live-music outing — grown-up-leaning; fine for kids who enjoy shows.",
       "tags": [
@@ -1132,7 +1112,7 @@
       "cost": "See Menu",
       "url": "https://fun4raleighkids.com/calendar/eventdetail/196735/-/holidays-at-the-crooked-hammock",
       "source": "fun4raleighkids",
-      "indoor": false,
+      "indoor": null,
       "family_score": 73,
       "why": "A holiday-season outing — festive and family-friendly; check the listing for what's included.",
       "tags": []
@@ -1210,8 +1190,8 @@
         "sun"
       ],
       "date": "2026-12-27",
-      "start": "4:00 AM",
-      "end": "3:59 AM",
+      "start": "All day",
+      "end": "",
       "venue": "Marbles Kids Museum",
       "city": "Raleigh",
       "cost": "",
@@ -1219,7 +1199,7 @@
       "source": "marbles",
       "indoor": true,
       "family_score": 51,
-      "why": "Straight-up admission to the kids' museum — no special program, just hands-on exhibits all day.",
+      "why": "Straight-up admission to Marbles Kids Museum — no special program, just hands-on exhibits all day.",
       "tags": [
         "indoor",
         "museum"
@@ -1232,8 +1212,8 @@
         "sun"
       ],
       "date": "2026-12-27",
-      "start": "4:00 AM",
-      "end": "3:59 AM",
+      "start": "All day",
+      "end": "",
       "venue": "Marbles Kids Museum",
       "city": "Raleigh",
       "cost": "",
@@ -1447,6 +1427,29 @@
       ]
     },
     {
+      "id": "wild-rescue-3d",
+      "title": "Wild Rescue 3D",
+      "days": [
+        "sun"
+      ],
+      "date": "2026-12-27",
+      "start": "12:00 PM",
+      "end": "12:45 PM",
+      "venue": "Marbles Kids Museum",
+      "city": "Raleigh",
+      "cost": "",
+      "url": "https://marbleskidsmuseum.org/event/49181/",
+      "source": "marbles",
+      "indoor": true,
+      "family_score": 45,
+      "why": "A short museum documentary in 3D — an easy add-on to a Marbles visit.",
+      "tags": [
+        "indoor",
+        "movies",
+        "museum"
+      ]
+    },
+    {
       "id": "community-lantern-parade-2027",
       "title": "Community Lantern Parade 2027",
       "days": [],
@@ -1537,7 +1540,7 @@
       "cost": "$35 per person",
       "url": "https://fun4raleighkids.com/calendar/eventdetail/197124/-/mad-splatter-s-drop-n-paint-kids-day-mad-splatter-room",
       "source": "fun4raleighkids",
-      "indoor": false,
+      "indoor": null,
       "family_score": 83,
       "why": "Hands-on make-and-take — kids leave with something they made; check for a supply fee or signup.",
       "tags": [
@@ -1616,7 +1619,7 @@
       "cost": "Free Admission",
       "url": "https://fun4raleighkids.com/calendar/eventdetail/147591/-/kwanzaa-fest",
       "source": "fun4raleighkids",
-      "indoor": false,
+      "indoor": null,
       "family_score": 81,
       "why": "A free community Kwanzaa celebration — music, tradition, and all ages welcome.",
       "tags": [
@@ -1695,7 +1698,7 @@
       "cost": "$5.00 - $82.16",
       "url": "https://raleighparent.com/event/red-grant-on-jan-1-2027/",
       "source": "raleighparent",
-      "indoor": false,
+      "indoor": null,
       "family_score": 63,
       "why": "An adults' show — date-night material, not a family outing.",
       "tags": []
@@ -1731,7 +1734,7 @@
       "cost": "",
       "url": "https://raleighnc.gov/engage-city/events/new-years-day-1",
       "source": "raleighnc",
-      "indoor": false,
+      "indoor": null,
       "family_score": 53,
       "why": "Worth a look if it fits your crew — details and pricing are on the listing.",
       "tags": []
@@ -2011,7 +2014,7 @@
       "cost": "$60/per kid. Additional siblings only $45.",
       "url": "https://fun4raleighkids.com/calendar/eventdetail/193798/-/cirque-de-vol-s-parents-night-out",
       "source": "fun4raleighkids",
-      "indoor": false,
+      "indoor": null,
       "family_score": 69,
       "why": "Drop-off kids' fun — games and supervision while parents get a night off; register ahead.",
       "tags": []
@@ -2162,8 +2165,8 @@
       "title": "Museum Admission",
       "days": [],
       "date": "2027-01-02",
-      "start": "4:00 AM",
-      "end": "3:59 AM",
+      "start": "All day",
+      "end": "",
       "venue": "Marbles Kids Museum",
       "city": "Raleigh",
       "cost": "",
@@ -2171,7 +2174,7 @@
       "source": "marbles",
       "indoor": true,
       "family_score": 51,
-      "why": "Straight-up admission to the kids' museum — no special program, just hands-on exhibits all day.",
+      "why": "Straight-up admission to Marbles Kids Museum — no special program, just hands-on exhibits all day.",
       "tags": [
         "indoor",
         "museum"
@@ -2229,7 +2232,7 @@
       "cost": "Free, 18+ yrs. Please RSVP",
       "url": "https://raleighparent.com/event/yarn-habit-on-jan-3-2027/",
       "source": "raleighparent",
-      "indoor": false,
+      "indoor": null,
       "family_score": 87,
       "why": "Adults only per the listing — one for the sitter list.",
       "tags": [
@@ -2332,7 +2335,7 @@
       "cost": "See Menu",
       "url": "https://fun4raleighkids.com/calendar/eventdetail/196736/-/holidays-at-the-crooked-hammock",
       "source": "fun4raleighkids",
-      "indoor": false,
+      "indoor": null,
       "family_score": 73,
       "why": "A holiday-season outing — festive and family-friendly; check the listing for what's included.",
       "tags": []
@@ -2349,7 +2352,7 @@
       "cost": "$40 per player",
       "url": "https://fun4raleighkids.com/calendar/eventdetail/196836/-/carolina-one-triangle-girls-basketball-winter-skills-competition-clinic",
       "source": "fun4raleighkids",
-      "indoor": false,
+      "indoor": null,
       "family_score": 73,
       "why": "A skills clinic for kids who play — instruction more than spectacle.",
       "tags": [
@@ -2450,9 +2453,9 @@
       "cost": "",
       "url": "https://www.wake.gov/events/wake-forest-guild-artists-exhibit",
       "source": "wakegov",
-      "indoor": false,
+      "indoor": null,
       "family_score": 57,
-      "why": "Art browsing — free and pretty; best for kids who like to look and wander.",
+      "why": "Art browsing — best for kids who like to look and wander; check admission on the listing.",
       "tags": [
         "arts & crafts"
       ]
@@ -2469,7 +2472,7 @@
       "cost": "",
       "url": "https://www.wake.gov/events/abc-craft-and-learn-665",
       "source": "wakegov",
-      "indoor": false,
+      "indoor": null,
       "family_score": 51,
       "why": "Hands-on make-and-take — kids leave with something they made; check for a supply fee or signup.",
       "tags": [
@@ -2488,7 +2491,7 @@
       "cost": "",
       "url": "https://www.wake.gov/events/craft-it-paint-birdhouse",
       "source": "wakegov",
-      "indoor": false,
+      "indoor": null,
       "family_score": 51,
       "why": "Hands-on make-and-take — kids leave with something they made; check for a supply fee or signup.",
       "tags": [
@@ -2500,8 +2503,8 @@
       "title": "Museum Admission",
       "days": [],
       "date": "2027-01-03",
-      "start": "4:00 AM",
-      "end": "3:59 AM",
+      "start": "All day",
+      "end": "",
       "venue": "Marbles Kids Museum",
       "city": "Raleigh",
       "cost": "",
@@ -2509,7 +2512,7 @@
       "source": "marbles",
       "indoor": true,
       "family_score": 51,
-      "why": "Straight-up admission to the kids' museum — no special program, just hands-on exhibits all day.",
+      "why": "Straight-up admission to Marbles Kids Museum — no special program, just hands-on exhibits all day.",
       "tags": [
         "indoor",
         "museum"
@@ -2590,7 +2593,7 @@
       "cost": "$30 for members. $35 for non-members. …",
       "url": "https://fun4raleighkids.com/calendar/eventdetail/193788/-/parents-night-out-with-triangle-rock-club-morrisville",
       "source": "fun4raleighkids",
-      "indoor": false,
+      "indoor": null,
       "family_score": 73,
       "why": "Drop-off kids' fun — games and supervision while parents get a night off; register ahead.",
       "tags": []
@@ -2774,7 +2777,7 @@
       "cost": "FREE",
       "url": "https://raleighparent.com/event/closing-reception-behind-the-studio-community-exhibition-on-jan-9-2027/",
       "source": "raleighparent",
-      "indoor": false,
+      "indoor": null,
       "family_score": 81,
       "why": "Art browsing — free and pretty; best for kids who like to look and wander.",
       "tags": [
@@ -2815,7 +2818,7 @@
       "cost": "Free with Registration",
       "url": "https://fun4raleighkids.com/calendar/eventdetail/196918/-/open-house-at-worldkids-school-north-raleigh",
       "source": "fun4raleighkids",
-      "indoor": false,
+      "indoor": null,
       "family_score": 81,
       "why": "A school open house — mainly useful if you're shopping for schools.",
       "tags": [
@@ -2874,7 +2877,7 @@
       "cost": "$6 to $10",
       "url": "https://raleighparent.com/event/emancipation-day-trolley-oberlin-village-tour-on-jan-9-2027/",
       "source": "raleighparent",
-      "indoor": false,
+      "indoor": null,
       "family_score": 75,
       "why": "A guided local-history tour — best for kids old enough to enjoy the stories.",
       "tags": [
@@ -3180,7 +3183,7 @@
       "cost": "See Menu",
       "url": "https://fun4raleighkids.com/calendar/eventdetail/196737/-/holidays-at-the-crooked-hammock",
       "source": "fun4raleighkids",
-      "indoor": false,
+      "indoor": null,
       "family_score": 73,
       "why": "A holiday-season outing — festive and family-friendly; check the listing for what's included.",
       "tags": []
@@ -3299,7 +3302,7 @@
       "cost": "$30 for members. $35 for non-members. …",
       "url": "https://fun4raleighkids.com/calendar/eventdetail/193789/-/parents-night-out-with-triangle-rock-club-morrisville",
       "source": "fun4raleighkids",
-      "indoor": false,
+      "indoor": null,
       "family_score": 73,
       "why": "Drop-off kids' fun — games and supervision while parents get a night off; register ahead.",
       "tags": []
@@ -3358,7 +3361,7 @@
       "cost": "",
       "url": "https://www.hollyspringsnc.us/Calendar.aspx?EID=15283&month=1&year=2027&day=15&calType=0",
       "source": "hollysprings",
-      "indoor": false,
+      "indoor": null,
       "family_score": 57,
       "why": "An adult fitness class — a workout for parents, not a kids' outing.",
       "tags": [
@@ -3455,7 +3458,7 @@
       "cost": "FREE",
       "url": "https://raleighparent.com/event/mlk-dreamfest-tellebration-on-jan-16-2027/",
       "source": "raleighparent",
-      "indoor": false,
+      "indoor": null,
       "family_score": 85,
       "why": "A live storytelling show — quiet, captivating, and best for kids who love a good tale.",
       "tags": [
@@ -3475,7 +3478,7 @@
       "cost": "FREE",
       "url": "https://raleighparent.com/event/donna-washington-one-woman-storytelling-show-on-jan-16-2027/",
       "source": "raleighparent",
-      "indoor": false,
+      "indoor": null,
       "family_score": 85,
       "why": "A live storytelling show — quiet, captivating, and best for kids who love a good tale.",
       "tags": [
@@ -3639,7 +3642,7 @@
       "cost": "$45 per adult and child pair. …",
       "url": "https://fun4raleighkids.com/calendar/eventdetail/196771/-/poe-center-presents-guy-talk-puberty-workshop-for-sons-and-their-parent-trusted-adult",
       "source": "fun4raleighkids",
-      "indoor": false,
+      "indoor": null,
       "family_score": 69,
       "why": "A parent-and-kid health workshop — useful stuff, but it's a talk, not playtime.",
       "tags": [
@@ -3823,7 +3826,7 @@
       "cost": "See Menu",
       "url": "https://fun4raleighkids.com/calendar/eventdetail/196738/-/holidays-at-the-crooked-hammock",
       "source": "fun4raleighkids",
-      "indoor": false,
+      "indoor": null,
       "family_score": 73,
       "why": "A holiday-season outing — festive and family-friendly; check the listing for what's included.",
       "tags": []
@@ -3984,7 +3987,7 @@
       "cost": "$50 per child",
       "url": "https://fun4raleighkids.com/calendar/eventdetail/193182/-/dandelion-learning-collaborative-day-camp",
       "source": "fun4raleighkids",
-      "indoor": false,
+      "indoor": null,
       "family_score": 73,
       "why": "A school-break day camp — drop-off coverage with activities; registration required.",
       "tags": [
@@ -4023,7 +4026,7 @@
       "cost": "$30 for members. $35 for non-members. …",
       "url": "https://fun4raleighkids.com/calendar/eventdetail/193790/-/parents-night-out-with-triangle-rock-club-morrisville",
       "source": "fun4raleighkids",
-      "indoor": false,
+      "indoor": null,
       "family_score": 73,
       "why": "Drop-off kids' fun — games and supervision while parents get a night off; register ahead.",
       "tags": []
@@ -4040,7 +4043,7 @@
       "cost": "$10 Tickets",
       "url": "https://raleighparent.com/event/broughton-play4kay-10th-annual-game-benefiting-the-kay-yow-cancer-fund-on-jan-22-2027/",
       "source": "raleighparent",
-      "indoor": false,
+      "indoor": null,
       "family_score": 69,
       "why": "A live game — crowd energy on a budget; check the start time for school nights.",
       "tags": [
@@ -4059,11 +4062,12 @@
       "cost": "",
       "url": "https://raleighparent.com/event/the-red-clay-strays-on-jan-22-2027/",
       "source": "raleighparent",
-      "indoor": false,
+      "indoor": true,
       "family_score": 69,
       "why": "A live-music outing — grown-up-leaning; fine for kids who enjoy shows.",
       "tags": [
-        "arts & crafts"
+        "arts & crafts",
+        "indoor"
       ]
     },
     {
@@ -4140,7 +4144,7 @@
       "cost": "FREE",
       "url": "https://raleighparent.com/event/knitted-knockers-volunteer-knitting-class-on-jan-23-2027/",
       "source": "raleighparent",
-      "indoor": false,
+      "indoor": null,
       "family_score": 87,
       "why": "A volunteer crafting circle — for grown-ups who knit, not a kids' class.",
       "tags": [
@@ -4279,7 +4283,7 @@
       "cost": "$45 per adult and child pair. …",
       "url": "https://fun4raleighkids.com/calendar/eventdetail/196770/-/poe-center-presents-vaping-101-family-edition",
       "source": "fun4raleighkids",
-      "indoor": false,
+      "indoor": null,
       "family_score": 69,
       "why": "A parent-and-kid health workshop — useful stuff, but it's a talk, not playtime.",
       "tags": []
@@ -4501,7 +4505,7 @@
       "cost": "$32.95 - $108.18",
       "url": "https://raleighparent.com/event/golden-girls-drag-brunch-on-jan-24-2027/",
       "source": "raleighparent",
-      "indoor": false,
+      "indoor": null,
       "family_score": 63,
       "why": "An adults' show — date-night material, not a family outing.",
       "tags": []
@@ -4581,7 +4585,7 @@
       "cost": "$22.60",
       "url": "https://raleighparent.com/event/an-evening-with-tanasi-on-jan-29-2027/",
       "source": "raleighparent",
-      "indoor": false,
+      "indoor": null,
       "family_score": 73,
       "why": "A live-music outing — grown-up-leaning; fine for kids who enjoy shows.",
       "tags": []
@@ -4618,7 +4622,7 @@
       "cost": "$30 for members. $35 for non-members. …",
       "url": "https://fun4raleighkids.com/calendar/eventdetail/193791/-/parents-night-out-with-triangle-rock-club-morrisville",
       "source": "fun4raleighkids",
-      "indoor": false,
+      "indoor": null,
       "family_score": 73,
       "why": "Drop-off kids' fun — games and supervision while parents get a night off; register ahead.",
       "tags": []
@@ -4657,7 +4661,7 @@
       "cost": "",
       "url": "https://raleighparent.com/event/gasolina-party-18-on-jan-29-2027/",
       "source": "raleighparent",
-      "indoor": false,
+      "indoor": null,
       "family_score": 69,
       "why": "Adults only per the listing — one for the sitter list.",
       "tags": []
@@ -4716,7 +4720,7 @@
       "cost": "",
       "url": "https://www.hollyspringsnc.us/Calendar.aspx?EID=15285&month=1&year=2027&day=29&calType=0",
       "source": "hollysprings",
-      "indoor": false,
+      "indoor": null,
       "family_score": 57,
       "why": "An adult fitness class — a workout for parents, not a kids' outing.",
       "tags": [
@@ -5222,7 +5226,7 @@
       "cost": "$30 for members. $35 for non-members. …",
       "url": "https://fun4raleighkids.com/calendar/eventdetail/193792/-/parents-night-out-with-triangle-rock-club-morrisville",
       "source": "fun4raleighkids",
-      "indoor": false,
+      "indoor": null,
       "family_score": 73,
       "why": "Drop-off kids' fun — games and supervision while parents get a night off; register ahead.",
       "tags": []
@@ -5281,7 +5285,7 @@
       "cost": "",
       "url": "https://www.hollyspringsnc.us/Calendar.aspx?EID=15286&month=2&year=2027&day=5&calType=0",
       "source": "hollysprings",
-      "indoor": false,
+      "indoor": null,
       "family_score": 57,
       "why": "An adult fitness class — a workout for parents, not a kids' outing.",
       "tags": [
@@ -5478,7 +5482,7 @@
       "cost": "$60/per kid. Additional siblings only $45.",
       "url": "https://fun4raleighkids.com/calendar/eventdetail/193799/-/cirque-de-vol-s-parents-night-out",
       "source": "fun4raleighkids",
-      "indoor": false,
+      "indoor": null,
       "family_score": 69,
       "why": "Drop-off kids' fun — games and supervision while parents get a night off; register ahead.",
       "tags": []
@@ -5784,7 +5788,7 @@
       "cost": "$30 for members. $35 for non-members. …",
       "url": "https://fun4raleighkids.com/calendar/eventdetail/193793/-/parents-night-out-with-triangle-rock-club-morrisville",
       "source": "fun4raleighkids",
-      "indoor": false,
+      "indoor": null,
       "family_score": 73,
       "why": "Drop-off kids' fun — games and supervision while parents get a night off; register ahead.",
       "tags": []
@@ -5822,7 +5826,7 @@
       "cost": "$109 per child",
       "url": "https://fun4raleighkids.com/calendar/eventdetail/194035/-/school-house-of-wonders-discovery-day-camp-at-whispering-pines",
       "source": "fun4raleighkids",
-      "indoor": false,
+      "indoor": null,
       "family_score": 67,
       "why": "A school-break day camp — drop-off coverage with activities; registration required.",
       "tags": [
@@ -5904,7 +5908,7 @@
       "cost": "",
       "url": "https://www.hollyspringsnc.us/Calendar.aspx?EID=15287&month=2&year=2027&day=12&calType=0",
       "source": "hollysprings",
-      "indoor": false,
+      "indoor": null,
       "family_score": 57,
       "why": "An adult fitness class — a workout for parents, not a kids' outing.",
       "tags": [
@@ -6454,7 +6458,7 @@
       "cost": "",
       "url": "https://www.hollyspringsnc.us/Calendar.aspx?EID=15288&month=2&year=2027&day=19&calType=0",
       "source": "hollysprings",
-      "indoor": false,
+      "indoor": null,
       "family_score": 57,
       "why": "An adult fitness class — a workout for parents, not a kids' outing.",
       "tags": [
@@ -6511,7 +6515,7 @@
       "cost": "",
       "url": "https://www.hollyspringsnc.us/Calendar.aspx?EID=16783&month=2&year=2027&day=19&calType=0",
       "source": "hollysprings",
-      "indoor": false,
+      "indoor": null,
       "family_score": 57,
       "why": "Worth a look if it fits your crew — details and pricing are on the listing.",
       "tags": []
@@ -7003,7 +7007,7 @@
       "cost": "",
       "url": "https://www.hollyspringsnc.us/Calendar.aspx?EID=15289&month=2&year=2027&day=26&calType=0",
       "source": "hollysprings",
-      "indoor": false,
+      "indoor": null,
       "family_score": 57,
       "why": "An adult fitness class — a workout for parents, not a kids' outing.",
       "tags": [
@@ -7486,7 +7490,7 @@
       "cost": "",
       "url": "https://www.hollyspringsnc.us/Calendar.aspx?EID=15290&month=3&year=2027&day=5&calType=0",
       "source": "hollysprings",
-      "indoor": false,
+      "indoor": null,
       "family_score": 57,
       "why": "An adult fitness class — a workout for parents, not a kids' outing.",
       "tags": [
@@ -7543,7 +7547,7 @@
       "cost": "",
       "url": "https://www.hollyspringsnc.us/Calendar.aspx?EID=16086&month=3&year=2027&day=5&calType=0",
       "source": "hollysprings",
-      "indoor": false,
+      "indoor": null,
       "family_score": 57,
       "why": "An adults' show — date-night material, not a family outing.",
       "tags": []
@@ -7658,7 +7662,7 @@
       "cost": "$60/per kid. Additional siblings only $45.",
       "url": "https://fun4raleighkids.com/calendar/eventdetail/193800/-/cirque-de-vol-s-parents-night-out",
       "source": "fun4raleighkids",
-      "indoor": false,
+      "indoor": null,
       "family_score": 69,
       "why": "Drop-off kids' fun — games and supervision while parents get a night off; register ahead.",
       "tags": []
@@ -7856,7 +7860,7 @@
       "cost": "",
       "url": "https://www.hollyspringsnc.us/Calendar.aspx?EID=15291&month=3&year=2027&day=12&calType=0",
       "source": "hollysprings",
-      "indoor": false,
+      "indoor": null,
       "family_score": 57,
       "why": "An adult fitness class — a workout for parents, not a kids' outing.",
       "tags": [
@@ -7913,7 +7917,7 @@
       "cost": "",
       "url": "https://www.hollyspringsnc.us/Calendar.aspx?EID=16342&month=3&year=2027&day=12&calType=0",
       "source": "hollysprings",
-      "indoor": false,
+      "indoor": null,
       "family_score": 57,
       "why": "A guided local-history tour — best for kids old enough to enjoy the stories.",
       "tags": []
