@@ -50,7 +50,7 @@ async function geocodeZip(zip) {
 
 const FILTERS = {
   all: () => true,
-  free: (e) => /free/i.test(e.cost || ""),
+  free: (e) => (e.tags || []).includes("free"),
   outdoor: (e) => e.indoor === false,
   indoor: (e) => e.indoor === true,
   // With a ZIP set, "nearby" shows all events sorted by distance.
@@ -476,7 +476,8 @@ function matchesQuery(e, q) {
 // Navigation/category stubs scraped as "events" carry no details at all —
 // a deliberate listing-pointer keeps at least a cost like "See listing".
 function isStubLink(e) {
-  return !e.date && !e.start && !e.venue && !e.city && !e.cost;
+  const noTime = !e.start || e.start === "Time TBA";
+  return !e.date && noTime && !e.venue && !e.city && !e.cost;
 }
 
 function renderWeekend(offset, filter = "all") {

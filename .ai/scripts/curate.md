@@ -61,3 +61,27 @@ revisiting sources or adding town-parks calendars.
   fixes the recurring "Tornament"→"Tournament" source typo.
 - Pitfall: keep why/tag rules word-boundaried (`\bart\b` not `art` —
   "Martin Marietta", "artspace" bite back).
+
+## 2026-12-24 — integration-review fixes to the enrichment layer
+
+- `detect_indoor()` is now tri-state: True (indoor evidence), False
+  (outdoor evidence), None (none or conflicting) — app.js's strict
+  `===` filters keep unknowns out of both Indoors and Outdoors.
+  "church" requires word boundary minus address suffixes (CHURCH_RE) —
+  "Good Hope Church Rd" isn't a church.
+- `is_unconditional_free(cost)` — free only when every attendee is free:
+  any `$>0`, fee/charge/price, or member/infant/under-N carve-out kills
+  the `free` tag and free-claims in `why`. Condition text stays in `cost`.
+- `is_all_day_span()` — detects the ~24h sentinel window (e.g. 4:00 AM →
+  3:59 AM) and emits `start:"All day"`, `end:""` instead of fake times.
+- `clean_title()` canonicalizes "A vs. B" → alphabetical order so
+  reversed-source titles dedupe-merge (Penguins vs. Hurricanes).
+- `clean_cost()` closes the scraper's 60-char mid-word truncations on a
+  clause boundary with " …" (detect on raw length before whitespace
+  collapse); "See listing" → empty cost / "Time TBA" start.
+- `split_cost_condition()` — pulls conditional-admission clauses
+  ("members are free", "free under 3") out of `cost` into the new
+  `cost_condition` field so the frontend renders a condition chip
+  (field name agreed with UX stream; key emitted on every event,
+  empty when unconditional). Clause split must not break `$18.62`
+  decimals — period boundary requires non-digit lookahead.
