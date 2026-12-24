@@ -179,7 +179,7 @@ def scrape_kidsoutandabout():
             continue
         for a in soup.select("a[href*='activity'], a[href*='event']"):
             title = a.get_text(" ", strip=True)
-            if len(title) > 8 and not is_noise({"title": title}):
+            if len(title) > 8 and not is_noise({"title": title, "source": "kidsoutandabout"}):
                 events.append({
                     "title": title, "url": urljoin(url, a.get("href", "")),
                     "venue": "", "time_hint": "", "cost": "",
