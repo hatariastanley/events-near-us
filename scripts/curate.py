@@ -19,6 +19,7 @@ data/woodcreek_events.json, which is hand-edited for HOA community events.
 Usage:  python scripts/curate.py
 """
 
+import html
 import json
 import re
 from collections import defaultdict
@@ -153,7 +154,8 @@ def fix_mojibake(t):
 
 
 def clean_title(t):
-    t = fix_mojibake(t)
+    t = html.unescape(fix_mojibake(t))
+    t = t.replace("Tornament", "Tournament")
     t = re.sub(r"^(Mon|Tue|Wed|Thu|Fri|Sat|Sun),\s+[A-Z][a-z]{2}\s+\d{1,2}(-\d{1,2})?,\s*", "", t)
     t = re.sub(r"^[A-Z][a-z]{2}\s+\d{1,2}(-\d{1,2})?,\s*", "", t)
     t = re.sub(r"^\d{1,2}:\d{2}\s*[AP]M(\s*-\s*\d{1,2}:\d{2}\s*[AP]M)?\s*", "", t, flags=re.I)
@@ -416,6 +418,264 @@ def score(e):
     return max(0, min(100, round(s))), tags, city.title()
 
 
+# ============================================================================
+# COPY ENRICHMENT — venue/city fallbacks, indoor classification, descriptive
+# tags, and the one-sentence "why" shown on each card. Wording only: nothing
+# here feeds back into exclusion or scoring.
+# ============================================================================
+
+# Single-venue sources whose listings never name the venue.
+SOURCE_VENUE_INFO = {
+    "marbles": {"venue": "Marbles Kids Museum", "city": "Raleigh", "indoor": True},
+    "morehead": {"venue": "Morehead Planetarium & Science Center", "city": "Chapel Hill", "indoor": True},
+}
+
+INDOOR_HINTS = (
+    "museum", "planetarium", "library", "theatre", "theater", "cinema",
+    "auditorium", "bowling", "science center", "community center",
+    "recreation center", "senior center", "cultural arts", "hunt center",
+    "convention center", "exposition center", "open gym", "gymnastics",
+    "united skates", "books", "home depot", "lowe", "collectibles",
+    "church", "dpac", "artspace", "in-store", "lounge",
+)
+OUTDOOR_HINTS = (
+    " park", "hike", "trail", "lake", " farm", "parade", "garden",
+    "arboretum", "amphitheatre", "amphitheater", "outdoor", "downtown",
+    "plaza", "the square", "storywalk", "farmers market", "trolley",
+    "playground",
+)
+
+
+def detect_indoor(e, source_info):
+    """True when the event is clearly indoors; used for the Indoors filter."""
+    if source_info.get("indoor"):
+        return True
+    text = norm(" ".join([e.get("title", ""), e.get("venue", ""), " ".join(e.get("tags", []))]))
+    if "indoor" in text:
+        return True
+    return any(h in text for h in INDOOR_HINTS) and not any(h in text for h in OUTDOOR_HINTS)
+
+
+# Descriptive tags added on top of the score-derived ones (display + future filters).
+EXTRA_TAG_RULES = [
+    (r"story\s?time|storywalk|story walk|storytelling|tellebration", "storytime"),
+    (r"planetarium|carolina skies|\bspace\b|\bstars\b|\bmars\b|black holes", "planetarium"),
+    (r"\b3d\b|movie|film|cinema|in concert", "movies"),
+    (r"music|concert|symphony|band|songwriters|orchestra|choir|\bjam\b", "music"),
+    (r"nutcracker|ballet|musical|theatre|theater|mamma mia|giselle|dpac|performing arts", "theater"),
+    (r"hurricanes|penguins|hockey|basketball|football|canes", "sports"),
+    (r"hike|first walk|trail|storywalk|garden|arboretum|parade|market\b|farm\b", "outdoor"),
+    (r"craft|paint|sew|knit|clay|diy|birdhouse|nail polish|\bart\b|arts center|exhibit|studio|gallery", "arts & crafts"),
+    (r"animal|feeding|zoo|reptile|butterfly", "animals"),
+    (r"museum|science", "museum"),
+    (r"skate|skating", "skating"),
+    (r"gym|gymnastics|workshop|camp\b|class\b", "class"),
+]
+
+
+def extra_tags(e):
+    text = norm(" ".join([e.get("title", ""), e.get("venue", ""), " ".join(e.get("tags", []))]))
+    return {tag for pattern, tag in EXTRA_TAG_RULES if re.search(pattern, text)}
+
+
+def fmt_time(value):
+    """Normalize '2:00 pm' / '2pm' / '14:00' display strings to 'H:MM AM'."""
+    m = re.match(r"^\s*(\d{1,2})(?::(\d{2}))?\s*([AaPp])\.?[Mm]\.?\s*$", value or "")
+    if m:
+        return f"{int(m.group(1))}:{m.group(2) or '00'} {m.group(3).upper()}M"
+    return value
+
+
+def make_why(e):
+    """One-sentence honest family sell for the card — names the real trade-off
+    (cost, crowds, age fit, grown-up skew) rather than empty cheerleading.
+
+    Matches on title + venue only: generated tags would feed patterns back in
+    (e.g. an "arts & crafts" tag contains "craft")."""
+    text = norm(" ".join([e.get("title", ""), e.get("venue", "")]))
+    cost = norm(e.get("cost", ""))
+    tag_set = {norm(t) for t in e.get("tags", [])}
+    free = "free" in cost or "free" in tag_set
+    src = e.get("source", "")
+
+    def has(*pats):
+        return any(re.search(p, text) for p in pats)
+
+    # Booking slots and non-event listings
+    if has(r"events next weekend"):
+        return "A roundup link to next weekend's listings — a handy fallback when this list runs thin."
+    if has(r"^(mini )?birthday party"):
+        return "A party-booking slot at the museum, not a drop-in event — keep scrolling unless you're planning one."
+    if has(r"museum admission"):
+        return "Straight-up admission to the kids' museum — no special program, just hands-on exhibits all day."
+
+    # Hard age gates in title, cost, or tags
+    if "21+" in tag_set or re.search(r"(18|21)\s*\+|ages?\s*(18|21)", text) or re.search(r"(18|21)\s*\+|ages?\s*(18|21)", cost):
+        return "Adults only per the listing — one for the sitter list."
+    if "scary" in tag_set:
+        return "Scare-forward by design — check the intensity level before bringing little kids."
+    if has(r"senior|55\+|65\+|milestone moves|aging in place"):
+        return "Programming aimed at older adults — not a kids' outing."
+    if has(r"drag brunch|comedian|comedy|stand-?up|jonathan van ness|red grant"):
+        return "An adults' show — date-night material, not a family outing."
+    if has(r"sound bath|self-care|mocktails|wellness"):
+        return "Grown-up recharge time, not a kids' event."
+    if has(r"hiit|zumba|circuit|bootcamp|fitness|fit advantage|yoga") and not has(r"market"):
+        return "An adult fitness class — a workout for parents, not a kids' outing."
+    if has(r"wedding show|women's day|expo"):
+        return "A grown-up expo — booths and browsing more than a kids' day out."
+    if has(r"puberty|vaping|guy talk"):
+        return "A parent-and-kid health workshop — useful stuff, but it's a talk, not playtime."
+    if has(r"volunteer|knitted knockers"):
+        return "A volunteer crafting circle — for grown-ups who knit, not a kids' class."
+    if has(r"bingo|trivia|mah jongg"):
+        return "Skews grown-up — teens might enjoy it; little kids will be bored."
+    if has(r"pints at the playground"):
+        return "A parents' hangout where kids can play — the drinks are for the grown-ups."
+    if has(r"open house"):
+        return "A school open house — mainly useful if you're shopping for schools."
+
+    # Reading and storytelling
+    if has(r"storywalk|story walk"):
+        return "Pages posted along the path — a walk and a read-aloud rolled into one."
+    if has(r"tellebration|storytelling"):
+        return "A live storytelling show — quiet, captivating, and best for kids who love a good tale."
+    if has(r"story\s?time"):
+        return ("Free storytime built for wiggly little listeners — an easy, low-commitment outing." if free
+                else "Storytime for young readers — calm, short, and made for little listeners.")
+
+    if has(r"sensory"):
+        return "A sensory-friendly session — quieter, smaller, and built for kids who need that."
+
+    # Screen and dome
+    if has(r"harry potter"):
+        return "The film with its score played live by a full orchestra — a splurge that lands big for fans."
+    if src == "marbles" and has(r"part (two|three)|dune"):
+        return "A full-length feature film — check the rating and runtime before bringing little kids."
+    if has(r"\b3d\b"):
+        return "A short museum documentary in 3D — an easy add-on to a Marbles visit."
+    if has(r"planetarium|carolina skies|space mission|black holes|mars:|we are stars|one sky|longest night|messengers of time|winter.s tale|voyage|earthquakes"):
+        return "A planetarium show under the dome — a wow for space-curious kids; the dark can spook the littlest viewers."
+
+    # The outdoors
+    if has(r"first day hike|first walk"):
+        return "A free New Year's Day walk in the fresh air — bundle up and expect company on the trail."
+    if has(r"\bhike\b|hiking|trail"):
+        return "A group hike — fresh air and movement; check the distance for little legs."
+    if has(r"yeti|in the garden|arboretum"):
+        return "A wander through the gardens — outdoors, unhurried, and kind to strollers."
+    if has(r"lantern") and has(r"festival"):
+        return "A walk-through lantern festival — gorgeous after dark; it's ticketed and it draws crowds."
+    if has(r"lantern|parade"):
+        return "A glowing community walk after dark — free spectacle; bundle up and arrive early."
+    if has(r"illuminate|art walk"):
+        return "A free downtown art walk — light installations and easy stroller strolling after dark."
+    if has(r"farm.*(christmas|wonderland)|(christmas|wonderland).*farm|country christmas"):
+        return "A big-ticket Christmas outing — lights, Santa, and farm fun bundled into one evening."
+    if has(r"kwanzaa"):
+        return ("A free community Kwanzaa celebration — music, tradition, and all ages welcome." if free
+                else "A community Kwanzaa celebration — culture, music, and tradition for all ages.")
+    if has(r"fairytale tea"):
+        return "A fancy tea with storybook characters — sweet for little kids; mind the per-seat price."
+    if has(r"princess"):
+        return "A dress-up princess event — magical for fans, priced like a specialty party."
+    if has(r"santa|christmas|holiday|festibull|tree lighting|lights"):
+        return "A holiday-season outing — festive and family-friendly; check the listing for what's included."
+    if has(r"farmers market"):
+        return "The weekend farmers market — low-key browsing, snacks, and room for strollers."
+    if has(r"really really free market|free market"):
+        return "A community giveaway market — everything's free, and the best finds go early."
+    if has(r"dungeons|d&d"):
+        return "Dice-and-imagination gaming in the park — great for kids who like make-believe."
+    if has(r"wild ones|nature|farm\b"):
+        return "Outdoor nature programming for kids — check the listing for ages and weather plans."
+    if has(r"trolley|tour\b|freedom"):
+        return "A guided local-history tour — best for kids old enough to enjoy the stories."
+
+    # Active play
+    if has(r"skate the square"):
+        return "Outdoor skating on the square — festive but chilly; check whether rentals are included."
+    if has(r"kidz bop"):
+        return "Kid-pop on the rink — loud, fast fun for confident skaters."
+    if has(r"character skate"):
+        return "Skating with costumed characters — the rink plus a photo op."
+    if has(r"united skates|skating|skate|roller"):
+        return "A roller-rink session — loud, fast fun; newer skaters do best at the family sessions."
+    if has(r"open gym|gymnastics|mini mites"):
+        return "Open-gym time on real equipment — a great energy burn; check the age window."
+    if has(r"air hockey|arcade"):
+        return "An air-hockey tournament at a retro arcade — casual competitive fun; check age rules."
+    if has(r"parents?.? night out"):
+        return "Drop-off kids' fun — games and supervision while parents get a night off; register ahead."
+    if has(r"day camp|camp\b"):
+        return "A school-break day camp — drop-off coverage with activities; registration required."
+    if has(r"robot"):
+        return "A hands-on robotics session — great for builders; check the age range and registration."
+    if has(r"feeding|animal|zoo|reptile"):
+        return "Animals up close — short, free, and reliably a hit." if free else "Animals up close — reliably a hit with the 5–10 crowd."
+
+    # Stage, screen, and crowds — music before theater so venue names like
+    # "theatre" don't re-label a concert as a play.
+    if has(r"hip hop nutcracker"):
+        return "The Nutcracker remixed as a hip-hop show — big energy, friendlier to wigglier kids than the ballet."
+    if has(r"circle and square|children.s theatre|children's theater"):
+        return "A kids' stage show — sized for young audiences and shorter attention spans."
+    if has(r"motown|pops"):
+        return "A pops concert — recognizable tunes, more fun for kids than a straight classical night."
+    if has(r"symphony|orchestra|chamber"):
+        return "Live orchestra — a culture outing for kids who can sit through a concert."
+    if has(r"pinecone"):
+        return "A traditional-music concert — calm, seated, and lovely for music kids."
+    if has(r"songwriters|band|concert|\bjam\b|music|strays|buffalo|performance|live\b|evening with"):
+        return "A live-music outing — grown-up-leaning; fine for kids who enjoy shows."
+    if has(r"nutcracker|ballet|giselle|mamma mia|musical|theatre|theater|dpac|performing arts|play\b"):
+        return "A real stage production — plan-ahead tickets and a sit-still runtime; best for theater-age kids."
+    if has(r"hurricanes|penguins"):
+        return "NHL hockey — big crowd energy; mind ticket prices and game length for little fans."
+    if has(r"skills|clinic|competition"):
+        return "A skills clinic for kids who play — instruction more than spectacle."
+    if has(r"basketball|football|play4kay|game\b"):
+        return "A live game — crowd energy on a budget; check the start time for school nights."
+
+    # Make-and-take and indoor browsing
+    if has(r"home depot|lowe.?s"):
+        return "A free kids' building workshop — real tools and a take-home project; spots fill, so register."
+    if has(r"magic"):
+        return "A free morning magic show inside a toy shop — short, silly, and great for under-10s."
+    if has(r"craft|paint|sew|clay|knit|nail polish|birdhouse|art classes|diy"):
+        return "Hands-on make-and-take — kids leave with something they made; check for a supply fee or signup."
+    if has(r"fire museum"):
+        return "A small free museum of firefighting history — a quick, easy visit."
+    if has(r"family friendly tour|family-friendly tour"):
+        return "A guided family tour of the art museum — calm, free, and sized for kids."
+    if has(r"science"):
+        return "Hands-on science — indoor learning that doesn't feel like school."
+    if has(r"\barts?\b|exhibit|gallery|open studio|reception"):
+        return "Art browsing — free and pretty; best for kids who like to look and wander."
+    if has(r"museum"):
+        return "A museum visit — indoor, hands-on, and easy to stretch or shorten."
+    if has(r"workshop|class"):
+        return "A practical workshop — check whether it's hands-on and which ages it suits."
+    if has(r"benefit bash|fundraiser|party|brunch|dinner|bash"):
+        return "A grown-up gathering — fine for tag-along kids, built for adults."
+    if has(r"market|show\b"):
+        return "Mostly a browsing event — fine for a stroll, thin on kid programming."
+
+    # Source catch-alls — every Marbles/Morehead listing is at the venue even
+    # when the scraper leaves venue blank.
+    if src == "morehead":
+        return "A planetarium show under the dome — a wow for space-curious kids; the dark can spook the littlest viewers."
+    if src == "marbles":
+        return "Indoor, hands-on programming at Marbles — check the listing for what this session covers."
+
+    # Fallbacks — honest about the gaps
+    if e.get("family_score", 0) < 50:
+        return "Details are thin — check the listing before you commit the crew."
+    if free:
+        return "Free and family-forward — an easy yes if the timing works."
+    return "Worth a look if it fits your crew — details and pricing are on the listing."
+
+
 def get_week_key(event_date_str, today):
     """Return week number (0 = this week, 1 = next week, etc.) for quota distribution."""
     if not event_date_str:
@@ -552,23 +812,30 @@ def main():
             if key in seen:
                 continue
             seen.add(key)
-            events.append({
+            info = SOURCE_VENUE_INFO.get(e.get("source", ""), {})
+            evt = {
                 "id": re.sub(r"[^a-z0-9]+", "-", norm(title)).strip("-")[:60],
                 "title": title,
                 "days": day_list,
                 "date": date_iso,
-                "start": e.get("time_hint", "") or "See listing",
-                "end": e.get("time_end", ""),
-                "venue": e.get("venue", ""),
-                "city": e.get("city") or city,
+                "start": fmt_time(e.get("time_hint", "")) or "See listing",
+                "end": fmt_time(e.get("time_end", "")),
+                "venue": e.get("venue", "") or info.get("venue", ""),
+                "city": e.get("city") or city or info.get("city", ""),
                 "cost": e.get("cost") or ("Free" if "free" in tags else "See listing"),
                 "url": e.get("url", ""),
                 "source": e.get("source", ""),
-                "indoor": "indoor" in tags,
+                "indoor": False,
                 "family_score": s,
                 "why": "",
                 "tags": sorted(tags),
-            })
+            }
+            evt["tags"] = sorted(set(evt["tags"]) | extra_tags(evt))
+            evt["indoor"] = detect_indoor(evt, info)
+            if evt["indoor"]:
+                evt["tags"] = sorted(set(evt["tags"]) | {"indoor"})
+            evt["why"] = make_why(evt)
+            events.append(evt)
 
     events = merge_duplicate_events(events)
 

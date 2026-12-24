@@ -8,7 +8,7 @@ Deterministic fallback curator: `data/raw_events.json` → `data/events.json`. R
 
 ## What It Does
 
-Keyword/tag heuristics approximating the requirements rubric: kid keywords (+, capped 25), free (+12), family-friendly tag (+15), proximity to Holly Springs/Apex/Cary core (+12), scary (-22 + `scary` tag), adult keywords (-8/hit capped 24). Dedupes on normalized title, caps at 40 events. Undated events default to `days:["sat"]`; `why` left blank (LLM pass fills it).
+Keyword/tag heuristics approximating the requirements rubric: kid keywords (+, capped 25), free (+12), family-friendly tag (+15), proximity to Holly Springs/Apex/Cary core (+12), scary (-22 + `scary` tag), adult keywords (-8/hit capped 24). Dedupes on normalized title, caps at 40 events. Undated events default to `days:["sat"]`.
 
 ## Agent Decisions / Thoughts
 
@@ -41,3 +41,23 @@ revisiting sources or adding town-parks calendars.
   days survives (library storytimes).
 - Added rolesville to FAR_TOWNS; added toddler/preschool/baby/sensory/
   lego/puppet/"young children" kid keywords (wake.gov storytimes).
+
+## 2026-12-23 — copy enrichment layer (wording only, no filter/score changes)
+
+- Added a COPY ENRICHMENT section between `score()` and `get_week_key()`:
+  - `make_why(e)` — one-sentence honest "why" per card (rule table over
+    title+venue; matches on title+venue ONLY so generated tags can't feed
+    patterns back in). Trade-off-first tone: adult-leaning listings get
+    flagged as such (fitness, bingo, 18+ in cost, comedy).
+  - `SOURCE_VENUE_INFO` — fills empty venue/city for single-venue sources
+    (marbles→Marbles Kids Museum/Raleigh, morehead→Morehead Planetarium/
+    Chapel Hill).
+  - `detect_indoor(e)` — venue/keyword classification so museums/rinks/
+    libraries stop appearing under the Outdoors filter.
+  - `extra_tags(e)` — descriptive tag chips (storytime, planetarium,
+    theater, sports, arts & crafts, …) added post-score.
+  - `fmt_time()` — normalizes "2:00 pm" → "2:00 PM".
+- `clean_title()` now `html.unescape()`s entities (`&#039;` → `'`) and
+  fixes the recurring "Tornament"→"Tournament" source typo.
+- Pitfall: keep why/tag rules word-boundaried (`\bart\b` not `art` —
+  "Martin Marietta", "artspace" bite back).
