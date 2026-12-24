@@ -224,7 +224,9 @@ def detect_days(text):
 
 
 def detect_city(text):
-    hay = norm(text)
+    # Strip street-address spans first — "3209 Hillsborough St" is not
+    # the town of Hillsborough.
+    hay = ADDRESS_RE.sub(" ", norm(text))
     best = None
     for t in NEAR_TOWNS | FAR_TOWNS | {"carrboro", "pittsboro"}:
         idx = hay.find(t)
@@ -504,6 +506,14 @@ INDOOR_HINTS = (
 # "church" alone also matches street addresses ("Good Hope Church Rd") —
 # require it not be followed by an address suffix.
 CHURCH_RE = re.compile(r"\bchurch\b(?!\s*(rd|road|ave|st|blvd|dr|drive|lane|area)\b)")
+# Street addresses carry words that look like outdoor/indoor evidence
+# ("4200 Lake Ridge Drive", "2110 Blue Ridge Road") — strip
+# number+name+suffix spans before hint matching.
+ADDRESS_RE = re.compile(
+    r"\b\d{1,6}\s+[\w.,#/'&-]+(?:\s+[\w.,#/'&-]+){0,5}\s+"
+    r"(?:rd|road|ave|avenue|st|street|blvd|boulevard|dr|drive|ln|lane|"
+    r"pkwy|parkway|ct|court|cir|circle|hwy|highway|way|ter|terrace|pl|place)\b\.?",
+    re.I)
 OUTDOOR_HINTS = (
     " park", "hike", "trail", "lake", " farm", "parade", "garden",
     "arboretum", "amphitheatre", "amphitheater", "outdoor",
@@ -516,7 +526,8 @@ def detect_indoor(e, source_info):
     unknown — the Outdoors/Indoors filters only claim evidence either way."""
     if source_info.get("indoor"):
         return True
-    text = norm(" ".join([e.get("title", ""), e.get("venue", ""), " ".join(e.get("tags", []))]))
+    venue = ADDRESS_RE.sub(" ", norm(e.get("venue", "")))
+    text = norm(" ".join([e.get("title", ""), venue, " ".join(e.get("tags", []))]))
     has_in = ("indoor" in text or any(h in text for h in INDOOR_HINTS)
               or bool(CHURCH_RE.search(text)))
     has_out = "outdoor" in text or any(h in text for h in OUTDOOR_HINTS)
