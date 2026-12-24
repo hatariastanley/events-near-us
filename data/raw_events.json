@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-24T00:16:27-05:00",
+  "fetched_at": "2026-12-24T00:38:42-05:00",
   "weekend": {
     "fri": "2026-12-25",
     "sat": "2026-12-26",
@@ -13,72 +13,6 @@
   "failed_sources": [],
   "partial_sources": [],
   "raw_events": [
-    {
-      "title": "Today's Events",
-      "url": "https://rt.kidsoutandabout.com/event-list",
-      "venue": "",
-      "time_hint": "",
-      "cost": "",
-      "source": "kidsoutandabout",
-      "tags": [
-        "family"
-      ]
-    },
-    {
-      "title": "This Week's Events",
-      "url": "https://rt.kidsoutandabout.com/event-list/week-view",
-      "venue": "",
-      "time_hint": "",
-      "cost": "",
-      "source": "kidsoutandabout",
-      "tags": [
-        "family"
-      ]
-    },
-    {
-      "title": "Event Reviews",
-      "url": "https://rt.kidsoutandabout.com/category/article-type/event-review",
-      "venue": "",
-      "time_hint": "",
-      "cost": "",
-      "source": "kidsoutandabout",
-      "tags": [
-        "family"
-      ]
-    },
-    {
-      "title": "Holiday concerts and performances",
-      "url": "https://rt.kidsoutandabout.com/koaa_ajax_view/taxonomy-multilist-event/113%2C21",
-      "venue": "",
-      "time_hint": "",
-      "cost": "",
-      "source": "kidsoutandabout",
-      "tags": [
-        "family"
-      ]
-    },
-    {
-      "title": "Upcoming online events",
-      "url": "https://rt.kidsoutandabout.com/view/virtual-events",
-      "venue": "",
-      "time_hint": "",
-      "cost": "",
-      "source": "kidsoutandabout",
-      "tags": [
-        "family"
-      ]
-    },
-    {
-      "title": "Ad donations for charity",
-      "url": "https://rochester.kidsoutandabout.com/content/free-kidsoutandaboutcom-advertising-support-charitable-events",
-      "venue": "",
-      "time_hint": "",
-      "cost": "",
-      "source": "kidsoutandabout",
-      "tags": [
-        "family"
-      ]
-    },
     {
       "title": "First Night Raleigh",
       "url": "https://raleighparent.com/event/first-night-raleigh-on-dec-31-2026/",
