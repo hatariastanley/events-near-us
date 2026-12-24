@@ -106,12 +106,17 @@ function cardHtml(e, dateStr, showDate = false) {
   const time = e._showtimes && e._showtimes.length > 1
     ? e._showtimes.map((t) => (t.end ? `${t.start}–${t.end}` : t.start || "Time TBA")).join(" · ")
     : e.end ? `${e.start}–${e.end}` : e.start || "Time TBA";
-  // Venue strings often restate the city — as a trailing segment or a
-  // comma-delimited component inside a full address — so don't repeat it.
+  // Venue strings often restate the city — as a trailing segment, a
+  // comma-delimited component, or the start of a "City ST ZIP" component
+  // inside a full address — so don't repeat it.
   const cityLow = (e.city || "").trim().toLowerCase();
+  const cityHead = new RegExp(`^${cityLow.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}(\\s|$)`);
   const venueHasCity = !!(e.venue && cityLow) && (
     e.venue.trim().toLowerCase().endsWith(cityLow)
-    || e.venue.split(",").some((p) => p.trim().toLowerCase() === cityLow));
+    || e.venue.split(",").some((p) => {
+      const c = p.trim().toLowerCase();
+      return c === cityLow || cityHead.test(c);
+    }));
   const place = [e.venue, venueHasCity ? "" : e.city].filter(Boolean).join(", ");
   // Merged-showtime cards link per slot below; a top-level link would imply
   // every showing shares the first booking URL.
@@ -256,7 +261,7 @@ function buildGoogleCalUrl(event, dateStr) {
     const startMinutes = st ? st.h * 60 + st.min : 0;
     const useParsedEnd = endParsed && !(st && endMinutes === startMinutes);
     const endDate = useParsedEnd && st && endMinutes < startMinutes ? nextDateStr(dateStr) : dateStr;
-    end = useParsedEnd ? toGcalDateTime(endDate, endTime) : addHours(start, 2);
+    end = useParsedEnd ? toGcalDateTime(endDate, endTime) : addHours(start, 1); // 1-hour default when no end time
     dates = `${start}/${end}`;
   }
   
@@ -300,7 +305,7 @@ function buildIcsContent(event, dateStr) {
     const startMinutes = st ? st.h * 60 + st.min : 0;
     const useParsedEnd = endParsed && !(st && endMinutes === startMinutes);
     const endDate = useParsedEnd && st && endMinutes < startMinutes ? nextDateStr(dateStr) : dateStr;
-    end = useParsedEnd ? toIcsDateTime(endDate, endTime) : addHours(start, 2);
+    end = useParsedEnd ? toIcsDateTime(endDate, endTime) : addHours(start, 1); // 1-hour default when no end time
     dtstart = `DTSTART;TZID=America/New_York:${start}`;
     dtend = `DTEND;TZID=America/New_York:${end}`;
   }
@@ -330,7 +335,8 @@ function downloadIcs(event, dateStr) {
   const url = URL.createObjectURL(blob);
   const a = document.createElement("a");
   a.href = url;
-  a.download = `${(event.title || "event").replace(/[^a-z0-9]+/gi, "-").toLowerCase()}.ics`;
+  const whenTag = [dateStr, event.start].filter(Boolean).join("-").replace(/[^a-z0-9]+/gi, "").toLowerCase();
+  a.download = `${(event.title || "event").replace(/[^a-z0-9]+/gi, "-").toLowerCase()}-${whenTag}.ics`;
   document.body.appendChild(a);
   a.click();
   document.body.removeChild(a);
@@ -347,7 +353,7 @@ function calendarLinks(event, dateStr, evtKey) {
         ? `<a class="cal-btn det" href="${escapeAttr(t.url)}" target="_blank" rel="noopener" aria-label="Details for the ${escapeAttr(label)} showing of ${escapeAttr(event.title)}">Details →</a>` : "";
       const g = buildGoogleCalUrl(Object.assign({}, event, t), dateStr);
       const gcal = g
-        ? `<a href="${escapeAttr(g)}" target="_blank" rel="noopener" class="cal-btn gcal" title="Add the ${escapeAttr(label)} showing to Google Calendar">📅</a>` : "";
+        ? `<a href="${escapeAttr(g)}" target="_blank" rel="noopener" class="cal-btn gcal" title="Add the ${escapeAttr(label)} showing to Google Calendar" aria-label="Add the ${escapeAttr(label)} showing to Google Calendar">📅 Google</a>` : "";
       return `<div class="showtime-row"><span class="showtime-label">${escapeHtml(label)}</span>${det}${gcal}<button type="button" class="cal-btn ics" data-evt-key="${escapeAttr(key)}" data-date="${escapeAttr(dateStr)}" data-slot="${i}" title="Download .ics for the ${escapeAttr(label)} showing">📥 .ics</button></div>`;
     }).join("");
     return `<div class="cal-links cal-links-merged"><span class="cal-label">Pick a showtime:</span>${rows}</div>`;
@@ -686,6 +692,11 @@ function clearZipState() {
   document.getElementById("zip-input").value = "";
   document.getElementById("zip-status").textContent = "";
   document.getElementById("zip-clear").hidden = true;
+  // A cleared ZIP can't sort by distance — drop back to the default view.
+  if (activeFilter === "nearby") {
+    activeFilter = "all";
+    setActiveChip("all");
+  }
 }
 
 function bindFilters() {
@@ -776,7 +787,7 @@ async function main() {
     populateWeekendSelect();
     if (data.generated_at) {
       const when = new Date(data.generated_at).toLocaleString("en-US", { dateStyle: "medium", timeStyle: "short" });
-      document.getElementById("updated-stamp").textContent = `Updated ${when} · ${allEvents.length} events`;
+      document.getElementById("updated-stamp").textContent = `Updated ${when} · ${allEvents.length} events this season`;
     }
     const saved = localStorage.getItem("home");
     if (saved) {
