@@ -86,14 +86,36 @@ function tagChip(tag) {
   return `<span class="tag${cls}">${escapeHtml(tag)}</span>`;
 }
 
+function mergeShowtimes(events, dateStr) {
+  const seen = new Map();
+  const merged = [];
+  for (const e of events) {
+    const key = `${e.id || e.title || ""}|${e.date || dateStr}|${e.venue || ""}`;
+    const prev = seen.get(key);
+    if (prev) {
+      prev._showtimes.push({ start: e.start, end: e.end });
+      continue;
+    }
+    const copy = Object.assign({}, e, { _showtimes: [{ start: e.start, end: e.end }] });
+    seen.set(key, copy);
+    merged.push(copy);
+  }
+  return merged;
+}
+
 function cardHtml(e, dateStr, showDate = false) {
-  const time = e.end ? `${e.start}–${e.end}` : e.start || "All day";
+  const time = e._showtimes && e._showtimes.length > 1
+    ? e._showtimes.map((t) => (t.end ? `${t.start}–${t.end}` : t.start || "All day")).join(" · ")
+    : e.end ? `${e.start}–${e.end}` : e.start || "All day";
   const place = [e.venue, e.city].filter(Boolean).join(", ");
   const link = e.url
     ? `<a class="event-link" href="${escapeAttr(e.url)}" target="_blank" rel="noopener">Details →</a>`
     : "";
   const dist = eventDistanceMi(e);
   const distChip = dist != null ? `<span class="tag distance">${dist} mi</span>` : "";
+  const hasFreeTag = (e.tags || []).some((t) => /free/i.test(t));
+  const costChip = e.cost && !(/free/i.test(e.cost) && hasFreeTag)
+    ? `<span class="tag cost">${escapeHtml(e.cost)}</span>` : "";
   const evtKey = eventKey(e, dateStr);
   window._evtMap[evtKey] = e;
   const dateLabel = showDate && dateStr ? `${escapeHtml(fmtCardDate(dateStr))} · ` : "";
@@ -101,9 +123,9 @@ function cardHtml(e, dateStr, showDate = false) {
     ${scoreBadge(e.family_score)}
     <div class="card-body">
       <h3>${escapeHtml(e.title)}</h3>
-      <p class="meta">${dateLabel}<strong>${escapeHtml(time)}</strong>${place ? ` · ${escapeHtml(place)}` : ""}${e.cost ? ` · ${escapeHtml(e.cost)}` : ""}</p>
+      <p class="meta">${dateLabel}<strong>${escapeHtml(time)}</strong>${place ? ` · ${escapeHtml(place)}` : ""}</p>
       ${e.why ? `<p class="why">${escapeHtml(e.why)}</p>` : ""}
-      <div class="tags">${distChip}${(e.tags || []).map(tagChip).join("")}${link}</div>
+      <div class="tags">${distChip}${costChip}${(e.tags || []).map(tagChip).join("")}${link}</div>
       ${calendarLinks(e, dateStr, evtKey)}
     </div>
   </article>`;
@@ -329,7 +351,7 @@ function fmtWeekRange(startDate) {
   return `${startMonth} ${startDate.getDate()} – ${endMonth} ${end.getDate()}`;
 }
 
-const WEEKEND_COUNT = 6;
+const WEEKEND_COUNT = 2; // minimum options; grows to cover the feed's last dated event
 
 function fmtShortDate(iso) {
   return new Date(iso + "T12:00:00").toLocaleDateString("en-US", { month: "short", day: "numeric" });
@@ -383,6 +405,17 @@ function weekendForOffset(offset) {
   };
 }
 
+function weekendOffsetsAvailable() {
+  const base = currentWeekendDates();
+  if (!base.fri) return WEEKEND_COUNT;
+  const lastSun = base.sun || addDaysISO(base.fri, 2);
+  const lastDate = allEvents.reduce(
+    (m, e) => (e.date && e.date > m ? e.date : m), lastSun);
+  let n = 1;
+  while (n < 52 && addDaysISO(lastSun, (n - 1) * 7) < lastDate) n += 1;
+  return Math.max(WEEKEND_COUNT, n);
+}
+
 function weekendOptionLabel(offset, dates) {
   const start = new Date(dates.fri + "T12:00:00");
   const end = new Date(dates.sun + "T12:00:00");
@@ -408,9 +441,15 @@ function sortEventsForFilter(events, filter) {
 
 let weekendDates = {};
 let activeWeekend = 0;
+let activeQuery = "";
 
 function eventDays(e) {
   return e.days || (e.day ? [e.day] : []);
+}
+
+function matchesQuery(e, q) {
+  const hay = `${e.title || ""} ${e.venue || ""} ${e.city || ""} ${e.cost || ""} ${(e.tags || []).join(" ")} ${e.why || ""}`.toLowerCase();
+  return q.split(/\s+/).every((term) => hay.includes(term));
 }
 
 function renderWeekend(offset, filter = "all") {
@@ -419,6 +458,7 @@ function renderWeekend(offset, filter = "all") {
   const match = FILTERS[filter] || FILTERS.all;
   const feedSun = weekendDates.sun || (weekendDates.fri ? addDaysISO(weekendDates.fri, 2) : "");
   const isFeedWeekend = weekendDates.fri && dates.fri === weekendDates.fri && dates.sun === feedSun;
+  const narrowing = filter !== "all" || activeQuery !== "";
   let shown = 0;
   for (const day of ["fri", "sat", "sun"]) {
     const dateStr = dates[day] || "";
@@ -426,15 +466,26 @@ function renderWeekend(offset, filter = "all") {
       const inWeekend = e.date
         ? e.date === dateStr
         : Boolean(isFeedWeekend) && eventDays(e).includes(day);
-      return inWeekend && match(e);
+      return inWeekend && match(e) && (!activeQuery || matchesQuery(e, activeQuery));
     });
-    sortEventsForFilter(events, filter);
-    document.getElementById(`cards-${day}`).innerHTML = events.map((e) => cardHtml(e, dateStr)).join("");
-    shown += events.length;
+    const deduped = mergeShowtimes(events, dateStr);
+    sortEventsForFilter(deduped, filter);
+    document.getElementById(`cards-${day}`).innerHTML = deduped.length
+      ? deduped.map((e) => cardHtml(e, dateStr)).join("")
+      : `<p class="day-empty">${narrowing ? "Nothing matches here." : "No events listed."}</p>`;
+    shown += deduped.length;
   }
   const empty = document.getElementById("empty-state");
-  empty.textContent = `No events found for ${weekendOptionLabel(offset, dates)}.`;
+  empty.textContent = activeQuery
+    ? `No events match “${activeQuery}” — ${weekendOptionLabel(offset, dates)}.`
+    : `No events found for ${weekendOptionLabel(offset, dates)}.`;
   empty.hidden = shown > 0;
+  const count = document.getElementById("result-count");
+  if (count) {
+    count.textContent = shown
+      ? `${shown} event${shown === 1 ? "" : "s"}${activeQuery ? ` matching “${activeQuery}”` : ""}`
+      : "";
+  }
 }
 
 let activeFilter = "all";
@@ -480,38 +531,42 @@ function renderWoodcreek() {
     return eventDate >= today;
   });
 
-  if (upcomingEvents.length === 0) {
-    container.innerHTML = "";
-    emptyEl.hidden = false;
-  } else {
+  if (upcomingEvents.length > 0) {
     const sorted = [...upcomingEvents].sort((a, b) => new Date(a.date) - new Date(b.date));
     container.innerHTML = sorted.map(woodcreekCardHtml).join("");
     emptyEl.hidden = true;
+  } else if (allWcEvents.length > 0) {
+    const past = [...allWcEvents].sort((a, b) => new Date(b.date) - new Date(a.date));
+    container.innerHTML = past.map(woodcreekCardHtml).join("");
+    emptyEl.hidden = true;
+    sourceEl.textContent += " · No upcoming events — showing recent past events.";
+  } else {
+    container.innerHTML = "";
+    emptyEl.hidden = false;
   }
 }
 
 function switchTab(tab) {
   activeTab = tab;
   document.querySelectorAll(".tab").forEach((t) => {
-    t.classList.toggle("is-active", t.dataset.tab === tab);
+    const on = t.dataset.tab === tab;
+    t.classList.toggle("is-active", on);
+    t.setAttribute("aria-selected", String(on));
   });
 
   const weekendRoot = document.getElementById("events-root");
   const woodcreekRoot = document.getElementById("woodcreek-root");
-  const filters = document.getElementById("filters");
-  const rangeSelector = document.getElementById("range-selector");
+  const controlBar = document.getElementById("control-bar");
 
   if (tab === "weekend") {
     weekendRoot.hidden = false;
     woodcreekRoot.hidden = true;
-    filters.hidden = false;
-    rangeSelector.hidden = false;
+    controlBar.hidden = false;
     renderWeekend(activeWeekend, activeFilter);
   } else if (tab === "woodcreek") {
     weekendRoot.hidden = true;
     woodcreekRoot.hidden = false;
-    filters.hidden = true;
-    rangeSelector.hidden = true;
+    controlBar.hidden = true;
     renderWoodcreek();
   }
 }
@@ -547,7 +602,7 @@ function populateWeekendSelect() {
   const select = document.getElementById("range-select");
   if (!select) return;
   select.innerHTML = "";
-  for (let i = 0; i < WEEKEND_COUNT; i++) {
+  for (let i = 0; i < weekendOffsetsAvailable(); i++) {
     const dates = weekendForOffset(i);
     const option = document.createElement("option");
     option.value = String(i);
@@ -565,14 +620,26 @@ function bindRangeSelector() {
   });
 }
 
+function setActiveChip(filter) {
+  document.querySelectorAll(".chip").forEach((c) => {
+    if (c.classList.contains("zip-btn")) return;
+    const on = c.dataset.filter === filter;
+    c.classList.toggle("is-active", on);
+    c.setAttribute("aria-pressed", String(on));
+  });
+}
+
 function bindFilters() {
   document.getElementById("filters").addEventListener("click", (ev) => {
     const btn = ev.target.closest(".chip");
     if (!btn || btn.classList.contains("zip-btn")) return;
-    document.querySelectorAll(".chip").forEach((c) => {
-      if (!c.classList.contains("zip-btn")) c.classList.toggle("is-active", c === btn);
-    });
+    setActiveChip(btn.dataset.filter);
     activeFilter = btn.dataset.filter;
+    renderWeekend(activeWeekend, activeFilter);
+  });
+
+  document.getElementById("search-input").addEventListener("input", (ev) => {
+    activeQuery = ev.target.value.trim().toLowerCase();
     renderWeekend(activeWeekend, activeFilter);
   });
 
@@ -593,10 +660,7 @@ function bindFilters() {
       localStorage.setItem("home", JSON.stringify(home));
       status.textContent = `Sorting from ${zip}`;
       // Jump straight to distance view — that's why they set it.
-      document.querySelectorAll(".chip").forEach((c) => {
-        if (!c.classList.contains("zip-btn"))
-          c.classList.toggle("is-active", c.dataset.filter === "nearby");
-      });
+      setActiveChip("nearby");
       activeFilter = "nearby";
       renderWeekend(activeWeekend, "nearby");
     } catch {
@@ -604,6 +668,33 @@ function bindFilters() {
       status.classList.add("error");
     }
   });
+}
+
+function injectEventJsonLd() {
+  const feedDates = [weekendDates.fri, weekendDates.sat, weekendDates.sun].filter(Boolean);
+  if (!feedDates.length) return;
+  const items = allEvents
+    .filter((e) => e.date && feedDates.includes(e.date))
+    .sort((a, b) => b.family_score - a.family_score)
+    .slice(0, 12)
+    .map((e) => {
+      const ev = { "@type": "Event", name: e.title, startDate: e.date };
+      if (e.url) ev.url = e.url;
+      if (e.venue || e.city) {
+        ev.location = { "@type": "Place", name: [e.venue, e.city].filter(Boolean).join(", ") };
+      }
+      if (e.cost) ev.offers = { "@type": "Offer", price: e.cost };
+      return ev;
+    });
+  if (!items.length) return;
+  const s = document.createElement("script");
+  s.type = "application/ld+json";
+  s.textContent = JSON.stringify({
+    "@context": "https://schema.org",
+    "@type": "ItemList",
+    itemListElement: items.map((item, i) => ({ "@type": "ListItem", position: i + 1, item })),
+  });
+  document.head.appendChild(s);
 }
 
 async function main() {
@@ -635,6 +726,7 @@ async function main() {
       woodcreekData = { events: [] };
     }
 
+    injectEventJsonLd();
     bindTabs();
     bindRangeSelector();
     bindFilters();
