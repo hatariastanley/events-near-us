@@ -92,10 +92,10 @@ function mergeShowtimes(events, dateStr) {
     const key = `${e.id || e.title || ""}|${e.date || dateStr}|${e.venue || ""}`;
     const prev = seen.get(key);
     if (prev) {
-      prev._showtimes.push({ start: e.start, end: e.end });
+      prev._showtimes.push({ start: e.start, end: e.end, url: e.url });
       continue;
     }
-    const copy = Object.assign({}, e, { _showtimes: [{ start: e.start, end: e.end }] });
+    const copy = Object.assign({}, e, { _showtimes: [{ start: e.start, end: e.end, url: e.url }] });
     seen.set(key, copy);
     merged.push(copy);
   }
@@ -106,14 +106,23 @@ function cardHtml(e, dateStr, showDate = false) {
   const time = e._showtimes && e._showtimes.length > 1
     ? e._showtimes.map((t) => (t.end ? `${t.start}–${t.end}` : t.start || "Time TBA")).join(" · ")
     : e.end ? `${e.start}–${e.end}` : e.start || "Time TBA";
-  const place = [e.venue, e.city].filter(Boolean).join(", ");
-  const link = e.url
+  // Venue strings often end in the city already — don't repeat it.
+  const venueHasCity = e.venue && e.city
+    && e.venue.trim().toLowerCase().endsWith(e.city.trim().toLowerCase());
+  const place = [e.venue, venueHasCity ? "" : e.city].filter(Boolean).join(", ");
+  // Merged-showtime cards link per slot below; a top-level link would imply
+  // every showing shares the first booking URL.
+  const merged = e._showtimes && e._showtimes.length > 1;
+  const link = e.url && !merged
     ? `<a class="event-link" href="${escapeAttr(e.url)}" target="_blank" rel="noopener" aria-label="Details for ${escapeAttr(e.title)}">Details →</a>`
     : "";
   const dist = eventDistanceMi(e);
   const distChip = dist != null ? `<span class="tag distance">${dist} mi</span>` : "";
   const hasFreeTag = (e.tags || []).some((t) => /free/i.test(t));
-  const costChip = e.cost && !(/free/i.test(e.cost) && hasFreeTag)
+  // Only a bare "Free" is redundant with the free tag — cost text carrying
+  // real info (registration instructions, materials fee) still shows.
+  const bareFree = /^\s*free[.!]?\s*$/i.test(e.cost || "");
+  const costChip = e.cost && !(bareFree && hasFreeTag)
     ? `<span class="tag cost">${escapeHtml(e.cost)}</span>` : "";
   // Admission conditions (membership/registration/etc.) — keep whatever the
   // pipeline supplies under any of the condition field names.
@@ -263,7 +272,8 @@ function buildIcsContent(event, dateStr) {
   const title = event.title || "Event";
   const location = [event.venue, event.city].filter(Boolean).join(", ");
   const description = [event.why || event.description || "", event.url ? `Details: ${event.url}` : ""].filter(Boolean).join("\\n\\n");
-  const uid = `${eventKey(event, dateStr)}@trianglefamilyweekend`;
+  const slotTag = (event.start || "allday").replace(/[^a-z0-9]/gi, "");
+  const uid = `${eventKey(event, dateStr)}-${slotTag}@trianglefamilyweekend`;
   
   const startTime = event.start;
   const endTime = event.end;
@@ -328,8 +338,16 @@ function calendarLinks(event, dateStr, evtKey) {
   const key = evtKey || eventKey(event, dateStr);
   const times = event._showtimes && event._showtimes.length > 1 ? event._showtimes : null;
   if (times) {
-    return `<div class="cal-links"><span class="cal-label">Save a showtime:</span>${times.map((t, i) =>
-      `<button type="button" class="cal-btn ics" data-evt-key="${escapeAttr(key)}" data-date="${escapeAttr(dateStr)}" data-slot="${i}" title="Download .ics for the ${escapeAttr(t.start || "TBA")} showing">📥 ${escapeHtml(t.start || "TBA")}</button>`).join("")}</div>`;
+    const rows = times.map((t, i) => {
+      const label = t.end ? `${t.start}–${t.end}` : t.start || "Time TBA";
+      const det = t.url
+        ? `<a class="cal-btn det" href="${escapeAttr(t.url)}" target="_blank" rel="noopener" aria-label="Details for the ${escapeAttr(label)} showing of ${escapeAttr(event.title)}">Details →</a>` : "";
+      const g = buildGoogleCalUrl(Object.assign({}, event, t), dateStr);
+      const gcal = g
+        ? `<a href="${escapeAttr(g)}" target="_blank" rel="noopener" class="cal-btn gcal" title="Add the ${escapeAttr(label)} showing to Google Calendar">📅</a>` : "";
+      return `<div class="showtime-row"><span class="showtime-label">${escapeHtml(label)}</span>${det}${gcal}<button type="button" class="cal-btn ics" data-evt-key="${escapeAttr(key)}" data-date="${escapeAttr(dateStr)}" data-slot="${i}" title="Download .ics for the ${escapeAttr(label)} showing">📥 .ics</button></div>`;
+    }).join("");
+    return `<div class="cal-links cal-links-merged"><span class="cal-label">Pick a showtime:</span>${rows}</div>`;
   }
   const gcalUrl = buildGoogleCalUrl(event, dateStr);
   if (!gcalUrl) return "";
@@ -764,6 +782,8 @@ async function main() {
         document.getElementById("zip-input").value = home.zip;
         document.getElementById("zip-status").textContent = `Sorting from ${home.zip}`;
         document.getElementById("zip-clear").hidden = false;
+        activeFilter = "nearby";
+        setActiveChip("nearby");
       } catch { localStorage.removeItem("home"); home = null; }
     }
 
