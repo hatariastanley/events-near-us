@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T00:21:01-05:00",
+  "generated_at": "2026-12-24T00:23:23-05:00",
   "weekend": {
     "fri": "2026-12-25",
     "sat": "2026-12-26",
@@ -11,122 +11,6 @@
     "mode": "90days"
   },
   "events": [
-    {
-      "id": "holiday-concerts-and-performances",
-      "title": "Holiday concerts and performances",
-      "days": [
-        "sat"
-      ],
-      "date": "",
-      "start": "",
-      "end": "",
-      "venue": "",
-      "city": "",
-      "cost": "",
-      "url": "https://rt.kidsoutandabout.com/koaa_ajax_view/taxonomy-multilist-event/113%2C21",
-      "source": "kidsoutandabout",
-      "indoor": false,
-      "family_score": 65,
-      "why": "A holiday-season outing — festive and family-friendly; check the listing for what's included.",
-      "tags": [
-        "music"
-      ]
-    },
-    {
-      "id": "today-s-events",
-      "title": "Today's Events",
-      "days": [
-        "sat"
-      ],
-      "date": "",
-      "start": "",
-      "end": "",
-      "venue": "",
-      "city": "",
-      "cost": "",
-      "url": "https://rt.kidsoutandabout.com/event-list",
-      "source": "kidsoutandabout",
-      "indoor": false,
-      "family_score": 61,
-      "why": "Worth a look if it fits your crew — details and pricing are on the listing.",
-      "tags": []
-    },
-    {
-      "id": "this-week-s-events",
-      "title": "This Week's Events",
-      "days": [
-        "sat"
-      ],
-      "date": "",
-      "start": "",
-      "end": "",
-      "venue": "",
-      "city": "",
-      "cost": "",
-      "url": "https://rt.kidsoutandabout.com/event-list/week-view",
-      "source": "kidsoutandabout",
-      "indoor": false,
-      "family_score": 61,
-      "why": "Worth a look if it fits your crew — details and pricing are on the listing.",
-      "tags": []
-    },
-    {
-      "id": "event-reviews",
-      "title": "Event Reviews",
-      "days": [
-        "sat"
-      ],
-      "date": "",
-      "start": "",
-      "end": "",
-      "venue": "",
-      "city": "",
-      "cost": "",
-      "url": "https://rt.kidsoutandabout.com/category/article-type/event-review",
-      "source": "kidsoutandabout",
-      "indoor": false,
-      "family_score": 61,
-      "why": "Worth a look if it fits your crew — details and pricing are on the listing.",
-      "tags": []
-    },
-    {
-      "id": "upcoming-online-events",
-      "title": "Upcoming online events",
-      "days": [
-        "sat"
-      ],
-      "date": "",
-      "start": "",
-      "end": "",
-      "venue": "",
-      "city": "",
-      "cost": "",
-      "url": "https://rt.kidsoutandabout.com/view/virtual-events",
-      "source": "kidsoutandabout",
-      "indoor": false,
-      "family_score": 61,
-      "why": "Worth a look if it fits your crew — details and pricing are on the listing.",
-      "tags": []
-    },
-    {
-      "id": "ad-donations-for-charity",
-      "title": "Ad donations for charity",
-      "days": [
-        "sat"
-      ],
-      "date": "",
-      "start": "",
-      "end": "",
-      "venue": "",
-      "city": "",
-      "cost": "",
-      "url": "https://rochester.kidsoutandabout.com/content/free-kidsoutandaboutcom-advertising-support-charitable-events",
-      "source": "kidsoutandabout",
-      "indoor": false,
-      "family_score": 61,
-      "why": "Worth a look if it fits your crew — details and pricing are on the listing.",
-      "tags": []
-    },
     {
       "id": "christmas-day-dinner",
       "title": "Christmas Day Dinner",
@@ -187,7 +71,7 @@
       "source": "marbles",
       "indoor": true,
       "family_score": 45,
-      "why": "A full-length feature film — check the rating and runtime before bringing little kids.",
+      "why": "Marbles listings show Dune: Part Three on December 25 and 26 and January 1, giving families several chances to catch this long film.",
       "tags": [
         "indoor",
         "museum"
@@ -209,7 +93,7 @@
       "source": "marbles",
       "indoor": true,
       "family_score": 45,
-      "why": "A full-length feature film — check the rating and runtime before bringing little kids.",
+      "why": "Marbles listings show Dune: Part Three on December 25 and 26 and January 1, giving families several chances to catch this long film.",
       "tags": [
         "indoor",
         "museum"
@@ -231,7 +115,7 @@
       "source": "fun4raleighkids",
       "indoor": true,
       "family_score": 100,
-      "why": "Free storytime built for wiggly little listeners — an easy, low-commitment outing.",
+      "why": "Page 158 Books in Wake Forest hosts a free storytime Saturday, December 26 at 11:00 AM, an easy low-cost start to the weekend.",
       "tags": [
         "free",
         "indoor",
@@ -254,7 +138,7 @@
       "source": "fun4raleighkids",
       "indoor": true,
       "family_score": 94,
-      "why": "Hands-on science — indoor learning that doesn't feel like school.",
+      "why": "Free admission at the NC Museum of Natural Sciences in Raleigh on Saturday, December 26 at 12:30 PM makes Incredible Science an affordable afternoon choice.",
       "tags": [
         "free",
         "indoor",
@@ -300,7 +184,7 @@
       "source": "fun4raleighkids",
       "indoor": false,
       "family_score": 86,
-      "why": "A community giveaway market — everything's free, and the best finds go early.",
+      "why": "At Walnut Street Park in Cary on Saturday, December 26 at 2:00 PM, the Really Really Free Market lets families take items without paying.",
       "tags": [
         "free",
         "outdoor"
@@ -322,7 +206,7 @@
       "source": "fun4raleighkids",
       "indoor": false,
       "family_score": 86,
-      "why": "A big-ticket Christmas outing — lights, Santa, and farm fun bundled into one evening.",
+      "why": "Phillips Farms Country Christmas in Cary runs at 5:00 PM on December 26 and 27, at $22 per person for ages 2 and up.",
       "tags": [
         "holiday"
       ]
@@ -343,7 +227,7 @@
       "source": "fun4raleighkids",
       "indoor": false,
       "family_score": 86,
-      "why": "A big-ticket Christmas outing — lights, Santa, and farm fun bundled into one evening.",
+      "why": "Knightdale's Grasshopper Farm Christmas Wonderland opens at 5:30 PM on Saturday, December 26, with $15.99 admission and tickets required from age 3.",
       "tags": [
         "holiday",
         "outdoor"
@@ -365,7 +249,7 @@
       "source": "fun4raleighkids",
       "indoor": true,
       "family_score": 85,
-      "why": "A free morning magic show inside a toy shop — short, silly, and great for under-10s.",
+      "why": "Saturday Morning Magic at New World Toys and Collectibles in Garner is free at 9:30 AM on December 26 and January 2.",
       "tags": [
         "free",
         "indoor"
@@ -387,7 +271,7 @@
       "source": "raleighparent",
       "indoor": false,
       "family_score": 81,
-      "why": "A live-music outing — grown-up-leaning; fine for kids who enjoy shows.",
+      "why": "Ethan Bagwell plays free at Tin Roof Raleigh in downtown Raleigh on December 26 at 3:00 PM, though the listing gives no age guidance.",
       "tags": [
         "free"
       ]
@@ -408,7 +292,7 @@
       "source": "raleighparent",
       "indoor": false,
       "family_score": 81,
-      "why": "Free and family-forward — an easy yes if the timing works.",
+      "why": "K Bomb and The Kool Whips play free at Tin Roof Raleigh on December 26 at 6:30 PM, again with no age details listed.",
       "tags": [
         "free"
       ]
@@ -429,7 +313,7 @@
       "source": "fun4raleighkids",
       "indoor": false,
       "family_score": 77,
-      "why": "Outdoor nature programming for kids — check the listing for ages and weather plans.",
+      "why": "Planet Peace Farm Club in Raleigh meets Saturday, December 26 at 10:30 AM for $15 per session, with a discount noted for multiple children.",
       "tags": [
         "outdoor"
       ]
@@ -450,7 +334,7 @@
       "source": "raleighparent",
       "indoor": false,
       "family_score": 76,
-      "why": "A walk-through lantern festival — gorgeous after dark; it's ticketed and it draws crowds.",
+      "why": "Cary's NC Chinese Lantern Festival at Koka Booth Amphitheatre lists 4:30 PM and 6:00 PM showings on December 26 at Regency Park.",
       "tags": [
         "theater"
       ]
@@ -471,7 +355,7 @@
       "source": "raleighparent",
       "indoor": false,
       "family_score": 76,
-      "why": "A walk-through lantern festival — gorgeous after dark; it's ticketed and it draws crowds.",
+      "why": "Cary's NC Chinese Lantern Festival at Koka Booth Amphitheatre lists 4:30 PM and 6:00 PM showings on December 26 at Regency Park.",
       "tags": [
         "theater"
       ]
@@ -492,7 +376,7 @@
       "source": "fun4raleighkids",
       "indoor": false,
       "family_score": 76,
-      "why": "Outdoor skating on the square — festive but chilly; check whether rentals are included.",
+      "why": "Fenton in Cary offers Saturday skating at 10:00, with child tickets at $12 and adult tickets at $18.",
       "tags": [
         "skating"
       ]
@@ -513,7 +397,7 @@
       "source": "raleighparent",
       "indoor": false,
       "family_score": 75,
-      "why": "Hands-on make-and-take — kids leave with something they made; check for a supply fee or signup.",
+      "why": "Sewing Level 1 at Craft Habit in East Raleigh on December 26 from 1:00 to 3:00 PM costs $45, listed for ages 12 and up.",
       "tags": [
         "arts & crafts"
       ]
@@ -534,7 +418,7 @@
       "source": "raleighparent",
       "indoor": false,
       "family_score": 73,
-      "why": "Adults only per the listing — one for the sitter list.",
+      "why": "Holiday Hangover VII at The Pour House Music Hall in downtown Raleigh on December 26 at 9:00 PM is an adults-only night, listed 18+.",
       "tags": [
         "music"
       ]
@@ -555,7 +439,7 @@
       "source": "fun4raleighkids",
       "indoor": false,
       "family_score": 73,
-      "why": "Pages posted along the path — a walk and a read-aloud rolled into one.",
+      "why": "December StoryWalks of Wake County Parks are free starting at 8:00 AM on December 26 and 27, though no specific park is named.",
       "tags": [
         "free",
         "outdoor",
@@ -578,7 +462,7 @@
       "source": "fun4raleighkids",
       "indoor": true,
       "family_score": 72,
-      "why": "A roller-rink session — loud, fast fun; newer skaters do best at the family sessions.",
+      "why": "United Skates' Saturday Afternoon Family Skate in Raleigh on December 26 at 1:00 PM costs $14 online in advance or $16 at the door.",
       "tags": [
         "indoor",
         "skating"
@@ -600,7 +484,7 @@
       "source": "raleighparent",
       "indoor": false,
       "family_score": 69,
-      "why": "A holiday-season outing — festive and family-friendly; check the listing for what's included.",
+      "why": "FestiBull of Lights at Durham Bulls Athletic Park on Saturday, December 26 at 5:30 PM offers a straightforward evening lights outing in Durham.",
       "tags": []
     },
     {
@@ -619,7 +503,7 @@
       "source": "raleighparent",
       "indoor": false,
       "family_score": 69,
-      "why": "NHL hockey — big crowd energy; mind ticket prices and game length for little fans.",
+      "why": "Pittsburgh at Carolina at Lenovo Center in Raleigh on December 26 at 7:00 PM is listed at $94, a splurge for hockey fans.",
       "tags": [
         "sports"
       ]
@@ -640,7 +524,7 @@
       "source": "raleighparent",
       "indoor": false,
       "family_score": 69,
-      "why": "NHL hockey — big crowd energy; mind ticket prices and game length for little fans.",
+      "why": "The Hurricanes host Pittsburgh at Lenovo Center in Raleigh on December 26 at 7:00 PM, with this second entry leaving pricing to its listing.",
       "tags": [
         "sports"
       ]
@@ -661,7 +545,7 @@
       "source": "raleighparent",
       "indoor": false,
       "family_score": 68,
-      "why": "An adults' show — date-night material, not a family outing.",
+      "why": "R&B Bingo: The Day After Christmas at Goodnights Comedy Club in Raleigh on December 26 at 4:00 PM ranges from $32.99 to $184.99, age unspecified.",
       "tags": [
         "holiday"
       ]
@@ -682,7 +566,7 @@
       "source": "marbles",
       "indoor": true,
       "family_score": 51,
-      "why": "Straight-up admission to the kids' museum — no special program, just hands-on exhibits all day.",
+      "why": "Marbles Museum Admission listings run on December 26 and 27 and January 2 and 3, but give no venue, city, or price to plan around.",
       "tags": [
         "indoor",
         "museum"
@@ -704,7 +588,7 @@
       "source": "marbles",
       "indoor": true,
       "family_score": 45,
-      "why": "A museum visit — indoor, hands-on, and easy to stretch or shorten.",
+      "why": "Winter Wonder Weeks appears in Marbles listings on December 26 and 27 with no venue, city, or price details beyond the title and date.",
       "tags": [
         "indoor",
         "museum"
@@ -726,10 +610,121 @@
       "source": "marbles",
       "indoor": true,
       "family_score": 45,
-      "why": "A short museum documentary in 3D — an easy add-on to a Marbles visit.",
+      "why": "Wild Rescue 3D screens at Marbles on December 26 at 11:00 AM for 45 minutes, a short option to pair with a museum visit.",
       "tags": [
         "indoor",
         "movies",
+        "museum"
+      ]
+    },
+    {
+      "id": "secrets-of-great-salt-lake",
+      "title": "Secrets of Great Salt Lake",
+      "days": [
+        "sat"
+      ],
+      "date": "2026-12-26",
+      "start": "12:00 PM",
+      "end": "12:45 PM",
+      "venue": "Marbles Kids Museum",
+      "city": "Raleigh",
+      "cost": "",
+      "url": "https://marbleskidsmuseum.org/event/49185/",
+      "source": "marbles",
+      "indoor": true,
+      "family_score": 45,
+      "why": "Secrets of Great Salt Lake screens at Marbles on December 26 at noon for 45 minutes, fitting a nature topic into a Saturday visit.",
+      "tags": [
+        "indoor",
+        "museum"
+      ]
+    },
+    {
+      "id": "cities-of-the-future-3d",
+      "title": "Cities of the Future 3D",
+      "days": [
+        "sat"
+      ],
+      "date": "2026-12-26",
+      "start": "1:00 PM",
+      "end": "1:45 PM",
+      "venue": "Marbles Kids Museum",
+      "city": "Raleigh",
+      "cost": "",
+      "url": "https://marbleskidsmuseum.org/event/49190/",
+      "source": "marbles",
+      "indoor": true,
+      "family_score": 45,
+      "why": "Cities of the Future 3D shows in Marbles listings on December 26 at 1:00 PM and December 27 at 11:00 AM, each running 45 minutes.",
+      "tags": [
+        "indoor",
+        "movies",
+        "museum"
+      ]
+    },
+    {
+      "id": "dune-part-three",
+      "title": "Dune: Part Three",
+      "days": [
+        "sat"
+      ],
+      "date": "2026-12-26",
+      "start": "2:30 PM",
+      "end": "4:50 PM",
+      "venue": "Marbles Kids Museum",
+      "city": "Raleigh",
+      "cost": "",
+      "url": "https://marbleskidsmuseum.org/event/47908/",
+      "source": "marbles",
+      "indoor": true,
+      "family_score": 45,
+      "why": "Marbles listings show Dune: Part Three on December 25 and 26 and January 1, giving families several chances to catch this long film.",
+      "tags": [
+        "indoor",
+        "museum"
+      ]
+    },
+    {
+      "id": "dune-part-three",
+      "title": "Dune: Part Three",
+      "days": [
+        "sat"
+      ],
+      "date": "2026-12-26",
+      "start": "5:40 PM",
+      "end": "8:00 PM",
+      "venue": "Marbles Kids Museum",
+      "city": "Raleigh",
+      "cost": "",
+      "url": "https://marbleskidsmuseum.org/event/47909/",
+      "source": "marbles",
+      "indoor": true,
+      "family_score": 45,
+      "why": "Marbles listings show Dune: Part Three on December 25 and 26 and January 1, giving families several chances to catch this long film.",
+      "tags": [
+        "indoor",
+        "museum"
+      ]
+    },
+    {
+      "id": "dune-part-three",
+      "title": "Dune: Part Three",
+      "days": [
+        "sat"
+      ],
+      "date": "2026-12-26",
+      "start": "8:50 PM",
+      "end": "11:10 PM",
+      "venue": "Marbles Kids Museum",
+      "city": "Raleigh",
+      "cost": "",
+      "url": "https://marbleskidsmuseum.org/event/47910/",
+      "source": "marbles",
+      "indoor": true,
+      "family_score": 45,
+      "why": "Marbles listings show Dune: Part Three on December 25 and 26 and January 1, giving families several chances to catch this long film.",
+      "tags": [
+        "indoor",
         "museum"
       ]
     },
@@ -749,7 +744,7 @@
       "source": "fun4raleighkids",
       "indoor": false,
       "family_score": 86,
-      "why": "A big-ticket Christmas outing — lights, Santa, and farm fun bundled into one evening.",
+      "why": "Phillips Farms Country Christmas in Cary runs at 5:00 PM on December 26 and 27, at $22 per person for ages 2 and up.",
       "tags": [
         "holiday"
       ]
@@ -770,7 +765,7 @@
       "source": "raleighparent",
       "indoor": false,
       "family_score": 81,
-      "why": "Grown-up recharge time, not a kids' event.",
+      "why": "A free Self-Care Sunday sound bath at Dix Park in Raleigh runs January 10 from 2 to 3:30, with limited space requiring registration.",
       "tags": [
         "free"
       ]
@@ -814,7 +809,7 @@
       "source": "fun4raleighkids",
       "indoor": true,
       "family_score": 81,
-      "why": "Art browsing — free and pretty; best for kids who like to look and wander.",
+      "why": "Registration is required for Sunday's free Artspace Open Studio at 1:30 on East Davie Street in Raleigh.",
       "tags": [
         "arts & crafts",
         "free",
@@ -837,7 +832,7 @@
       "source": "fun4raleighkids",
       "indoor": false,
       "family_score": 81,
-      "why": "A free community Kwanzaa celebration — music, tradition, and all ages welcome.",
+      "why": "The annual Kwanzaa celebration at Fruit of Labor World Cultural Center in Raleigh on December 27 at 2:00 PM is free with RSVP, donations appreciated.",
       "tags": [
         "free"
       ]
@@ -858,7 +853,7 @@
       "source": "raleighparent",
       "indoor": false,
       "family_score": 79,
-      "why": "Hands-on make-and-take — kids leave with something they made; check for a supply fee or signup.",
+      "why": "The Sparkly New Year DIY Nail Polish Workshop at Bear Hands in Apex on December 27 at 3:00 PM costs $54 per person.",
       "tags": [
         "arts & crafts",
         "class"
@@ -880,7 +875,7 @@
       "source": "raleighparent",
       "indoor": false,
       "family_score": 76,
-      "why": "A walk-through lantern festival — gorgeous after dark; it's ticketed and it draws crowds.",
+      "why": "Cary's NC Chinese Lantern Festival at Koka Booth Amphitheatre lists 4:30 PM and 6:00 PM showings on December 26 at Regency Park.",
       "tags": [
         "theater"
       ]
@@ -901,7 +896,7 @@
       "source": "raleighparent",
       "indoor": false,
       "family_score": 76,
-      "why": "A walk-through lantern festival — gorgeous after dark; it's ticketed and it draws crowds.",
+      "why": "Cary's NC Chinese Lantern Festival at Koka Booth Amphitheatre lists 4:30 PM and 6:00 PM showings on December 26 at Regency Park.",
       "tags": [
         "theater"
       ]
@@ -922,7 +917,7 @@
       "source": "raleighparent",
       "indoor": false,
       "family_score": 73,
-      "why": "A live-music outing — grown-up-leaning; fine for kids who enjoy shows.",
+      "why": "Gypsy Jam with Chris Bennett at Peak of the Vine in Apex on December 27, 4:00 to 6:00 PM offers a music option that afternoon.",
       "tags": [
         "music"
       ]
@@ -943,7 +938,7 @@
       "source": "fun4raleighkids",
       "indoor": false,
       "family_score": 73,
-      "why": "Worth a look if it fits your crew — details and pricing are on the listing.",
+      "why": "Last Mile at Lake Crabtree County Park in Morrisville starts 6:30 AM Sunday, December 27, starting at $30, with kids in strollers at $5.",
       "tags": []
     },
     {
@@ -962,7 +957,7 @@
       "source": "fun4raleighkids",
       "indoor": false,
       "family_score": 73,
-      "why": "Pages posted along the path — a walk and a read-aloud rolled into one.",
+      "why": "December StoryWalks of Wake County Parks are free starting at 8:00 AM on December 26 and 27, though no specific park is named.",
       "tags": [
         "free",
         "outdoor",
@@ -985,7 +980,7 @@
       "source": "fun4raleighkids",
       "indoor": false,
       "family_score": 73,
-      "why": "A holiday-season outing — festive and family-friendly; check the listing for what's included.",
+      "why": "Holidays at the Crooked Hammock runs on Sunday mornings at 10 on Edwards Mill Road in Raleigh, with costs listed on the menu.",
       "tags": []
     },
     {
@@ -1004,7 +999,7 @@
       "source": "fun4raleighkids",
       "indoor": true,
       "family_score": 72,
-      "why": "Skating with costumed characters — the rink plus a photo op.",
+      "why": "Character Skate at United Skates in Raleigh runs Sundays at 1:00, with admission at $14 online or $16 at the door.",
       "tags": [
         "indoor",
         "skating"
@@ -1026,7 +1021,7 @@
       "source": "fun4raleighkids",
       "indoor": true,
       "family_score": 72,
-      "why": "A roller-rink session — loud, fast fun; newer skaters do best at the family sessions.",
+      "why": "Afternoon skating follows on Sundays at United Skates in Raleigh, where Sunday Funday starts at 4:00 with the $14 online admission.",
       "tags": [
         "indoor",
         "skating"
@@ -1048,7 +1043,7 @@
       "source": "raleighparent",
       "indoor": false,
       "family_score": 69,
-      "why": "A holiday-season outing — festive and family-friendly; check the listing for what's included.",
+      "why": "FestiBull of Lights at Durham Bulls Athletic Park on Saturday, December 26 at 5:30 PM offers a straightforward evening lights outing in Durham.",
       "tags": []
     },
     {
@@ -1108,7 +1103,7 @@
       "source": "fun4raleighkids",
       "indoor": true,
       "family_score": 69,
-      "why": "The Nutcracker remixed as a hip-hop show — big energy, friendlier to wigglier kids than the ballet.",
+      "why": "DPAC in Durham presents The Hip Hop Nutcracker on December 27 at 7:00 PM, tickets from $53, a different take on a familiar holiday ballet.",
       "tags": [
         "indoor",
         "theater"
@@ -1130,9 +1125,77 @@
       "source": "marbles",
       "indoor": true,
       "family_score": 51,
-      "why": "Straight-up admission to the kids' museum — no special program, just hands-on exhibits all day.",
+      "why": "Marbles Museum Admission listings run on December 26 and 27 and January 2 and 3, but give no venue, city, or price to plan around.",
       "tags": [
         "indoor",
+        "museum"
+      ]
+    },
+    {
+      "id": "winter-wonder-weeks",
+      "title": "Winter Wonder Weeks",
+      "days": [
+        "sun"
+      ],
+      "date": "2026-12-27",
+      "start": "4:00 AM",
+      "end": "3:59 AM",
+      "venue": "Marbles Kids Museum",
+      "city": "Raleigh",
+      "cost": "",
+      "url": "https://marbleskidsmuseum.org/event/49311/",
+      "source": "marbles",
+      "indoor": true,
+      "family_score": 45,
+      "why": "Winter Wonder Weeks appears in Marbles listings on December 26 and 27 with no venue, city, or price details beyond the title and date.",
+      "tags": [
+        "indoor",
+        "museum"
+      ]
+    },
+    {
+      "id": "cities-of-the-future-3d",
+      "title": "Cities of the Future 3D",
+      "days": [
+        "sun"
+      ],
+      "date": "2026-12-27",
+      "start": "11:00 AM",
+      "end": "11:45 AM",
+      "venue": "Marbles Kids Museum",
+      "city": "Raleigh",
+      "cost": "",
+      "url": "https://marbleskidsmuseum.org/event/49191/",
+      "source": "marbles",
+      "indoor": true,
+      "family_score": 45,
+      "why": "Cities of the Future 3D shows in Marbles listings on December 26 at 1:00 PM and December 27 at 11:00 AM, each running 45 minutes.",
+      "tags": [
+        "indoor",
+        "movies",
+        "museum"
+      ]
+    },
+    {
+      "id": "wild-rescue-3d",
+      "title": "Wild Rescue 3D",
+      "days": [
+        "sun"
+      ],
+      "date": "2026-12-27",
+      "start": "12:00 PM",
+      "end": "12:45 PM",
+      "venue": "Marbles Kids Museum",
+      "city": "Raleigh",
+      "cost": "",
+      "url": "https://marbleskidsmuseum.org/event/49181/",
+      "source": "marbles",
+      "indoor": true,
+      "family_score": 45,
+      "why": "Wild Rescue 3D screens at Marbles on December 26 at 11:00 AM for 45 minutes, a short option to pair with a museum visit.",
+      "tags": [
+        "indoor",
+        "movies",
         "museum"
       ]
     },
@@ -1150,7 +1213,7 @@
       "source": "raleighparent",
       "indoor": false,
       "family_score": 93,
-      "why": "A glowing community walk after dark — free spectacle; bundle up and arrive early.",
+      "why": "The free Community Lantern Parade 2027 gathers at Downtown Cary Park on January 1 from 6:00 to 7:00 PM to start the year outdoors.",
       "tags": [
         "free",
         "outdoor"
@@ -1170,7 +1233,7 @@
       "source": "fun4raleighkids",
       "indoor": false,
       "family_score": 91,
-      "why": "A parents' hangout where kids can play — the drinks are for the grown-ups.",
+      "why": "Pints at the Playground with Glass Jug in Durham on January 1 at 2:00 PM is free with a menu, pairing playground time with drinks.",
       "tags": [
         "free"
       ]
@@ -1189,7 +1252,7 @@
       "source": "fun4raleighkids",
       "indoor": false,
       "family_score": 86,
-      "why": "A free New Year's Day walk in the fresh air — bundle up and expect company on the trail.",
+      "why": "Jordan Lake's free First Day Hike at Ebenezer Church in Apex on January 1 at 9:00 AM offers a simple outdoor start to the year.",
       "tags": [
         "free",
         "outdoor"
@@ -1209,7 +1272,7 @@
       "source": "raleighparent",
       "indoor": false,
       "family_score": 85,
-      "why": "A free New Year's Day walk in the fresh air — bundle up and expect company on the trail.",
+      "why": "First Walk 2027 meets at the Cary Parkway Pedestrian Bridge in Midtown on January 1 from 10:00 to 11:15 AM and is free.",
       "tags": [
         "free",
         "outdoor"
@@ -1229,7 +1292,7 @@
       "source": "fun4raleighkids",
       "indoor": false,
       "family_score": 83,
-      "why": "Hands-on make-and-take — kids leave with something they made; check for a supply fee or signup.",
+      "why": "Mad Splatter's Drop N Paint Kids Day in Apex on January 1 at 9:00 AM costs $35 per person for a paint-focused kids session.",
       "tags": [
         "arts & crafts"
       ]
@@ -1248,7 +1311,7 @@
       "source": "fun4raleighkids",
       "indoor": false,
       "family_score": 82,
-      "why": "A free New Year's Day walk in the fresh air — bundle up and expect company on the trail.",
+      "why": "Umstead State Park's free First Day Hike starts January 1 at 8:00 AM from the Crabtree Creek entrance and visitor center in Raleigh.",
       "tags": [
         "free",
         "outdoor"
@@ -1268,7 +1331,7 @@
       "source": "fun4raleighkids",
       "indoor": false,
       "family_score": 82,
-      "why": "A free New Year's Day walk in the fresh air — bundle up and expect company on the trail.",
+      "why": "Falls Lake State Park's free First Day Hike meets January 1 at 9:30 AM at Rolling View Shelter 13 in Durham.",
       "tags": [
         "free",
         "outdoor"
@@ -1288,7 +1351,7 @@
       "source": "fun4raleighkids",
       "indoor": false,
       "family_score": 82,
-      "why": "A free New Year's Day walk in the fresh air — bundle up and expect company on the trail.",
+      "why": "Eno River State Park's free First Day Hike starts January 1 at 2:00 PM at the Fews Ford Access loop parking lot in Durham.",
       "tags": [
         "free",
         "outdoor"
@@ -1308,7 +1371,7 @@
       "source": "fun4raleighkids",
       "indoor": false,
       "family_score": 81,
-      "why": "A free community Kwanzaa celebration — music, tradition, and all ages welcome.",
+      "why": "Kwanzaa Fest at Durham Armory on January 1 at noon is free admission, giving Durham families a midday New Year's Day option.",
       "tags": [
         "free"
       ]
@@ -1327,7 +1390,7 @@
       "source": "fun4raleighkids",
       "indoor": false,
       "family_score": 81,
-      "why": "A free downtown art walk — light installations and easy stroller strolling after dark.",
+      "why": "Downtown Raleigh's Illuminate Art Walk, free with installations mapped on its website, reaches its last weekend January 1 to 3 at 5:00 PM.",
       "tags": [
         "arts & crafts",
         "free"
@@ -1347,7 +1410,7 @@
       "source": "fun4raleighkids",
       "indoor": false,
       "family_score": 74,
-      "why": "A free New Year's Day walk in the fresh air — bundle up and expect company on the trail.",
+      "why": "Kerr Lake's free First Day Hike starts January 1 at 10:00 AM at Satterwhite Point in Henderson, city field blank.",
       "tags": [
         "free",
         "outdoor"
@@ -1407,7 +1470,7 @@
       "source": "raleighparent",
       "indoor": true,
       "family_score": 69,
-      "why": "A real stage production — plan-ahead tickets and a sit-still runtime; best for theater-age kids.",
+      "why": "Mamma Mia (Touring) plays DPAC in Durham January 1 at 7:30 PM and January 2 at 2:00 and 7:30 PM, pricing unspecified.",
       "tags": [
         "indoor",
         "theater"
@@ -1444,7 +1507,7 @@
       "source": "wakegov",
       "indoor": true,
       "family_score": 57,
-      "why": "Programming aimed at older adults — not a kids' outing.",
+      "why": "Bingo, Books and Bagels for Seniors in Morrisville on January 1 at 10:00 AM is aimed at seniors, not an activity planned for children.",
       "tags": [
         "indoor"
       ]
@@ -1463,7 +1526,7 @@
       "source": "fun4raleighkids",
       "indoor": true,
       "family_score": 90,
-      "why": "A planetarium show under the dome — a wow for space-curious kids; the dark can spook the littlest viewers.",
+      "why": "Chapel Hill's Morehead Planetarium lists Carolina Skies at 4:30 on weekend afternoons, with children listed under $15 and adults under $17.",
       "tags": [
         "free",
         "indoor",
@@ -1485,7 +1548,7 @@
       "source": "fun4raleighkids",
       "indoor": true,
       "family_score": 85,
-      "why": "A free morning magic show inside a toy shop — short, silly, and great for under-10s.",
+      "why": "Saturday Morning Magic at New World Toys and Collectibles in Garner is free at 9:30 AM on December 26 and January 2.",
       "tags": [
         "free",
         "indoor"
@@ -1505,7 +1568,7 @@
       "source": "fun4raleighkids",
       "indoor": true,
       "family_score": 85,
-      "why": "Art browsing — free and pretty; best for kids who like to look and wander.",
+      "why": "Apex families can try SuperFun Saturday at the Halle Cultural Arts Center at 10:30 on Saturday mornings, listed with free admission.",
       "tags": [
         "arts & crafts",
         "free",
@@ -1526,7 +1589,7 @@
       "source": "fun4raleighkids",
       "indoor": true,
       "family_score": 83,
-      "why": "A free kids' building workshop — real tools and a take-home project; spots fill, so register.",
+      "why": "Home Depot stores host free in-store kids workshops on February 6 at 9, with families directed to their nearest store.",
       "tags": [
         "class",
         "free",
@@ -1547,7 +1610,7 @@
       "source": "fun4raleighkids",
       "indoor": false,
       "family_score": 81,
-      "why": "Pages posted along the path — a walk and a read-aloud rolled into one.",
+      "why": "JC Raulston Arboretum hosts its Garden Story Walk on January 10 at 9 on Beryl Road in Raleigh, with free admission.",
       "tags": [
         "free",
         "outdoor",
@@ -1568,7 +1631,7 @@
       "source": "fun4raleighkids",
       "indoor": false,
       "family_score": 81,
-      "why": "A free downtown art walk — light installations and easy stroller strolling after dark.",
+      "why": "Downtown Raleigh's Illuminate Art Walk, free with installations mapped on its website, reaches its last weekend January 1 to 3 at 5:00 PM.",
       "tags": [
         "arts & crafts",
         "free"
@@ -1588,7 +1651,7 @@
       "source": "fun4raleighkids",
       "indoor": false,
       "family_score": 76,
-      "why": "Outdoor skating on the square — festive but chilly; check whether rentals are included.",
+      "why": "Fenton in Cary offers Saturday skating at 10:00, with child tickets at $12 and adult tickets at $18.",
       "tags": [
         "skating"
       ]
@@ -1607,7 +1670,7 @@
       "source": "raleighparent",
       "indoor": false,
       "family_score": 75,
-      "why": "Hands-on make-and-take — kids leave with something they made; check for a supply fee or signup.",
+      "why": "Sewing Level 1 at Craft Habit in East Raleigh on December 26 from 1:00 to 3:00 PM costs $45, listed for ages 12 and up.",
       "tags": [
         "arts & crafts"
       ]
@@ -1645,7 +1708,7 @@
       "source": "raleighparent",
       "indoor": true,
       "family_score": 69,
-      "why": "A real stage production — plan-ahead tickets and a sit-still runtime; best for theater-age kids.",
+      "why": "Mamma Mia (Touring) plays DPAC in Durham January 1 at 7:30 PM and January 2 at 2:00 and 7:30 PM, pricing unspecified.",
       "tags": [
         "indoor",
         "theater"
@@ -1665,7 +1728,7 @@
       "source": "raleighparent",
       "indoor": true,
       "family_score": 69,
-      "why": "A real stage production — plan-ahead tickets and a sit-still runtime; best for theater-age kids.",
+      "why": "Mamma Mia (Touring) plays DPAC in Durham January 1 at 7:30 PM and January 2 at 2:00 and 7:30 PM, pricing unspecified.",
       "tags": [
         "indoor",
         "theater"
@@ -1685,7 +1748,7 @@
       "source": "fun4raleighkids",
       "indoor": false,
       "family_score": 69,
-      "why": "Drop-off kids' fun — games and supervision while parents get a night off; register ahead.",
+      "why": "Parents in Raleigh get an evening out while children attend Cirque de Vol for $60, or $45 for siblings, at 6:00.",
       "tags": []
     },
     {
@@ -1702,7 +1765,7 @@
       "source": "hollysprings",
       "indoor": false,
       "family_score": 62,
-      "why": "The weekend farmers market — low-key browsing, snacks, and room for strollers.",
+      "why": "Holly Springs Farmers Market at the Cultural Center on January 2 from 9:00 AM to noon welcomes the new year with a fitness theme.",
       "tags": [
         "outdoor"
       ]
@@ -1721,7 +1784,7 @@
       "source": "morehead",
       "indoor": true,
       "family_score": 59,
-      "why": "A planetarium show under the dome — a wow for space-curious kids; the dark can spook the littlest viewers.",
+      "why": "Morehead lists Magic Tree House Space Mission at 10:30 on Saturday mornings, a one-hour space mission session for children.",
       "tags": [
         "indoor",
         "museum",
@@ -1742,7 +1805,7 @@
       "source": "morehead",
       "indoor": true,
       "family_score": 59,
-      "why": "A planetarium show under the dome — a wow for space-curious kids; the dark can spook the littlest viewers.",
+      "why": "Earthquakes, volcanoes, and tsunamis share the noon hour on Saturday, February 13 in Morehead's listing.",
       "tags": [
         "indoor",
         "museum",
@@ -1763,7 +1826,7 @@
       "source": "morehead",
       "indoor": true,
       "family_score": 59,
-      "why": "A planetarium show under the dome — a wow for space-curious kids; the dark can spook the littlest viewers.",
+      "why": "Supermassive Black Holes takes the 1:30 Saturday hour at Morehead, giving curious families a full hour on black holes.",
       "tags": [
         "indoor",
         "museum",
@@ -1784,7 +1847,7 @@
       "source": "morehead",
       "indoor": true,
       "family_score": 59,
-      "why": "A planetarium show under the dome — a wow for space-curious kids; the dark can spook the littlest viewers.",
+      "why": "Weekend afternoons at 3:00 bring The Longest Night: A Winter's Tale from Morehead on Saturdays and Sundays.",
       "tags": [
         "indoor",
         "museum",
@@ -1826,7 +1889,7 @@
       "source": "hollysprings",
       "indoor": true,
       "family_score": 57,
-      "why": "An adult fitness class — a workout for parents, not a kids' outing.",
+      "why": "High-intensity interval training fills the 9:00 Saturday slot at the Hunt Recreation Center in Holly Springs in a 45-minute session.",
       "tags": [
         "indoor"
       ]
@@ -1845,7 +1908,7 @@
       "source": "fun4raleighkids",
       "indoor": true,
       "family_score": 90,
-      "why": "A planetarium show under the dome — a wow for space-curious kids; the dark can spook the littlest viewers.",
+      "why": "Chapel Hill's Morehead Planetarium lists Carolina Skies at 4:30 on weekend afternoons, with children listed under $15 and adults under $17.",
       "tags": [
         "free",
         "indoor",
@@ -1867,7 +1930,7 @@
       "source": "raleighparent",
       "indoor": false,
       "family_score": 87,
-      "why": "Adults only per the listing — one for the sitter list.",
+      "why": "Yarn Habit at Craft Habit in East Raleigh on January 3 from 2:30 to 5:30 PM is free for ages 18 and up, RSVP requested.",
       "tags": [
         "arts & crafts",
         "free"
@@ -1887,7 +1950,7 @@
       "source": "fun4raleighkids",
       "indoor": false,
       "family_score": 81,
-      "why": "Pages posted along the path — a walk and a read-aloud rolled into one.",
+      "why": "JC Raulston Arboretum hosts its Garden Story Walk on January 10 at 9 on Beryl Road in Raleigh, with free admission.",
       "tags": [
         "free",
         "outdoor",
@@ -1908,7 +1971,7 @@
       "source": "fun4raleighkids",
       "indoor": true,
       "family_score": 81,
-      "why": "Art browsing — free and pretty; best for kids who like to look and wander.",
+      "why": "Registration is required for Sunday's free Artspace Open Studio at 1:30 on East Davie Street in Raleigh.",
       "tags": [
         "arts & crafts",
         "free",
@@ -1929,7 +1992,7 @@
       "source": "fun4raleighkids",
       "indoor": false,
       "family_score": 81,
-      "why": "A free downtown art walk — light installations and easy stroller strolling after dark.",
+      "why": "Downtown Raleigh's Illuminate Art Walk, free with installations mapped on its website, reaches its last weekend January 1 to 3 at 5:00 PM.",
       "tags": [
         "arts & crafts",
         "free"
@@ -1949,7 +2012,7 @@
       "source": "fun4raleighkids",
       "indoor": false,
       "family_score": 73,
-      "why": "A holiday-season outing — festive and family-friendly; check the listing for what's included.",
+      "why": "Holidays at the Crooked Hammock runs on Sunday mornings at 10 on Edwards Mill Road in Raleigh, with costs listed on the menu.",
       "tags": []
     },
     {
@@ -1966,7 +2029,7 @@
       "source": "fun4raleighkids",
       "indoor": false,
       "family_score": 73,
-      "why": "A skills clinic for kids who play — instruction more than spectacle.",
+      "why": "The Carolina ONE Triangle Girls Basketball Winter Skills and Competition Clinic at Cary Academy on January 3 at 2:00 PM costs $40 per player.",
       "tags": [
         "sports"
       ]
@@ -1985,7 +2048,7 @@
       "source": "fun4raleighkids",
       "indoor": true,
       "family_score": 72,
-      "why": "Skating with costumed characters — the rink plus a photo op.",
+      "why": "Character Skate at United Skates in Raleigh runs Sundays at 1:00, with admission at $14 online or $16 at the door.",
       "tags": [
         "indoor",
         "skating"
@@ -2005,7 +2068,7 @@
       "source": "fun4raleighkids",
       "indoor": true,
       "family_score": 72,
-      "why": "A roller-rink session — loud, fast fun; newer skaters do best at the family sessions.",
+      "why": "Afternoon skating follows on Sundays at United Skates in Raleigh, where Sunday Funday starts at 4:00 with the $14 online admission.",
       "tags": [
         "indoor",
         "skating"
@@ -2025,7 +2088,7 @@
       "source": "raleighparent",
       "indoor": true,
       "family_score": 69,
-      "why": "A real stage production — plan-ahead tickets and a sit-still runtime; best for theater-age kids.",
+      "why": "Mamma Mia (Touring) plays DPAC in Durham January 1 at 7:30 PM and January 2 at 2:00 and 7:30 PM, pricing unspecified.",
       "tags": [
         "indoor",
         "theater"
@@ -2045,7 +2108,7 @@
       "source": "raleighparent",
       "indoor": true,
       "family_score": 69,
-      "why": "A real stage production — plan-ahead tickets and a sit-still runtime; best for theater-age kids.",
+      "why": "Mamma Mia (Touring) plays DPAC in Durham January 1 at 7:30 PM and January 2 at 2:00 and 7:30 PM, pricing unspecified.",
       "tags": [
         "indoor",
         "theater"
@@ -2065,7 +2128,7 @@
       "source": "wakegov",
       "indoor": false,
       "family_score": 63,
-      "why": "Hands-on make-and-take — kids leave with something they made; check for a supply fee or signup.",
+      "why": "ABC Craft and Learn on January 3 at 2:00 PM gives no venue or city in its listing, limiting how families can plan around it.",
       "tags": [
         "arts & crafts"
       ]
@@ -2103,7 +2166,7 @@
       "source": "morehead",
       "indoor": true,
       "family_score": 59,
-      "why": "A planetarium show under the dome — a wow for space-curious kids; the dark can spook the littlest viewers.",
+      "why": "A 1:30 Sunday showing of Mars: The Ultimate Voyage at Morehead gives families a one-hour voyage topic for the afternoon.",
       "tags": [
         "indoor",
         "museum",
@@ -2124,7 +2187,7 @@
       "source": "morehead",
       "indoor": true,
       "family_score": 59,
-      "why": "A planetarium show under the dome — a wow for space-curious kids; the dark can spook the littlest viewers.",
+      "why": "Weekend afternoons at 3:00 bring The Longest Night: A Winter's Tale from Morehead on Saturdays and Sundays.",
       "tags": [
         "indoor",
         "museum",
@@ -2166,7 +2229,7 @@
       "source": "wakegov",
       "indoor": false,
       "family_score": 57,
-      "why": "Art browsing — free and pretty; best for kids who like to look and wander.",
+      "why": "Wake Forest Guild of Artists Exhibit on January 3 at 9:00 AM lists no venue beyond Wake Forest, so check ahead before going.",
       "tags": [
         "arts & crafts"
       ]
@@ -2185,7 +2248,7 @@
       "source": "fun4raleighkids",
       "indoor": true,
       "family_score": 100,
-      "why": "Animals up close — short, free, and reliably a hit.",
+      "why": "Ocean habitat live animal feeding at the NC Museum of Natural Sciences in Raleigh offers free admission on Friday mornings at 10:45.",
       "tags": [
         "animals",
         "free",
@@ -2207,7 +2270,7 @@
       "source": "raleighparent",
       "indoor": true,
       "family_score": 85,
-      "why": "Programming aimed at older adults — not a kids' outing.",
+      "why": "Milestone Moves at Hunt Recreation Center in Holly Springs on January 8, 1:00 to 2:30 PM, is free for ages 55 and up with registration.",
       "tags": [
         "free",
         "indoor"
@@ -2227,7 +2290,7 @@
       "source": "fun4raleighkids",
       "indoor": false,
       "family_score": 81,
-      "why": "Pages posted along the path — a walk and a read-aloud rolled into one.",
+      "why": "JC Raulston Arboretum hosts its Garden Story Walk on January 10 at 9 on Beryl Road in Raleigh, with free admission.",
       "tags": [
         "free",
         "outdoor",
@@ -2248,7 +2311,7 @@
       "source": "fun4raleighkids",
       "indoor": false,
       "family_score": 73,
-      "why": "Drop-off kids' fun — games and supervision while parents get a night off; register ahead.",
+      "why": "Triangle Rock Club in Morrisville offers a Friday Parents' Night Out, at $30 for members or $35 for non-members.",
       "tags": []
     },
     {
@@ -2285,7 +2348,7 @@
       "source": "raleighparent",
       "indoor": true,
       "family_score": 69,
-      "why": "A traditional-music concert — calm, seated, and lovely for music kids.",
+      "why": "PineCone presents Michael Cleveland at Martin Marietta Center for the Performing Arts in Raleigh on January 8 at 7:30 PM, pricing left to the listing.",
       "tags": [
         "indoor",
         "theater"
@@ -2305,7 +2368,7 @@
       "source": "morehead",
       "indoor": true,
       "family_score": 59,
-      "why": "A planetarium show under the dome — a wow for space-curious kids; the dark can spook the littlest viewers.",
+      "why": "We Are Stars plays the Friday 3:00 hour at Morehead, a one-hour show in the afternoon calendar.",
       "tags": [
         "indoor",
         "museum",
@@ -2347,7 +2410,7 @@
       "source": "fun4raleighkids",
       "indoor": true,
       "family_score": 97,
-      "why": "A skills clinic for kids who play — instruction more than spectacle.",
+      "why": "Marbles Kids Museum on East Hargett Street in Raleigh hosts Canes Skills Series on January 16 at 10, starting at $9.50 per person.",
       "tags": [
         "free",
         "indoor",
@@ -2369,7 +2432,7 @@
       "source": "fun4raleighkids",
       "indoor": true,
       "family_score": 91,
-      "why": "Open-gym time on real equipment — a great energy burn; check the age window.",
+      "why": "Wake Cross Roads Baptist Church's free Kids Open Gym in Raleigh on January 9 at 10:00 AM requires registration, according to the listing.",
       "tags": [
         "class",
         "free",
@@ -2390,7 +2453,7 @@
       "source": "fun4raleighkids",
       "indoor": true,
       "family_score": 90,
-      "why": "A planetarium show under the dome — a wow for space-curious kids; the dark can spook the littlest viewers.",
+      "why": "Chapel Hill's Morehead Planetarium lists Carolina Skies at 4:30 on weekend afternoons, with children listed under $15 and adults under $17.",
       "tags": [
         "free",
         "indoor",
@@ -2412,7 +2475,7 @@
       "source": "fun4raleighkids",
       "indoor": true,
       "family_score": 87,
-      "why": "A small free museum of firefighting history — a quick, easy visit.",
+      "why": "Raleigh Fire Museum at the Keeter Training Center opens with free admission on Saturday, February 13 at 10:00.",
       "tags": [
         "free",
         "indoor",
@@ -2433,7 +2496,7 @@
       "source": "fun4raleighkids",
       "indoor": true,
       "family_score": 87,
-      "why": "A guided family tour of the art museum — calm, free, and sized for kids.",
+      "why": "NC Museum of Art's free Family Friendly Tours at the West Building in Raleigh on January 9 at 10:30 AM require registration.",
       "tags": [
         "arts & crafts",
         "free",
@@ -2455,7 +2518,7 @@
       "source": "raleighparent",
       "indoor": false,
       "family_score": 81,
-      "why": "Art browsing — free and pretty; best for kids who like to look and wander.",
+      "why": "The closing reception for Behind the Studio Community Exhibition at Pullen Arts Center in Raleigh on January 9 from 2:30 to 4:00 PM is free.",
       "tags": [
         "arts & crafts",
         "free"
@@ -2475,7 +2538,7 @@
       "source": "fun4raleighkids",
       "indoor": false,
       "family_score": 81,
-      "why": "Pages posted along the path — a walk and a read-aloud rolled into one.",
+      "why": "JC Raulston Arboretum hosts its Garden Story Walk on January 10 at 9 on Beryl Road in Raleigh, with free admission.",
       "tags": [
         "free",
         "outdoor",
@@ -2496,7 +2559,7 @@
       "source": "fun4raleighkids",
       "indoor": false,
       "family_score": 81,
-      "why": "A school open house — mainly useful if you're shopping for schools.",
+      "why": "Registration is free for an open house at WorldKids School on Horizon Drive in North Raleigh at 10 on January 9.",
       "tags": [
         "free"
       ]
@@ -2515,7 +2578,7 @@
       "source": "fun4raleighkids",
       "indoor": false,
       "family_score": 76,
-      "why": "Outdoor skating on the square — festive but chilly; check whether rentals are included.",
+      "why": "Fenton in Cary offers Saturday skating at 10:00, with child tickets at $12 and adult tickets at $18.",
       "tags": [
         "skating"
       ]
@@ -2534,7 +2597,7 @@
       "source": "raleighparent",
       "indoor": false,
       "family_score": 75,
-      "why": "A guided local-history tour — best for kids old enough to enjoy the stories.",
+      "why": "An Emancipation Day trolley tour of Oberlin Village leaves Pope House Museum in downtown Raleigh on January 9 for $6 to $10.",
       "tags": [
         "museum"
       ]
@@ -2553,7 +2616,7 @@
       "source": "fun4raleighkids",
       "indoor": true,
       "family_score": 73,
-      "why": "A hands-on robotics session — great for builders; check the age range and registration.",
+      "why": "RoboThink at Knightdale Recreation Center on Lawson Ridge Road on January 9 at 2 in the afternoon costs residents $15 and non-residents $30.",
       "tags": [
         "indoor"
       ]
@@ -2572,7 +2635,7 @@
       "source": "raleighparent",
       "indoor": true,
       "family_score": 69,
-      "why": "A live-music outing — grown-up-leaning; fine for kids who enjoy shows.",
+      "why": "Donna The Buffalo plays the Lincoln Theatre in Midtown Raleigh on January 9 at 8, with tickets from $34.95 to $49.05.",
       "tags": [
         "indoor",
         "theater"
@@ -2592,7 +2655,7 @@
       "source": "raleighparent",
       "indoor": false,
       "family_score": 69,
-      "why": "Adults only per the listing — one for the sitter list.",
+      "why": "For adults 21+, the Let Them Eat benefit bash for ANOVA Nicole Smith runs January 9, 7 to 11, at Bitter Social.",
       "tags": []
     },
     {
@@ -2609,7 +2672,7 @@
       "source": "raleighparent",
       "indoor": false,
       "family_score": 69,
-      "why": "Grown-up recharge time, not a kids' event.",
+      "why": "Good Day Good Night downtown hosts a Dry January Mocktails Experience on January 9 from 3 to 5, priced at $65 per person.",
       "tags": []
     },
     {
@@ -2626,7 +2689,7 @@
       "source": "raleighparent",
       "indoor": false,
       "family_score": 69,
-      "why": "Grown-up recharge time, not a kids' event.",
+      "why": "Find Your Kind of Wellness runs at Current Wellness in downtown Raleigh on January 9, 11:30 to 12:45, for $28.",
       "tags": []
     },
     {
@@ -2643,7 +2706,7 @@
       "source": "fun4raleighkids",
       "indoor": true,
       "family_score": 69,
-      "why": "A dress-up princess event — magical for fans, priced like a specialty party.",
+      "why": "Winter Princess Ball at John Chavis Community Center on January 9 costs $55 per child, $34 per adult.",
       "tags": [
         "indoor"
       ]
@@ -2662,7 +2725,7 @@
       "source": "hollysprings",
       "indoor": false,
       "family_score": 62,
-      "why": "The weekend farmers market — low-key browsing, snacks, and room for strollers.",
+      "why": "Saturday mornings at the Holly Springs Cultural Center bring a farmers market from 9 to noon for families starting the weekend.",
       "tags": [
         "outdoor"
       ]
@@ -2681,7 +2744,7 @@
       "source": "raleighnc",
       "indoor": false,
       "family_score": 53,
-      "why": "A guided local-history tour — best for kids old enough to enjoy the stories.",
+      "why": "An Emancipation Day trolley tour of Oberlin Village leaves Pope House Museum in downtown Raleigh on January 9 for $6 to $10.",
       "tags": []
     },
     {
@@ -2698,7 +2761,7 @@
       "source": "fun4raleighkids",
       "indoor": true,
       "family_score": 90,
-      "why": "A planetarium show under the dome — a wow for space-curious kids; the dark can spook the littlest viewers.",
+      "why": "Chapel Hill's Morehead Planetarium lists Carolina Skies at 4:30 on weekend afternoons, with children listed under $15 and adults under $17.",
       "tags": [
         "free",
         "indoor",
@@ -2720,7 +2783,7 @@
       "source": "fun4raleighkids",
       "indoor": false,
       "family_score": 82,
-      "why": "A community giveaway market — everything's free, and the best finds go early.",
+      "why": "Sunday, February 14 at Eliza Pool Park in Raleigh brings Raleigh's Really Really Free Market at 11:00 with free admission.",
       "tags": [
         "free",
         "outdoor"
@@ -2760,7 +2823,7 @@
       "source": "raleighparent",
       "indoor": false,
       "family_score": 81,
-      "why": "Grown-up recharge time, not a kids' event.",
+      "why": "A free Self-Care Sunday sound bath at Dix Park in Raleigh runs January 10 from 2 to 3:30, with limited space requiring registration.",
       "tags": [
         "free"
       ]
@@ -2779,7 +2842,7 @@
       "source": "fun4raleighkids",
       "indoor": false,
       "family_score": 81,
-      "why": "Pages posted along the path — a walk and a read-aloud rolled into one.",
+      "why": "JC Raulston Arboretum hosts its Garden Story Walk on January 10 at 9 on Beryl Road in Raleigh, with free admission.",
       "tags": [
         "free",
         "outdoor",
@@ -2800,7 +2863,7 @@
       "source": "fun4raleighkids",
       "indoor": true,
       "family_score": 81,
-      "why": "Art browsing — free and pretty; best for kids who like to look and wander.",
+      "why": "Registration is required for Sunday's free Artspace Open Studio at 1:30 on East Davie Street in Raleigh.",
       "tags": [
         "arts & crafts",
         "free",
@@ -2821,7 +2884,7 @@
       "source": "fun4raleighkids",
       "indoor": false,
       "family_score": 79,
-      "why": "Hands-on make-and-take — kids leave with something they made; check for a supply fee or signup.",
+      "why": "Children's Art Classes Raleigh hosts a Valentine's Day Clay Party at Triangle Plaza on Capital Boulevard on January 10 at 2, for $45.",
       "tags": [
         "arts & crafts"
       ]
@@ -2840,7 +2903,7 @@
       "source": "fun4raleighkids",
       "indoor": false,
       "family_score": 73,
-      "why": "A holiday-season outing — festive and family-friendly; check the listing for what's included.",
+      "why": "Holidays at the Crooked Hammock runs on Sunday mornings at 10 on Edwards Mill Road in Raleigh, with costs listed on the menu.",
       "tags": []
     },
     {
@@ -2857,7 +2920,7 @@
       "source": "fun4raleighkids",
       "indoor": true,
       "family_score": 72,
-      "why": "Skating with costumed characters — the rink plus a photo op.",
+      "why": "Character Skate at United Skates in Raleigh runs Sundays at 1:00, with admission at $14 online or $16 at the door.",
       "tags": [
         "indoor",
         "skating"
@@ -2877,7 +2940,7 @@
       "source": "fun4raleighkids",
       "indoor": true,
       "family_score": 72,
-      "why": "A roller-rink session — loud, fast fun; newer skaters do best at the family sessions.",
+      "why": "Afternoon skating follows on Sundays at United Skates in Raleigh, where Sunday Funday starts at 4:00 with the $14 online admission.",
       "tags": [
         "indoor",
         "skating"
@@ -2897,7 +2960,7 @@
       "source": "fun4raleighkids",
       "indoor": true,
       "family_score": 100,
-      "why": "Animals up close — short, free, and reliably a hit.",
+      "why": "Ocean habitat live animal feeding at the NC Museum of Natural Sciences in Raleigh offers free admission on Friday mornings at 10:45.",
       "tags": [
         "animals",
         "free",
@@ -2919,7 +2982,7 @@
       "source": "fun4raleighkids",
       "indoor": false,
       "family_score": 81,
-      "why": "A wander through the gardens — outdoors, unhurried, and kind to strollers.",
+      "why": "Free Sunday entry at JC Raulston Arboretum in Raleigh makes There's a Yeti in the Garden a family stop that morning.",
       "tags": [
         "free",
         "outdoor"
@@ -2939,7 +3002,7 @@
       "source": "fun4raleighkids",
       "indoor": true,
       "family_score": 73,
-      "why": "Open-gym time on real equipment — a great energy burn; check the age window.",
+      "why": "Friday mornings in Apex offer Mini Mites Open Gym at Peak Gymnastics for $5 at 6003 Old Jenks Road.",
       "tags": [
         "class",
         "indoor"
@@ -2959,7 +3022,7 @@
       "source": "fun4raleighkids",
       "indoor": false,
       "family_score": 73,
-      "why": "Drop-off kids' fun — games and supervision while parents get a night off; register ahead.",
+      "why": "Triangle Rock Club in Morrisville offers a Friday Parents' Night Out, at $30 for members or $35 for non-members.",
       "tags": []
     },
     {
@@ -3013,7 +3076,7 @@
       "source": "morehead",
       "indoor": true,
       "family_score": 59,
-      "why": "A planetarium show under the dome — a wow for space-curious kids; the dark can spook the littlest viewers.",
+      "why": "We Are Stars plays the Friday 3:00 hour at Morehead, a one-hour show in the afternoon calendar.",
       "tags": [
         "indoor",
         "museum",
@@ -3034,7 +3097,7 @@
       "source": "morehead",
       "indoor": true,
       "family_score": 59,
-      "why": "A planetarium show under the dome — a wow for space-curious kids; the dark can spook the littlest viewers.",
+      "why": "At 4:30 on Fridays, Morehead lists One Sky, Many Eyes for an hour, following the afternoon star show in its calendar.",
       "tags": [
         "indoor",
         "museum",
@@ -3055,7 +3118,7 @@
       "source": "fun4raleighkids",
       "indoor": true,
       "family_score": 97,
-      "why": "A skills clinic for kids who play — instruction more than spectacle.",
+      "why": "Marbles Kids Museum on East Hargett Street in Raleigh hosts Canes Skills Series on January 16 at 10, starting at $9.50 per person.",
       "tags": [
         "free",
         "indoor",
@@ -3077,7 +3140,7 @@
       "source": "fun4raleighkids",
       "indoor": true,
       "family_score": 97,
-      "why": "Hands-on make-and-take — kids leave with something they made; check for a supply fee or signup.",
+      "why": "Kids craft time at Super Rad Retro Lounge on Glenwood Avenue in Raleigh starts at noon on Saturday, February 20 with free admission.",
       "tags": [
         "arts & crafts",
         "free",
@@ -3098,7 +3161,7 @@
       "source": "fun4raleighkids",
       "indoor": true,
       "family_score": 90,
-      "why": "A planetarium show under the dome — a wow for space-curious kids; the dark can spook the littlest viewers.",
+      "why": "Chapel Hill's Morehead Planetarium lists Carolina Skies at 4:30 on weekend afternoons, with children listed under $15 and adults under $17.",
       "tags": [
         "free",
         "indoor",
@@ -3120,7 +3183,7 @@
       "source": "raleighparent",
       "indoor": false,
       "family_score": 85,
-      "why": "A live storytelling show — quiet, captivating, and best for kids who love a good tale.",
+      "why": "MLK Dreamfest's Tellebration takes place free of charge at Page-Walker Arts and History Center in Cary on January 16 at noon.",
       "tags": [
         "free",
         "storytime"
@@ -3140,7 +3203,7 @@
       "source": "raleighparent",
       "indoor": false,
       "family_score": 85,
-      "why": "A live storytelling show — quiet, captivating, and best for kids who love a good tale.",
+      "why": "Storyteller Donna Washington performs a one-woman show free at Cary Arts Center on January 16 at 5 in the evening.",
       "tags": [
         "arts & crafts",
         "free",
@@ -3161,7 +3224,7 @@
       "source": "fun4raleighkids",
       "indoor": true,
       "family_score": 85,
-      "why": "Art browsing — free and pretty; best for kids who like to look and wander.",
+      "why": "Apex families can try SuperFun Saturday at the Halle Cultural Arts Center at 10:30 on Saturday mornings, listed with free admission.",
       "tags": [
         "arts & crafts",
         "free",
@@ -3182,7 +3245,7 @@
       "source": "fun4raleighkids",
       "indoor": true,
       "family_score": 83,
-      "why": "A free kids' building workshop — real tools and a take-home project; spots fill, so register.",
+      "why": "MyLowe's Rewards Kids Club Workshops are free with registration on January 16 at 10, held at a Lowe's store near you.",
       "tags": [
         "class",
         "free",
@@ -3203,7 +3266,7 @@
       "source": "fun4raleighkids",
       "indoor": false,
       "family_score": 81,
-      "why": "A wander through the gardens — outdoors, unhurried, and kind to strollers.",
+      "why": "Free Sunday entry at JC Raulston Arboretum in Raleigh makes There's a Yeti in the Garden a family stop that morning.",
       "tags": [
         "free",
         "outdoor"
@@ -3223,7 +3286,7 @@
       "source": "fun4raleighkids",
       "indoor": false,
       "family_score": 76,
-      "why": "Outdoor skating on the square — festive but chilly; check whether rentals are included.",
+      "why": "Fenton in Cary offers Saturday skating at 10:00, with child tickets at $12 and adult tickets at $18.",
       "tags": [
         "skating"
       ]
@@ -3242,7 +3305,7 @@
       "source": "fun4raleighkids",
       "indoor": false,
       "family_score": 69,
-      "why": "A parent-and-kid health workshop — useful stuff, but it's a talk, not playtime.",
+      "why": "Poe Center pairs sons with a parent or trusted adult for Guy Talk, a puberty workshop on January 16 at 9 for $45.",
       "tags": [
         "class"
       ]
@@ -3301,7 +3364,7 @@
       "source": "hollysprings",
       "indoor": false,
       "family_score": 62,
-      "why": "The weekend farmers market — low-key browsing, snacks, and room for strollers.",
+      "why": "Saturday mornings at the Holly Springs Cultural Center bring a farmers market from 9 to noon for families starting the weekend.",
       "tags": [
         "outdoor"
       ]
@@ -3320,7 +3383,7 @@
       "source": "morehead",
       "indoor": true,
       "family_score": 59,
-      "why": "A planetarium show under the dome — a wow for space-curious kids; the dark can spook the littlest viewers.",
+      "why": "Morehead lists Magic Tree House Space Mission at 10:30 on Saturday mornings, a one-hour space mission session for children.",
       "tags": [
         "indoor",
         "museum",
@@ -3341,7 +3404,7 @@
       "source": "morehead",
       "indoor": true,
       "family_score": 59,
-      "why": "A planetarium show under the dome — a wow for space-curious kids; the dark can spook the littlest viewers.",
+      "why": "Earthquakes, volcanoes, and tsunamis share the noon hour on Saturday, February 13 in Morehead's listing.",
       "tags": [
         "indoor",
         "museum",
@@ -3362,7 +3425,7 @@
       "source": "morehead",
       "indoor": true,
       "family_score": 59,
-      "why": "A planetarium show under the dome — a wow for space-curious kids; the dark can spook the littlest viewers.",
+      "why": "Supermassive Black Holes takes the 1:30 Saturday hour at Morehead, giving curious families a full hour on black holes.",
       "tags": [
         "indoor",
         "museum",
@@ -3383,7 +3446,7 @@
       "source": "morehead",
       "indoor": true,
       "family_score": 59,
-      "why": "A planetarium show under the dome — a wow for space-curious kids; the dark can spook the littlest viewers.",
+      "why": "Weekend afternoons at 3:00 bring The Longest Night: A Winter's Tale from Morehead on Saturdays and Sundays.",
       "tags": [
         "indoor",
         "museum",
@@ -3425,7 +3488,7 @@
       "source": "fun4raleighkids",
       "indoor": true,
       "family_score": 90,
-      "why": "A planetarium show under the dome — a wow for space-curious kids; the dark can spook the littlest viewers.",
+      "why": "Chapel Hill's Morehead Planetarium lists Carolina Skies at 4:30 on weekend afternoons, with children listed under $15 and adults under $17.",
       "tags": [
         "free",
         "indoor",
@@ -3447,7 +3510,7 @@
       "source": "fun4raleighkids",
       "indoor": false,
       "family_score": 81,
-      "why": "A wander through the gardens — outdoors, unhurried, and kind to strollers.",
+      "why": "Free Sunday entry at JC Raulston Arboretum in Raleigh makes There's a Yeti in the Garden a family stop that morning.",
       "tags": [
         "free",
         "outdoor"
@@ -3467,7 +3530,7 @@
       "source": "fun4raleighkids",
       "indoor": true,
       "family_score": 81,
-      "why": "Art browsing — free and pretty; best for kids who like to look and wander.",
+      "why": "Registration is required for Sunday's free Artspace Open Studio at 1:30 on East Davie Street in Raleigh.",
       "tags": [
         "arts & crafts",
         "free",
@@ -3488,7 +3551,7 @@
       "source": "fun4raleighkids",
       "indoor": false,
       "family_score": 73,
-      "why": "A holiday-season outing — festive and family-friendly; check the listing for what's included.",
+      "why": "Holidays at the Crooked Hammock runs on Sunday mornings at 10 on Edwards Mill Road in Raleigh, with costs listed on the menu.",
       "tags": []
     },
     {
@@ -3505,7 +3568,7 @@
       "source": "fun4raleighkids",
       "indoor": true,
       "family_score": 72,
-      "why": "Skating with costumed characters — the rink plus a photo op.",
+      "why": "Character Skate at United Skates in Raleigh runs Sundays at 1:00, with admission at $14 online or $16 at the door.",
       "tags": [
         "indoor",
         "skating"
@@ -3525,7 +3588,7 @@
       "source": "fun4raleighkids",
       "indoor": true,
       "family_score": 72,
-      "why": "A roller-rink session — loud, fast fun; newer skaters do best at the family sessions.",
+      "why": "Afternoon skating follows on Sundays at United Skates in Raleigh, where Sunday Funday starts at 4:00 with the $14 online admission.",
       "tags": [
         "indoor",
         "skating"
@@ -3545,7 +3608,7 @@
       "source": "raleighparent",
       "indoor": true,
       "family_score": 69,
-      "why": "A real stage production — plan-ahead tickets and a sit-still runtime; best for theater-age kids.",
+      "why": "Triangle African American Theatre Preview 2027 is held at Raleigh Little Theatre in West Raleigh on January 17 at 7, costing $28.",
       "tags": [
         "indoor",
         "theater"
@@ -3605,7 +3668,7 @@
       "source": "morehead",
       "indoor": true,
       "family_score": 59,
-      "why": "A planetarium show under the dome — a wow for space-curious kids; the dark can spook the littlest viewers.",
+      "why": "A 1:30 Sunday showing of Mars: The Ultimate Voyage at Morehead gives families a one-hour voyage topic for the afternoon.",
       "tags": [
         "indoor",
         "museum",
@@ -3626,7 +3689,7 @@
       "source": "morehead",
       "indoor": true,
       "family_score": 59,
-      "why": "A planetarium show under the dome — a wow for space-curious kids; the dark can spook the littlest viewers.",
+      "why": "Weekend afternoons at 3:00 bring The Longest Night: A Winter's Tale from Morehead on Saturdays and Sundays.",
       "tags": [
         "indoor",
         "museum",
@@ -3647,7 +3710,7 @@
       "source": "fun4raleighkids",
       "indoor": true,
       "family_score": 100,
-      "why": "Animals up close — short, free, and reliably a hit.",
+      "why": "Ocean habitat live animal feeding at the NC Museum of Natural Sciences in Raleigh offers free admission on Friday mornings at 10:45.",
       "tags": [
         "animals",
         "free",
@@ -3669,7 +3732,7 @@
       "source": "fun4raleighkids",
       "indoor": false,
       "family_score": 81,
-      "why": "A wander through the gardens — outdoors, unhurried, and kind to strollers.",
+      "why": "Free Sunday entry at JC Raulston Arboretum in Raleigh makes There's a Yeti in the Garden a family stop that morning.",
       "tags": [
         "free",
         "outdoor"
@@ -3689,7 +3752,7 @@
       "source": "fun4raleighkids",
       "indoor": false,
       "family_score": 73,
-      "why": "A school-break day camp — drop-off coverage with activities; registration required.",
+      "why": "Dandelion Learning Collaborative Day Camp meets in Wake Forest on January 22 at 10 on East Holding Avenue, costing $50 per child.",
       "tags": [
         "class"
       ]
@@ -3708,7 +3771,7 @@
       "source": "fun4raleighkids",
       "indoor": true,
       "family_score": 73,
-      "why": "Open-gym time on real equipment — a great energy burn; check the age window.",
+      "why": "Friday mornings in Apex offer Mini Mites Open Gym at Peak Gymnastics for $5 at 6003 Old Jenks Road.",
       "tags": [
         "class",
         "indoor"
@@ -3728,7 +3791,7 @@
       "source": "fun4raleighkids",
       "indoor": false,
       "family_score": 73,
-      "why": "Drop-off kids' fun — games and supervision while parents get a night off; register ahead.",
+      "why": "Triangle Rock Club in Morrisville offers a Friday Parents' Night Out, at $30 for members or $35 for non-members.",
       "tags": []
     },
     {
@@ -3765,7 +3828,7 @@
       "source": "raleighparent",
       "indoor": false,
       "family_score": 69,
-      "why": "A live game — crowd energy on a budget; check the start time for school nights.",
+      "why": "Broughton's 10th Play4Kay game benefiting the Kay Yow Cancer Fund runs January 22 from 3:30 to 9:30 at Holliday Gym, with $10 tickets.",
       "tags": [
         "class"
       ]
@@ -3784,7 +3847,7 @@
       "source": "raleighparent",
       "indoor": false,
       "family_score": 69,
-      "why": "A live-music outing — grown-up-leaning; fine for kids who enjoy shows.",
+      "why": "Lenovo Center in Raleigh hosts The Red Clay Strays on January 22 at 7, with prices in the listing.",
       "tags": [
         "arts & crafts"
       ]
@@ -3803,7 +3866,7 @@
       "source": "raleighparent",
       "indoor": true,
       "family_score": 69,
-      "why": "An adults' show — date-night material, not a family outing.",
+      "why": "Jonathan Van Ness appears at Carolina Theatre in Durham on January 22 at 8 in the evening.",
       "tags": [
         "indoor",
         "theater"
@@ -3823,7 +3886,7 @@
       "source": "morehead",
       "indoor": true,
       "family_score": 59,
-      "why": "A planetarium show under the dome — a wow for space-curious kids; the dark can spook the littlest viewers.",
+      "why": "We Are Stars plays the Friday 3:00 hour at Morehead, a one-hour show in the afternoon calendar.",
       "tags": [
         "indoor",
         "museum",
@@ -3844,7 +3907,7 @@
       "source": "morehead",
       "indoor": true,
       "family_score": 59,
-      "why": "A planetarium show under the dome — a wow for space-curious kids; the dark can spook the littlest viewers.",
+      "why": "At 4:30 on Fridays, Morehead lists One Sky, Many Eyes for an hour, following the afternoon star show in its calendar.",
       "tags": [
         "indoor",
         "museum",
@@ -3865,7 +3928,7 @@
       "source": "fun4raleighkids",
       "indoor": true,
       "family_score": 90,
-      "why": "A planetarium show under the dome — a wow for space-curious kids; the dark can spook the littlest viewers.",
+      "why": "Chapel Hill's Morehead Planetarium lists Carolina Skies at 4:30 on weekend afternoons, with children listed under $15 and adults under $17.",
       "tags": [
         "free",
         "indoor",
@@ -3887,7 +3950,7 @@
       "source": "raleighparent",
       "indoor": false,
       "family_score": 87,
-      "why": "A volunteer crafting circle — for grown-ups who knit, not a kids' class.",
+      "why": "Craft Habit in East Raleigh hosts a free Knitted Knockers volunteer knitting class on January 23 from 3 to 5.",
       "tags": [
         "arts & crafts",
         "class",
@@ -3908,7 +3971,7 @@
       "source": "raleighparent",
       "indoor": false,
       "family_score": 85,
-      "why": "Adults only per the listing — one for the sitter list.",
+      "why": "Dungeons and Dragons in the Park runs January 23 from 6 to 10 at DCP Academy Pavilion in Cary, free for ages 18+.",
       "tags": [
         "free"
       ]
@@ -3927,7 +3990,7 @@
       "source": "fun4raleighkids",
       "indoor": false,
       "family_score": 81,
-      "why": "A wander through the gardens — outdoors, unhurried, and kind to strollers.",
+      "why": "Free Sunday entry at JC Raulston Arboretum in Raleigh makes There's a Yeti in the Garden a family stop that morning.",
       "tags": [
         "free",
         "outdoor"
@@ -3947,7 +4010,7 @@
       "source": "fun4raleighkids",
       "indoor": false,
       "family_score": 76,
-      "why": "Outdoor skating on the square — festive but chilly; check whether rentals are included.",
+      "why": "Fenton in Cary offers Saturday skating at 10:00, with child tickets at $12 and adult tickets at $18.",
       "tags": [
         "skating"
       ]
@@ -3966,7 +4029,7 @@
       "source": "raleighparent",
       "indoor": true,
       "family_score": 69,
-      "why": "A grown-up expo — booths and browsing more than a kids' day out.",
+      "why": "Triangle Wedding Show takes over the NC State Fairgrounds in West Raleigh on January 23 at noon, with $15 general admission.",
       "tags": [
         "indoor"
       ]
@@ -3985,7 +4048,7 @@
       "source": "raleighparent",
       "indoor": true,
       "family_score": 69,
-      "why": "A pops concert — recognizable tunes, more fun for kids than a straight classical night.",
+      "why": "Chamber Pops 2027 plays at the Rialto Theatre in Midtown Raleigh on January 23 at 7, with tickets priced $12 to $20.",
       "tags": [
         "indoor",
         "theater"
@@ -4005,7 +4068,7 @@
       "source": "fun4raleighkids",
       "indoor": false,
       "family_score": 69,
-      "why": "A parent-and-kid health workshop — useful stuff, but it's a talk, not playtime.",
+      "why": "Families learn about vaping at Poe Center's Vaping 101 Family Edition on January 23 at 9, costing $45 per adult and child pair.",
       "tags": []
     },
     {
@@ -4022,7 +4085,7 @@
       "source": "hollysprings",
       "indoor": false,
       "family_score": 62,
-      "why": "The weekend farmers market — low-key browsing, snacks, and room for strollers.",
+      "why": "Saturday mornings at the Holly Springs Cultural Center bring a farmers market from 9 to noon for families starting the weekend.",
       "tags": [
         "outdoor"
       ]
@@ -4041,7 +4104,7 @@
       "source": "morehead",
       "indoor": true,
       "family_score": 59,
-      "why": "A planetarium show under the dome — a wow for space-curious kids; the dark can spook the littlest viewers.",
+      "why": "Morehead lists Magic Tree House Space Mission at 10:30 on Saturday mornings, a one-hour space mission session for children.",
       "tags": [
         "indoor",
         "museum",
@@ -4062,7 +4125,7 @@
       "source": "morehead",
       "indoor": true,
       "family_score": 59,
-      "why": "A planetarium show under the dome — a wow for space-curious kids; the dark can spook the littlest viewers.",
+      "why": "Noon on Saturdays brings Messengers of Time and Space to the Morehead calendar, a midday show about time and space for families.",
       "tags": [
         "indoor",
         "museum",
@@ -4083,7 +4146,7 @@
       "source": "morehead",
       "indoor": true,
       "family_score": 59,
-      "why": "A planetarium show under the dome — a wow for space-curious kids; the dark can spook the littlest viewers.",
+      "why": "Supermassive Black Holes takes the 1:30 Saturday hour at Morehead, giving curious families a full hour on black holes.",
       "tags": [
         "indoor",
         "museum",
@@ -4104,7 +4167,7 @@
       "source": "morehead",
       "indoor": true,
       "family_score": 59,
-      "why": "A planetarium show under the dome — a wow for space-curious kids; the dark can spook the littlest viewers.",
+      "why": "Weekend afternoons at 3:00 bring The Longest Night: A Winter's Tale from Morehead on Saturdays and Sundays.",
       "tags": [
         "indoor",
         "museum",
@@ -4125,7 +4188,7 @@
       "source": "fun4raleighkids",
       "indoor": true,
       "family_score": 90,
-      "why": "A planetarium show under the dome — a wow for space-curious kids; the dark can spook the littlest viewers.",
+      "why": "Chapel Hill's Morehead Planetarium lists Carolina Skies at 4:30 on weekend afternoons, with children listed under $15 and adults under $17.",
       "tags": [
         "free",
         "indoor",
@@ -4147,7 +4210,7 @@
       "source": "fun4raleighkids",
       "indoor": false,
       "family_score": 81,
-      "why": "A wander through the gardens — outdoors, unhurried, and kind to strollers.",
+      "why": "Free Sunday entry at JC Raulston Arboretum in Raleigh makes There's a Yeti in the Garden a family stop that morning.",
       "tags": [
         "free",
         "outdoor"
@@ -4167,7 +4230,7 @@
       "source": "fun4raleighkids",
       "indoor": true,
       "family_score": 81,
-      "why": "Art browsing — free and pretty; best for kids who like to look and wander.",
+      "why": "Registration is required for Sunday's free Artspace Open Studio at 1:30 on East Davie Street in Raleigh.",
       "tags": [
         "arts & crafts",
         "free",
@@ -4188,7 +4251,7 @@
       "source": "fun4raleighkids",
       "indoor": true,
       "family_score": 72,
-      "why": "Skating with costumed characters — the rink plus a photo op.",
+      "why": "Character Skate at United Skates in Raleigh runs Sundays at 1:00, with admission at $14 online or $16 at the door.",
       "tags": [
         "indoor",
         "skating"
@@ -4208,7 +4271,7 @@
       "source": "fun4raleighkids",
       "indoor": true,
       "family_score": 72,
-      "why": "A roller-rink session — loud, fast fun; newer skaters do best at the family sessions.",
+      "why": "Afternoon skating follows on Sundays at United Skates in Raleigh, where Sunday Funday starts at 4:00 with the $14 online admission.",
       "tags": [
         "indoor",
         "skating"
@@ -4228,7 +4291,7 @@
       "source": "raleighparent",
       "indoor": false,
       "family_score": 63,
-      "why": "An adults' show — date-night material, not a family outing.",
+      "why": "Golden Girls Drag Brunch lands at Raleigh Improv in Cary on January 24 at 1, with tickets from $32.95 to $108.18.",
       "tags": []
     },
     {
@@ -4245,7 +4308,7 @@
       "source": "fun4raleighkids",
       "indoor": true,
       "family_score": 100,
-      "why": "Animals up close — short, free, and reliably a hit.",
+      "why": "Ocean habitat live animal feeding at the NC Museum of Natural Sciences in Raleigh offers free admission on Friday mornings at 10:45.",
       "tags": [
         "animals",
         "free",
@@ -4287,7 +4350,7 @@
       "source": "fun4raleighkids",
       "indoor": false,
       "family_score": 81,
-      "why": "A wander through the gardens — outdoors, unhurried, and kind to strollers.",
+      "why": "Free Sunday entry at JC Raulston Arboretum in Raleigh makes There's a Yeti in the Garden a family stop that morning.",
       "tags": [
         "free",
         "outdoor"
@@ -4307,7 +4370,7 @@
       "source": "raleighparent",
       "indoor": false,
       "family_score": 73,
-      "why": "A live-music outing — grown-up-leaning; fine for kids who enjoy shows.",
+      "why": "An Evening with Tanasi takes place at the Wake Forest Listening Room on January 29 at 7:30, with tickets at $22.60.",
       "tags": []
     },
     {
@@ -4324,7 +4387,7 @@
       "source": "fun4raleighkids",
       "indoor": true,
       "family_score": 73,
-      "why": "Open-gym time on real equipment — a great energy burn; check the age window.",
+      "why": "Friday mornings in Apex offer Mini Mites Open Gym at Peak Gymnastics for $5 at 6003 Old Jenks Road.",
       "tags": [
         "class",
         "indoor"
@@ -4344,7 +4407,7 @@
       "source": "fun4raleighkids",
       "indoor": false,
       "family_score": 73,
-      "why": "Drop-off kids' fun — games and supervision while parents get a night off; register ahead.",
+      "why": "Triangle Rock Club in Morrisville offers a Friday Parents' Night Out, at $30 for members or $35 for non-members.",
       "tags": []
     },
     {
@@ -4381,7 +4444,7 @@
       "source": "raleighparent",
       "indoor": true,
       "family_score": 69,
-      "why": "The film with its score played live by a full orchestra — a splurge that lands big for fans.",
+      "why": "Harry Potter and the Prisoner of Azkaban in Concert reaches DPAC in Durham on January 29 and 30, with prices in the listing.",
       "tags": [
         "indoor",
         "movies",
@@ -4403,7 +4466,7 @@
       "source": "raleighparent",
       "indoor": false,
       "family_score": 69,
-      "why": "Adults only per the listing — one for the sitter list.",
+      "why": "Gasolina Party, billed 18+, starts at The Ritz in Raleigh on January 29 at 7, with details and prices in the listing.",
       "tags": []
     },
     {
@@ -4420,7 +4483,7 @@
       "source": "morehead",
       "indoor": true,
       "family_score": 59,
-      "why": "A planetarium show under the dome — a wow for space-curious kids; the dark can spook the littlest viewers.",
+      "why": "We Are Stars plays the Friday 3:00 hour at Morehead, a one-hour show in the afternoon calendar.",
       "tags": [
         "indoor",
         "museum",
@@ -4441,7 +4504,7 @@
       "source": "morehead",
       "indoor": true,
       "family_score": 59,
-      "why": "A planetarium show under the dome — a wow for space-curious kids; the dark can spook the littlest viewers.",
+      "why": "At 4:30 on Fridays, Morehead lists One Sky, Many Eyes for an hour, following the afternoon star show in its calendar.",
       "tags": [
         "indoor",
         "museum",
@@ -4462,7 +4525,7 @@
       "source": "fun4raleighkids",
       "indoor": true,
       "family_score": 90,
-      "why": "A planetarium show under the dome — a wow for space-curious kids; the dark can spook the littlest viewers.",
+      "why": "Chapel Hill's Morehead Planetarium lists Carolina Skies at 4:30 on weekend afternoons, with children listed under $15 and adults under $17.",
       "tags": [
         "free",
         "indoor",
@@ -4503,7 +4566,7 @@
       "source": "fun4raleighkids",
       "indoor": false,
       "family_score": 81,
-      "why": "A wander through the gardens — outdoors, unhurried, and kind to strollers.",
+      "why": "Free Sunday entry at JC Raulston Arboretum in Raleigh makes There's a Yeti in the Garden a family stop that morning.",
       "tags": [
         "free",
         "outdoor"
@@ -4523,7 +4586,7 @@
       "source": "fun4raleighkids",
       "indoor": false,
       "family_score": 76,
-      "why": "Outdoor skating on the square — festive but chilly; check whether rentals are included.",
+      "why": "Fenton in Cary offers Saturday skating at 10:00, with child tickets at $12 and adult tickets at $18.",
       "tags": [
         "skating"
       ]
@@ -4542,7 +4605,7 @@
       "source": "morehead",
       "indoor": true,
       "family_score": 74,
-      "why": "A sensory-friendly session — quieter, smaller, and built for kids who need that.",
+      "why": "Sensory-Friendly Science Night runs at Morehead Planetarium in Chapel Hill on January 30 from 6 to 8.",
       "tags": [
         "indoor",
         "museum",
@@ -4580,7 +4643,7 @@
       "source": "fun4raleighkids",
       "indoor": false,
       "family_score": 73,
-      "why": "Outdoor nature programming for kids — check the listing for ages and weather plans.",
+      "why": "White Deer Park's classroom in Garner hosts Little Wild Ones on January 30 at 10, costing $6 for residents and $8 for non-residents.",
       "tags": []
     },
     {
@@ -4597,7 +4660,7 @@
       "source": "raleighparent",
       "indoor": true,
       "family_score": 69,
-      "why": "The film with its score played live by a full orchestra — a splurge that lands big for fans.",
+      "why": "Harry Potter and the Prisoner of Azkaban in Concert reaches DPAC in Durham on January 29 and 30, with prices in the listing.",
       "tags": [
         "indoor",
         "movies",
@@ -4638,7 +4701,7 @@
       "source": "hollysprings",
       "indoor": false,
       "family_score": 62,
-      "why": "The weekend farmers market — low-key browsing, snacks, and room for strollers.",
+      "why": "Saturday mornings at the Holly Springs Cultural Center bring a farmers market from 9 to noon for families starting the weekend.",
       "tags": [
         "outdoor"
       ]
@@ -4657,7 +4720,7 @@
       "source": "morehead",
       "indoor": true,
       "family_score": 59,
-      "why": "A planetarium show under the dome — a wow for space-curious kids; the dark can spook the littlest viewers.",
+      "why": "Morehead lists Magic Tree House Space Mission at 10:30 on Saturday mornings, a one-hour space mission session for children.",
       "tags": [
         "indoor",
         "museum",
@@ -4678,7 +4741,7 @@
       "source": "morehead",
       "indoor": true,
       "family_score": 59,
-      "why": "A planetarium show under the dome — a wow for space-curious kids; the dark can spook the littlest viewers.",
+      "why": "Earthquakes, volcanoes, and tsunamis share the noon hour on Saturday, February 13 in Morehead's listing.",
       "tags": [
         "indoor",
         "museum",
@@ -4699,7 +4762,7 @@
       "source": "morehead",
       "indoor": true,
       "family_score": 59,
-      "why": "A planetarium show under the dome — a wow for space-curious kids; the dark can spook the littlest viewers.",
+      "why": "Supermassive Black Holes takes the 1:30 Saturday hour at Morehead, giving curious families a full hour on black holes.",
       "tags": [
         "indoor",
         "museum",
@@ -4720,7 +4783,7 @@
       "source": "morehead",
       "indoor": true,
       "family_score": 59,
-      "why": "A planetarium show under the dome — a wow for space-curious kids; the dark can spook the littlest viewers.",
+      "why": "Weekend afternoons at 3:00 bring The Longest Night: A Winter's Tale from Morehead on Saturdays and Sundays.",
       "tags": [
         "indoor",
         "museum",
@@ -4741,7 +4804,7 @@
       "source": "fun4raleighkids",
       "indoor": true,
       "family_score": 90,
-      "why": "A planetarium show under the dome — a wow for space-curious kids; the dark can spook the littlest viewers.",
+      "why": "Chapel Hill's Morehead Planetarium lists Carolina Skies at 4:30 on weekend afternoons, with children listed under $15 and adults under $17.",
       "tags": [
         "free",
         "indoor",
@@ -4763,7 +4826,7 @@
       "source": "fun4raleighkids",
       "indoor": false,
       "family_score": 81,
-      "why": "A wander through the gardens — outdoors, unhurried, and kind to strollers.",
+      "why": "Free Sunday entry at JC Raulston Arboretum in Raleigh makes There's a Yeti in the Garden a family stop that morning.",
       "tags": [
         "free",
         "outdoor"
@@ -4783,7 +4846,7 @@
       "source": "fun4raleighkids",
       "indoor": true,
       "family_score": 81,
-      "why": "Art browsing — free and pretty; best for kids who like to look and wander.",
+      "why": "Registration is required for Sunday's free Artspace Open Studio at 1:30 on East Davie Street in Raleigh.",
       "tags": [
         "arts & crafts",
         "free",
@@ -4804,7 +4867,7 @@
       "source": "fun4raleighkids",
       "indoor": true,
       "family_score": 72,
-      "why": "Skating with costumed characters — the rink plus a photo op.",
+      "why": "Character Skate at United Skates in Raleigh runs Sundays at 1:00, with admission at $14 online or $16 at the door.",
       "tags": [
         "indoor",
         "skating"
@@ -4824,7 +4887,7 @@
       "source": "fun4raleighkids",
       "indoor": true,
       "family_score": 72,
-      "why": "A roller-rink session — loud, fast fun; newer skaters do best at the family sessions.",
+      "why": "Afternoon skating follows on Sundays at United Skates in Raleigh, where Sunday Funday starts at 4:00 with the $14 online admission.",
       "tags": [
         "indoor",
         "skating"
@@ -4844,7 +4907,7 @@
       "source": "fun4raleighkids",
       "indoor": true,
       "family_score": 100,
-      "why": "Animals up close — short, free, and reliably a hit.",
+      "why": "Ocean habitat live animal feeding at the NC Museum of Natural Sciences in Raleigh offers free admission on Friday mornings at 10:45.",
       "tags": [
         "animals",
         "free",
@@ -4866,7 +4929,7 @@
       "source": "fun4raleighkids",
       "indoor": false,
       "family_score": 81,
-      "why": "A wander through the gardens — outdoors, unhurried, and kind to strollers.",
+      "why": "Free Sunday entry at JC Raulston Arboretum in Raleigh makes There's a Yeti in the Garden a family stop that morning.",
       "tags": [
         "free",
         "outdoor"
@@ -4886,7 +4949,7 @@
       "source": "fun4raleighkids",
       "indoor": true,
       "family_score": 81,
-      "why": "Free and family-forward — an easy yes if the timing works.",
+      "why": "Artspace on East Davie Street in Raleigh marks First Friday on March 5 at 5:00, with free admission listed.",
       "tags": [
         "free",
         "indoor"
@@ -4906,7 +4969,7 @@
       "source": "fun4raleighkids",
       "indoor": true,
       "family_score": 73,
-      "why": "Open-gym time on real equipment — a great energy burn; check the age window.",
+      "why": "Friday mornings in Apex offer Mini Mites Open Gym at Peak Gymnastics for $5 at 6003 Old Jenks Road.",
       "tags": [
         "class",
         "indoor"
@@ -4926,7 +4989,7 @@
       "source": "fun4raleighkids",
       "indoor": false,
       "family_score": 73,
-      "why": "Drop-off kids' fun — games and supervision while parents get a night off; register ahead.",
+      "why": "Triangle Rock Club in Morrisville offers a Friday Parents' Night Out, at $30 for members or $35 for non-members.",
       "tags": []
     },
     {
@@ -4963,7 +5026,7 @@
       "source": "morehead",
       "indoor": true,
       "family_score": 59,
-      "why": "A planetarium show under the dome — a wow for space-curious kids; the dark can spook the littlest viewers.",
+      "why": "We Are Stars plays the Friday 3:00 hour at Morehead, a one-hour show in the afternoon calendar.",
       "tags": [
         "indoor",
         "museum",
@@ -4984,7 +5047,7 @@
       "source": "morehead",
       "indoor": true,
       "family_score": 59,
-      "why": "A planetarium show under the dome — a wow for space-curious kids; the dark can spook the littlest viewers.",
+      "why": "At 4:30 on Fridays, Morehead lists One Sky, Many Eyes for an hour, following the afternoon star show in its calendar.",
       "tags": [
         "indoor",
         "museum",
@@ -5005,7 +5068,7 @@
       "source": "hollysprings",
       "indoor": false,
       "family_score": 57,
-      "why": "An adult fitness class — a workout for parents, not a kids' outing.",
+      "why": "Early Friday risers in Holly Springs have Power Circuit Bootcamp listed from 5:15 to 6:15, before the day gets going.",
       "tags": [
         "class"
       ]
@@ -5024,7 +5087,7 @@
       "source": "hollysprings",
       "indoor": true,
       "family_score": 57,
-      "why": "An adult fitness class — a workout for parents, not a kids' outing.",
+      "why": "Fitness + fills the 8:00 Friday slot at the Hunt Recreation Center in Holly Springs, giving participants a 45-minute morning class.",
       "tags": [
         "indoor"
       ]
@@ -5043,7 +5106,7 @@
       "source": "fun4raleighkids",
       "indoor": true,
       "family_score": 90,
-      "why": "A planetarium show under the dome — a wow for space-curious kids; the dark can spook the littlest viewers.",
+      "why": "Chapel Hill's Morehead Planetarium lists Carolina Skies at 4:30 on weekend afternoons, with children listed under $15 and adults under $17.",
       "tags": [
         "free",
         "indoor",
@@ -5065,7 +5128,7 @@
       "source": "fun4raleighkids",
       "indoor": true,
       "family_score": 85,
-      "why": "Art browsing — free and pretty; best for kids who like to look and wander.",
+      "why": "Apex families can try SuperFun Saturday at the Halle Cultural Arts Center at 10:30 on Saturday mornings, listed with free admission.",
       "tags": [
         "arts & crafts",
         "free",
@@ -5086,7 +5149,7 @@
       "source": "fun4raleighkids",
       "indoor": true,
       "family_score": 83,
-      "why": "A free kids' building workshop — real tools and a take-home project; spots fill, so register.",
+      "why": "Home Depot stores host free in-store kids workshops on February 6 at 9, with families directed to their nearest store.",
       "tags": [
         "class",
         "free",
@@ -5107,7 +5170,7 @@
       "source": "fun4raleighkids",
       "indoor": false,
       "family_score": 81,
-      "why": "A wander through the gardens — outdoors, unhurried, and kind to strollers.",
+      "why": "Free Sunday entry at JC Raulston Arboretum in Raleigh makes There's a Yeti in the Garden a family stop that morning.",
       "tags": [
         "free",
         "outdoor"
@@ -5127,7 +5190,7 @@
       "source": "fun4raleighkids",
       "indoor": false,
       "family_score": 76,
-      "why": "Outdoor skating on the square — festive but chilly; check whether rentals are included.",
+      "why": "Fenton in Cary offers Saturday skating at 10:00, with child tickets at $12 and adult tickets at $18.",
       "tags": [
         "skating"
       ]
@@ -5146,7 +5209,7 @@
       "source": "fun4raleighkids",
       "indoor": false,
       "family_score": 69,
-      "why": "Drop-off kids' fun — games and supervision while parents get a night off; register ahead.",
+      "why": "Parents in Raleigh get an evening out while children attend Cirque de Vol for $60, or $45 for siblings, at 6:00.",
       "tags": []
     },
     {
@@ -5163,7 +5226,7 @@
       "source": "hollysprings",
       "indoor": false,
       "family_score": 62,
-      "why": "The weekend farmers market — low-key browsing, snacks, and room for strollers.",
+      "why": "Saturday mornings at the Holly Springs Cultural Center bring a farmers market from 9 to noon for families starting the weekend.",
       "tags": [
         "outdoor"
       ]
@@ -5182,7 +5245,7 @@
       "source": "morehead",
       "indoor": true,
       "family_score": 59,
-      "why": "A planetarium show under the dome — a wow for space-curious kids; the dark can spook the littlest viewers.",
+      "why": "Morehead lists Magic Tree House Space Mission at 10:30 on Saturday mornings, a one-hour space mission session for children.",
       "tags": [
         "indoor",
         "museum",
@@ -5203,7 +5266,7 @@
       "source": "morehead",
       "indoor": true,
       "family_score": 59,
-      "why": "A planetarium show under the dome — a wow for space-curious kids; the dark can spook the littlest viewers.",
+      "why": "Noon on Saturdays brings Messengers of Time and Space to the Morehead calendar, a midday show about time and space for families.",
       "tags": [
         "indoor",
         "museum",
@@ -5224,7 +5287,7 @@
       "source": "morehead",
       "indoor": true,
       "family_score": 59,
-      "why": "A planetarium show under the dome — a wow for space-curious kids; the dark can spook the littlest viewers.",
+      "why": "Supermassive Black Holes takes the 1:30 Saturday hour at Morehead, giving curious families a full hour on black holes.",
       "tags": [
         "indoor",
         "museum",
@@ -5245,7 +5308,7 @@
       "source": "morehead",
       "indoor": true,
       "family_score": 59,
-      "why": "A planetarium show under the dome — a wow for space-curious kids; the dark can spook the littlest viewers.",
+      "why": "Weekend afternoons at 3:00 bring The Longest Night: A Winter's Tale from Morehead on Saturdays and Sundays.",
       "tags": [
         "indoor",
         "museum",
@@ -5287,7 +5350,7 @@
       "source": "fun4raleighkids",
       "indoor": true,
       "family_score": 90,
-      "why": "A planetarium show under the dome — a wow for space-curious kids; the dark can spook the littlest viewers.",
+      "why": "Chapel Hill's Morehead Planetarium lists Carolina Skies at 4:30 on weekend afternoons, with children listed under $15 and adults under $17.",
       "tags": [
         "free",
         "indoor",
@@ -5309,7 +5372,7 @@
       "source": "fun4raleighkids",
       "indoor": false,
       "family_score": 81,
-      "why": "A wander through the gardens — outdoors, unhurried, and kind to strollers.",
+      "why": "Free Sunday entry at JC Raulston Arboretum in Raleigh makes There's a Yeti in the Garden a family stop that morning.",
       "tags": [
         "free",
         "outdoor"
@@ -5329,7 +5392,7 @@
       "source": "fun4raleighkids",
       "indoor": true,
       "family_score": 81,
-      "why": "Art browsing — free and pretty; best for kids who like to look and wander.",
+      "why": "Registration is required for Sunday's free Artspace Open Studio at 1:30 on East Davie Street in Raleigh.",
       "tags": [
         "arts & crafts",
         "free",
@@ -5350,7 +5413,7 @@
       "source": "fun4raleighkids",
       "indoor": true,
       "family_score": 72,
-      "why": "Skating with costumed characters — the rink plus a photo op.",
+      "why": "Character Skate at United Skates in Raleigh runs Sundays at 1:00, with admission at $14 online or $16 at the door.",
       "tags": [
         "indoor",
         "skating"
@@ -5370,7 +5433,7 @@
       "source": "fun4raleighkids",
       "indoor": true,
       "family_score": 72,
-      "why": "A roller-rink session — loud, fast fun; newer skaters do best at the family sessions.",
+      "why": "Afternoon skating follows on Sundays at United Skates in Raleigh, where Sunday Funday starts at 4:00 with the $14 online admission.",
       "tags": [
         "indoor",
         "skating"
@@ -5390,7 +5453,7 @@
       "source": "morehead",
       "indoor": true,
       "family_score": 59,
-      "why": "A planetarium show under the dome — a wow for space-curious kids; the dark can spook the littlest viewers.",
+      "why": "A 1:30 Sunday showing of Mars: The Ultimate Voyage at Morehead gives families a one-hour voyage topic for the afternoon.",
       "tags": [
         "indoor",
         "museum",
@@ -5411,7 +5474,7 @@
       "source": "morehead",
       "indoor": true,
       "family_score": 59,
-      "why": "A planetarium show under the dome — a wow for space-curious kids; the dark can spook the littlest viewers.",
+      "why": "Weekend afternoons at 3:00 bring The Longest Night: A Winter's Tale from Morehead on Saturdays and Sundays.",
       "tags": [
         "indoor",
         "museum",
@@ -5453,7 +5516,7 @@
       "source": "fun4raleighkids",
       "indoor": true,
       "family_score": 100,
-      "why": "Animals up close — short, free, and reliably a hit.",
+      "why": "Ocean habitat live animal feeding at the NC Museum of Natural Sciences in Raleigh offers free admission on Friday mornings at 10:45.",
       "tags": [
         "animals",
         "free",
@@ -5475,7 +5538,7 @@
       "source": "fun4raleighkids",
       "indoor": true,
       "family_score": 73,
-      "why": "Open-gym time on real equipment — a great energy burn; check the age window.",
+      "why": "Friday mornings in Apex offer Mini Mites Open Gym at Peak Gymnastics for $5 at 6003 Old Jenks Road.",
       "tags": [
         "class",
         "indoor"
@@ -5495,7 +5558,7 @@
       "source": "fun4raleighkids",
       "indoor": false,
       "family_score": 73,
-      "why": "Drop-off kids' fun — games and supervision while parents get a night off; register ahead.",
+      "why": "Triangle Rock Club in Morrisville offers a Friday Parents' Night Out, at $30 for members or $35 for non-members.",
       "tags": []
     },
     {
@@ -5532,7 +5595,7 @@
       "source": "raleighparent",
       "indoor": true,
       "family_score": 69,
-      "why": "A pops concert — recognizable tunes, more fun for kids than a straight classical night.",
+      "why": "Motown music gives the North Carolina Symphony its theme at Martin Marietta Center in Raleigh, with Friday and Saturday performances listed.",
       "tags": [
         "indoor",
         "music",
@@ -5553,7 +5616,7 @@
       "source": "fun4raleighkids",
       "indoor": false,
       "family_score": 67,
-      "why": "A school-break day camp — drop-off coverage with activities; registration required.",
+      "why": "School House of Wonders' Discovery Day Camp at Whispering Pines in Cary costs $109 per child on February 12.",
       "tags": [
         "class"
       ]
@@ -5572,7 +5635,7 @@
       "source": "morehead",
       "indoor": true,
       "family_score": 59,
-      "why": "A planetarium show under the dome — a wow for space-curious kids; the dark can spook the littlest viewers.",
+      "why": "We Are Stars plays the Friday 3:00 hour at Morehead, a one-hour show in the afternoon calendar.",
       "tags": [
         "indoor",
         "museum",
@@ -5593,7 +5656,7 @@
       "source": "morehead",
       "indoor": true,
       "family_score": 59,
-      "why": "A planetarium show under the dome — a wow for space-curious kids; the dark can spook the littlest viewers.",
+      "why": "At 4:30 on Fridays, Morehead lists One Sky, Many Eyes for an hour, following the afternoon star show in its calendar.",
       "tags": [
         "indoor",
         "museum",
@@ -5614,7 +5677,7 @@
       "source": "morehead",
       "indoor": true,
       "family_score": 59,
-      "why": "A planetarium show under the dome — a wow for space-curious kids; the dark can spook the littlest viewers.",
+      "why": "Valentine weekend brings Carolina Skies: Valentine Edition to Morehead's calendar, with Friday and Saturday evening showings plus a Sunday afternoon slot.",
       "tags": [
         "indoor",
         "museum",
@@ -5635,7 +5698,7 @@
       "source": "hollysprings",
       "indoor": false,
       "family_score": 57,
-      "why": "An adult fitness class — a workout for parents, not a kids' outing.",
+      "why": "Early Friday risers in Holly Springs have Power Circuit Bootcamp listed from 5:15 to 6:15, before the day gets going.",
       "tags": [
         "class"
       ]
@@ -5654,7 +5717,7 @@
       "source": "fun4raleighkids",
       "indoor": true,
       "family_score": 90,
-      "why": "A planetarium show under the dome — a wow for space-curious kids; the dark can spook the littlest viewers.",
+      "why": "Chapel Hill's Morehead Planetarium lists Carolina Skies at 4:30 on weekend afternoons, with children listed under $15 and adults under $17.",
       "tags": [
         "free",
         "indoor",
@@ -5676,7 +5739,7 @@
       "source": "fun4raleighkids",
       "indoor": true,
       "family_score": 87,
-      "why": "A small free museum of firefighting history — a quick, easy visit.",
+      "why": "Raleigh Fire Museum at the Keeter Training Center opens with free admission on Saturday, February 13 at 10:00.",
       "tags": [
         "free",
         "indoor",
@@ -5697,7 +5760,7 @@
       "source": "raleighparent",
       "indoor": true,
       "family_score": 69,
-      "why": "A real stage production — plan-ahead tickets and a sit-still runtime; best for theater-age kids.",
+      "why": "On February 13 at 8:00, Martin Marietta Center in Raleigh presents All Things Equal: The Life and Trials of Ruth Bader Ginsburg.",
       "tags": [
         "indoor",
         "theater"
@@ -5717,7 +5780,7 @@
       "source": "raleighparent",
       "indoor": true,
       "family_score": 69,
-      "why": "A pops concert — recognizable tunes, more fun for kids than a straight classical night.",
+      "why": "Motown music gives the North Carolina Symphony its theme at Martin Marietta Center in Raleigh, with Friday and Saturday performances listed.",
       "tags": [
         "indoor",
         "music",
@@ -5738,7 +5801,7 @@
       "source": "raleighparent",
       "indoor": true,
       "family_score": 69,
-      "why": "A pops concert — recognizable tunes, more fun for kids than a straight classical night.",
+      "why": "Motown music gives the North Carolina Symphony its theme at Martin Marietta Center in Raleigh, with Friday and Saturday performances listed.",
       "tags": [
         "indoor",
         "music",
@@ -5759,7 +5822,7 @@
       "source": "hollysprings",
       "indoor": false,
       "family_score": 62,
-      "why": "The weekend farmers market — low-key browsing, snacks, and room for strollers.",
+      "why": "Saturday mornings at the Holly Springs Cultural Center bring a farmers market from 9 to noon for families starting the weekend.",
       "tags": [
         "outdoor"
       ]
@@ -5778,7 +5841,7 @@
       "source": "morehead",
       "indoor": true,
       "family_score": 59,
-      "why": "A planetarium show under the dome — a wow for space-curious kids; the dark can spook the littlest viewers.",
+      "why": "Morehead lists Magic Tree House Space Mission at 10:30 on Saturday mornings, a one-hour space mission session for children.",
       "tags": [
         "indoor",
         "museum",
@@ -5799,7 +5862,7 @@
       "source": "morehead",
       "indoor": true,
       "family_score": 59,
-      "why": "A planetarium show under the dome — a wow for space-curious kids; the dark can spook the littlest viewers.",
+      "why": "Earthquakes, volcanoes, and tsunamis share the noon hour on Saturday, February 13 in Morehead's listing.",
       "tags": [
         "indoor",
         "museum",
@@ -5820,7 +5883,7 @@
       "source": "morehead",
       "indoor": true,
       "family_score": 59,
-      "why": "A planetarium show under the dome — a wow for space-curious kids; the dark can spook the littlest viewers.",
+      "why": "Supermassive Black Holes takes the 1:30 Saturday hour at Morehead, giving curious families a full hour on black holes.",
       "tags": [
         "indoor",
         "museum",
@@ -5841,7 +5904,7 @@
       "source": "morehead",
       "indoor": true,
       "family_score": 59,
-      "why": "A planetarium show under the dome — a wow for space-curious kids; the dark can spook the littlest viewers.",
+      "why": "Weekend afternoons at 3:00 bring The Longest Night: A Winter's Tale from Morehead on Saturdays and Sundays.",
       "tags": [
         "indoor",
         "museum",
@@ -5883,7 +5946,7 @@
       "source": "morehead",
       "indoor": true,
       "family_score": 59,
-      "why": "A planetarium show under the dome — a wow for space-curious kids; the dark can spook the littlest viewers.",
+      "why": "Valentine weekend brings Carolina Skies: Valentine Edition to Morehead's calendar, with Friday and Saturday evening showings plus a Sunday afternoon slot.",
       "tags": [
         "indoor",
         "museum",
@@ -5904,7 +5967,7 @@
       "source": "morehead",
       "indoor": true,
       "family_score": 59,
-      "why": "A planetarium show under the dome — a wow for space-curious kids; the dark can spook the littlest viewers.",
+      "why": "Valentine weekend brings Carolina Skies: Valentine Edition to Morehead's calendar, with Friday and Saturday evening showings plus a Sunday afternoon slot.",
       "tags": [
         "indoor",
         "museum",
@@ -5925,7 +5988,7 @@
       "source": "fun4raleighkids",
       "indoor": true,
       "family_score": 90,
-      "why": "A planetarium show under the dome — a wow for space-curious kids; the dark can spook the littlest viewers.",
+      "why": "Chapel Hill's Morehead Planetarium lists Carolina Skies at 4:30 on weekend afternoons, with children listed under $15 and adults under $17.",
       "tags": [
         "free",
         "indoor",
@@ -5947,7 +6010,7 @@
       "source": "fun4raleighkids",
       "indoor": false,
       "family_score": 82,
-      "why": "A community giveaway market — everything's free, and the best finds go early.",
+      "why": "Sunday, February 14 at Eliza Pool Park in Raleigh brings Raleigh's Really Really Free Market at 11:00 with free admission.",
       "tags": [
         "free",
         "outdoor"
@@ -5967,7 +6030,7 @@
       "source": "fun4raleighkids",
       "indoor": true,
       "family_score": 81,
-      "why": "Art browsing — free and pretty; best for kids who like to look and wander.",
+      "why": "Registration is required for Sunday's free Artspace Open Studio at 1:30 on East Davie Street in Raleigh.",
       "tags": [
         "arts & crafts",
         "free",
@@ -5988,7 +6051,7 @@
       "source": "fun4raleighkids",
       "indoor": true,
       "family_score": 72,
-      "why": "Skating with costumed characters — the rink plus a photo op.",
+      "why": "Character Skate at United Skates in Raleigh runs Sundays at 1:00, with admission at $14 online or $16 at the door.",
       "tags": [
         "indoor",
         "skating"
@@ -6008,7 +6071,7 @@
       "source": "fun4raleighkids",
       "indoor": true,
       "family_score": 72,
-      "why": "A roller-rink session — loud, fast fun; newer skaters do best at the family sessions.",
+      "why": "Afternoon skating follows on Sundays at United Skates in Raleigh, where Sunday Funday starts at 4:00 with the $14 online admission.",
       "tags": [
         "indoor",
         "skating"
@@ -6028,7 +6091,7 @@
       "source": "raleighparent",
       "indoor": true,
       "family_score": 69,
-      "why": "A real stage production — plan-ahead tickets and a sit-still runtime; best for theater-age kids.",
+      "why": "Carolina Ballet presents Giselle at Martin Marietta Center in Raleigh on Valentine's afternoon, Sunday, February 14 at 2:00.",
       "tags": [
         "indoor",
         "theater"
@@ -6048,7 +6111,7 @@
       "source": "morehead",
       "indoor": true,
       "family_score": 59,
-      "why": "A planetarium show under the dome — a wow for space-curious kids; the dark can spook the littlest viewers.",
+      "why": "A 1:30 Sunday showing of Mars: The Ultimate Voyage at Morehead gives families a one-hour voyage topic for the afternoon.",
       "tags": [
         "indoor",
         "museum",
@@ -6069,7 +6132,7 @@
       "source": "morehead",
       "indoor": true,
       "family_score": 59,
-      "why": "A planetarium show under the dome — a wow for space-curious kids; the dark can spook the littlest viewers.",
+      "why": "Weekend afternoons at 3:00 bring The Longest Night: A Winter's Tale from Morehead on Saturdays and Sundays.",
       "tags": [
         "indoor",
         "museum",
@@ -6090,7 +6153,7 @@
       "source": "morehead",
       "indoor": true,
       "family_score": 59,
-      "why": "A planetarium show under the dome — a wow for space-curious kids; the dark can spook the littlest viewers.",
+      "why": "Valentine weekend brings Carolina Skies: Valentine Edition to Morehead's calendar, with Friday and Saturday evening showings plus a Sunday afternoon slot.",
       "tags": [
         "indoor",
         "museum",
@@ -6111,7 +6174,7 @@
       "source": "fun4raleighkids",
       "indoor": true,
       "family_score": 100,
-      "why": "Animals up close — short, free, and reliably a hit.",
+      "why": "Ocean habitat live animal feeding at the NC Museum of Natural Sciences in Raleigh offers free admission on Friday mornings at 10:45.",
       "tags": [
         "animals",
         "free",
@@ -6133,7 +6196,7 @@
       "source": "fun4raleighkids",
       "indoor": true,
       "family_score": 73,
-      "why": "Open-gym time on real equipment — a great energy burn; check the age window.",
+      "why": "Friday mornings in Apex offer Mini Mites Open Gym at Peak Gymnastics for $5 at 6003 Old Jenks Road.",
       "tags": [
         "class",
         "indoor"
@@ -6173,7 +6236,7 @@
       "source": "fun4raleighkids",
       "indoor": false,
       "family_score": 60,
-      "why": "Worth a look if it fits your crew — details and pricing are on the listing.",
+      "why": "All Together Now fills various UNC Chapel Hill and downtown locations from February 19 to 21, with tickets from $15 to $69.",
       "tags": []
     },
     {
@@ -6190,7 +6253,7 @@
       "source": "hollysprings",
       "indoor": false,
       "family_score": 57,
-      "why": "An adult fitness class — a workout for parents, not a kids' outing.",
+      "why": "Early Friday risers in Holly Springs have Power Circuit Bootcamp listed from 5:15 to 6:15, before the day gets going.",
       "tags": [
         "class"
       ]
@@ -6209,7 +6272,7 @@
       "source": "hollysprings",
       "indoor": true,
       "family_score": 57,
-      "why": "An adult fitness class — a workout for parents, not a kids' outing.",
+      "why": "Fitness + fills the 8:00 Friday slot at the Hunt Recreation Center in Holly Springs, giving participants a 45-minute morning class.",
       "tags": [
         "indoor"
       ]
@@ -6228,7 +6291,7 @@
       "source": "hollysprings",
       "indoor": true,
       "family_score": 57,
-      "why": "An adult fitness class — a workout for parents, not a kids' outing.",
+      "why": "Super Circuit follows at 9:00 on Fridays at the same Hunt Recreation Center, extending the morning workout choices in Holly Springs.",
       "tags": [
         "indoor"
       ]
@@ -6247,7 +6310,7 @@
       "source": "hollysprings",
       "indoor": false,
       "family_score": 57,
-      "why": "Worth a look if it fits your crew — details and pricing are on the listing.",
+      "why": "Black Expressions is listed at the Holly Springs Cultural Center at 6:00 on Friday, February 19, with few details in the listing.",
       "tags": []
     },
     {
@@ -6264,7 +6327,7 @@
       "source": "hollysprings",
       "indoor": true,
       "family_score": 57,
-      "why": "An adult fitness class — a workout for parents, not a kids' outing.",
+      "why": "Fit Advantage runs Fridays from 10:00 to 10:45 at the Hunt Recreation Center in Holly Springs, after the morning classes there.",
       "tags": [
         "indoor"
       ]
@@ -6283,7 +6346,7 @@
       "source": "hollysprings",
       "indoor": true,
       "family_score": 57,
-      "why": "Skews grown-up — teens might enjoy it; little kids will be bored.",
+      "why": "Three Friday hours from 1:00 to 4:00 are set aside for Mah Jongg Club in Hunt Center community room in Holly Springs.",
       "tags": [
         "indoor"
       ]
@@ -6302,7 +6365,7 @@
       "source": "hollysprings",
       "indoor": true,
       "family_score": 51,
-      "why": "An adult fitness class — a workout for parents, not a kids' outing.",
+      "why": "Yoga with Weights runs at noon on Fridays at the Hunt Center in Holly Springs, filling the lunch hour until 1:00.",
       "tags": [
         "indoor"
       ]
@@ -6321,7 +6384,7 @@
       "source": "fun4raleighkids",
       "indoor": true,
       "family_score": 97,
-      "why": "Hands-on make-and-take — kids leave with something they made; check for a supply fee or signup.",
+      "why": "Kids craft time at Super Rad Retro Lounge on Glenwood Avenue in Raleigh starts at noon on Saturday, February 20 with free admission.",
       "tags": [
         "arts & crafts",
         "free",
@@ -6342,7 +6405,7 @@
       "source": "fun4raleighkids",
       "indoor": true,
       "family_score": 90,
-      "why": "A planetarium show under the dome — a wow for space-curious kids; the dark can spook the littlest viewers.",
+      "why": "Chapel Hill's Morehead Planetarium lists Carolina Skies at 4:30 on weekend afternoons, with children listed under $15 and adults under $17.",
       "tags": [
         "free",
         "indoor",
@@ -6364,7 +6427,7 @@
       "source": "fun4raleighkids",
       "indoor": true,
       "family_score": 85,
-      "why": "Art browsing — free and pretty; best for kids who like to look and wander.",
+      "why": "Apex families can try SuperFun Saturday at the Halle Cultural Arts Center at 10:30 on Saturday mornings, listed with free admission.",
       "tags": [
         "arts & crafts",
         "free",
@@ -6385,7 +6448,7 @@
       "source": "hollysprings",
       "indoor": false,
       "family_score": 62,
-      "why": "The weekend farmers market — low-key browsing, snacks, and room for strollers.",
+      "why": "Saturday mornings at the Holly Springs Cultural Center bring a farmers market from 9 to noon for families starting the weekend.",
       "tags": [
         "outdoor"
       ]
@@ -6404,7 +6467,7 @@
       "source": "fun4raleighkids",
       "indoor": false,
       "family_score": 60,
-      "why": "Worth a look if it fits your crew — details and pricing are on the listing.",
+      "why": "All Together Now fills various UNC Chapel Hill and downtown locations from February 19 to 21, with tickets from $15 to $69.",
       "tags": []
     },
     {
@@ -6421,7 +6484,7 @@
       "source": "hollysprings",
       "indoor": false,
       "family_score": 57,
-      "why": "A practical workshop — check whether it's hands-on and which ages it suits.",
+      "why": "Veterans Park Pavilion in Holly Springs hosts a Tree Pruning Workshop at 10:00 on Saturday, February 20.",
       "tags": [
         "class"
       ]
@@ -6440,7 +6503,7 @@
       "source": "hollysprings",
       "indoor": true,
       "family_score": 57,
-      "why": "An adult fitness class — a workout for parents, not a kids' outing.",
+      "why": "High-intensity interval training fills the 9:00 Saturday slot at the Hunt Recreation Center in Holly Springs in a 45-minute session.",
       "tags": [
         "indoor"
       ]
@@ -6459,7 +6522,7 @@
       "source": "hollysprings",
       "indoor": true,
       "family_score": 57,
-      "why": "An adult fitness class — a workout for parents, not a kids' outing.",
+      "why": "Zumba follows HIIT at the Hunt Recreation Center in Holly Springs on Saturdays from 10:00 to 11:00.",
       "tags": [
         "indoor"
       ]
@@ -6478,7 +6541,7 @@
       "source": "fun4raleighkids",
       "indoor": true,
       "family_score": 90,
-      "why": "A planetarium show under the dome — a wow for space-curious kids; the dark can spook the littlest viewers.",
+      "why": "Chapel Hill's Morehead Planetarium lists Carolina Skies at 4:30 on weekend afternoons, with children listed under $15 and adults under $17.",
       "tags": [
         "free",
         "indoor",
@@ -6500,7 +6563,7 @@
       "source": "fun4raleighkids",
       "indoor": true,
       "family_score": 81,
-      "why": "Art browsing — free and pretty; best for kids who like to look and wander.",
+      "why": "Registration is required for Sunday's free Artspace Open Studio at 1:30 on East Davie Street in Raleigh.",
       "tags": [
         "arts & crafts",
         "free",
@@ -6521,7 +6584,7 @@
       "source": "fun4raleighkids",
       "indoor": true,
       "family_score": 72,
-      "why": "Skating with costumed characters — the rink plus a photo op.",
+      "why": "Character Skate at United Skates in Raleigh runs Sundays at 1:00, with admission at $14 online or $16 at the door.",
       "tags": [
         "indoor",
         "skating"
@@ -6541,7 +6604,7 @@
       "source": "fun4raleighkids",
       "indoor": true,
       "family_score": 72,
-      "why": "A roller-rink session — loud, fast fun; newer skaters do best at the family sessions.",
+      "why": "Afternoon skating follows on Sundays at United Skates in Raleigh, where Sunday Funday starts at 4:00 with the $14 online admission.",
       "tags": [
         "indoor",
         "skating"
@@ -6561,7 +6624,7 @@
       "source": "fun4raleighkids",
       "indoor": false,
       "family_score": 60,
-      "why": "Worth a look if it fits your crew — details and pricing are on the listing.",
+      "why": "All Together Now fills various UNC Chapel Hill and downtown locations from February 19 to 21, with tickets from $15 to $69.",
       "tags": []
     },
     {
@@ -6578,7 +6641,7 @@
       "source": "hollysprings",
       "indoor": true,
       "family_score": 57,
-      "why": "Worth a look if it fits your crew — details and pricing are on the listing.",
+      "why": "Hunt Recreation Center in Holly Springs lists the FreeTech Series on Sunday, February 21 from 1:30 to 3:30.",
       "tags": [
         "indoor"
       ]
@@ -6597,7 +6660,7 @@
       "source": "fun4raleighkids",
       "indoor": true,
       "family_score": 100,
-      "why": "Animals up close — short, free, and reliably a hit.",
+      "why": "Ocean habitat live animal feeding at the NC Museum of Natural Sciences in Raleigh offers free admission on Friday mornings at 10:45.",
       "tags": [
         "animals",
         "free",
@@ -6619,7 +6682,7 @@
       "source": "fun4raleighkids",
       "indoor": true,
       "family_score": 73,
-      "why": "Open-gym time on real equipment — a great energy burn; check the age window.",
+      "why": "Friday mornings in Apex offer Mini Mites Open Gym at Peak Gymnastics for $5 at 6003 Old Jenks Road.",
       "tags": [
         "class",
         "indoor"
@@ -6659,7 +6722,7 @@
       "source": "morehead",
       "indoor": true,
       "family_score": 59,
-      "why": "A planetarium show under the dome — a wow for space-curious kids; the dark can spook the littlest viewers.",
+      "why": "We Are Stars plays the Friday 3:00 hour at Morehead, a one-hour show in the afternoon calendar.",
       "tags": [
         "indoor",
         "museum",
@@ -6680,7 +6743,7 @@
       "source": "morehead",
       "indoor": true,
       "family_score": 59,
-      "why": "A planetarium show under the dome — a wow for space-curious kids; the dark can spook the littlest viewers.",
+      "why": "At 4:30 on Fridays, Morehead lists One Sky, Many Eyes for an hour, following the afternoon star show in its calendar.",
       "tags": [
         "indoor",
         "museum",
@@ -6701,7 +6764,7 @@
       "source": "hollysprings",
       "indoor": false,
       "family_score": 57,
-      "why": "An adult fitness class — a workout for parents, not a kids' outing.",
+      "why": "Early Friday risers in Holly Springs have Power Circuit Bootcamp listed from 5:15 to 6:15, before the day gets going.",
       "tags": [
         "class"
       ]
@@ -6720,7 +6783,7 @@
       "source": "hollysprings",
       "indoor": true,
       "family_score": 57,
-      "why": "An adult fitness class — a workout for parents, not a kids' outing.",
+      "why": "Fitness + fills the 8:00 Friday slot at the Hunt Recreation Center in Holly Springs, giving participants a 45-minute morning class.",
       "tags": [
         "indoor"
       ]
@@ -6739,7 +6802,7 @@
       "source": "hollysprings",
       "indoor": true,
       "family_score": 57,
-      "why": "An adult fitness class — a workout for parents, not a kids' outing.",
+      "why": "Super Circuit follows at 9:00 on Fridays at the same Hunt Recreation Center, extending the morning workout choices in Holly Springs.",
       "tags": [
         "indoor"
       ]
@@ -6758,7 +6821,7 @@
       "source": "hollysprings",
       "indoor": true,
       "family_score": 57,
-      "why": "An adult fitness class — a workout for parents, not a kids' outing.",
+      "why": "Fit Advantage runs Fridays from 10:00 to 10:45 at the Hunt Recreation Center in Holly Springs, after the morning classes there.",
       "tags": [
         "indoor"
       ]
@@ -6777,7 +6840,7 @@
       "source": "hollysprings",
       "indoor": true,
       "family_score": 57,
-      "why": "Skews grown-up — teens might enjoy it; little kids will be bored.",
+      "why": "Three Friday hours from 1:00 to 4:00 are set aside for Mah Jongg Club in Hunt Center community room in Holly Springs.",
       "tags": [
         "indoor"
       ]
@@ -6796,7 +6859,7 @@
       "source": "fun4raleighkids",
       "indoor": true,
       "family_score": 90,
-      "why": "A planetarium show under the dome — a wow for space-curious kids; the dark can spook the littlest viewers.",
+      "why": "Chapel Hill's Morehead Planetarium lists Carolina Skies at 4:30 on weekend afternoons, with children listed under $15 and adults under $17.",
       "tags": [
         "free",
         "indoor",
@@ -6818,7 +6881,7 @@
       "source": "hollysprings",
       "indoor": false,
       "family_score": 62,
-      "why": "The weekend farmers market — low-key browsing, snacks, and room for strollers.",
+      "why": "Saturday mornings at the Holly Springs Cultural Center bring a farmers market from 9 to noon for families starting the weekend.",
       "tags": [
         "outdoor"
       ]
@@ -6837,7 +6900,7 @@
       "source": "morehead",
       "indoor": true,
       "family_score": 62,
-      "why": "A planetarium show under the dome — a wow for space-curious kids; the dark can spook the littlest viewers.",
+      "why": "February 27 brings the Science for All Youth Summit to Morehead Planetarium in Chapel Hill from 9:00 to 1:00 for $10.",
       "tags": [
         "indoor",
         "museum",
@@ -6858,7 +6921,7 @@
       "source": "morehead",
       "indoor": true,
       "family_score": 59,
-      "why": "A planetarium show under the dome — a wow for space-curious kids; the dark can spook the littlest viewers.",
+      "why": "Morehead lists Magic Tree House Space Mission at 10:30 on Saturday mornings, a one-hour space mission session for children.",
       "tags": [
         "indoor",
         "museum",
@@ -6879,7 +6942,7 @@
       "source": "morehead",
       "indoor": true,
       "family_score": 59,
-      "why": "A planetarium show under the dome — a wow for space-curious kids; the dark can spook the littlest viewers.",
+      "why": "Noon on Saturdays brings Messengers of Time and Space to the Morehead calendar, a midday show about time and space for families.",
       "tags": [
         "indoor",
         "museum",
@@ -6900,7 +6963,7 @@
       "source": "morehead",
       "indoor": true,
       "family_score": 59,
-      "why": "A planetarium show under the dome — a wow for space-curious kids; the dark can spook the littlest viewers.",
+      "why": "Supermassive Black Holes takes the 1:30 Saturday hour at Morehead, giving curious families a full hour on black holes.",
       "tags": [
         "indoor",
         "museum",
@@ -6921,7 +6984,7 @@
       "source": "morehead",
       "indoor": true,
       "family_score": 59,
-      "why": "A planetarium show under the dome — a wow for space-curious kids; the dark can spook the littlest viewers.",
+      "why": "Weekend afternoons at 3:00 bring The Longest Night: A Winter's Tale from Morehead on Saturdays and Sundays.",
       "tags": [
         "indoor",
         "museum",
@@ -6963,7 +7026,7 @@
       "source": "fun4raleighkids",
       "indoor": true,
       "family_score": 90,
-      "why": "A planetarium show under the dome — a wow for space-curious kids; the dark can spook the littlest viewers.",
+      "why": "Chapel Hill's Morehead Planetarium lists Carolina Skies at 4:30 on weekend afternoons, with children listed under $15 and adults under $17.",
       "tags": [
         "free",
         "indoor",
@@ -6985,7 +7048,7 @@
       "source": "fun4raleighkids",
       "indoor": true,
       "family_score": 81,
-      "why": "Art browsing — free and pretty; best for kids who like to look and wander.",
+      "why": "Registration is required for Sunday's free Artspace Open Studio at 1:30 on East Davie Street in Raleigh.",
       "tags": [
         "arts & crafts",
         "free",
@@ -7006,7 +7069,7 @@
       "source": "fun4raleighkids",
       "indoor": true,
       "family_score": 72,
-      "why": "Skating with costumed characters — the rink plus a photo op.",
+      "why": "Character Skate at United Skates in Raleigh runs Sundays at 1:00, with admission at $14 online or $16 at the door.",
       "tags": [
         "indoor",
         "skating"
@@ -7026,7 +7089,7 @@
       "source": "fun4raleighkids",
       "indoor": true,
       "family_score": 72,
-      "why": "A roller-rink session — loud, fast fun; newer skaters do best at the family sessions.",
+      "why": "Afternoon skating follows on Sundays at United Skates in Raleigh, where Sunday Funday starts at 4:00 with the $14 online admission.",
       "tags": [
         "indoor",
         "skating"
@@ -7046,7 +7109,7 @@
       "source": "morehead",
       "indoor": true,
       "family_score": 59,
-      "why": "A planetarium show under the dome — a wow for space-curious kids; the dark can spook the littlest viewers.",
+      "why": "A 1:30 Sunday showing of Mars: The Ultimate Voyage at Morehead gives families a one-hour voyage topic for the afternoon.",
       "tags": [
         "indoor",
         "museum",
@@ -7067,7 +7130,7 @@
       "source": "morehead",
       "indoor": true,
       "family_score": 59,
-      "why": "A planetarium show under the dome — a wow for space-curious kids; the dark can spook the littlest viewers.",
+      "why": "Weekend afternoons at 3:00 bring The Longest Night: A Winter's Tale from Morehead on Saturdays and Sundays.",
       "tags": [
         "indoor",
         "museum",
@@ -7109,7 +7172,7 @@
       "source": "fun4raleighkids",
       "indoor": true,
       "family_score": 100,
-      "why": "Animals up close — short, free, and reliably a hit.",
+      "why": "Ocean habitat live animal feeding at the NC Museum of Natural Sciences in Raleigh offers free admission on Friday mornings at 10:45.",
       "tags": [
         "animals",
         "free",
@@ -7131,7 +7194,7 @@
       "source": "fun4raleighkids",
       "indoor": true,
       "family_score": 81,
-      "why": "Free and family-forward — an easy yes if the timing works.",
+      "why": "Artspace on East Davie Street in Raleigh marks First Friday on March 5 at 5:00, with free admission listed.",
       "tags": [
         "free",
         "indoor"
@@ -7151,7 +7214,7 @@
       "source": "fun4raleighkids",
       "indoor": true,
       "family_score": 73,
-      "why": "Open-gym time on real equipment — a great energy burn; check the age window.",
+      "why": "Friday mornings in Apex offer Mini Mites Open Gym at Peak Gymnastics for $5 at 6003 Old Jenks Road.",
       "tags": [
         "class",
         "indoor"
@@ -7191,7 +7254,7 @@
       "source": "hollysprings",
       "indoor": false,
       "family_score": 57,
-      "why": "An adult fitness class — a workout for parents, not a kids' outing.",
+      "why": "Early Friday risers in Holly Springs have Power Circuit Bootcamp listed from 5:15 to 6:15, before the day gets going.",
       "tags": [
         "class"
       ]
@@ -7210,7 +7273,7 @@
       "source": "hollysprings",
       "indoor": true,
       "family_score": 57,
-      "why": "An adult fitness class — a workout for parents, not a kids' outing.",
+      "why": "Fitness + fills the 8:00 Friday slot at the Hunt Recreation Center in Holly Springs, giving participants a 45-minute morning class.",
       "tags": [
         "indoor"
       ]
@@ -7229,7 +7292,7 @@
       "source": "hollysprings",
       "indoor": true,
       "family_score": 57,
-      "why": "An adult fitness class — a workout for parents, not a kids' outing.",
+      "why": "Super Circuit follows at 9:00 on Fridays at the same Hunt Recreation Center, extending the morning workout choices in Holly Springs.",
       "tags": [
         "indoor"
       ]
@@ -7248,7 +7311,7 @@
       "source": "hollysprings",
       "indoor": false,
       "family_score": 57,
-      "why": "An adults' show — date-night material, not a family outing.",
+      "why": "Holly Springs Cultural Center hosts comedian Aaron Naylor at 7:30 on Friday, March 5.",
       "tags": []
     },
     {
@@ -7265,7 +7328,7 @@
       "source": "hollysprings",
       "indoor": true,
       "family_score": 57,
-      "why": "An adult fitness class — a workout for parents, not a kids' outing.",
+      "why": "Fit Advantage runs Fridays from 10:00 to 10:45 at the Hunt Recreation Center in Holly Springs, after the morning classes there.",
       "tags": [
         "indoor"
       ]
@@ -7284,7 +7347,7 @@
       "source": "hollysprings",
       "indoor": true,
       "family_score": 57,
-      "why": "Skews grown-up — teens might enjoy it; little kids will be bored.",
+      "why": "Three Friday hours from 1:00 to 4:00 are set aside for Mah Jongg Club in Hunt Center community room in Holly Springs.",
       "tags": [
         "indoor"
       ]
@@ -7303,7 +7366,7 @@
       "source": "hollysprings",
       "indoor": true,
       "family_score": 51,
-      "why": "An adult fitness class — a workout for parents, not a kids' outing.",
+      "why": "Yoga with Weights runs at noon on Fridays at the Hunt Center in Holly Springs, filling the lunch hour until 1:00.",
       "tags": [
         "indoor"
       ]
@@ -7322,7 +7385,7 @@
       "source": "fun4raleighkids",
       "indoor": true,
       "family_score": 85,
-      "why": "Art browsing — free and pretty; best for kids who like to look and wander.",
+      "why": "Apex families can try SuperFun Saturday at the Halle Cultural Arts Center at 10:30 on Saturday mornings, listed with free admission.",
       "tags": [
         "arts & crafts",
         "free",
@@ -7343,7 +7406,7 @@
       "source": "raleighparent",
       "indoor": true,
       "family_score": 81,
-      "why": "A grown-up expo — booths and browsing more than a kids' day out.",
+      "why": "Expo visitors in Raleigh get free admission to the fifth annual Women's Day Expo on Saturday, March 6.",
       "tags": [
         "free",
         "indoor"
@@ -7397,7 +7460,7 @@
       "source": "fun4raleighkids",
       "indoor": false,
       "family_score": 69,
-      "why": "Drop-off kids' fun — games and supervision while parents get a night off; register ahead.",
+      "why": "Parents in Raleigh get an evening out while children attend Cirque de Vol for $60, or $45 for siblings, at 6:00.",
       "tags": []
     },
     {
@@ -7414,7 +7477,7 @@
       "source": "hollysprings",
       "indoor": false,
       "family_score": 62,
-      "why": "The weekend farmers market — low-key browsing, snacks, and room for strollers.",
+      "why": "Saturday mornings at the Holly Springs Cultural Center bring a farmers market from 9 to noon for families starting the weekend.",
       "tags": [
         "outdoor"
       ]
@@ -7433,7 +7496,7 @@
       "source": "hollysprings",
       "indoor": true,
       "family_score": 57,
-      "why": "An adult fitness class — a workout for parents, not a kids' outing.",
+      "why": "High-intensity interval training fills the 9:00 Saturday slot at the Hunt Recreation Center in Holly Springs in a 45-minute session.",
       "tags": [
         "indoor"
       ]
@@ -7452,7 +7515,7 @@
       "source": "hollysprings",
       "indoor": true,
       "family_score": 57,
-      "why": "An adult fitness class — a workout for parents, not a kids' outing.",
+      "why": "Zumba follows HIIT at the Hunt Recreation Center in Holly Springs on Saturdays from 10:00 to 11:00.",
       "tags": [
         "indoor"
       ]
@@ -7471,7 +7534,7 @@
       "source": "fun4raleighkids",
       "indoor": true,
       "family_score": 81,
-      "why": "Art browsing — free and pretty; best for kids who like to look and wander.",
+      "why": "Registration is required for Sunday's free Artspace Open Studio at 1:30 on East Davie Street in Raleigh.",
       "tags": [
         "arts & crafts",
         "free",
@@ -7492,7 +7555,7 @@
       "source": "fun4raleighkids",
       "indoor": true,
       "family_score": 72,
-      "why": "Skating with costumed characters — the rink plus a photo op.",
+      "why": "Character Skate at United Skates in Raleigh runs Sundays at 1:00, with admission at $14 online or $16 at the door.",
       "tags": [
         "indoor",
         "skating"
@@ -7512,7 +7575,7 @@
       "source": "fun4raleighkids",
       "indoor": true,
       "family_score": 72,
-      "why": "A roller-rink session — loud, fast fun; newer skaters do best at the family sessions.",
+      "why": "Afternoon skating follows on Sundays at United Skates in Raleigh, where Sunday Funday starts at 4:00 with the $14 online admission.",
       "tags": [
         "indoor",
         "skating"
@@ -7532,7 +7595,7 @@
       "source": "fun4raleighkids",
       "indoor": true,
       "family_score": 100,
-      "why": "Animals up close — short, free, and reliably a hit.",
+      "why": "Ocean habitat live animal feeding at the NC Museum of Natural Sciences in Raleigh offers free admission on Friday mornings at 10:45.",
       "tags": [
         "animals",
         "free",
@@ -7554,7 +7617,7 @@
       "source": "fun4raleighkids",
       "indoor": true,
       "family_score": 73,
-      "why": "Open-gym time on real equipment — a great energy burn; check the age window.",
+      "why": "Friday mornings in Apex offer Mini Mites Open Gym at Peak Gymnastics for $5 at 6003 Old Jenks Road.",
       "tags": [
         "class",
         "indoor"
@@ -7594,7 +7657,7 @@
       "source": "raleighparent",
       "indoor": true,
       "family_score": 69,
-      "why": "A live-music outing — grown-up-leaning; fine for kids who enjoy shows.",
+      "why": "Nashville Songwriters comes to DPAC in Durham at 7:30 on Friday, March 12 for an evening built around songwriters.",
       "tags": [
         "indoor",
         "music",
@@ -7615,7 +7678,7 @@
       "source": "hollysprings",
       "indoor": false,
       "family_score": 57,
-      "why": "An adult fitness class — a workout for parents, not a kids' outing.",
+      "why": "Early Friday risers in Holly Springs have Power Circuit Bootcamp listed from 5:15 to 6:15, before the day gets going.",
       "tags": [
         "class"
       ]
@@ -7634,7 +7697,7 @@
       "source": "hollysprings",
       "indoor": true,
       "family_score": 57,
-      "why": "An adult fitness class — a workout for parents, not a kids' outing.",
+      "why": "Fitness + fills the 8:00 Friday slot at the Hunt Recreation Center in Holly Springs, giving participants a 45-minute morning class.",
       "tags": [
         "indoor"
       ]
@@ -7653,7 +7716,7 @@
       "source": "hollysprings",
       "indoor": true,
       "family_score": 57,
-      "why": "An adult fitness class — a workout for parents, not a kids' outing.",
+      "why": "Super Circuit follows at 9:00 on Fridays at the same Hunt Recreation Center, extending the morning workout choices in Holly Springs.",
       "tags": [
         "indoor"
       ]
@@ -7689,7 +7752,7 @@
       "source": "hollysprings",
       "indoor": true,
       "family_score": 57,
-      "why": "An adult fitness class — a workout for parents, not a kids' outing.",
+      "why": "Fit Advantage runs Fridays from 10:00 to 10:45 at the Hunt Recreation Center in Holly Springs, after the morning classes there.",
       "tags": [
         "indoor"
       ]
@@ -7708,7 +7771,7 @@
       "source": "hollysprings",
       "indoor": true,
       "family_score": 57,
-      "why": "Skews grown-up — teens might enjoy it; little kids will be bored.",
+      "why": "Three Friday hours from 1:00 to 4:00 are set aside for Mah Jongg Club in Hunt Center community room in Holly Springs.",
       "tags": [
         "indoor"
       ]
@@ -7727,7 +7790,7 @@
       "source": "hollysprings",
       "indoor": true,
       "family_score": 57,
-      "why": "Programming aimed at older adults — not a kids' outing.",
+      "why": "Milestone Moves is listed at the Hunt Recreation Center in Holly Springs on Friday, March 12 from 1:00 to 2:30.",
       "tags": [
         "indoor"
       ]
@@ -7746,7 +7809,7 @@
       "source": "hollysprings",
       "indoor": true,
       "family_score": 51,
-      "why": "An adult fitness class — a workout for parents, not a kids' outing.",
+      "why": "Yoga with Weights runs at noon on Fridays at the Hunt Center in Holly Springs, filling the lunch hour until 1:00.",
       "tags": [
         "indoor"
       ]
@@ -7782,7 +7845,7 @@
       "source": "hollysprings",
       "indoor": false,
       "family_score": 62,
-      "why": "The weekend farmers market — low-key browsing, snacks, and room for strollers.",
+      "why": "Saturday mornings at the Holly Springs Cultural Center bring a farmers market from 9 to noon for families starting the weekend.",
       "tags": [
         "outdoor"
       ]
@@ -7801,7 +7864,7 @@
       "source": "hollysprings",
       "indoor": true,
       "family_score": 57,
-      "why": "An adult fitness class — a workout for parents, not a kids' outing.",
+      "why": "High-intensity interval training fills the 9:00 Saturday slot at the Hunt Recreation Center in Holly Springs in a 45-minute session.",
       "tags": [
         "indoor"
       ]
@@ -7820,7 +7883,7 @@
       "source": "hollysprings",
       "indoor": true,
       "family_score": 57,
-      "why": "An adult fitness class — a workout for parents, not a kids' outing.",
+      "why": "Zumba follows HIIT at the Hunt Recreation Center in Holly Springs on Saturdays from 10:00 to 11:00.",
       "tags": [
         "indoor"
       ]
@@ -7839,7 +7902,7 @@
       "source": "fun4raleighkids",
       "indoor": true,
       "family_score": 81,
-      "why": "Art browsing — free and pretty; best for kids who like to look and wander.",
+      "why": "Registration is required for Sunday's free Artspace Open Studio at 1:30 on East Davie Street in Raleigh.",
       "tags": [
         "arts & crafts",
         "free",
@@ -7860,7 +7923,7 @@
       "source": "fun4raleighkids",
       "indoor": true,
       "family_score": 72,
-      "why": "Skating with costumed characters — the rink plus a photo op.",
+      "why": "Character Skate at United Skates in Raleigh runs Sundays at 1:00, with admission at $14 online or $16 at the door.",
       "tags": [
         "indoor",
         "skating"
@@ -7880,7 +7943,7 @@
       "source": "fun4raleighkids",
       "indoor": true,
       "family_score": 72,
-      "why": "A roller-rink session — loud, fast fun; newer skaters do best at the family sessions.",
+      "why": "Afternoon skating follows on Sundays at United Skates in Raleigh, where Sunday Funday starts at 4:00 with the $14 online admission.",
       "tags": [
         "indoor",
         "skating"
@@ -7900,7 +7963,7 @@
       "source": "fun4raleighkids",
       "indoor": true,
       "family_score": 100,
-      "why": "Animals up close — short, free, and reliably a hit.",
+      "why": "Ocean habitat live animal feeding at the NC Museum of Natural Sciences in Raleigh offers free admission on Friday mornings at 10:45.",
       "tags": [
         "animals",
         "free",
@@ -7922,7 +7985,7 @@
       "source": "fun4raleighkids",
       "indoor": true,
       "family_score": 73,
-      "why": "Open-gym time on real equipment — a great energy burn; check the age window.",
+      "why": "Friday mornings in Apex offer Mini Mites Open Gym at Peak Gymnastics for $5 at 6003 Old Jenks Road.",
       "tags": [
         "class",
         "indoor"
@@ -7962,7 +8025,7 @@
       "source": "fun4raleighkids",
       "indoor": true,
       "family_score": 97,
-      "why": "Hands-on make-and-take — kids leave with something they made; check for a supply fee or signup.",
+      "why": "Kids craft time at Super Rad Retro Lounge on Glenwood Avenue in Raleigh starts at noon on Saturday, February 20 with free admission.",
       "tags": [
         "arts & crafts",
         "free",
@@ -7983,29 +8046,12 @@
       "source": "fun4raleighkids",
       "indoor": true,
       "family_score": 85,
-      "why": "Art browsing — free and pretty; best for kids who like to look and wander.",
+      "why": "Apex families can try SuperFun Saturday at the Halle Cultural Arts Center at 10:30 on Saturday mornings, listed with free admission.",
       "tags": [
         "arts & crafts",
         "free",
         "indoor"
       ]
-    },
-    {
-      "id": "equinox-astronomy-at-annie-louise-wilkerson-nature-preserve",
-      "title": "Equinox Astronomy at Annie Louise Wilkerson Nature Preserve",
-      "days": [],
-      "date": "2027-03-20",
-      "start": "2:00 PM",
-      "end": "",
-      "venue": "5229 Awls Haven Drive, Raleigh, NC  27614",
-      "city": "Raleigh",
-      "cost": "$4",
-      "url": "https://fun4raleighkids.com/calendar/eventdetail/197347/-/equinox-astronomy-at-annie-louise-wilkerson-nature-preserve",
-      "source": "fun4raleighkids",
-      "indoor": false,
-      "family_score": 71,
-      "why": "Outdoor nature programming for kids — check the listing for ages and weather plans.",
-      "tags": []
     },
     {
       "id": "artspace-open-studio",
@@ -8021,7 +8067,7 @@
       "source": "fun4raleighkids",
       "indoor": true,
       "family_score": 81,
-      "why": "Art browsing — free and pretty; best for kids who like to look and wander.",
+      "why": "Registration is required for Sunday's free Artspace Open Studio at 1:30 on East Davie Street in Raleigh.",
       "tags": [
         "arts & crafts",
         "free",
@@ -8042,27 +8088,7 @@
       "source": "fun4raleighkids",
       "indoor": true,
       "family_score": 72,
-      "why": "Skating with costumed characters — the rink plus a photo op.",
-      "tags": [
-        "indoor",
-        "skating"
-      ]
-    },
-    {
-      "id": "united-skates-sunday-funday",
-      "title": "United Skates' Sunday Funday",
-      "days": [],
-      "date": "2027-03-21",
-      "start": "4:00 PM",
-      "end": "",
-      "venue": "2901 Trawick Rd, Raleigh, NC 27604",
-      "city": "Raleigh",
-      "cost": "Admission $14 online or $16 at the door. Spectator Admission $4 Online or $5 at the door.",
-      "url": "https://fun4raleighkids.com/calendar/eventdetail/192722/-/united-skates-sunday-funday",
-      "source": "fun4raleighkids",
-      "indoor": true,
-      "family_score": 72,
-      "why": "A roller-rink session — loud, fast fun; newer skaters do best at the family sessions.",
+      "why": "Character Skate at United Skates in Raleigh runs Sundays at 1:00, with admission at $14 online or $16 at the door.",
       "tags": [
         "indoor",
         "skating"
