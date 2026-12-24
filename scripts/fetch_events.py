@@ -16,6 +16,11 @@ from datetime import date, datetime, timedelta
 from pathlib import Path
 from urllib.parse import urljoin
 
+if __package__:
+    from .clean_listings import clean_listings, is_noise
+else:
+    from clean_listings import clean_listings, is_noise
+
 try:
     import requests
     from bs4 import BeautifulSoup
@@ -174,7 +179,7 @@ def scrape_kidsoutandabout():
             continue
         for a in soup.select("a[href*='activity'], a[href*='event']"):
             title = a.get_text(" ", strip=True)
-            if len(title) > 8:
+            if len(title) > 8 and not is_noise({"title": title}):
                 events.append({
                     "title": title, "url": urljoin(url, a.get("href", "")),
                     "venue": "", "time_hint": "", "cost": "",
@@ -229,7 +234,7 @@ def scrape_raleighparent():
         for seg in re.split(r"[•�]", tail):
             seg = seg.strip(" -")
             if re.match(r"(?i)(free|\$)", seg):
-                cost = seg[:60]
+                cost = seg
                 break
         if len(title) < 5:
             continue
@@ -537,7 +542,7 @@ def scrape_fun4raleighkids():
                 return li.get_text(" ", strip=True) if li else ""
             t = field(".f4us_time")
             tm = re.search(r"(\d{1,2}:\d{2}\s*[ap]m)", t, re.I)
-            cost = re.sub(r"^Cost:\s*", "", field(".f4us_cost"))[:60]
+            cost = re.sub(r"^Cost:\s*", "", field(".f4us_cost"))
             loc = re.sub(r"^Location:\s*", "", field(".f4us_location"))[:120]
             events.append({
                 "title": title,
@@ -684,6 +689,7 @@ def main():
             print(f"{name}: FAILED ({exc})", file=sys.stderr)
             failed.append(name)
 
+    collected = list(clean_listings(collected))
     partial = sorted(PARTIAL_SOURCES)
     if partial:
         print(f"partial sources: {', '.join(partial)}", file=sys.stderr)
