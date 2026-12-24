@@ -25,6 +25,11 @@ from collections import defaultdict
 from datetime import date, datetime, timedelta
 from pathlib import Path
 
+if __package__:
+    from .clean_listings import clean_listings
+else:
+    from clean_listings import clean_listings
+
 ROOT = Path(__file__).resolve().parent.parent
 RAW = ROOT / "data" / "raw_events.json"
 OUT = ROOT / "data" / "events.json"
@@ -258,10 +263,28 @@ def titles_match(a, b):
     return all(t in TITLE_MATCH_IGNORE for t in extra)
 
 
+def listing_value(value):
+    value = (value or "").strip()
+    return "" if value.lower() == "see listing" else value
+
+
+def clean_cost(row):
+    raw = row.get("cost") or ""
+    # Older snapshots from these two scrapers cut off at character 60.
+    # Omit a potentially partial last word, keeping complete prices intact.
+    if (row.get("source") in {"fun4raleighkids", "raleighparent"}
+            and len(raw) == 60 and re.search(r"[a-zA-Z$]$", raw)):
+        parts = raw.rsplit(None, 1)
+        if len(parts) == 2:
+            return parts[0] + "…"
+    return listing_value(raw)
+
+
 def time_key(value):
-    m = re.search(r"(\d{1,2})(?::(\d{2}))?\s*([AP]M)", (value or "").upper())
+    value = listing_value(value)
+    m = re.fullmatch(r"(\d{1,2})(?::(\d{2}))?\s*([AP]M)", value.upper())
     if not m:
-        return ""
+        return norm(value)
     hour = int(m.group(1)) % 12
     if m.group(3) == "PM":
         hour += 12
@@ -287,13 +310,10 @@ def merge_duplicate_events(events):
     def meaningful_extra(short_key, long_key):
         return clean_tokens(long_key) - clean_tokens(short_key)
 
-    def city_ok(indices, idx):
-        cb = norm(events[idx].get("city", "")).strip()
-        if not cb:
-            return True
-        for j in indices:
-            ca = norm(events[j].get("city", "")).strip()
-            if ca and ca != cb:
+    def location_ok(indices, idx):
+        for field in ("city", "venue"):
+            value = norm(events[idx].get(field)).strip()
+            if value and any(norm(events[j].get(field)).strip() not in ("", value) for j in indices):
                 return False
         return True
 
@@ -308,7 +328,7 @@ def merge_duplicate_events(events):
         clusters = []
         for idx in sorted(members, key=lambda i: (-events[i]["family_score"], len(events[i]["title"]))):
             for cluster in clusters:
-                if city_ok(cluster, idx) and title_similar(events[cluster[0]]["title"], events[idx]["title"]):
+                if location_ok(cluster, idx) and title_similar(events[cluster[0]]["title"], events[idx]["title"]):
                     cluster.append(idx)
                     break
             else:
@@ -325,7 +345,7 @@ def merge_duplicate_events(events):
                     primary["end"] = donor["end"]
                 if not primary.get("venue") and donor.get("venue"):
                     primary["venue"] = donor["venue"]
-                if (not primary.get("cost") or primary.get("cost") == "See listing") and donor.get("cost"):
+                if not primary.get("cost") and donor.get("cost"):
                     primary["cost"] = donor["cost"]
                 tags = set(primary.get("tags", [])) | set(donor.get("tags", []))
                 if tags:
@@ -497,7 +517,7 @@ def main():
     
     excluded_count = 0
     
-    for e in raw.get("raw_events", []):
+    for e in clean_listings(raw.get("raw_events", [])):
         # FAMILY FILTER: Skip non-family events
         if not is_family_appropriate(e):
             excluded_count += 1
@@ -548,7 +568,8 @@ def main():
 
         for _, days, date_iso in candidates:
             day_list = days if days is not None else detect_days(text)
-            key = norm(title)[:60] + "|" + (date_iso or ",".join(day_list)) + "|" + norm(e.get("venue", ""))[:40] + "|" + time_key(e.get("time_hint", ""))
+            key = (norm(title), date_iso or tuple(day_list), norm(e.get("venue")).strip(),
+                   norm(e.get("city") or city).strip(), time_key(e.get("time_hint")))
             if key in seen:
                 continue
             seen.add(key)
@@ -557,11 +578,11 @@ def main():
                 "title": title,
                 "days": day_list,
                 "date": date_iso,
-                "start": e.get("time_hint", "") or "See listing",
-                "end": e.get("time_end", ""),
+                "start": listing_value(e.get("time_hint")),
+                "end": listing_value(e.get("time_end")),
                 "venue": e.get("venue", ""),
                 "city": e.get("city") or city,
-                "cost": e.get("cost") or ("Free" if "free" in tags else "See listing"),
+                "cost": clean_cost(e) or ("Free" if "free" in tags else ""),
                 "url": e.get("url", ""),
                 "source": e.get("source", ""),
                 "indoor": "indoor" in tags,
