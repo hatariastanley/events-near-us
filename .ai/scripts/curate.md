@@ -78,6 +78,26 @@ revisiting sources or adding town-parks calendars.
 - `detect_city()` strips ADDRESS_RE spans too — "3801 Hillsborough St,
   Raleigh" must resolve Raleigh, not Hillsborough (town names in
   address text are not city evidence).
+
+## 2026-12-24 — Grok QA pass on merged main
+
+- `detect_indoor()` ordering matters: STRONG_OUTDOOR activity types
+  (farmers market/parade/hike/storywalk/trail/amphitheatre/first walk)
+  beat venue-name indoor hints; "amphitheatre" is stripped before hint
+  matching so its "theatre" substring isn't indoor evidence. Venue-type
+  INDOOR_HINTS added for honest cases (tin roof, music hall, record
+  shop, comedy club, cultural center, craft habit, bear hands,
+  peak of the vine, sewing).
+- Tag precision: museum tag is `\bmuseum\b` only ("science" tagged
+  every planetarium show as a museum); theater tag uses
+  `(?<!amphi)theat(er|re)` so amphitheatres don't get it.
+- `TITLE_VENUE_INFO` backfills empty venues for known organizers
+  (StoryWalks -> Wake County Parks, city stays empty).
+- Film whys: Marbles `\b3d\b|imax|secrets of` titles get documentary
+  copy, never the generic "museum visit" line.
+- `clean_title()` strips address-stuffed tails (street + city + ZIP +
+  #suite), fixes "'s presents" -> " presents:" and known typos
+  (salisbuury -> salisbury).
 - `is_unconditional_free(cost)` — free only when every attendee is free:
   any `$>0`, fee/charge/price, or member/infant/under-N carve-out kills
   the `free` tag and free-claims in `why`. Condition text stays in `cost`.
