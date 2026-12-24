@@ -71,6 +71,10 @@ revisiting sources or adding town-parks calendars.
   "Good Hope Church Rd" isn't a church. OUTDOOR_HINTS are explicit
   evidence only (park/trail/lake/farm/parade/amphitheatre/outdoor…) —
   location words "downtown"/"plaza"/"the square" are not evidence.
+  ADDRESS_RE strips number+name+suffix street spans from the venue
+  before hint matching ("4200 Lake Ridge Drive" isn't a lake) — apply
+  to the venue field ONLY, not the joined text, or the regex swallows
+  title words ("Page 158 Books" + "415 Brooks St" merges).
 - `is_unconditional_free(cost)` — free only when every attendee is free:
   any `$>0`, fee/charge/price, or member/infant/under-N carve-out kills
   the `free` tag and free-claims in `why`. Condition text stays in `cost`.

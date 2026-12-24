@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T00:44:47-05:00",
+  "generated_at": "2026-12-24T00:57:10-05:00",
   "weekend": {
     "fri": "2026-12-25",
     "sat": "2026-12-26",
@@ -1028,7 +1028,7 @@
       "cost_condition": "",
       "url": "https://fun4raleighkids.com/calendar/eventdetail/147592/-/annual-kwanzaa-celebration-at-fruit-of-labor-world-cultural-center",
       "source": "fun4raleighkids",
-      "indoor": false,
+      "indoor": null,
       "family_score": 81,
       "why": "A free community Kwanzaa celebration — music, tradition, and all ages welcome.",
       "tags": [
