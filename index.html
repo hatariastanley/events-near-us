@@ -10,6 +10,7 @@
   <meta property="og:title" content="Triangle Family Weekend">
   <meta property="og:description" content="Kid-friendly events this weekend in Holly Springs, Apex, Cary, and the NC Triangle — ranked for families.">
   <meta property="og:type" content="website">
+  <meta property="og:url" content="https://hatariastanley.github.io/events-near-us/">
   <meta property="og:image" content="https://hatariastanley.github.io/events-near-us/og-image.png">
   <meta property="og:image:alt" content="Triangle Family Weekend — kid-friendly events around the NC Triangle, ranked for families">
   <meta name="twitter:card" content="summary_large_image">
@@ -40,8 +41,8 @@
   </header>
 
   <nav class="tabs" id="tabs" role="tablist" aria-label="Content tabs">
-    <button type="button" class="tab is-active" data-tab="weekend" role="tab" aria-selected="true">Weekend Events</button>
-    <button type="button" class="tab" data-tab="woodcreek" role="tab" aria-selected="false">Woodcreek</button>
+    <button type="button" class="tab is-active" data-tab="weekend" role="tab" aria-selected="true" aria-controls="events-root" id="tab-weekend">Weekend Events</button>
+    <button type="button" class="tab" data-tab="woodcreek" role="tab" aria-selected="false" aria-controls="woodcreek-root" id="tab-woodcreek">Woodcreek</button>
   </nav>
 
   <div class="control-bar" id="control-bar">
@@ -66,10 +67,15 @@
         <button type="submit" class="chip zip-btn">Set</button>
       </form>
       <span class="zip-status" id="zip-status" role="status"></span>
+      <button type="button" class="chip zip-btn zip-clear" id="zip-clear" hidden>Clear ZIP</button>
     </nav>
   </div>
 
   <main id="events-root">
+    <noscript>
+      <p class="empty-state">This weekend list needs JavaScript to load — meanwhile try
+      <a href="https://stufftodoinrdu.com/">Stuff To Do in RDU</a> or the other sources in the footer.</p>
+    </noscript>
     <p class="loading-state" id="loading-state">Loading events…</p>
     <section class="day-section" data-day="fri" aria-labelledby="day-fri">
       <h2 id="day-fri"><span class="day-name">Friday</span><span class="day-date" id="date-fri"></span></h2>
@@ -86,14 +92,14 @@
     <p class="empty-state" id="empty-state" hidden>No events match those filters this weekend.</p>
   </main>
 
-  <main id="woodcreek-root" hidden>
+  <div id="woodcreek-root" role="tabpanel" aria-labelledby="tab-woodcreek" hidden>
     <section class="woodcreek-section" aria-labelledby="woodcreek-heading">
       <h2 id="woodcreek-heading">Woodcreek HOA Events</h2>
       <p class="woodcreek-source" id="woodcreek-source"></p>
       <div class="woodcreek-cards" id="woodcreek-cards"></div>
     </section>
     <p class="empty-state" id="woodcreek-empty" hidden>No upcoming Woodcreek events yet. Check back after the next HOA newsletter!</p>
-  </main>
+  </div>
 
   <footer class="site-footer">
     <p class="footnote">Events gathered from

@@ -109,7 +109,7 @@ function cardHtml(e, dateStr, showDate = false) {
     : e.end ? `${e.start}–${e.end}` : e.start || "Time TBA";
   const place = [e.venue, e.city].filter(Boolean).join(", ");
   const link = e.url
-    ? `<a class="event-link" href="${escapeAttr(e.url)}" target="_blank" rel="noopener">Details →</a>`
+    ? `<a class="event-link" href="${escapeAttr(e.url)}" target="_blank" rel="noopener" aria-label="Details for ${escapeAttr(e.title)}">Details →</a>`
     : "";
   const dist = eventDistanceMi(e);
   const distChip = dist != null ? `<span class="tag distance">${dist} mi</span>` : "";
@@ -327,11 +327,18 @@ function calendarLinks(event, dateStr, evtKey) {
   const key = evtKey || eventKey(event, dateStr);
   return `<div class="cal-links">
     <a href="${escapeAttr(gcalUrl)}" target="_blank" rel="noopener" class="cal-btn gcal" title="Add to Google Calendar">📅 Google</a>
-    <button type="button" class="cal-btn ics" onclick="downloadIcs(window._evtMap['${key}'], '${dateStr}')" title="Download .ics for Apple/Outlook">📥 .ics</button>
+    <button type="button" class="cal-btn ics" data-evt-key="${escapeAttr(key)}" data-date="${escapeAttr(dateStr)}" title="Download .ics for Apple/Outlook">📥 .ics</button>
   </div>`;
 }
 
 window._evtMap = {};
+
+document.addEventListener("click", (ev) => {
+  const btn = ev.target.closest(".cal-btn.ics[data-evt-key]");
+  if (!btn) return;
+  const e = window._evtMap[btn.dataset.evtKey];
+  if (e) downloadIcs(e, btn.dataset.date);
+});
 
 function fmtDate(iso) {
   return new Date(iso + "T12:00:00").toLocaleDateString("en-US", { month: "long", day: "numeric" });
@@ -665,6 +672,7 @@ function bindFilters() {
       home = await geocodeZip(zip);
       localStorage.setItem("home", JSON.stringify(home));
       status.textContent = `Sorting from ${zip}`;
+      document.getElementById("zip-clear").hidden = false;
       // Jump straight to distance view — that's why they set it.
       setActiveChip("nearby");
       activeFilter = "nearby";
@@ -673,6 +681,15 @@ function bindFilters() {
       status.textContent = "ZIP not recognized";
       status.classList.add("error");
     }
+  });
+
+  document.getElementById("zip-clear").addEventListener("click", () => {
+    home = null;
+    localStorage.removeItem("home");
+    document.getElementById("zip-input").value = "";
+    document.getElementById("zip-status").textContent = "";
+    document.getElementById("zip-clear").hidden = true;
+    renderWeekend(activeWeekend, activeFilter);
   });
 }
 
@@ -723,6 +740,7 @@ async function main() {
         home = JSON.parse(saved);
         document.getElementById("zip-input").value = home.zip;
         document.getElementById("zip-status").textContent = `Sorting from ${home.zip}`;
+        document.getElementById("zip-clear").hidden = false;
       } catch { localStorage.removeItem("home"); home = null; }
     }
 

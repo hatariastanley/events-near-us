@@ -10,7 +10,7 @@
   --score-good: #3d7a4a;
   --line: #e4d9c4;
   --tag-free-bg: #e3efe0;
-  --tag-free-ink: #3d7a4a;
+  --tag-free-ink: #2f6b3c;
   --tag-caution-bg: #f6e3d4;
   --tag-caution-ink: #9c3f14;
   --tag-dist-bg: #dfe8f2;
@@ -281,7 +281,8 @@ body {
 
 /* ---------- Day sections ---------- */
 
-main {
+main,
+#woodcreek-root {
   max-width: 900px;
   margin: 0 auto;
   padding: 8px 24px 64px;
@@ -304,23 +305,6 @@ main {
   font-size: 0.9rem;
   font-weight: 500;
   color: var(--ink-soft);
-}
-
-.week-section {
-  margin-bottom: 32px;
-}
-
-.week-heading {
-  display: flex;
-  align-items: baseline;
-  gap: 12px;
-  margin: 28px 0 14px;
-  padding-bottom: 8px;
-  border-bottom: 2px solid var(--accent);
-  font-family: "Fraunces", Georgia, serif;
-  font-size: 1.4rem;
-  font-weight: 700;
-  color: var(--accent);
 }
 
 /* ---------- Event cards ---------- */
@@ -564,11 +548,10 @@ main {
   .control-bar { padding-bottom: 6px; }
   .range-selector { padding: 10px 20px 0; gap: 6px; }
   .result-count { flex-basis: 100%; margin-left: 0; }
-  .range-btn { font-size: 0.75rem; padding: 4px 10px; }
   .filters { padding: 8px 20px 2px; }
   .search-input { flex: 1 1 auto; width: auto; min-width: 11ch; margin-left: 0; }
   .zip-form { margin-left: 0; }
-  main { padding: 8px 20px 48px; }
+  main, #woodcreek-root { padding: 8px 20px 48px; }
   .card { grid-template-columns: 52px 1fr; gap: 12px; padding: 16px; }
   .score-num { font-size: 1.25rem; }
   .cal-links { flex-wrap: wrap; }
