@@ -75,6 +75,9 @@ revisiting sources or adding town-parks calendars.
   before hint matching ("4200 Lake Ridge Drive" isn't a lake) — apply
   to the venue field ONLY, not the joined text, or the regex swallows
   title words ("Page 158 Books" + "415 Brooks St" merges).
+- `detect_city()` strips ADDRESS_RE spans too — "3801 Hillsborough St,
+  Raleigh" must resolve Raleigh, not Hillsborough (town names in
+  address text are not city evidence).
 - `is_unconditional_free(cost)` — free only when every attendee is free:
   any `$>0`, fee/charge/price, or member/infant/under-N carve-out kills
   the `free` tag and free-claims in `why`. Condition text stays in `cost`.

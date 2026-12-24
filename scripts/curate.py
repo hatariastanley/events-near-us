@@ -219,7 +219,9 @@ def detect_days(text):
 
 
 def detect_city(text):
-    hay = norm(text)
+    # Strip street-address spans first — "3209 Hillsborough St" is not
+    # the town of Hillsborough.
+    hay = ADDRESS_RE.sub(" ", norm(text))
     best = None
     for t in NEAR_TOWNS | FAR_TOWNS | {"carrboro", "pittsboro"}:
         idx = hay.find(t)
