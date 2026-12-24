@@ -105,8 +105,8 @@ function mergeShowtimes(events, dateStr) {
 
 function cardHtml(e, dateStr, showDate = false) {
   const time = e._showtimes && e._showtimes.length > 1
-    ? e._showtimes.map((t) => (t.end ? `${t.start}–${t.end}` : t.start || "All day")).join(" · ")
-    : e.end ? `${e.start}–${e.end}` : e.start || "All day";
+    ? e._showtimes.map((t) => (t.end ? `${t.start}–${t.end}` : t.start || "Time TBA")).join(" · ")
+    : e.end ? `${e.start}–${e.end}` : e.start || "Time TBA";
   const place = [e.venue, e.city].filter(Boolean).join(", ");
   const link = e.url
     ? `<a class="event-link" href="${escapeAttr(e.url)}" target="_blank" rel="noopener">Details →</a>`
@@ -452,6 +452,12 @@ function matchesQuery(e, q) {
   return q.split(/\s+/).every((term) => hay.includes(term));
 }
 
+// Navigation/category stubs scraped as "events" carry no details at all —
+// a deliberate listing-pointer keeps at least a cost like "See listing".
+function isStubLink(e) {
+  return !e.date && !e.start && !e.venue && !e.city && !e.cost;
+}
+
 function renderWeekend(offset, filter = "all") {
   const dates = weekendForOffset(offset);
   restoreWeekendView(dates);
@@ -466,7 +472,7 @@ function renderWeekend(offset, filter = "all") {
       const inWeekend = e.date
         ? e.date === dateStr
         : Boolean(isFeedWeekend) && eventDays(e).includes(day);
-      return inWeekend && match(e) && (!activeQuery || matchesQuery(e, activeQuery));
+      return inWeekend && !isStubLink(e) && match(e) && (!activeQuery || matchesQuery(e, activeQuery));
     });
     const deduped = mergeShowtimes(events, dateStr);
     sortEventsForFilter(deduped, filter);
