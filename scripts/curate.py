@@ -156,6 +156,7 @@ def fix_mojibake(t):
 def clean_title(t):
     t = html.unescape(fix_mojibake(t))
     t = t.replace("Tornament", "Tournament")
+    t = re.sub(r"\s*>+\s*$", "", t)  # "Events next weekend >>" nav-link tail
     t = re.sub(r"^(Mon|Tue|Wed|Thu|Fri|Sat|Sun),\s+[A-Z][a-z]{2}\s+\d{1,2}(-\d{1,2})?,\s*", "", t)
     t = re.sub(r"^[A-Z][a-z]{2}\s+\d{1,2}(-\d{1,2})?,\s*", "", t)
     t = re.sub(r"^\d{1,2}:\d{2}\s*[AP]M(\s*-\s*\d{1,2}:\d{2}\s*[AP]M)?\s*", "", t, flags=re.I)
@@ -484,6 +485,27 @@ def fmt_time(value):
     if m:
         return f"{int(m.group(1))}:{m.group(2) or '00'} {m.group(3).upper()}M"
     return value
+
+
+def clean_cost(s):
+    """Tidy the cost string for display: fix the scraper's common typo and
+    close its 60-char hard truncations on a clause boundary with an ellipsis.
+    Truncation is detected on the RAW length — collapsing whitespace first
+    would drop cut strings below the cap."""
+    raw = (s or "").replace("in advanced", "in advance")
+    truncated = len(raw) >= 59
+    s = re.sub(r"\s+", " ", raw).strip()
+    if not truncated or s.endswith((".", "!", "?", "…")):
+        return s
+    # Prefer ending on the last complete sentence; skip decimal points.
+    sentences = [m.start() for m in re.finditer(r"\.(?!\d)", s) if m.start() >= 25]
+    if sentences:
+        return s[:sentences[-1] + 1] + " …"
+    for sep in (",", ";", "-", " "):
+        i = s.rfind(sep)
+        if i >= 25:
+            return s[:i].rstrip() + " …"
+    return s + " …"
 
 
 def make_why(e):
@@ -818,11 +840,11 @@ def main():
                 "title": title,
                 "days": day_list,
                 "date": date_iso,
-                "start": fmt_time(e.get("time_hint", "")) or "See listing",
+                "start": fmt_time(e.get("time_hint", "")) or "Time TBA",
                 "end": fmt_time(e.get("time_end", "")),
                 "venue": e.get("venue", "") or info.get("venue", ""),
                 "city": e.get("city") or city or info.get("city", ""),
-                "cost": e.get("cost") or ("Free" if "free" in tags else "See listing"),
+                "cost": clean_cost(e.get("cost", "")) or ("Free" if "free" in tags else ""),
                 "url": e.get("url", ""),
                 "source": e.get("source", ""),
                 "indoor": False,
