@@ -450,9 +450,8 @@ INDOOR_HINTS = (
 CHURCH_RE = re.compile(r"\bchurch\b(?!\s*(rd|road|ave|st|blvd|dr|drive|lane|area)\b)")
 OUTDOOR_HINTS = (
     " park", "hike", "trail", "lake", " farm", "parade", "garden",
-    "arboretum", "amphitheatre", "amphitheater", "outdoor", "downtown",
-    "plaza", "the square", "storywalk", "farmers market", "trolley",
-    "playground",
+    "arboretum", "amphitheatre", "amphitheater", "outdoor",
+    "storywalk", "farmers market", "trolley", "playground",
 )
 
 

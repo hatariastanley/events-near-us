@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T00:33:29-05:00",
+  "generated_at": "2026-12-24T00:44:47-05:00",
   "weekend": {
     "fri": "2026-12-25",
     "sat": "2026-12-26",
@@ -254,7 +254,7 @@
       "cost_condition": "",
       "url": "https://raleighparent.com/event/ethan-bagwell-live-performance-on-dec-26-2026/",
       "source": "raleighparent",
-      "indoor": false,
+      "indoor": null,
       "family_score": 81,
       "why": "A live-music outing — grown-up-leaning; fine for kids who enjoy shows.",
       "tags": [
@@ -276,7 +276,7 @@
       "cost_condition": "",
       "url": "https://raleighparent.com/event/k-bomb-the-kool-whips-on-dec-26-2026/",
       "source": "raleighparent",
-      "indoor": false,
+      "indoor": null,
       "family_score": 81,
       "why": "Free and family-forward — an easy yes if the timing works.",
       "tags": [
@@ -388,7 +388,7 @@
       "cost_condition": "",
       "url": "https://fun4raleighkids.com/calendar/eventdetail/195815/-/little-fentonians-skate-the-square",
       "source": "fun4raleighkids",
-      "indoor": false,
+      "indoor": null,
       "family_score": 76,
       "why": "Outdoor skating on the square — festive but chilly; check whether rentals are included.",
       "tags": [
@@ -432,7 +432,7 @@
       "cost_condition": "",
       "url": "https://raleighparent.com/event/holiday-hangover-vii-everything-yes-sweet-dream-and-liam-trawick-on-dec-26-2026/",
       "source": "raleighparent",
-      "indoor": false,
+      "indoor": null,
       "family_score": 73,
       "why": "Adults only per the listing — one for the sitter list.",
       "tags": [
@@ -1714,7 +1714,7 @@
       "cost_condition": "",
       "url": "https://fun4raleighkids.com/calendar/eventdetail/196942/-/last-weekend-of-downtown-raleigh-s-illuminate-art-walk",
       "source": "fun4raleighkids",
-      "indoor": false,
+      "indoor": null,
       "family_score": 81,
       "why": "A free downtown art walk — light installations and easy stroller strolling after dark.",
       "tags": [
@@ -2004,7 +2004,7 @@
       "cost_condition": "",
       "url": "https://fun4raleighkids.com/calendar/eventdetail/196943/-/last-weekend-of-downtown-raleigh-s-illuminate-art-walk",
       "source": "fun4raleighkids",
-      "indoor": false,
+      "indoor": null,
       "family_score": 81,
       "why": "A free downtown art walk — light installations and easy stroller strolling after dark.",
       "tags": [
@@ -2047,7 +2047,7 @@
       "cost_condition": "",
       "url": "https://fun4raleighkids.com/calendar/eventdetail/195816/-/little-fentonians-skate-the-square",
       "source": "fun4raleighkids",
-      "indoor": false,
+      "indoor": null,
       "family_score": 76,
       "why": "Outdoor skating on the square — festive but chilly; check whether rentals are included.",
       "tags": [
@@ -2403,7 +2403,7 @@
       "cost_condition": "",
       "url": "https://fun4raleighkids.com/calendar/eventdetail/196944/-/last-weekend-of-downtown-raleigh-s-illuminate-art-walk",
       "source": "fun4raleighkids",
-      "indoor": false,
+      "indoor": null,
       "family_score": 81,
       "why": "A free downtown art walk — light installations and easy stroller strolling after dark.",
       "tags": [
@@ -2995,7 +2995,7 @@
       "cost_condition": "",
       "url": "https://fun4raleighkids.com/calendar/eventdetail/195817/-/little-fentonians-skate-the-square",
       "source": "fun4raleighkids",
-      "indoor": false,
+      "indoor": null,
       "family_score": 76,
       "why": "Outdoor skating on the square — festive but chilly; check whether rentals are included.",
       "tags": [
@@ -3076,7 +3076,7 @@
       "cost_condition": "",
       "url": "https://raleighparent.com/event/let-them-eat-a-birthday-benefit-bash-for-anova-nicole-smith-on-jan-9-2027/",
       "source": "raleighparent",
-      "indoor": false,
+      "indoor": null,
       "family_score": 69,
       "why": "Adults only per the listing — one for the sitter list.",
       "tags": []
@@ -3094,7 +3094,7 @@
       "cost_condition": "",
       "url": "https://raleighparent.com/event/dry-january-mocktails-experience-at-good-day-good-night-on-jan-9-2027/",
       "source": "raleighparent",
-      "indoor": false,
+      "indoor": null,
       "family_score": 69,
       "why": "Grown-up recharge time, not a kids' event.",
       "tags": []
@@ -3112,7 +3112,7 @@
       "cost_condition": "",
       "url": "https://raleighparent.com/event/find-your-kind-of-wellness-on-jan-9-2027/",
       "source": "raleighparent",
-      "indoor": false,
+      "indoor": null,
       "family_score": 69,
       "why": "Grown-up recharge time, not a kids' event.",
       "tags": []
@@ -3295,7 +3295,7 @@
       "cost_condition": "",
       "url": "https://fun4raleighkids.com/calendar/eventdetail/195917/-/valentine-s-day-clay-party-with-children-s-art-classes-raleigh",
       "source": "fun4raleighkids",
-      "indoor": false,
+      "indoor": null,
       "family_score": 79,
       "why": "Hands-on make-and-take — kids leave with something they made; check for a supply fee or signup.",
       "tags": [
@@ -3799,7 +3799,7 @@
       "cost_condition": "",
       "url": "https://fun4raleighkids.com/calendar/eventdetail/195818/-/little-fentonians-skate-the-square",
       "source": "fun4raleighkids",
-      "indoor": false,
+      "indoor": null,
       "family_score": 76,
       "why": "Outdoor skating on the square — festive but chilly; check whether rentals are included.",
       "tags": [
@@ -4431,7 +4431,7 @@
       "cost_condition": "",
       "url": "https://fun4raleighkids.com/calendar/eventdetail/195819/-/little-fentonians-skate-the-square",
       "source": "fun4raleighkids",
-      "indoor": false,
+      "indoor": null,
       "family_score": 76,
       "why": "Outdoor skating on the square — festive but chilly; check whether rentals are included.",
       "tags": [
@@ -5054,7 +5054,7 @@
       "cost_condition": "",
       "url": "https://fun4raleighkids.com/calendar/eventdetail/195820/-/little-fentonians-skate-the-square",
       "source": "fun4raleighkids",
-      "indoor": false,
+      "indoor": null,
       "family_score": 76,
       "why": "Outdoor skating on the square — festive but chilly; check whether rentals are included.",
       "tags": [
@@ -5731,7 +5731,7 @@
       "cost_condition": "",
       "url": "https://fun4raleighkids.com/calendar/eventdetail/195821/-/little-fentonians-skate-the-square",
       "source": "fun4raleighkids",
-      "indoor": false,
+      "indoor": null,
       "family_score": 76,
       "why": "Outdoor skating on the square — festive but chilly; check whether rentals are included.",
       "tags": [
@@ -6757,7 +6757,7 @@
       "cost_condition": "",
       "url": "https://fun4raleighkids.com/calendar/eventdetail/196762/-/all-together-now-festival",
       "source": "fun4raleighkids",
-      "indoor": false,
+      "indoor": null,
       "family_score": 60,
       "why": "Worth a look if it fits your crew — details and pricing are on the listing.",
       "tags": []
@@ -6999,7 +6999,7 @@
       "cost_condition": "",
       "url": "https://fun4raleighkids.com/calendar/eventdetail/196763/-/all-together-now-festival",
       "source": "fun4raleighkids",
-      "indoor": false,
+      "indoor": null,
       "family_score": 60,
       "why": "Worth a look if it fits your crew — details and pricing are on the listing.",
       "tags": []
@@ -7226,7 +7226,7 @@
       "cost_condition": "",
       "url": "https://fun4raleighkids.com/calendar/eventdetail/196764/-/all-together-now-festival",
       "source": "fun4raleighkids",
-      "indoor": false,
+      "indoor": null,
       "family_score": 60,
       "why": "Worth a look if it fits your crew — details and pricing are on the listing.",
       "tags": []
