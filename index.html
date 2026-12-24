@@ -5,7 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Triangle Family Weekend — ranked kid-friendly events</title>
   <meta name="description" content="A curated, family-ranked list of weekend events around Holly Springs, Apex, Cary, and the NC Triangle.">
-  <meta name="theme-color" content="#faf5ec">
+  <meta name="theme-color" content="#faf5ec" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#191512" media="(prefers-color-scheme: dark)">
   <meta property="og:title" content="Triangle Family Weekend">
   <meta property="og:description" content="Kid-friendly events this weekend in Holly Springs, Apex, Cary, and the NC Triangle — ranked for families.">
   <meta property="og:type" content="website">
@@ -26,33 +27,39 @@
     </div>
   </header>
 
-  <nav class="tabs" id="tabs" aria-label="Content tabs">
-    <button type="button" class="tab is-active" data-tab="weekend">Weekend Events</button>
-    <button type="button" class="tab" data-tab="woodcreek">Woodcreek</button>
+  <nav class="tabs" id="tabs" role="tablist" aria-label="Content tabs">
+    <button type="button" class="tab is-active" data-tab="weekend" role="tab" aria-selected="true">Weekend Events</button>
+    <button type="button" class="tab" data-tab="woodcreek" role="tab" aria-selected="false">Woodcreek</button>
   </nav>
 
-  <nav class="range-selector" id="range-selector" aria-label="Weekend">
-    <span class="range-label">Weekend:</span>
-    <select id="range-select" class="range-select" aria-label="Choose weekend"></select>
-  </nav>
+  <div class="control-bar" id="control-bar">
+    <nav class="range-selector" id="range-selector" aria-label="Weekend">
+      <span class="range-label">Weekend:</span>
+      <select id="range-select" class="range-select" aria-label="Choose weekend"></select>
+      <span class="result-count" id="result-count" role="status" aria-live="polite"></span>
+    </nav>
 
-  <nav class="filters" id="filters" aria-label="Event filters">
-    <span class="filters-label">Show:</span>
-    <button type="button" class="chip is-active" data-filter="all">Everything</button>
-    <button type="button" class="chip" data-filter="free">Free</button>
-    <button type="button" class="chip" data-filter="outdoor">Outdoors</button>
-    <button type="button" class="chip" data-filter="indoor">Indoors</button>
-    <button type="button" class="chip" data-filter="nearby">Near home</button>
-    <button type="button" class="chip" data-filter="gentle">Little-kid friendly</button>
-    <form class="zip-form" id="zip-form">
-      <input id="zip-input" type="text" inputmode="numeric" maxlength="5" pattern="\d{5}"
-             placeholder="ZIP for distance" aria-label="ZIP code for distance sorting">
-      <button type="submit" class="chip zip-btn">Set</button>
-    </form>
-    <span class="zip-status" id="zip-status" role="status"></span>
-  </nav>
+    <nav class="filters" id="filters" aria-label="Event filters">
+      <span class="filters-label">Show:</span>
+      <button type="button" class="chip is-active" data-filter="all" aria-pressed="true">Everything</button>
+      <button type="button" class="chip" data-filter="free" aria-pressed="false">Free</button>
+      <button type="button" class="chip" data-filter="outdoor" aria-pressed="false">Outdoors</button>
+      <button type="button" class="chip" data-filter="indoor" aria-pressed="false">Indoors</button>
+      <button type="button" class="chip" data-filter="nearby" aria-pressed="false">Near home</button>
+      <button type="button" class="chip" data-filter="gentle" aria-pressed="false">Little-kid friendly</button>
+      <input id="search-input" class="search-input" type="search" autocomplete="off"
+             placeholder="Search events…" aria-label="Search events">
+      <form class="zip-form" id="zip-form">
+        <input id="zip-input" type="text" inputmode="numeric" maxlength="5" pattern="\d{5}"
+               placeholder="ZIP for distance" aria-label="ZIP code for distance sorting">
+        <button type="submit" class="chip zip-btn">Set</button>
+      </form>
+      <span class="zip-status" id="zip-status" role="status"></span>
+    </nav>
+  </div>
 
   <main id="events-root">
+    <p class="loading-state" id="loading-state">Loading events…</p>
     <section class="day-section" data-day="fri" aria-labelledby="day-fri">
       <h2 id="day-fri"><span class="day-name">Friday</span><span class="day-date" id="date-fri"></span></h2>
       <div class="cards" id="cards-fri"></div>

@@ -94,6 +94,9 @@ function cardHtml(e, dateStr, showDate = false) {
     : "";
   const dist = eventDistanceMi(e);
   const distChip = dist != null ? `<span class="tag distance">${dist} mi</span>` : "";
+  const hasFreeTag = (e.tags || []).some((t) => /free/i.test(t));
+  const costChip = e.cost && !(/free/i.test(e.cost) && hasFreeTag)
+    ? `<span class="tag cost">${escapeHtml(e.cost)}</span>` : "";
   const evtKey = eventKey(e, dateStr);
   window._evtMap[evtKey] = e;
   const dateLabel = showDate && dateStr ? `${escapeHtml(fmtCardDate(dateStr))} · ` : "";
@@ -101,9 +104,9 @@ function cardHtml(e, dateStr, showDate = false) {
     ${scoreBadge(e.family_score)}
     <div class="card-body">
       <h3>${escapeHtml(e.title)}</h3>
-      <p class="meta">${dateLabel}<strong>${escapeHtml(time)}</strong>${place ? ` · ${escapeHtml(place)}` : ""}${e.cost ? ` · ${escapeHtml(e.cost)}` : ""}</p>
+      <p class="meta">${dateLabel}<strong>${escapeHtml(time)}</strong>${place ? ` · ${escapeHtml(place)}` : ""}</p>
       ${e.why ? `<p class="why">${escapeHtml(e.why)}</p>` : ""}
-      <div class="tags">${distChip}${(e.tags || []).map(tagChip).join("")}${link}</div>
+      <div class="tags">${distChip}${costChip}${(e.tags || []).map(tagChip).join("")}${link}</div>
       ${calendarLinks(e, dateStr, evtKey)}
     </div>
   </article>`;
@@ -408,9 +411,15 @@ function sortEventsForFilter(events, filter) {
 
 let weekendDates = {};
 let activeWeekend = 0;
+let activeQuery = "";
 
 function eventDays(e) {
   return e.days || (e.day ? [e.day] : []);
+}
+
+function matchesQuery(e, q) {
+  const hay = `${e.title || ""} ${e.venue || ""} ${e.city || ""} ${e.cost || ""} ${(e.tags || []).join(" ")} ${e.why || ""}`.toLowerCase();
+  return q.split(/\s+/).every((term) => hay.includes(term));
 }
 
 function renderWeekend(offset, filter = "all") {
@@ -419,6 +428,7 @@ function renderWeekend(offset, filter = "all") {
   const match = FILTERS[filter] || FILTERS.all;
   const feedSun = weekendDates.sun || (weekendDates.fri ? addDaysISO(weekendDates.fri, 2) : "");
   const isFeedWeekend = weekendDates.fri && dates.fri === weekendDates.fri && dates.sun === feedSun;
+  const narrowing = filter !== "all" || activeQuery !== "";
   let shown = 0;
   for (const day of ["fri", "sat", "sun"]) {
     const dateStr = dates[day] || "";
@@ -426,15 +436,25 @@ function renderWeekend(offset, filter = "all") {
       const inWeekend = e.date
         ? e.date === dateStr
         : Boolean(isFeedWeekend) && eventDays(e).includes(day);
-      return inWeekend && match(e);
+      return inWeekend && match(e) && (!activeQuery || matchesQuery(e, activeQuery));
     });
     sortEventsForFilter(events, filter);
-    document.getElementById(`cards-${day}`).innerHTML = events.map((e) => cardHtml(e, dateStr)).join("");
+    document.getElementById(`cards-${day}`).innerHTML = events.length
+      ? events.map((e) => cardHtml(e, dateStr)).join("")
+      : `<p class="day-empty">${narrowing ? "Nothing matches here." : "No events listed."}</p>`;
     shown += events.length;
   }
   const empty = document.getElementById("empty-state");
-  empty.textContent = `No events found for ${weekendOptionLabel(offset, dates)}.`;
+  empty.textContent = activeQuery
+    ? `No events match “${activeQuery}” — ${weekendOptionLabel(offset, dates)}.`
+    : `No events found for ${weekendOptionLabel(offset, dates)}.`;
   empty.hidden = shown > 0;
+  const count = document.getElementById("result-count");
+  if (count) {
+    count.textContent = shown
+      ? `${shown} event${shown === 1 ? "" : "s"}${activeQuery ? ` matching “${activeQuery}”` : ""}`
+      : "";
+  }
 }
 
 let activeFilter = "all";
@@ -493,25 +513,24 @@ function renderWoodcreek() {
 function switchTab(tab) {
   activeTab = tab;
   document.querySelectorAll(".tab").forEach((t) => {
-    t.classList.toggle("is-active", t.dataset.tab === tab);
+    const on = t.dataset.tab === tab;
+    t.classList.toggle("is-active", on);
+    t.setAttribute("aria-selected", String(on));
   });
 
   const weekendRoot = document.getElementById("events-root");
   const woodcreekRoot = document.getElementById("woodcreek-root");
-  const filters = document.getElementById("filters");
-  const rangeSelector = document.getElementById("range-selector");
+  const controlBar = document.getElementById("control-bar");
 
   if (tab === "weekend") {
     weekendRoot.hidden = false;
     woodcreekRoot.hidden = true;
-    filters.hidden = false;
-    rangeSelector.hidden = false;
+    controlBar.hidden = false;
     renderWeekend(activeWeekend, activeFilter);
   } else if (tab === "woodcreek") {
     weekendRoot.hidden = true;
     woodcreekRoot.hidden = false;
-    filters.hidden = true;
-    rangeSelector.hidden = true;
+    controlBar.hidden = true;
     renderWoodcreek();
   }
 }
@@ -565,14 +584,26 @@ function bindRangeSelector() {
   });
 }
 
+function setActiveChip(filter) {
+  document.querySelectorAll(".chip").forEach((c) => {
+    if (c.classList.contains("zip-btn")) return;
+    const on = c.dataset.filter === filter;
+    c.classList.toggle("is-active", on);
+    c.setAttribute("aria-pressed", String(on));
+  });
+}
+
 function bindFilters() {
   document.getElementById("filters").addEventListener("click", (ev) => {
     const btn = ev.target.closest(".chip");
     if (!btn || btn.classList.contains("zip-btn")) return;
-    document.querySelectorAll(".chip").forEach((c) => {
-      if (!c.classList.contains("zip-btn")) c.classList.toggle("is-active", c === btn);
-    });
+    setActiveChip(btn.dataset.filter);
     activeFilter = btn.dataset.filter;
+    renderWeekend(activeWeekend, activeFilter);
+  });
+
+  document.getElementById("search-input").addEventListener("input", (ev) => {
+    activeQuery = ev.target.value.trim().toLowerCase();
     renderWeekend(activeWeekend, activeFilter);
   });
 
@@ -593,10 +624,7 @@ function bindFilters() {
       localStorage.setItem("home", JSON.stringify(home));
       status.textContent = `Sorting from ${zip}`;
       // Jump straight to distance view — that's why they set it.
-      document.querySelectorAll(".chip").forEach((c) => {
-        if (!c.classList.contains("zip-btn"))
-          c.classList.toggle("is-active", c.dataset.filter === "nearby");
-      });
+      setActiveChip("nearby");
       activeFilter = "nearby";
       renderWeekend(activeWeekend, "nearby");
     } catch {
