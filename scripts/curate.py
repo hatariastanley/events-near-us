@@ -387,6 +387,38 @@ def keyword_hits(text, mapping):
     return total
 
 
+def has_free_admission(e):
+    """Require affirmative admission terms before awarding the free bonus."""
+    cost = norm(e.get("cost")).strip()
+    if not cost:
+        return ("free" in {norm(tag) for tag in e.get("tags", [])}
+                or bool(re.match(r"^free (?:admission|entry|(?:children['’]s |kids )?movies?)\b",
+                                 norm(e.get("title")))))
+    # A price or a carve-out overrides promotional text and source tags.
+    if re.search(r"\$\s*(?!0+(?:\.0+)?\b)\d|\b(?:fee|paid|charge|price|members?|membership|under|paying)\b", cost):
+        return False
+    return bool(re.match(
+        r"^(?:admission (?:is )?free|free(?: admission| entry)?)"
+        r"(?:$|[.,;!]|\s*\(| (?:with (?:registration|rsvp)|for (?:all|everyone))\b)", cost))
+
+
+def adult_score_limit(e, tag_set):
+    title = norm(e.get("title"))
+    # Aggregators label entire calendars 'family', including age-gated shows.
+    cost = re.sub(r"\$\s*\d+(?:\.\d+)?\+?", "", norm(e.get("cost")))
+    audience = " ".join([title, cost, *sorted(tag_set)])
+    if (re.search(r"(?<![\w$.])(?:18|21|55|65)\s*\+|\b(?:18|21) (?:and|or) (?:up|older|over)\b"
+                  r"|\badults?[- ]only\b", audience)
+            or re.search(r"\bfor (?:adults|seniors)\b", title)):
+        return 20
+    if re.search(r"\b(?:family|kids?|children|youth|all ages)\b", title):
+        return 100
+    if ("fitness calendar" in tag_set
+            or re.search(r"\b(?:sound bath|self-care|mocktails?|wellness|fit advantage)\b", title)):
+        return 35
+    return 100
+
+
 def score(e):
     """Score event for family-friendliness (0-100)."""
     text = norm(" ".join([e.get("title", ""), e.get("venue", ""), " ".join(e.get("tags", []))]))
@@ -395,7 +427,7 @@ def score(e):
     tags = set()
     tag_set = {norm(t) for t in e.get("tags", [])}
 
-    if re.search(r"\bfree\b", text) or "free" in norm(e.get("cost", "")):
+    if has_free_admission(e):
         s += 12
         tags.add("free")
     if "family-friendly" in tag_set or "family" in tag_set:
@@ -429,6 +461,7 @@ def score(e):
         tags.add("scary")
     adult_hits = sum(1 for k in ADULT_SCORE_PENALTY if k in text)
     s -= min(adult_hits * 6, 18)
+    s = min(s, adult_score_limit(e, tag_set))
 
     for tag in ("outdoor", "indoor"):
         if tag in text:
