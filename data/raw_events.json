@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-24T01:02:22-05:00",
+  "fetched_at": "2026-12-24T09:44:48-05:00",
   "weekend": {
     "fri": "2026-12-25",
     "sat": "2026-12-26",
@@ -714,6 +714,20 @@
       "date_hint": "Jan 2"
     },
     {
+      "title": "Duke Blue Devils Mens Basketball vs. California Golden Bears Mens Basketball",
+      "url": "https://raleighparent.com/event/duke-blue-devils-mens-basketball-vs-california-golden-bears-mens-basketball-on-jan-2-2027/",
+      "venue": "Cameron Indoor Stadium, Durham",
+      "time_hint": "02:15 PM",
+      "time_end": "",
+      "cost": "",
+      "source": "raleighparent",
+      "tags": [
+        "family"
+      ],
+      "day_hint": "sat",
+      "date_hint": "Jan 2"
+    },
+    {
       "title": "North Carolina State Wolfpack Mens Basketball vs. Pittsburgh Panthers Mens Basketball",
       "url": "https://raleighparent.com/event/north-carolina-state-wolfpack-mens-basketball-vs-pittsburgh-panthers-mens-basketball-on-jan-6-2027/",
       "venue": "Lenovo Center, Raleigh",
@@ -1188,6 +1202,34 @@
       ],
       "day_hint": "fri",
       "date_hint": "Mar 12"
+    },
+    {
+      "title": "Bull City Food & Beer Experience",
+      "url": "https://raleighparent.com/event/bull-city-food-beer-experience-on-mar-21-2027/",
+      "venue": "DPAC, Durham",
+      "time_hint": "04:00 PM",
+      "time_end": "",
+      "cost": "",
+      "source": "raleighparent",
+      "tags": [
+        "family"
+      ],
+      "day_hint": "sun",
+      "date_hint": "Mar 21"
+    },
+    {
+      "title": "Lunar Lab: Chinese Calligraphy Workshop",
+      "url": "https://raleighparent.com/event/lunar-lab-chinese-calligraphy-workshop-on-feb-1-2027/",
+      "venue": "Town of Morrisville, Morrisville/RTP",
+      "time_hint": "06:00 PM",
+      "time_end": "08:00 PM",
+      "cost": "$52 Residents | $73 Non-residents",
+      "source": "raleighparent",
+      "tags": [
+        "family"
+      ],
+      "day_hint": "mon",
+      "date_hint": "Feb 1"
     },
     {
       "title": "FestiBull of Lights",
@@ -6689,36 +6731,6 @@
       "day_hint": "mon",
       "date_hint": "Feb 15",
       "event_date": "2027-02-15"
-    },
-    {
-      "title": "Mini Mites Open Gym at Peak Gymnastics",
-      "url": "https://fun4raleighkids.com/calendar/eventdetail/196475/-/mini-mites-open-gym-at-peak-gymnastics",
-      "venue": "6003 Old Jenks Road Apex, NC  27523",
-      "time_hint": "10:00 am",
-      "time_end": "",
-      "cost": "$5",
-      "source": "fun4raleighkids",
-      "tags": [
-        "family"
-      ],
-      "day_hint": "tue",
-      "date_hint": "Feb 16",
-      "event_date": "2027-02-16"
-    },
-    {
-      "title": "Eager Explorers at Annie Louise Wilkerson Nature Preserve",
-      "url": "https://fun4raleighkids.com/calendar/eventdetail/197387/-/eager-explorers-at-annie-louise-wilkerson-nature-preserve",
-      "venue": "5229 Awls Haven Drive, Raleigh  27614",
-      "time_hint": "10:30 am",
-      "time_end": "",
-      "cost": "$4 per child per event",
-      "source": "fun4raleighkids",
-      "tags": [
-        "family"
-      ],
-      "day_hint": "tue",
-      "date_hint": "Feb 16",
-      "event_date": "2027-02-16"
     },
     {
       "title": "Romp N' Roll North Raleigh Parent's Morning Out",
