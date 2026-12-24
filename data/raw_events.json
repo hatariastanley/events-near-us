@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-24T09:44:48-05:00",
+  "fetched_at": "2026-12-24T10:01:39-05:00",
   "weekend": {
     "fri": "2026-12-25",
     "sat": "2026-12-26",
@@ -6731,6 +6731,36 @@
       "day_hint": "mon",
       "date_hint": "Feb 15",
       "event_date": "2027-02-15"
+    },
+    {
+      "title": "Mini Mites Open Gym at Peak Gymnastics",
+      "url": "https://fun4raleighkids.com/calendar/eventdetail/196475/-/mini-mites-open-gym-at-peak-gymnastics",
+      "venue": "6003 Old Jenks Road Apex, NC  27523",
+      "time_hint": "10:00 am",
+      "time_end": "",
+      "cost": "$5",
+      "source": "fun4raleighkids",
+      "tags": [
+        "family"
+      ],
+      "day_hint": "tue",
+      "date_hint": "Feb 16",
+      "event_date": "2027-02-16"
+    },
+    {
+      "title": "Eager Explorers at Annie Louise Wilkerson Nature Preserve",
+      "url": "https://fun4raleighkids.com/calendar/eventdetail/197387/-/eager-explorers-at-annie-louise-wilkerson-nature-preserve",
+      "venue": "5229 Awls Haven Drive, Raleigh  27614",
+      "time_hint": "10:30 am",
+      "time_end": "",
+      "cost": "$4 per child per event",
+      "source": "fun4raleighkids",
+      "tags": [
+        "family"
+      ],
+      "day_hint": "tue",
+      "date_hint": "Feb 16",
+      "event_date": "2027-02-16"
     },
     {
       "title": "Romp N' Roll North Raleigh Parent's Morning Out",
@@ -23012,24 +23042,6 @@
       "source": "marbles",
       "city": "",
       "tags": [],
-      "day_hint": "thu",
-      "date_hint": "Dec 24",
-      "event_date": "2026-12-24"
-    },
-    {
-      "title": "The Polar Express 3D",
-      "url": "https://marbleskidsmuseum.org/event/49104/",
-      "venue": "",
-      "time_hint": "10:00 AM",
-      "time_end": "11:40 AM",
-      "cost": "",
-      "source": "marbles",
-      "city": "",
-      "tags": [
-        "3D",
-        "IMAX",
-        "IMAX Feature"
-      ],
       "day_hint": "thu",
       "date_hint": "Dec 24",
       "event_date": "2026-12-24"
