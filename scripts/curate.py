@@ -299,6 +299,13 @@ def time_key(value):
 
 def merge_duplicate_events(events):
     """Merge cross-source duplicates without reordering the curated feed."""
+    def show_key(title):
+        title = re.sub(r"^.+?\s+presents\s+", "", norm(title))
+        title = re.sub(r"\s+\(touring\)$", "", title)
+        # Municipal calendars sometimes append a time range and room.
+        title = re.sub(r",\s*\d{1,2}(?::\d\d)?[ap]?\s*[-–]\s*\d{1,2}(?::\d\d)?[ap]m?\b.*", "", title)
+        return title_key(title)
+
     def title_similar(a, b):
         ta, tb = title_key(a), title_key(b)
         if not ta or not tb:
@@ -328,15 +335,41 @@ def merge_duplicate_events(events):
                 v = ",".join(parts[:-1]).strip()
         return v
 
-    def field_key(e, field):
-        return venue_key(e) if field == "venue" else norm(e.get(field)).strip()
+    def city_key(e):
+        return norm(e.get("city")).strip()
+
+    def presenter_matches(a, b):
+        # One feed supplies a street address and names the venue in the
+        # title. Require the other feed to name that venue in the same city.
+        if not city_key(a) or city_key(a) != city_key(b):
+            return False
+        if not re.match(r"^\d+\s", venue_key(a)):
+            return False
+        presenter, sep, _ = norm(a["title"]).partition(" presents ")
+        return bool(sep and title_key(re.sub(r"['’]s$", "", presenter)) == title_key(venue_key(b)))
 
     def location_ok(indices, idx):
-        for field in ("city", "venue"):
-            value = field_key(events[idx], field)
-            if value and any(field_key(events[j], field) not in ("", value) for j in indices):
+        a = events[idx]
+        city, venue = city_key(a), venue_key(a)
+        for j in indices:
+            b = events[j]
+            if city and city_key(b) not in ("", city):
+                return False
+            if (venue and venue_key(b) not in ("", venue)
+                    and not (presenter_matches(a, b) or presenter_matches(b, a))):
                 return False
         return True
+
+    def same_show(a, b):
+        if title_similar(a["title"], b["title"]):
+            return True
+        if a.get("source") == b.get("source") or not (venue_key(a) and venue_key(b)):
+            return False
+        x, y = show_key(a["title"]), show_key(b["title"])
+        # Preserve edition subtitles when only one feed supplies one.
+        return bool(x and y and (x == y
+                    or (":" in a["title"] and show_key(a["title"].split(":", 1)[0]) == y)
+                    or (":" in b["title"] and show_key(b["title"].split(":", 1)[0]) == x)))
 
     groups = defaultdict(list)
     for idx, e in enumerate(events):
@@ -349,7 +382,7 @@ def merge_duplicate_events(events):
         clusters = []
         for idx in sorted(members, key=lambda i: (-events[i]["family_score"], len(events[i]["title"]))):
             for cluster in clusters:
-                if location_ok(cluster, idx) and title_similar(events[cluster[0]]["title"], events[idx]["title"]):
+                if location_ok(cluster, idx) and same_show(events[cluster[0]], events[idx]):
                     cluster.append(idx)
                     break
             else:
@@ -357,27 +390,29 @@ def merge_duplicate_events(events):
         for cluster in clusters:
             if len(cluster) == 1:
                 continue
-            ordered = sorted(cluster, key=lambda i: (-events[i]["family_score"], len(events[i]["title"]), 0 if events[i].get("end") else 1, 0 if events[i].get("venue") else 1))
+            ordered = sorted(cluster, key=lambda i: (
+                not events[i].get("cost"), not events[i].get("venue"),
+                -events[i]["family_score"], len(events[i]["title"]), not events[i].get("end")))
             primary_idx = ordered[0]
             primary = dict(events[primary_idx])
             for donor_idx in ordered[1:]:
                 donor = events[donor_idx]
                 if not primary.get("end") and donor.get("end"):
                     primary["end"] = donor["end"]
-                if not primary.get("venue") and donor.get("venue"):
+                if donor.get("venue") and (not primary.get("venue") or presenter_matches(primary, donor)):
                     primary["venue"] = donor["venue"]
-                if not primary.get("cost") and donor.get("cost"):
-                    primary["cost"] = donor["cost"]
+                if not primary.get("city") and donor.get("city"):
+                    primary["city"] = donor["city"]
                 tags = set(primary.get("tags", [])) | set(donor.get("tags", []))
                 if tags:
                     primary["tags"] = sorted(tags)
-            primary_key = title_key(primary["title"])
+            primary_key = show_key(primary["title"])
             detail_candidates = []
             for idx in ordered:
                 raw_title = events[idx]["title"]
                 if "," in raw_title or re.search(r"\b\d{5}\b", raw_title):
                     continue
-                member_key = title_key(raw_title)
+                member_key = show_key(raw_title)
                 if len(member_key) > len(primary_key) and meaningful_extra(primary_key, member_key):
                     detail_candidates.append(idx)
             if detail_candidates:
@@ -612,25 +647,9 @@ def is_all_day_span(start, end):
 
 
 def clean_cost(s):
-    """Tidy the cost string for display: fix the scraper's common typo,
-    drop 'See listing' placeholders, and close its 60-char hard truncations
-    on a clause boundary with an ellipsis. Truncation is detected on the
-    RAW length — collapsing whitespace first would drop cut strings below
-    the cap."""
+    """Preserve full prices, including unpunctuated online and door rates."""
     raw = listing_value(s).replace("in advanced", "in advance")
-    truncated = len(raw) >= 59
-    s = re.sub(r"\s+", " ", raw).strip()
-    if not truncated or s.endswith((".", "!", "?", "…")):
-        return s
-    # Prefer ending on the last complete sentence; skip decimal points.
-    sentences = [m.start() for m in re.finditer(r"\.(?!\d)", s) if m.start() >= 25]
-    if sentences:
-        return s[:sentences[-1] + 1] + " …"
-    for sep in (",", ";", "-", " "):
-        i = s.rfind(sep)
-        if i >= 25:
-            return s[:i].rstrip() + " …"
-    return s + " …"
+    return re.sub(r"\s+", " ", raw)
 
 
 def is_unconditional_free(cost):
@@ -991,7 +1010,8 @@ def main():
         for _, days, date_iso in candidates:
             day_list = days if days is not None else detect_days(text)
             key = (norm(title), date_iso or tuple(day_list), norm(e.get("venue")).strip(),
-                   norm(e.get("city") or city).strip(), time_key(e.get("time_hint")))
+                   norm(e.get("city") or city).strip(), time_key(e.get("time_hint")),
+                   e.get("source") if date_iso else None)
             if key in seen:
                 continue
             seen.add(key)
