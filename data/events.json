@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T00:57:49-05:00",
+  "generated_at": "2026-12-24T09:37:21-05:00",
   "weekend": {
     "fri": "2026-12-25",
     "sat": "2026-12-26",
@@ -254,11 +254,12 @@
       "cost_condition": "",
       "url": "https://raleighparent.com/event/ethan-bagwell-live-performance-on-dec-26-2026/",
       "source": "raleighparent",
-      "indoor": null,
+      "indoor": true,
       "family_score": 81,
       "why": "A live-music outing — grown-up-leaning; fine for kids who enjoy shows.",
       "tags": [
-        "free"
+        "free",
+        "indoor"
       ]
     },
     {
@@ -276,16 +277,17 @@
       "cost_condition": "",
       "url": "https://raleighparent.com/event/k-bomb-the-kool-whips-on-dec-26-2026/",
       "source": "raleighparent",
-      "indoor": null,
+      "indoor": true,
       "family_score": 81,
       "why": "Free and family-forward — an easy yes if the timing works.",
       "tags": [
-        "free"
+        "free",
+        "indoor"
       ]
     },
     {
-      "id": "morehead-planetarium-science-center-s-presents-carolina-skie",
-      "title": "Morehead Planetarium & Science Center's presents Carolina Skies",
+      "id": "morehead-planetarium-science-center-presents-carolina-skies",
+      "title": "Morehead Planetarium & Science Center presents: Carolina Skies",
       "days": [
         "sat"
       ],
@@ -303,7 +305,6 @@
       "why": "A planetarium show under the dome — a wow for space-curious kids; the dark can spook the littlest viewers.",
       "tags": [
         "indoor",
-        "museum",
         "planetarium"
       ]
     },
@@ -344,12 +345,10 @@
       "cost_condition": "",
       "url": "https://raleighparent.com/event/north-carolina-chinese-lantern-festival-on-dec-26-2026/",
       "source": "raleighparent",
-      "indoor": null,
+      "indoor": false,
       "family_score": 76,
       "why": "A walk-through lantern festival — gorgeous after dark; it's ticketed and it draws crowds.",
-      "tags": [
-        "theater"
-      ]
+      "tags": []
     },
     {
       "id": "north-carolina-chinese-lantern-festival-at-koka-booth-amphit",
@@ -366,12 +365,10 @@
       "cost_condition": "",
       "url": "https://raleighparent.com/event/north-carolina-chinese-lantern-festival-on-dec-26-2026-Z7r9jZ/",
       "source": "raleighparent",
-      "indoor": null,
+      "indoor": false,
       "family_score": 76,
       "why": "A walk-through lantern festival — gorgeous after dark; it's ticketed and it draws crowds.",
-      "tags": [
-        "theater"
-      ]
+      "tags": []
     },
     {
       "id": "little-fentonians-skate-the-square",
@@ -410,11 +407,12 @@
       "cost_condition": "",
       "url": "https://raleighparent.com/event/sewing-level-1-get-to-know-your-sewing-machine-on-dec-26-2026/",
       "source": "raleighparent",
-      "indoor": null,
+      "indoor": true,
       "family_score": 75,
       "why": "Hands-on make-and-take — kids leave with something they made; check for a supply fee or signup.",
       "tags": [
-        "arts & crafts"
+        "arts & crafts",
+        "indoor"
       ]
     },
     {
@@ -432,10 +430,11 @@
       "cost_condition": "",
       "url": "https://raleighparent.com/event/holiday-hangover-vii-everything-yes-sweet-dream-and-liam-trawick-on-dec-26-2026/",
       "source": "raleighparent",
-      "indoor": null,
+      "indoor": true,
       "family_score": 73,
       "why": "Adults only per the listing — one for the sitter list.",
       "tags": [
+        "indoor",
         "music"
       ]
     },
@@ -448,7 +447,7 @@
       "date": "2026-12-26",
       "start": "8:00 AM",
       "end": "",
-      "venue": "",
+      "venue": "Wake County Parks",
       "city": "",
       "cost": "Free",
       "cost_condition": "",
@@ -544,11 +543,12 @@
       "cost_condition": "",
       "url": "https://raleighparent.com/event/rb-bingo-the-day-after-christmas-on-dec-26-2026/",
       "source": "raleighparent",
-      "indoor": null,
+      "indoor": true,
       "family_score": 68,
       "why": "An adults' show — date-night material, not a family outing.",
       "tags": [
-        "holiday"
+        "holiday",
+        "indoor"
       ]
     },
     {
@@ -798,7 +798,7 @@
       "source": "marbles",
       "indoor": true,
       "family_score": 45,
-      "why": "A short museum documentary in 3D — an easy add-on to a Marbles visit.",
+      "why": "A short documentary on the museum's big screen — an easy add-on to a Marbles visit.",
       "tags": [
         "indoor",
         "movies",
@@ -822,7 +822,7 @@
       "source": "marbles",
       "indoor": true,
       "family_score": 45,
-      "why": "A museum visit — indoor, hands-on, and easy to stretch or shorten.",
+      "why": "A short documentary on the museum's big screen — an easy add-on to a Marbles visit.",
       "tags": [
         "indoor",
         "museum"
@@ -845,7 +845,7 @@
       "source": "marbles",
       "indoor": true,
       "family_score": 45,
-      "why": "A short museum documentary in 3D — an easy add-on to a Marbles visit.",
+      "why": "A short documentary on the museum's big screen — an easy add-on to a Marbles visit.",
       "tags": [
         "indoor",
         "movies",
@@ -1028,11 +1028,12 @@
       "cost_condition": "",
       "url": "https://fun4raleighkids.com/calendar/eventdetail/147592/-/annual-kwanzaa-celebration-at-fruit-of-labor-world-cultural-center",
       "source": "fun4raleighkids",
-      "indoor": null,
+      "indoor": true,
       "family_score": 81,
       "why": "A free community Kwanzaa celebration — music, tradition, and all ages welcome.",
       "tags": [
-        "free"
+        "free",
+        "indoor"
       ]
     },
     {
@@ -1050,17 +1051,18 @@
       "cost_condition": "",
       "url": "https://raleighparent.com/event/sparkly-new-year-diy-nail-polish-workshop-on-dec-27-2026/",
       "source": "raleighparent",
-      "indoor": null,
+      "indoor": true,
       "family_score": 79,
       "why": "Hands-on make-and-take — kids leave with something they made; check for a supply fee or signup.",
       "tags": [
         "arts & crafts",
-        "class"
+        "class",
+        "indoor"
       ]
     },
     {
-      "id": "morehead-planetarium-science-center-s-presents-carolina-skie",
-      "title": "Morehead Planetarium & Science Center's presents Carolina Skies",
+      "id": "morehead-planetarium-science-center-presents-carolina-skies",
+      "title": "Morehead Planetarium & Science Center presents: Carolina Skies",
       "days": [
         "sun"
       ],
@@ -1078,7 +1080,6 @@
       "why": "A planetarium show under the dome — a wow for space-curious kids; the dark can spook the littlest viewers.",
       "tags": [
         "indoor",
-        "museum",
         "planetarium"
       ]
     },
@@ -1097,10 +1098,11 @@
       "cost_condition": "",
       "url": "https://raleighparent.com/event/gypsy-jam-with-chris-bennett-on-dec-27-2026/",
       "source": "raleighparent",
-      "indoor": null,
+      "indoor": true,
       "family_score": 73,
       "why": "A live-music outing — grown-up-leaning; fine for kids who enjoy shows.",
       "tags": [
+        "indoor",
         "music"
       ]
     },
@@ -1133,7 +1135,7 @@
       "date": "2026-12-27",
       "start": "8:00 AM",
       "end": "",
-      "venue": "",
+      "venue": "Wake County Parks",
       "city": "",
       "cost": "Free",
       "cost_condition": "",
@@ -1484,7 +1486,7 @@
       "source": "marbles",
       "indoor": true,
       "family_score": 45,
-      "why": "A short museum documentary in 3D — an easy add-on to a Marbles visit.",
+      "why": "A short documentary on the museum's big screen — an easy add-on to a Marbles visit.",
       "tags": [
         "indoor",
         "movies",
@@ -1508,7 +1510,7 @@
       "source": "marbles",
       "indoor": true,
       "family_score": 45,
-      "why": "A short museum documentary in 3D — an easy add-on to a Marbles visit.",
+      "why": "A short documentary on the museum's big screen — an easy add-on to a Marbles visit.",
       "tags": [
         "indoor",
         "movies",
@@ -2013,8 +2015,8 @@
       ]
     },
     {
-      "id": "morehead-planetarium-science-center-s-presents-carolina-skie",
-      "title": "Morehead Planetarium & Science Center's presents Carolina Skies",
+      "id": "morehead-planetarium-science-center-presents-carolina-skies",
+      "title": "Morehead Planetarium & Science Center presents: Carolina Skies",
       "days": [],
       "date": "2027-01-02",
       "start": "4:30 PM",
@@ -2030,7 +2032,6 @@
       "why": "A planetarium show under the dome — a wow for space-curious kids; the dark can spook the littlest viewers.",
       "tags": [
         "indoor",
-        "museum",
         "planetarium"
       ]
     },
@@ -2152,7 +2153,6 @@
       "why": "A planetarium show under the dome — a wow for space-curious kids; the dark can spook the littlest viewers.",
       "tags": [
         "indoor",
-        "museum",
         "planetarium"
       ]
     },
@@ -2174,7 +2174,6 @@
       "why": "A planetarium show under the dome — a wow for space-curious kids; the dark can spook the littlest viewers.",
       "tags": [
         "indoor",
-        "museum",
         "planetarium"
       ]
     },
@@ -2196,7 +2195,6 @@
       "why": "A planetarium show under the dome — a wow for space-curious kids; the dark can spook the littlest viewers.",
       "tags": [
         "indoor",
-        "museum",
         "planetarium"
       ]
     },
@@ -2218,7 +2216,6 @@
       "why": "A planetarium show under the dome — a wow for space-curious kids; the dark can spook the littlest viewers.",
       "tags": [
         "indoor",
-        "museum",
         "planetarium"
       ]
     },
@@ -2338,12 +2335,13 @@
       "cost_condition": "",
       "url": "https://raleighparent.com/event/yarn-habit-on-jan-3-2027/",
       "source": "raleighparent",
-      "indoor": null,
+      "indoor": true,
       "family_score": 87,
       "why": "Adults only per the listing — one for the sitter list.",
       "tags": [
         "arts & crafts",
-        "free"
+        "free",
+        "indoor"
       ]
     },
     {
@@ -2412,8 +2410,8 @@
       ]
     },
     {
-      "id": "morehead-planetarium-science-center-s-presents-carolina-skie",
-      "title": "Morehead Planetarium & Science Center's presents Carolina Skies",
+      "id": "morehead-planetarium-science-center-presents-carolina-skies",
+      "title": "Morehead Planetarium & Science Center presents: Carolina Skies",
       "days": [],
       "date": "2027-01-03",
       "start": "4:30 PM",
@@ -2429,7 +2427,6 @@
       "why": "A planetarium show under the dome — a wow for space-curious kids; the dark can spook the littlest viewers.",
       "tags": [
         "indoor",
-        "museum",
         "planetarium"
       ]
     },
@@ -2531,7 +2528,6 @@
       "why": "A planetarium show under the dome — a wow for space-curious kids; the dark can spook the littlest viewers.",
       "tags": [
         "indoor",
-        "museum",
         "planetarium"
       ]
     },
@@ -2553,7 +2549,6 @@
       "why": "A planetarium show under the dome — a wow for space-curious kids; the dark can spook the littlest viewers.",
       "tags": [
         "indoor",
-        "museum",
         "planetarium"
       ]
     },
@@ -2761,7 +2756,6 @@
       "why": "A planetarium show under the dome — a wow for space-curious kids; the dark can spook the littlest viewers.",
       "tags": [
         "indoor",
-        "museum",
         "planetarium"
       ]
     },
@@ -2783,7 +2777,6 @@
       "why": "A planetarium show under the dome — a wow for space-curious kids; the dark can spook the littlest viewers.",
       "tags": [
         "indoor",
-        "museum",
         "planetarium"
       ]
     },
@@ -2961,8 +2954,8 @@
       ]
     },
     {
-      "id": "morehead-planetarium-science-center-s-presents-carolina-skie",
-      "title": "Morehead Planetarium & Science Center's presents Carolina Skies",
+      "id": "morehead-planetarium-science-center-presents-carolina-skies",
+      "title": "Morehead Planetarium & Science Center presents: Carolina Skies",
       "days": [],
       "date": "2027-01-09",
       "start": "4:30 PM",
@@ -2978,7 +2971,6 @@
       "why": "A planetarium show under the dome — a wow for space-curious kids; the dark can spook the littlest viewers.",
       "tags": [
         "indoor",
-        "museum",
         "planetarium"
       ]
     },
@@ -3175,7 +3167,6 @@
       "why": "A planetarium show under the dome — a wow for space-curious kids; the dark can spook the littlest viewers.",
       "tags": [
         "indoor",
-        "museum",
         "planetarium"
       ]
     },
@@ -3303,8 +3294,8 @@
       ]
     },
     {
-      "id": "morehead-planetarium-science-center-s-presents-carolina-skie",
-      "title": "Morehead Planetarium & Science Center's presents Carolina Skies",
+      "id": "morehead-planetarium-science-center-presents-carolina-skies",
+      "title": "Morehead Planetarium & Science Center presents: Carolina Skies",
       "days": [],
       "date": "2027-01-10",
       "start": "4:30 PM",
@@ -3320,7 +3311,6 @@
       "why": "A planetarium show under the dome — a wow for space-curious kids; the dark can spook the littlest viewers.",
       "tags": [
         "indoor",
-        "museum",
         "planetarium"
       ]
     },
@@ -3485,7 +3475,6 @@
       "why": "A planetarium show under the dome — a wow for space-curious kids; the dark can spook the littlest viewers.",
       "tags": [
         "indoor",
-        "museum",
         "planetarium"
       ]
     },
@@ -3507,7 +3496,6 @@
       "why": "A planetarium show under the dome — a wow for space-curious kids; the dark can spook the littlest viewers.",
       "tags": [
         "indoor",
-        "museum",
         "planetarium"
       ]
     },
@@ -3765,8 +3753,8 @@
       ]
     },
     {
-      "id": "morehead-planetarium-science-center-s-presents-carolina-skie",
-      "title": "Morehead Planetarium & Science Center's presents Carolina Skies",
+      "id": "morehead-planetarium-science-center-presents-carolina-skies",
+      "title": "Morehead Planetarium & Science Center presents: Carolina Skies",
       "days": [],
       "date": "2027-01-16",
       "start": "4:30 PM",
@@ -3782,7 +3770,6 @@
       "why": "A planetarium show under the dome — a wow for space-curious kids; the dark can spook the littlest viewers.",
       "tags": [
         "indoor",
-        "museum",
         "planetarium"
       ]
     },
@@ -3864,7 +3851,6 @@
       "why": "A planetarium show under the dome — a wow for space-curious kids; the dark can spook the littlest viewers.",
       "tags": [
         "indoor",
-        "museum",
         "planetarium"
       ]
     },
@@ -3886,7 +3872,6 @@
       "why": "A planetarium show under the dome — a wow for space-curious kids; the dark can spook the littlest viewers.",
       "tags": [
         "indoor",
-        "museum",
         "planetarium"
       ]
     },
@@ -3908,7 +3893,6 @@
       "why": "A planetarium show under the dome — a wow for space-curious kids; the dark can spook the littlest viewers.",
       "tags": [
         "indoor",
-        "museum",
         "planetarium"
       ]
     },
@@ -3930,7 +3914,6 @@
       "why": "A planetarium show under the dome — a wow for space-curious kids; the dark can spook the littlest viewers.",
       "tags": [
         "indoor",
-        "museum",
         "planetarium"
       ]
     },
@@ -3978,8 +3961,8 @@
       ]
     },
     {
-      "id": "morehead-planetarium-science-center-s-presents-carolina-skie",
-      "title": "Morehead Planetarium & Science Center's presents Carolina Skies",
+      "id": "morehead-planetarium-science-center-presents-carolina-skies",
+      "title": "Morehead Planetarium & Science Center presents: Carolina Skies",
       "days": [],
       "date": "2027-01-17",
       "start": "4:30 PM",
@@ -3995,7 +3978,6 @@
       "why": "A planetarium show under the dome — a wow for space-curious kids; the dark can spook the littlest viewers.",
       "tags": [
         "indoor",
-        "museum",
         "planetarium"
       ]
     },
@@ -4098,7 +4080,6 @@
       "why": "A planetarium show under the dome — a wow for space-curious kids; the dark can spook the littlest viewers.",
       "tags": [
         "indoor",
-        "museum",
         "planetarium"
       ]
     },
@@ -4120,7 +4101,6 @@
       "why": "A planetarium show under the dome — a wow for space-curious kids; the dark can spook the littlest viewers.",
       "tags": [
         "indoor",
-        "museum",
         "planetarium"
       ]
     },
@@ -4307,7 +4287,6 @@
       "why": "A planetarium show under the dome — a wow for space-curious kids; the dark can spook the littlest viewers.",
       "tags": [
         "indoor",
-        "museum",
         "planetarium"
       ]
     },
@@ -4329,7 +4308,6 @@
       "why": "A planetarium show under the dome — a wow for space-curious kids; the dark can spook the littlest viewers.",
       "tags": [
         "indoor",
-        "museum",
         "planetarium"
       ]
     },
@@ -4346,13 +4324,14 @@
       "cost_condition": "",
       "url": "https://raleighparent.com/event/knitted-knockers-volunteer-knitting-class-on-jan-23-2027/",
       "source": "raleighparent",
-      "indoor": null,
+      "indoor": true,
       "family_score": 87,
       "why": "A volunteer crafting circle — for grown-ups who knit, not a kids' class.",
       "tags": [
         "arts & crafts",
         "class",
-        "free"
+        "free",
+        "indoor"
       ]
     },
     {
@@ -4397,8 +4376,8 @@
       ]
     },
     {
-      "id": "morehead-planetarium-science-center-s-presents-carolina-skie",
-      "title": "Morehead Planetarium & Science Center's presents Carolina Skies",
+      "id": "morehead-planetarium-science-center-presents-carolina-skies",
+      "title": "Morehead Planetarium & Science Center presents: Carolina Skies",
       "days": [],
       "date": "2027-01-23",
       "start": "4:30 PM",
@@ -4414,7 +4393,6 @@
       "why": "A planetarium show under the dome — a wow for space-curious kids; the dark can spook the littlest viewers.",
       "tags": [
         "indoor",
-        "museum",
         "planetarium"
       ]
     },
@@ -4535,7 +4513,6 @@
       "why": "A planetarium show under the dome — a wow for space-curious kids; the dark can spook the littlest viewers.",
       "tags": [
         "indoor",
-        "museum",
         "planetarium"
       ]
     },
@@ -4557,7 +4534,6 @@
       "why": "A planetarium show under the dome — a wow for space-curious kids; the dark can spook the littlest viewers.",
       "tags": [
         "indoor",
-        "museum",
         "planetarium"
       ]
     },
@@ -4579,7 +4555,6 @@
       "why": "A planetarium show under the dome — a wow for space-curious kids; the dark can spook the littlest viewers.",
       "tags": [
         "indoor",
-        "museum",
         "planetarium"
       ]
     },
@@ -4601,7 +4576,6 @@
       "why": "A planetarium show under the dome — a wow for space-curious kids; the dark can spook the littlest viewers.",
       "tags": [
         "indoor",
-        "museum",
         "planetarium"
       ]
     },
@@ -4649,8 +4623,8 @@
       ]
     },
     {
-      "id": "morehead-planetarium-science-center-s-presents-carolina-skie",
-      "title": "Morehead Planetarium & Science Center's presents Carolina Skies",
+      "id": "morehead-planetarium-science-center-presents-carolina-skies",
+      "title": "Morehead Planetarium & Science Center presents: Carolina Skies",
       "days": [],
       "date": "2027-01-24",
       "start": "4:30 PM",
@@ -4666,7 +4640,6 @@
       "why": "A planetarium show under the dome — a wow for space-curious kids; the dark can spook the littlest viewers.",
       "tags": [
         "indoor",
-        "museum",
         "planetarium"
       ]
     },
@@ -4748,7 +4721,6 @@
       "why": "A planetarium show under the dome — a wow for space-curious kids; the dark can spook the littlest viewers.",
       "tags": [
         "indoor",
-        "museum",
         "planetarium"
       ]
     },
@@ -4912,7 +4884,6 @@
       "why": "A planetarium show under the dome — a wow for space-curious kids; the dark can spook the littlest viewers.",
       "tags": [
         "indoor",
-        "museum",
         "planetarium"
       ]
     },
@@ -4934,7 +4905,6 @@
       "why": "A planetarium show under the dome — a wow for space-curious kids; the dark can spook the littlest viewers.",
       "tags": [
         "indoor",
-        "museum",
         "planetarium"
       ]
     },
@@ -5020,8 +4990,8 @@
       ]
     },
     {
-      "id": "morehead-planetarium-science-center-s-presents-carolina-skie",
-      "title": "Morehead Planetarium & Science Center's presents Carolina Skies",
+      "id": "morehead-planetarium-science-center-presents-carolina-skies",
+      "title": "Morehead Planetarium & Science Center presents: Carolina Skies",
       "days": [],
       "date": "2027-01-30",
       "start": "4:30 PM",
@@ -5037,7 +5007,6 @@
       "why": "A planetarium show under the dome — a wow for space-curious kids; the dark can spook the littlest viewers.",
       "tags": [
         "indoor",
-        "museum",
         "planetarium"
       ]
     },
@@ -5079,7 +5048,6 @@
       "why": "A sensory-friendly session — quieter, smaller, and built for kids who need that.",
       "tags": [
         "indoor",
-        "museum",
         "planetarium"
       ]
     },
@@ -5162,7 +5130,6 @@
       "why": "A planetarium show under the dome — a wow for space-curious kids; the dark can spook the littlest viewers.",
       "tags": [
         "indoor",
-        "museum",
         "planetarium"
       ]
     },
@@ -5184,7 +5151,6 @@
       "why": "A planetarium show under the dome — a wow for space-curious kids; the dark can spook the littlest viewers.",
       "tags": [
         "indoor",
-        "museum",
         "planetarium"
       ]
     },
@@ -5206,7 +5172,6 @@
       "why": "A planetarium show under the dome — a wow for space-curious kids; the dark can spook the littlest viewers.",
       "tags": [
         "indoor",
-        "museum",
         "planetarium"
       ]
     },
@@ -5228,7 +5193,6 @@
       "why": "A planetarium show under the dome — a wow for space-curious kids; the dark can spook the littlest viewers.",
       "tags": [
         "indoor",
-        "museum",
         "planetarium"
       ]
     },
@@ -5276,8 +5240,8 @@
       ]
     },
     {
-      "id": "morehead-planetarium-science-center-s-presents-carolina-skie",
-      "title": "Morehead Planetarium & Science Center's presents Carolina Skies",
+      "id": "morehead-planetarium-science-center-presents-carolina-skies",
+      "title": "Morehead Planetarium & Science Center presents: Carolina Skies",
       "days": [],
       "date": "2027-01-31",
       "start": "4:30 PM",
@@ -5293,7 +5257,6 @@
       "why": "A planetarium show under the dome — a wow for space-curious kids; the dark can spook the littlest viewers.",
       "tags": [
         "indoor",
-        "museum",
         "planetarium"
       ]
     },
@@ -5357,7 +5320,6 @@
       "why": "A planetarium show under the dome — a wow for space-curious kids; the dark can spook the littlest viewers.",
       "tags": [
         "indoor",
-        "museum",
         "planetarium"
       ]
     },
@@ -5379,7 +5341,6 @@
       "why": "A planetarium show under the dome — a wow for space-curious kids; the dark can spook the littlest viewers.",
       "tags": [
         "indoor",
-        "museum",
         "planetarium"
       ]
     },
@@ -5505,7 +5466,6 @@
       "why": "A planetarium show under the dome — a wow for space-curious kids; the dark can spook the littlest viewers.",
       "tags": [
         "indoor",
-        "museum",
         "planetarium"
       ]
     },
@@ -5527,7 +5487,6 @@
       "why": "A planetarium show under the dome — a wow for space-curious kids; the dark can spook the littlest viewers.",
       "tags": [
         "indoor",
-        "museum",
         "planetarium"
       ]
     },
@@ -5697,8 +5656,8 @@
       ]
     },
     {
-      "id": "morehead-planetarium-science-center-s-presents-carolina-skie",
-      "title": "Morehead Planetarium & Science Center's presents Carolina Skies",
+      "id": "morehead-planetarium-science-center-presents-carolina-skies",
+      "title": "Morehead Planetarium & Science Center presents: Carolina Skies",
       "days": [],
       "date": "2027-02-06",
       "start": "4:30 PM",
@@ -5714,7 +5673,6 @@
       "why": "A planetarium show under the dome — a wow for space-curious kids; the dark can spook the littlest viewers.",
       "tags": [
         "indoor",
-        "museum",
         "planetarium"
       ]
     },
@@ -5794,7 +5752,6 @@
       "why": "A planetarium show under the dome — a wow for space-curious kids; the dark can spook the littlest viewers.",
       "tags": [
         "indoor",
-        "museum",
         "planetarium"
       ]
     },
@@ -5816,7 +5773,6 @@
       "why": "A planetarium show under the dome — a wow for space-curious kids; the dark can spook the littlest viewers.",
       "tags": [
         "indoor",
-        "museum",
         "planetarium"
       ]
     },
@@ -5838,7 +5794,6 @@
       "why": "A planetarium show under the dome — a wow for space-curious kids; the dark can spook the littlest viewers.",
       "tags": [
         "indoor",
-        "museum",
         "planetarium"
       ]
     },
@@ -5860,7 +5815,6 @@
       "why": "A planetarium show under the dome — a wow for space-curious kids; the dark can spook the littlest viewers.",
       "tags": [
         "indoor",
-        "museum",
         "planetarium"
       ]
     },
@@ -5908,8 +5862,8 @@
       ]
     },
     {
-      "id": "morehead-planetarium-science-center-s-presents-carolina-skie",
-      "title": "Morehead Planetarium & Science Center's presents Carolina Skies",
+      "id": "morehead-planetarium-science-center-presents-carolina-skies",
+      "title": "Morehead Planetarium & Science Center presents: Carolina Skies",
       "days": [],
       "date": "2027-02-07",
       "start": "4:30 PM",
@@ -5925,7 +5879,6 @@
       "why": "A planetarium show under the dome — a wow for space-curious kids; the dark can spook the littlest viewers.",
       "tags": [
         "indoor",
-        "museum",
         "planetarium"
       ]
     },
@@ -5989,7 +5942,6 @@
       "why": "A planetarium show under the dome — a wow for space-curious kids; the dark can spook the littlest viewers.",
       "tags": [
         "indoor",
-        "museum",
         "planetarium"
       ]
     },
@@ -6011,7 +5963,6 @@
       "why": "A planetarium show under the dome — a wow for space-curious kids; the dark can spook the littlest viewers.",
       "tags": [
         "indoor",
-        "museum",
         "planetarium"
       ]
     },
@@ -6137,7 +6088,6 @@
       "why": "A planetarium show under the dome — a wow for space-curious kids; the dark can spook the littlest viewers.",
       "tags": [
         "indoor",
-        "museum",
         "planetarium"
       ]
     },
@@ -6159,7 +6109,6 @@
       "why": "A planetarium show under the dome — a wow for space-curious kids; the dark can spook the littlest viewers.",
       "tags": [
         "indoor",
-        "museum",
         "planetarium"
       ]
     },
@@ -6181,7 +6130,6 @@
       "why": "A planetarium show under the dome — a wow for space-curious kids; the dark can spook the littlest viewers.",
       "tags": [
         "indoor",
-        "museum",
         "planetarium"
       ]
     },
@@ -6268,8 +6216,8 @@
       ]
     },
     {
-      "id": "morehead-planetarium-science-center-s-presents-carolina-skie",
-      "title": "Morehead Planetarium & Science Center's presents Carolina Skies",
+      "id": "morehead-planetarium-science-center-presents-carolina-skies",
+      "title": "Morehead Planetarium & Science Center presents: Carolina Skies",
       "days": [],
       "date": "2027-02-13",
       "start": "4:30 PM",
@@ -6285,7 +6233,6 @@
       "why": "A planetarium show under the dome — a wow for space-curious kids; the dark can spook the littlest viewers.",
       "tags": [
         "indoor",
-        "museum",
         "planetarium"
       ]
     },
@@ -6392,7 +6339,6 @@
       "why": "A planetarium show under the dome — a wow for space-curious kids; the dark can spook the littlest viewers.",
       "tags": [
         "indoor",
-        "museum",
         "planetarium"
       ]
     },
@@ -6414,7 +6360,6 @@
       "why": "A planetarium show under the dome — a wow for space-curious kids; the dark can spook the littlest viewers.",
       "tags": [
         "indoor",
-        "museum",
         "planetarium"
       ]
     },
@@ -6436,7 +6381,6 @@
       "why": "A planetarium show under the dome — a wow for space-curious kids; the dark can spook the littlest viewers.",
       "tags": [
         "indoor",
-        "museum",
         "planetarium"
       ]
     },
@@ -6458,7 +6402,6 @@
       "why": "A planetarium show under the dome — a wow for space-curious kids; the dark can spook the littlest viewers.",
       "tags": [
         "indoor",
-        "museum",
         "planetarium"
       ]
     },
@@ -6480,7 +6423,6 @@
       "why": "A planetarium show under the dome — a wow for space-curious kids; the dark can spook the littlest viewers.",
       "tags": [
         "indoor",
-        "museum",
         "planetarium"
       ]
     },
@@ -6502,7 +6444,6 @@
       "why": "A planetarium show under the dome — a wow for space-curious kids; the dark can spook the littlest viewers.",
       "tags": [
         "indoor",
-        "museum",
         "planetarium"
       ]
     },
@@ -6550,8 +6491,8 @@
       ]
     },
     {
-      "id": "morehead-planetarium-science-center-s-presents-carolina-skie",
-      "title": "Morehead Planetarium & Science Center's presents Carolina Skies",
+      "id": "morehead-planetarium-science-center-presents-carolina-skies",
+      "title": "Morehead Planetarium & Science Center presents: Carolina Skies",
       "days": [],
       "date": "2027-02-14",
       "start": "4:30 PM",
@@ -6567,7 +6508,6 @@
       "why": "A planetarium show under the dome — a wow for space-curious kids; the dark can spook the littlest viewers.",
       "tags": [
         "indoor",
-        "museum",
         "planetarium"
       ]
     },
@@ -6652,7 +6592,6 @@
       "why": "A planetarium show under the dome — a wow for space-curious kids; the dark can spook the littlest viewers.",
       "tags": [
         "indoor",
-        "museum",
         "planetarium"
       ]
     },
@@ -6674,7 +6613,6 @@
       "why": "A planetarium show under the dome — a wow for space-curious kids; the dark can spook the littlest viewers.",
       "tags": [
         "indoor",
-        "museum",
         "planetarium"
       ]
     },
@@ -6696,7 +6634,6 @@
       "why": "A planetarium show under the dome — a wow for space-curious kids; the dark can spook the littlest viewers.",
       "tags": [
         "indoor",
-        "museum",
         "planetarium"
       ]
     },
@@ -6835,10 +6772,12 @@
       "cost_condition": "",
       "url": "https://www.hollyspringsnc.us/Calendar.aspx?EID=16783&month=2&year=2027&day=19&calType=0",
       "source": "hollysprings",
-      "indoor": null,
+      "indoor": true,
       "family_score": 57,
       "why": "Worth a look if it fits your crew — details and pricing are on the listing.",
-      "tags": []
+      "tags": [
+        "indoor"
+      ]
     },
     {
       "id": "fit-advantage-10a-10-45a-hunt-center",
@@ -6945,8 +6884,8 @@
       ]
     },
     {
-      "id": "morehead-planetarium-science-center-s-presents-carolina-skie",
-      "title": "Morehead Planetarium & Science Center's presents Carolina Skies",
+      "id": "morehead-planetarium-science-center-presents-carolina-skies",
+      "title": "Morehead Planetarium & Science Center presents: Carolina Skies",
       "days": [],
       "date": "2027-02-20",
       "start": "4:30 PM",
@@ -6962,7 +6901,6 @@
       "why": "A planetarium show under the dome — a wow for space-curious kids; the dark can spook the littlest viewers.",
       "tags": [
         "indoor",
-        "museum",
         "planetarium"
       ]
     },
@@ -7150,8 +7088,8 @@
       ]
     },
     {
-      "id": "morehead-planetarium-science-center-s-presents-carolina-skie",
-      "title": "Morehead Planetarium & Science Center's presents Carolina Skies",
+      "id": "morehead-planetarium-science-center-presents-carolina-skies",
+      "title": "Morehead Planetarium & Science Center presents: Carolina Skies",
       "days": [],
       "date": "2027-02-21",
       "start": "4:30 PM",
@@ -7167,7 +7105,6 @@
       "why": "A planetarium show under the dome — a wow for space-curious kids; the dark can spook the littlest viewers.",
       "tags": [
         "indoor",
-        "museum",
         "planetarium"
       ]
     },
@@ -7313,7 +7250,6 @@
       "why": "A planetarium show under the dome — a wow for space-curious kids; the dark can spook the littlest viewers.",
       "tags": [
         "indoor",
-        "museum",
         "planetarium"
       ]
     },
@@ -7335,7 +7271,6 @@
       "why": "A planetarium show under the dome — a wow for space-curious kids; the dark can spook the littlest viewers.",
       "tags": [
         "indoor",
-        "museum",
         "planetarium"
       ]
     },
@@ -7440,8 +7375,8 @@
       ]
     },
     {
-      "id": "morehead-planetarium-science-center-s-presents-carolina-skie",
-      "title": "Morehead Planetarium & Science Center's presents Carolina Skies",
+      "id": "morehead-planetarium-science-center-presents-carolina-skies",
+      "title": "Morehead Planetarium & Science Center presents: Carolina Skies",
       "days": [],
       "date": "2027-02-27",
       "start": "4:30 PM",
@@ -7457,7 +7392,6 @@
       "why": "A planetarium show under the dome — a wow for space-curious kids; the dark can spook the littlest viewers.",
       "tags": [
         "indoor",
-        "museum",
         "planetarium"
       ]
     },
@@ -7499,7 +7433,6 @@
       "why": "A planetarium show under the dome — a wow for space-curious kids; the dark can spook the littlest viewers.",
       "tags": [
         "indoor",
-        "museum",
         "planetarium"
       ]
     },
@@ -7521,7 +7454,6 @@
       "why": "A planetarium show under the dome — a wow for space-curious kids; the dark can spook the littlest viewers.",
       "tags": [
         "indoor",
-        "museum",
         "planetarium"
       ]
     },
@@ -7543,7 +7475,6 @@
       "why": "A planetarium show under the dome — a wow for space-curious kids; the dark can spook the littlest viewers.",
       "tags": [
         "indoor",
-        "museum",
         "planetarium"
       ]
     },
@@ -7565,7 +7496,6 @@
       "why": "A planetarium show under the dome — a wow for space-curious kids; the dark can spook the littlest viewers.",
       "tags": [
         "indoor",
-        "museum",
         "planetarium"
       ]
     },
@@ -7587,7 +7517,6 @@
       "why": "A planetarium show under the dome — a wow for space-curious kids; the dark can spook the littlest viewers.",
       "tags": [
         "indoor",
-        "museum",
         "planetarium"
       ]
     },
@@ -7674,8 +7603,8 @@
       ]
     },
     {
-      "id": "morehead-planetarium-science-center-s-presents-carolina-skie",
-      "title": "Morehead Planetarium & Science Center's presents Carolina Skies",
+      "id": "morehead-planetarium-science-center-presents-carolina-skies",
+      "title": "Morehead Planetarium & Science Center presents: Carolina Skies",
       "days": [],
       "date": "2027-02-28",
       "start": "4:30 PM",
@@ -7691,7 +7620,6 @@
       "why": "A planetarium show under the dome — a wow for space-curious kids; the dark can spook the littlest viewers.",
       "tags": [
         "indoor",
-        "museum",
         "planetarium"
       ]
     },
@@ -7755,7 +7683,6 @@
       "why": "A planetarium show under the dome — a wow for space-curious kids; the dark can spook the littlest viewers.",
       "tags": [
         "indoor",
-        "museum",
         "planetarium"
       ]
     },
@@ -7777,7 +7704,6 @@
       "why": "A planetarium show under the dome — a wow for space-curious kids; the dark can spook the littlest viewers.",
       "tags": [
         "indoor",
-        "museum",
         "planetarium"
       ]
     },
@@ -7919,10 +7845,12 @@
       "cost_condition": "",
       "url": "https://www.hollyspringsnc.us/Calendar.aspx?EID=16086&month=3&year=2027&day=5&calType=0",
       "source": "hollysprings",
-      "indoor": null,
+      "indoor": true,
       "family_score": 57,
       "why": "An adults' show — date-night material, not a family outing.",
-      "tags": []
+      "tags": [
+        "indoor"
+      ]
     },
     {
       "id": "fit-advantage-10a-10-45a-hunt-center",
@@ -8008,7 +7936,7 @@
     },
     {
       "id": "raleigh-s-5th-annual-women-s-day-expo-atlantic-union-bank-co",
-      "title": "Raleigh's 5th Annual Women's Day Expo Atlantic Union Bank Convention Center (Raleigh Convention Center) 500 S. Salisbuury St. Raleigh 27601",
+      "title": "Raleigh's 5th Annual Women's Day Expo Atlantic Union Bank Convention Center (Raleigh Convention Center)",
       "days": [],
       "date": "2027-03-06",
       "start": "11:00 AM",

@@ -162,7 +162,15 @@ def clean_title(t):
     t = re.sub(r"^\d{1,2}:\d{2}\s*[AP]M(\s*-\s*\d{1,2}:\d{2}\s*[AP]M)?\s*", "", t, flags=re.I)
     t = re.sub(r"\s*\d+(\.\d+)?\s*mi away.*$", "", t, flags=re.I)
     t = re.split(r"\s[•�]\s", t)[0]
-    t = re.sub(r"\s+", " ", t).strip(" -–•")
+    # Strip address-stuffed tails: "…St #109, Raleigh, NC 27607", "…St. Raleigh 27601"
+    t = ADDRESS_RE.sub(" ", t)
+    t = re.sub(r"[,#]?\s*[\w.,'&-]{1,40},\s*[a-z]{2},?\s*\d{5}\s*$", "", t, flags=re.I)
+    t = re.sub(r"[,.]?\s*[a-z .]+\s+\d{5}\s*$", "", t, flags=re.I)
+    t = re.sub(r"\s*#\s*\w+\s*$", "", t)
+    # Source typos / grammar fixes
+    t = re.sub(r"\bsalisbuury\b", "Salisbury", t, flags=re.I)
+    t = re.sub(r"'s\s+presents\b", " presents:", t)
+    t = re.sub(r"\s+", " ", t).strip(" -–•,")
     # Canonicalize "A vs. B" so reversed-source titles merge as one event.
     m = re.match(r"^(.+?)\s+vs\.?\s+(.+)$", t, flags=re.I)
     if m and m.group(2).lower() < m.group(1).lower():
@@ -445,7 +453,9 @@ INDOOR_HINTS = (
     "convention center", "exposition center", "open gym", "gymnastics",
     "united skates", "books", "home depot", "lowe", "collectibles",
     "dpac", "artspace", "in-store", "lounge", "arena",
-    "lenovo center", "pnc arena",
+    "lenovo center", "pnc arena", "tin roof", "music hall",
+    "record shop", "comedy club", "cultural center", "craft habit",
+    "bear hands", "peak of the vine", "sewing",
 )
 # "church" alone also matches street addresses ("Good Hope Church Rd") —
 # require it not be followed by an address suffix.
@@ -463,6 +473,12 @@ OUTDOOR_HINTS = (
     "arboretum", "amphitheatre", "amphitheater", "outdoor",
     "storywalk", "farmers market", "trolley", "playground",
 )
+# Activity types that are outdoors wherever they're hosted — these win
+# over a venue-name indoor hint ("Farmers Market at Cultural Center").
+STRONG_OUTDOOR = (
+    "farmers market", "parade", "hike", "storywalk", " trail",
+    "amphitheatre", "amphitheater", "first walk",
+)
 
 
 def detect_indoor(e, source_info):
@@ -472,6 +488,14 @@ def detect_indoor(e, source_info):
         return True
     venue = ADDRESS_RE.sub(" ", norm(e.get("venue", "")))
     text = norm(" ".join([e.get("title", ""), venue, " ".join(e.get("tags", []))]))
+    # Activities that are outdoors wherever they're hosted beat a
+    # venue-name indoor hint (a farmers market at a cultural center).
+    strong_out = any(h in text for h in STRONG_OUTDOOR)
+    if strong_out and "indoor" not in text:
+        return False
+    # "amphitheatre" is outdoor evidence — remove it before matching so its
+    # "theatre" substring doesn't count as an indoor hint.
+    text = re.sub(r"amphitheat(?:er|re)\b", " ", text)
     has_in = ("indoor" in text or any(h in text for h in INDOOR_HINTS)
               or bool(CHURCH_RE.search(text)))
     has_out = "outdoor" in text or any(h in text for h in OUTDOOR_HINTS)
@@ -482,18 +506,25 @@ def detect_indoor(e, source_info):
     return None
 
 
+# Title-keyed venue backfills for events whose source leaves venue empty
+# (pattern -> (venue, city-or-empty)). Only named, known organizers.
+TITLE_VENUE_INFO = {
+    r"storywalk": ("Wake County Parks", ""),
+}
+
+
 # Descriptive tags added on top of the score-derived ones (display + future filters).
 EXTRA_TAG_RULES = [
     (r"story\s?time|storywalk|story walk|storytelling|tellebration", "storytime"),
     (r"planetarium|carolina skies|\bspace\b|\bstars\b|\bmars\b|black holes", "planetarium"),
     (r"\b3d\b|movie|film|cinema|in concert", "movies"),
     (r"music|concert|symphony|band|songwriters|orchestra|choir|\bjam\b", "music"),
-    (r"nutcracker|ballet|musical|theatre|theater|mamma mia|giselle|dpac|performing arts", "theater"),
+    (r"nutcracker|ballet|musical|(?<!amphi)theatre|(?<!amphi)theater|mamma mia|giselle|dpac|performing arts", "theater"),
     (r"hurricanes|penguins|hockey|basketball|football|canes", "sports"),
     (r"hike|first walk|trail|storywalk|garden|arboretum|parade|market\b|farm\b", "outdoor"),
     (r"craft|paint|sew|knit|clay|diy|birdhouse|nail polish|\bart\b|arts center|exhibit|studio|gallery", "arts & crafts"),
     (r"animal|feeding|zoo|reptile|butterfly", "animals"),
-    (r"museum|science", "museum"),
+    (r"\bmuseum\b", "museum"),
     (r"skate|skating", "skating"),
     (r"gym|gymnastics|workshop|camp\b|class\b", "class"),
 ]
@@ -645,8 +676,8 @@ def make_why(e):
         return "The film with its score played live by a full orchestra — a splurge that lands big for fans."
     if src == "marbles" and has(r"part (two|three)|dune"):
         return "A full-length feature film — check the rating and runtime before bringing little kids."
-    if has(r"\b3d\b"):
-        return "A short museum documentary in 3D — an easy add-on to a Marbles visit."
+    if has(r"\b3d\b|imax|secrets of") or (src == "marbles" and has(r"documentary|film")):
+        return "A short documentary on the museum's big screen — an easy add-on to a Marbles visit."
     if has(r"planetarium|carolina skies|space mission|black holes|mars:|we are stars|one sky|longest night|messengers of time|winter.s tale|voyage|earthquakes"):
         return "A planetarium show under the dome — a wow for space-curious kids; the dark can spook the littlest viewers."
 
@@ -931,6 +962,11 @@ def main():
                 "why": "",
                 "tags": sorted(tags),
             }
+            if not evt["venue"]:
+                for pat, (v, c) in TITLE_VENUE_INFO.items():
+                    if re.search(pat, norm(title)):
+                        evt["venue"], evt["city"] = v, evt["city"] or c
+                        break
             evt["tags"] = sorted(set(evt["tags"]) | extra_tags(evt))
             if "free" in evt["tags"] and not is_unconditional_free(evt["cost"]):
                 evt["tags"] = sorted(set(evt["tags"]) - {"free"})
