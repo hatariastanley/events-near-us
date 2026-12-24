@@ -106,9 +106,12 @@ function cardHtml(e, dateStr, showDate = false) {
   const time = e._showtimes && e._showtimes.length > 1
     ? e._showtimes.map((t) => (t.end ? `${t.start}–${t.end}` : t.start || "Time TBA")).join(" · ")
     : e.end ? `${e.start}–${e.end}` : e.start || "Time TBA";
-  // Venue strings often end in the city already — don't repeat it.
-  const venueHasCity = e.venue && e.city
-    && e.venue.trim().toLowerCase().endsWith(e.city.trim().toLowerCase());
+  // Venue strings often restate the city — as a trailing segment or a
+  // comma-delimited component inside a full address — so don't repeat it.
+  const cityLow = (e.city || "").trim().toLowerCase();
+  const venueHasCity = !!(e.venue && cityLow) && (
+    e.venue.trim().toLowerCase().endsWith(cityLow)
+    || e.venue.split(",").some((p) => p.trim().toLowerCase() === cityLow));
   const place = [e.venue, venueHasCity ? "" : e.city].filter(Boolean).join(", ");
   // Merged-showtime cards link per slot below; a top-level link would imply
   // every showing shares the first booking URL.
