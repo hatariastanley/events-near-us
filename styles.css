@@ -5,7 +5,7 @@
   --card-bg: #fffdf8;
   --ink: #262019;
   --ink-soft: #6b5f4e;
-  --accent: #c2521e;
+  --accent: #b34a17;
   --accent-deep: #9c3f14;
   --score-good: #3d7a4a;
   --line: #e4d9c4;
@@ -58,7 +58,7 @@ body {
 
 .masthead {
   background:
-    radial-gradient(ellipse 70% 60% at 85% 10%, rgba(194, 82, 30, 0.14), transparent),
+    radial-gradient(ellipse 70% 60% at 85% 10%, rgba(179, 74, 23, 0.14), transparent),
     var(--paper-deep);
   border-bottom: 1px solid var(--line);
   padding: 56px 24px 40px;

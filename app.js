@@ -86,8 +86,27 @@ function tagChip(tag) {
   return `<span class="tag${cls}">${escapeHtml(tag)}</span>`;
 }
 
+function mergeShowtimes(events, dateStr) {
+  const seen = new Map();
+  const merged = [];
+  for (const e of events) {
+    const key = `${e.id || e.title || ""}|${e.date || dateStr}|${e.venue || ""}`;
+    const prev = seen.get(key);
+    if (prev) {
+      prev._showtimes.push({ start: e.start, end: e.end });
+      continue;
+    }
+    const copy = Object.assign({}, e, { _showtimes: [{ start: e.start, end: e.end }] });
+    seen.set(key, copy);
+    merged.push(copy);
+  }
+  return merged;
+}
+
 function cardHtml(e, dateStr, showDate = false) {
-  const time = e.end ? `${e.start}–${e.end}` : e.start || "All day";
+  const time = e._showtimes && e._showtimes.length > 1
+    ? e._showtimes.map((t) => (t.end ? `${t.start}–${t.end}` : t.start || "All day")).join(" · ")
+    : e.end ? `${e.start}–${e.end}` : e.start || "All day";
   const place = [e.venue, e.city].filter(Boolean).join(", ");
   const link = e.url
     ? `<a class="event-link" href="${escapeAttr(e.url)}" target="_blank" rel="noopener">Details →</a>`
@@ -332,7 +351,7 @@ function fmtWeekRange(startDate) {
   return `${startMonth} ${startDate.getDate()} – ${endMonth} ${end.getDate()}`;
 }
 
-const WEEKEND_COUNT = 6;
+const WEEKEND_COUNT = 2; // minimum options; grows to cover the feed's last dated event
 
 function fmtShortDate(iso) {
   return new Date(iso + "T12:00:00").toLocaleDateString("en-US", { month: "short", day: "numeric" });
@@ -384,6 +403,17 @@ function weekendForOffset(offset) {
     sat: addDaysISO(base.sat || addDaysISO(base.fri, 1), shift),
     sun: addDaysISO(base.sun || addDaysISO(base.fri, 2), shift),
   };
+}
+
+function weekendOffsetsAvailable() {
+  const base = currentWeekendDates();
+  if (!base.fri) return WEEKEND_COUNT;
+  const lastSun = base.sun || addDaysISO(base.fri, 2);
+  const lastDate = allEvents.reduce(
+    (m, e) => (e.date && e.date > m ? e.date : m), lastSun);
+  let n = 1;
+  while (n < 52 && addDaysISO(lastSun, (n - 1) * 7) < lastDate) n += 1;
+  return Math.max(WEEKEND_COUNT, n);
 }
 
 function weekendOptionLabel(offset, dates) {
@@ -438,11 +468,12 @@ function renderWeekend(offset, filter = "all") {
         : Boolean(isFeedWeekend) && eventDays(e).includes(day);
       return inWeekend && match(e) && (!activeQuery || matchesQuery(e, activeQuery));
     });
-    sortEventsForFilter(events, filter);
-    document.getElementById(`cards-${day}`).innerHTML = events.length
-      ? events.map((e) => cardHtml(e, dateStr)).join("")
+    const deduped = mergeShowtimes(events, dateStr);
+    sortEventsForFilter(deduped, filter);
+    document.getElementById(`cards-${day}`).innerHTML = deduped.length
+      ? deduped.map((e) => cardHtml(e, dateStr)).join("")
       : `<p class="day-empty">${narrowing ? "Nothing matches here." : "No events listed."}</p>`;
-    shown += events.length;
+    shown += deduped.length;
   }
   const empty = document.getElementById("empty-state");
   empty.textContent = activeQuery
@@ -500,13 +531,18 @@ function renderWoodcreek() {
     return eventDate >= today;
   });
 
-  if (upcomingEvents.length === 0) {
-    container.innerHTML = "";
-    emptyEl.hidden = false;
-  } else {
+  if (upcomingEvents.length > 0) {
     const sorted = [...upcomingEvents].sort((a, b) => new Date(a.date) - new Date(b.date));
     container.innerHTML = sorted.map(woodcreekCardHtml).join("");
     emptyEl.hidden = true;
+  } else if (allWcEvents.length > 0) {
+    const past = [...allWcEvents].sort((a, b) => new Date(b.date) - new Date(a.date));
+    container.innerHTML = past.map(woodcreekCardHtml).join("");
+    emptyEl.hidden = true;
+    sourceEl.textContent += " · No upcoming events — showing recent past events.";
+  } else {
+    container.innerHTML = "";
+    emptyEl.hidden = false;
   }
 }
 
@@ -566,7 +602,7 @@ function populateWeekendSelect() {
   const select = document.getElementById("range-select");
   if (!select) return;
   select.innerHTML = "";
-  for (let i = 0; i < WEEKEND_COUNT; i++) {
+  for (let i = 0; i < weekendOffsetsAvailable(); i++) {
     const dates = weekendForOffset(i);
     const option = document.createElement("option");
     option.value = String(i);
@@ -634,6 +670,33 @@ function bindFilters() {
   });
 }
 
+function injectEventJsonLd() {
+  const feedDates = [weekendDates.fri, weekendDates.sat, weekendDates.sun].filter(Boolean);
+  if (!feedDates.length) return;
+  const items = allEvents
+    .filter((e) => e.date && feedDates.includes(e.date))
+    .sort((a, b) => b.family_score - a.family_score)
+    .slice(0, 12)
+    .map((e) => {
+      const ev = { "@type": "Event", name: e.title, startDate: e.date };
+      if (e.url) ev.url = e.url;
+      if (e.venue || e.city) {
+        ev.location = { "@type": "Place", name: [e.venue, e.city].filter(Boolean).join(", ") };
+      }
+      if (e.cost) ev.offers = { "@type": "Offer", price: e.cost };
+      return ev;
+    });
+  if (!items.length) return;
+  const s = document.createElement("script");
+  s.type = "application/ld+json";
+  s.textContent = JSON.stringify({
+    "@context": "https://schema.org",
+    "@type": "ItemList",
+    itemListElement: items.map((item, i) => ({ "@type": "ListItem", position: i + 1, item })),
+  });
+  document.head.appendChild(s);
+}
+
 async function main() {
   try {
     const data = await loadEvents();
@@ -663,6 +726,7 @@ async function main() {
       woodcreekData = { events: [] };
     }
 
+    injectEventJsonLd();
     bindTabs();
     bindRangeSelector();
     bindFilters();
