@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-24T10:01:46-05:00",
+  "generated_at": "2026-12-25T08:06:26-05:00",
   "weekend": {
     "fri": "2026-12-25",
     "sat": "2026-12-26",
     "sun": "2026-12-27"
   },
   "range": {
-    "start": "2026-12-24",
-    "end": "2027-03-24",
+    "start": "2026-12-25",
+    "end": "2027-03-25",
     "mode": "90days"
   },
   "events": [
@@ -1267,7 +1267,7 @@
       "city": "Carrboro",
       "cost": "",
       "cost_condition": "",
-      "url": "https://www.carrboronc.gov/Calendar.aspx?EID=9592&month=12&year=2026&day=24&calType=0",
+      "url": "https://www.carrboronc.gov/Calendar.aspx?EID=9592&month=12&year=2026&day=25&calType=0",
       "source": "carrboro",
       "indoor": true,
       "family_score": 41,
@@ -2419,6 +2419,24 @@
       ]
     },
     {
+      "id": "an-evening-with-jon-shain-and-fj-ventre",
+      "title": "An Evening with Jon Shain and FJ Ventre",
+      "days": [],
+      "date": "2027-01-08",
+      "start": "7:30 PM",
+      "end": "",
+      "venue": "The Wake Forest Listening Room, Wake Forest",
+      "city": "Wake Forest",
+      "cost": "$22.60",
+      "cost_condition": "",
+      "url": "https://raleighparent.com/event/an-evening-with-jon-shain-and-fj-ventre-on-jan-8-2027/",
+      "source": "raleighparent",
+      "indoor": null,
+      "family_score": 73,
+      "why": "A live-music outing — grown-up-leaning; fine for kids who enjoy shows.",
+      "tags": []
+    },
+    {
       "id": "parents-night-out-with-triangle-rock-club-morrisville",
       "title": "Parents' Night Out with Triangle Rock Club Morrisville",
       "days": [],
@@ -2890,27 +2908,6 @@
       "cost": "",
       "cost_condition": "",
       "url": "https://moreheadplanetarium.org/calendar/supermassive-black-holes-158/",
-      "source": "morehead",
-      "indoor": true,
-      "family_score": 59,
-      "why": "A planetarium show under the dome — a wow for space-curious kids; the dark can spook the littlest viewers.",
-      "tags": [
-        "indoor",
-        "planetarium"
-      ]
-    },
-    {
-      "id": "the-longest-night-a-winter-s-tale",
-      "title": "The Longest Night: A Winter’s Tale",
-      "days": [],
-      "date": "2027-01-09",
-      "start": "3:00 PM",
-      "end": "4:00 PM",
-      "venue": "Morehead Planetarium & Science Center",
-      "city": "Chapel Hill",
-      "cost": "",
-      "cost_condition": "",
-      "url": "https://moreheadplanetarium.org/calendar/the-longest-night-a-winters-tale-154/",
       "source": "morehead",
       "indoor": true,
       "family_score": 59,
@@ -4588,24 +4585,6 @@
       ]
     },
     {
-      "id": "an-evening-with-tanasi",
-      "title": "An Evening with Tanasi",
-      "days": [],
-      "date": "2027-01-29",
-      "start": "7:30 PM",
-      "end": "",
-      "venue": "The Wake Forest Listening Room, Wake Forest",
-      "city": "Wake Forest",
-      "cost": "$22.60",
-      "cost_condition": "",
-      "url": "https://raleighparent.com/event/an-evening-with-tanasi-on-jan-29-2027/",
-      "source": "raleighparent",
-      "indoor": null,
-      "family_score": 73,
-      "why": "An Evening with Tanasi takes place at the Wake Forest Listening Room on January 29 at 7:30, with tickets at $22.60.",
-      "tags": []
-    },
-    {
       "id": "mini-mites-open-gym-at-peak-gymnastics",
       "title": "Mini Mites Open Gym at Peak Gymnastics",
       "days": [],
@@ -5141,6 +5120,27 @@
       "tags": [
         "indoor",
         "skating"
+      ]
+    },
+    {
+      "id": "mars-the-ultimate-voyage",
+      "title": "Mars: The Ultimate Voyage",
+      "days": [],
+      "date": "2027-01-31",
+      "start": "1:30 PM",
+      "end": "2:30 PM",
+      "venue": "Morehead Planetarium & Science Center",
+      "city": "Chapel Hill",
+      "cost": "",
+      "cost_condition": "",
+      "url": "https://moreheadplanetarium.org/calendar/mars-the-ultimate-voyage-235/",
+      "source": "morehead",
+      "indoor": true,
+      "family_score": 59,
+      "why": "A planetarium show under the dome — a wow for space-curious kids; the dark can spook the littlest viewers.",
+      "tags": [
+        "indoor",
+        "planetarium"
       ]
     },
     {

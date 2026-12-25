@@ -1,13 +1,13 @@
 {
-  "fetched_at": "2026-12-24T10:01:39-05:00",
+  "fetched_at": "2026-12-25T08:06:20-05:00",
   "weekend": {
     "fri": "2026-12-25",
     "sat": "2026-12-26",
     "sun": "2026-12-27"
   },
   "range": {
-    "start": "2026-12-24",
-    "end": "2027-03-24",
+    "start": "2026-12-25",
+    "end": "2027-03-25",
     "mode": "90days"
   },
   "failed_sources": [],
@@ -54,34 +54,6 @@
       ],
       "day_hint": "mon",
       "date_hint": "Jun 21"
-    },
-    {
-      "title": "Carolina Ballet Presents the Nutcracker",
-      "url": "https://raleighparent.com/event/carolina-ballet-presents-the-nutcracker-on-dec-24-2026/",
-      "venue": "Martin Marietta Center for the Performing Arts, Raleigh",
-      "time_hint": "12:00 PM",
-      "time_end": "",
-      "cost": "",
-      "source": "raleighparent",
-      "tags": [
-        "family"
-      ],
-      "day_hint": "thu",
-      "date_hint": "Dec 24"
-    },
-    {
-      "title": "FestiBull of Lights",
-      "url": "https://raleighparent.com/event/festibull-of-lights-on-dec-24-2026/",
-      "venue": "Durham Bulls Athletic Park, Durham",
-      "time_hint": "05:30 PM",
-      "time_end": "",
-      "cost": "",
-      "source": "raleighparent",
-      "tags": [
-        "family"
-      ],
-      "day_hint": "thu",
-      "date_hint": "Dec 24"
     },
     {
       "title": "Christmas Day Dinner",
@@ -406,6 +378,34 @@
       "date_hint": "Dec 27"
     },
     {
+      "title": "Teacher Workday Camp: Craft Sampler 4th-8th Grade",
+      "url": "https://raleighparent.com/event/teacher-workday-camp-craft-sampler-4th-8th-grade-on-dec-28-2026/",
+      "venue": "Craft Habit, East Raleigh",
+      "time_hint": "09:00 AM",
+      "time_end": "01:00 PM",
+      "cost": "$65, 4th-8th Grade",
+      "source": "raleighparent",
+      "tags": [
+        "family"
+      ],
+      "day_hint": "mon",
+      "date_hint": "Dec 28"
+    },
+    {
+      "title": "FestiBull of Lights",
+      "url": "https://raleighparent.com/event/festibull-of-lights-on-dec-28-2026/",
+      "venue": "Durham Bulls Athletic Park, Durham",
+      "time_hint": "05:30 PM",
+      "time_end": "",
+      "cost": "",
+      "source": "raleighparent",
+      "tags": [
+        "family"
+      ],
+      "day_hint": "mon",
+      "date_hint": "Dec 28"
+    },
+    {
       "title": "PJ's & Pints, Brew Year's Brunch",
       "url": "https://raleighparent.com/event/pjs-pints-brew-years-brunch-on-dec-31-2026/",
       "venue": "Crooked Hammock Brewery, Midtown Raleigh",
@@ -532,6 +532,20 @@
       "date_hint": "Jan 8"
     },
     {
+      "title": "An Evening with Jon Shain and FJ Ventre",
+      "url": "https://raleighparent.com/event/an-evening-with-jon-shain-and-fj-ventre-on-jan-8-2027/",
+      "venue": "The Wake Forest Listening Room, Wake Forest",
+      "time_hint": "07:30 PM",
+      "time_end": "",
+      "cost": "$22.60",
+      "source": "raleighparent",
+      "tags": [
+        "family"
+      ],
+      "day_hint": "fri",
+      "date_hint": "Jan 8"
+    },
+    {
       "title": "Donna The Buffalo",
       "url": "https://raleighparent.com/event/donna-the-buffalo-on-jan-9-2027/",
       "venue": "Lincoln Theatre, Midtown Raleigh",
@@ -588,32 +602,32 @@
       "date_hint": "Jan 22"
     },
     {
-      "title": "An Evening with Tanasi",
-      "url": "https://raleighparent.com/event/an-evening-with-tanasi-on-jan-29-2027/",
-      "venue": "The Wake Forest Listening Room, Wake Forest",
-      "time_hint": "07:30 PM",
+      "title": "North Carolina Chinese Lantern Festival at Koka Booth Amphitheatre",
+      "url": "https://raleighparent.com/event/north-carolina-chinese-lantern-festival-on-dec-26-2026-Z7r9jZ/",
+      "venue": "Regency Park, Cary",
+      "time_hint": "06:00 PM",
       "time_end": "",
-      "cost": "$22.60",
+      "cost": "",
       "source": "raleighparent",
       "tags": [
         "family"
       ],
-      "day_hint": "fri",
-      "date_hint": "Jan 29"
+      "day_hint": "sat",
+      "date_hint": "Dec 26"
     },
     {
-      "title": "Teacher Workday Camp: Craft Sampler 4th-8th Grade",
-      "url": "https://raleighparent.com/event/teacher-workday-camp-craft-sampler-4th-8th-grade-on-dec-28-2026/",
-      "venue": "Craft Habit, East Raleigh",
-      "time_hint": "09:00 AM",
-      "time_end": "01:00 PM",
-      "cost": "$65, 4th-8th Grade",
+      "title": "K Bomb & The Kool Whips",
+      "url": "https://raleighparent.com/event/k-bomb-the-kool-whips-on-dec-26-2026/",
+      "venue": "Tin Roof Raleigh, Downtown Raleigh",
+      "time_hint": "06:30 PM",
+      "time_end": "",
+      "cost": "FREE",
       "source": "raleighparent",
       "tags": [
         "family"
       ],
-      "day_hint": "mon",
-      "date_hint": "Dec 28"
+      "day_hint": "sat",
+      "date_hint": "Dec 26"
     },
     {
       "title": "Teacher Workday Camp: Craft Sampler (4th-8th Grade)",
@@ -812,20 +826,6 @@
       "date_hint": "Dec 31"
     },
     {
-      "title": "K Bomb & The Kool Whips",
-      "url": "https://raleighparent.com/event/k-bomb-the-kool-whips-on-dec-26-2026/",
-      "venue": "Tin Roof Raleigh, Downtown Raleigh",
-      "time_hint": "06:30 PM",
-      "time_end": "",
-      "cost": "FREE",
-      "source": "raleighparent",
-      "tags": [
-        "family"
-      ],
-      "day_hint": "sat",
-      "date_hint": "Dec 26"
-    },
-    {
       "title": "Holiday Hangover VII: Everything Yes, Sweet Dream, and Liam Trawick",
       "url": "https://raleighparent.com/event/holiday-hangover-vii-everything-yes-sweet-dream-and-liam-trawick-on-dec-26-2026/",
       "venue": "The Pour House Music Hall & Record Shop, Downtown Raleigh",
@@ -894,6 +894,20 @@
       ],
       "day_hint": "fri",
       "date_hint": "Jan 15"
+    },
+    {
+      "title": "DJ Icey - Ages 21+",
+      "url": "https://raleighparent.com/event/dj-icey-ages-21-on-jan-16-2027/",
+      "venue": "Aura Lounge - Raleigh, Raleigh",
+      "time_hint": "10:00 PM",
+      "time_end": "",
+      "cost": "",
+      "source": "raleighparent",
+      "tags": [
+        "family"
+      ],
+      "day_hint": "sat",
+      "date_hint": "Jan 16"
     },
     {
       "title": "Pittsburgh Penguins vs. Carolina Hurricanes",
@@ -995,20 +1009,6 @@
     },
     {
       "title": "North Carolina Chinese Lantern Festival at Koka Booth Amphitheatre",
-      "url": "https://raleighparent.com/event/north-carolina-chinese-lantern-festival-on-dec-26-2026-Z7r9jZ/",
-      "venue": "Regency Park, Cary",
-      "time_hint": "06:00 PM",
-      "time_end": "",
-      "cost": "",
-      "source": "raleighparent",
-      "tags": [
-        "family"
-      ],
-      "day_hint": "sat",
-      "date_hint": "Dec 26"
-    },
-    {
-      "title": "North Carolina Chinese Lantern Festival at Koka Booth Amphitheatre",
       "url": "https://raleighparent.com/event/north-carolina-chinese-lantern-festival-on-dec-27-2026/",
       "venue": "Regency Park, Cary",
       "time_hint": "04:30 PM",
@@ -1034,6 +1034,20 @@
       ],
       "day_hint": "sun",
       "date_hint": "Dec 27"
+    },
+    {
+      "title": "North Carolina Chinese Lantern Festival at Koka Booth Amphitheatre",
+      "url": "https://raleighparent.com/event/north-carolina-chinese-lantern-festival-on-dec-28-2026/",
+      "venue": "Regency Park, Cary",
+      "time_hint": "04:30 PM",
+      "time_end": "",
+      "cost": "",
+      "source": "raleighparent",
+      "tags": [
+        "family"
+      ],
+      "day_hint": "mon",
+      "date_hint": "Dec 28"
     },
     {
       "title": "Sitting Still",
@@ -1090,6 +1104,20 @@
       ],
       "day_hint": "sat",
       "date_hint": "Jan 30"
+    },
+    {
+      "title": "Palm Springs Weekend + Martini Night",
+      "url": "https://raleighparent.com/event/palm-springs-weekend-martini-night-on-feb-2-2027/",
+      "venue": "The Rialto Theatre, Midtown Raleigh",
+      "time_hint": "06:15 PM",
+      "time_end": "",
+      "cost": "$20.90",
+      "source": "raleighparent",
+      "tags": [
+        "family"
+      ],
+      "day_hint": "tue",
+      "date_hint": "Feb 2"
     },
     {
       "title": "Twilight In Concert",
@@ -1233,7 +1261,7 @@
     },
     {
       "title": "FestiBull of Lights",
-      "url": "https://raleighparent.com/event/festibull-of-lights-on-dec-28-2026/",
+      "url": "https://raleighparent.com/event/festibull-of-lights-on-dec-29-2026/",
       "venue": "Durham Bulls Athletic Park, Durham",
       "time_hint": "05:30 PM",
       "time_end": "",
@@ -1242,8 +1270,22 @@
       "tags": [
         "family"
       ],
-      "day_hint": "mon",
-      "date_hint": "Dec 28"
+      "day_hint": "tue",
+      "date_hint": "Dec 29"
+    },
+    {
+      "title": "FestiBull of Lights",
+      "url": "https://raleighparent.com/event/festibull-of-lights-on-dec-30-2026/",
+      "venue": "Durham Bulls Athletic Park, Durham",
+      "time_hint": "05:30 PM",
+      "time_end": "",
+      "cost": "",
+      "source": "raleighparent",
+      "tags": [
+        "family"
+      ],
+      "day_hint": "wed",
+      "date_hint": "Dec 30"
     },
     {
       "title": "Teacher Workday Camp: Craft Sampler K-3rd Grade",
@@ -1328,20 +1370,6 @@
       ],
       "day_hint": "tue",
       "date_hint": "Feb 16"
-    },
-    {
-      "title": "North Carolina Chinese Lantern Festival at Koka Booth Amphitheatre",
-      "url": "https://raleighparent.com/event/north-carolina-chinese-lantern-festival-on-dec-28-2026/",
-      "venue": "Regency Park, Cary",
-      "time_hint": "04:30 PM",
-      "time_end": "",
-      "cost": "",
-      "source": "raleighparent",
-      "tags": [
-        "family"
-      ],
-      "day_hint": "mon",
-      "date_hint": "Dec 28"
     },
     {
       "title": "North Carolina Chinese Lantern Festival at Koka Booth Amphitheatre",
@@ -1516,20 +1544,6 @@
       "url": "https://raleighparent.com/event/north-carolina-chinese-lantern-festival-on-dec-30-2026/",
       "venue": "Regency Park, Cary",
       "time_hint": "04:30 PM",
-      "time_end": "",
-      "cost": "",
-      "source": "raleighparent",
-      "tags": [
-        "family"
-      ],
-      "day_hint": "wed",
-      "date_hint": "Dec 30"
-    },
-    {
-      "title": "FestiBull of Lights",
-      "url": "https://raleighparent.com/event/festibull-of-lights-on-dec-30-2026/",
-      "venue": "Durham Bulls Athletic Park, Durham",
-      "time_hint": "05:30 PM",
       "time_end": "",
       "cost": "",
       "source": "raleighparent",
@@ -1916,81 +1930,6 @@
       ],
       "day_hint": "mon",
       "date_hint": "Jun 21"
-    },
-    {
-      "title": "Big Air's Christmas Eve Special",
-      "url": "https://fun4raleighkids.com/calendar/eventdetail/197425/-/big-air-s-christmas-eve-special",
-      "venue": "6421 Hilburn Dr., Raleigh, NC  27613",
-      "time_hint": "10:00 am",
-      "time_end": "",
-      "cost": "$10 Admission",
-      "source": "fun4raleighkids",
-      "tags": [
-        "family"
-      ],
-      "day_hint": "thu",
-      "date_hint": "Dec 24",
-      "event_date": "2026-12-24"
-    },
-    {
-      "title": "Bussin' Pizza is Open Christmas Eve and Christmas Day",
-      "url": "https://fun4raleighkids.com/calendar/eventdetail/197415/-/bussin-pizza-is-open-christmas-eve-and-christmas-day",
-      "venue": "3209 Hillsborough St, Raleigh, NC  27607",
-      "time_hint": "10:30 am",
-      "time_end": "",
-      "cost": "See Menu",
-      "source": "fun4raleighkids",
-      "tags": [
-        "family"
-      ],
-      "day_hint": "thu",
-      "date_hint": "Dec 24",
-      "event_date": "2026-12-24"
-    },
-    {
-      "title": "Pints at the Playground at Glass Jug Downtown",
-      "url": "https://fun4raleighkids.com/calendar/eventdetail/191616/-/pints-at-the-playground-at-glass-jug-downtown",
-      "venue": "545 Foster Street, Suite 10, Durham, NC  27701",
-      "time_hint": "2:00 pm",
-      "time_end": "",
-      "cost": "Free Admission.  See Menu.",
-      "source": "fun4raleighkids",
-      "tags": [
-        "family"
-      ],
-      "day_hint": "thu",
-      "date_hint": "Dec 24",
-      "event_date": "2026-12-24"
-    },
-    {
-      "title": "*SOLD OUT* Christmas Eve/Christmas Prix-Fixe Dinner at The Carolina Inn",
-      "url": "https://fun4raleighkids.com/calendar/eventdetail/195693/-/sold-out-christmas-eve-christmas-prix-fixe-dinner-at-the-carolina-inn",
-      "venue": "Crossroads Barroom and Restaurant, 211 Pittsboro Street, Chapel Hill, NC 27516",
-      "time_hint": "5:00 pm",
-      "time_end": "",
-      "cost": "$100 per person (plus tax and service charge)",
-      "source": "fun4raleighkids",
-      "tags": [
-        "family"
-      ],
-      "day_hint": "thu",
-      "date_hint": "Dec 24",
-      "event_date": "2026-12-24"
-    },
-    {
-      "title": "Hayes Barton Baptist Church's Living Nativity",
-      "url": "https://fun4raleighkids.com/calendar/eventdetail/197285/-/hayes-barton-baptist-church-s-living-nativity",
-      "venue": "1800 Glenwood Avenue, Raleigh, NC 27608",
-      "time_hint": "7:00 pm",
-      "time_end": "",
-      "cost": "Free Admission",
-      "source": "fun4raleighkids",
-      "tags": [
-        "family"
-      ],
-      "day_hint": "thu",
-      "date_hint": "Dec 24",
-      "event_date": "2026-12-24"
     },
     {
       "title": "Bussin' Pizza is Open Christmas Eve and Christmas Day",
@@ -7993,6 +7932,51 @@
       "event_date": "2027-03-23"
     },
     {
+      "title": "Little Wild Ones  at White Deer Park",
+      "url": "https://fun4raleighkids.com/calendar/eventdetail/193910/-/little-wild-ones-at-white-deer-park",
+      "venue": "White Deer Park's Classroom, 2400 Aversboro Rd., Garner, NC 27529",
+      "time_hint": "10:00 am",
+      "time_end": "",
+      "cost": "Per Session:  $6 Resident.  $8 Non-Resident",
+      "source": "fun4raleighkids",
+      "tags": [
+        "family"
+      ],
+      "day_hint": "wed",
+      "date_hint": "Mar 24",
+      "event_date": "2027-03-24"
+    },
+    {
+      "title": "Little Wild Ones at White Deer Park",
+      "url": "https://fun4raleighkids.com/calendar/eventdetail/196549/-/little-wild-ones-at-white-deer-park",
+      "venue": "White Deer Park's Classroom, 2400 Aversboro Rd., Garner, NC 27529",
+      "time_hint": "10:00 am",
+      "time_end": "",
+      "cost": "Per Session:  $6 Resident.  $8 Non-Resident",
+      "source": "fun4raleighkids",
+      "tags": [
+        "family"
+      ],
+      "day_hint": "wed",
+      "date_hint": "Mar 24",
+      "event_date": "2027-03-24"
+    },
+    {
+      "title": "NC Museum of Natural Sciences Live Animal Feeding - Ocean Habitat",
+      "url": "https://fun4raleighkids.com/calendar/eventdetail/194669/-/nc-museum-of-natural-sciences-live-animal-feeding-ocean-habitat",
+      "venue": "11 West Jones Street, Raleigh, NC 27601",
+      "time_hint": "10:45 am",
+      "time_end": "",
+      "cost": "Free Admission",
+      "source": "fun4raleighkids",
+      "tags": [
+        "family"
+      ],
+      "day_hint": "wed",
+      "date_hint": "Mar 24",
+      "event_date": "2027-03-24"
+    },
+    {
       "title": "a",
       "url": "https://www.wake.gov/events/a",
       "venue": "",
@@ -10153,22 +10137,6 @@
       "event_date": "2027-01-06"
     },
     {
-      "title": "Christmas Holidays 2026",
-      "url": "https://raleighnc.gov/engage-city/events/christmas-holidays-2026",
-      "venue": "",
-      "city": "Raleigh",
-      "time_hint": "5:00 AM",
-      "time_end": "",
-      "cost": "",
-      "source": "raleighnc",
-      "tags": [
-        "city"
-      ],
-      "day_hint": "thu",
-      "date_hint": "Dec 24",
-      "event_date": "2026-12-24"
-    },
-    {
       "title": "Cancelled - Public Art and Design Board Meeting",
       "url": "https://raleighnc.gov/arts/events/cancelled-public-art-and-design-board-meeting",
       "venue": "",
@@ -11450,7 +11418,7 @@
     },
     {
       "title": "8:00 AM Fitness +",
-      "url": "https://www.hollyspringsnc.us/Calendar.aspx?EID=13473&month=12&year=2026&day=24&calType=0",
+      "url": "https://www.hollyspringsnc.us/Calendar.aspx?EID=13473&month=12&year=2026&day=25&calType=0",
       "venue": "W.E. Hunt Recreation Center",
       "time_hint": "8:00 AM",
       "time_end": "",
@@ -11466,7 +11434,7 @@
     },
     {
       "title": "9:00 AM Super Circuit",
-      "url": "https://www.hollyspringsnc.us/Calendar.aspx?EID=13573&month=12&year=2026&day=24&calType=0",
+      "url": "https://www.hollyspringsnc.us/Calendar.aspx?EID=13573&month=12&year=2026&day=25&calType=0",
       "venue": "W.E. Hunt Recreation Center",
       "time_hint": "9:00 AM",
       "time_end": "",
@@ -11482,7 +11450,7 @@
     },
     {
       "title": "11:00 AM Zumba: Low Impact",
-      "url": "https://www.hollyspringsnc.us/Calendar.aspx?EID=12603&month=12&year=2026&day=24&calType=0",
+      "url": "https://www.hollyspringsnc.us/Calendar.aspx?EID=12603&month=12&year=2026&day=25&calType=0",
       "venue": "W.E. Hunt Recreation Center",
       "time_hint": "11:00 AM",
       "time_end": "",
@@ -11498,7 +11466,7 @@
     },
     {
       "title": "12:00 PM Noon Yoga (Yin)",
-      "url": "https://www.hollyspringsnc.us/Calendar.aspx?EID=14037&month=12&year=2026&day=24&calType=0",
+      "url": "https://www.hollyspringsnc.us/Calendar.aspx?EID=14037&month=12&year=2026&day=25&calType=0",
       "venue": "W.E. Hunt Recreation Center",
       "time_hint": "12:00 PM",
       "time_end": "",
@@ -11514,7 +11482,7 @@
     },
     {
       "title": "9:00 AM Zumba+LIFT",
-      "url": "https://www.hollyspringsnc.us/Calendar.aspx?EID=13990&month=12&year=2026&day=24&calType=0",
+      "url": "https://www.hollyspringsnc.us/Calendar.aspx?EID=13990&month=12&year=2026&day=25&calType=0",
       "venue": "W.E. Hunt Recreation Center",
       "time_hint": "9:00 AM",
       "time_end": "",
@@ -11530,7 +11498,7 @@
     },
     {
       "title": "10:00 AM Gentle Yoga",
-      "url": "https://www.hollyspringsnc.us/Calendar.aspx?EID=13079&month=12&year=2026&day=24&calType=0",
+      "url": "https://www.hollyspringsnc.us/Calendar.aspx?EID=13079&month=12&year=2026&day=25&calType=0",
       "venue": "W.E. Hunt Recreation Center",
       "time_hint": "10:00 AM",
       "time_end": "",
@@ -11546,7 +11514,7 @@
     },
     {
       "title": "12:00 PM Noon Bootcamp (Power Hour)",
-      "url": "https://www.hollyspringsnc.us/Calendar.aspx?EID=13187&month=12&year=2026&day=24&calType=0",
+      "url": "https://www.hollyspringsnc.us/Calendar.aspx?EID=13187&month=12&year=2026&day=25&calType=0",
       "venue": "W.E. Hunt Recreation Center",
       "time_hint": "12:00 PM",
       "time_end": "",
@@ -11562,7 +11530,7 @@
     },
     {
       "title": "5:00 PM Stride & Strength",
-      "url": "https://www.hollyspringsnc.us/Calendar.aspx?EID=15173&month=12&year=2026&day=24&calType=0",
+      "url": "https://www.hollyspringsnc.us/Calendar.aspx?EID=15173&month=12&year=2026&day=25&calType=0",
       "venue": "W.E. Hunt Recreation Center",
       "time_hint": "5:00 PM",
       "time_end": "",
@@ -11578,7 +11546,7 @@
     },
     {
       "title": "6:00 PM Gentle Yoga",
-      "url": "https://www.hollyspringsnc.us/Calendar.aspx?EID=13398&month=12&year=2026&day=24&calType=0",
+      "url": "https://www.hollyspringsnc.us/Calendar.aspx?EID=13398&month=12&year=2026&day=25&calType=0",
       "venue": "Event Location",
       "time_hint": "6:00 PM",
       "time_end": "",
@@ -11594,7 +11562,7 @@
     },
     {
       "title": "5:15 AM Level Up",
-      "url": "https://www.hollyspringsnc.us/Calendar.aspx?EID=15228&month=12&year=2026&day=24&calType=0",
+      "url": "https://www.hollyspringsnc.us/Calendar.aspx?EID=15228&month=12&year=2026&day=25&calType=0",
       "venue": "W.E. Hunt Recreation Center",
       "time_hint": "5:15 AM",
       "time_end": "",
@@ -11610,7 +11578,7 @@
     },
     {
       "title": "8:00 AM Fitness +",
-      "url": "https://www.hollyspringsnc.us/Calendar.aspx?EID=13638&month=12&year=2026&day=24&calType=0",
+      "url": "https://www.hollyspringsnc.us/Calendar.aspx?EID=13638&month=12&year=2026&day=25&calType=0",
       "venue": "W.E. Hunt Recreation Center",
       "time_hint": "8:00 AM",
       "time_end": "",
@@ -11626,7 +11594,7 @@
     },
     {
       "title": "9:00 AM Super Circuit",
-      "url": "https://www.hollyspringsnc.us/Calendar.aspx?EID=13574&month=12&year=2026&day=24&calType=0",
+      "url": "https://www.hollyspringsnc.us/Calendar.aspx?EID=13574&month=12&year=2026&day=25&calType=0",
       "venue": "W.E. Hunt Recreation Center",
       "time_hint": "9:00 AM",
       "time_end": "",
@@ -11642,7 +11610,7 @@
     },
     {
       "title": "9:00 AM Tone & Sculpt",
-      "url": "https://www.hollyspringsnc.us/Calendar.aspx?EID=16779&month=12&year=2026&day=24&calType=0",
+      "url": "https://www.hollyspringsnc.us/Calendar.aspx?EID=16779&month=12&year=2026&day=25&calType=0",
       "venue": "W.E. Hunt Recreation Center",
       "time_hint": "9:00 AM",
       "time_end": "",
@@ -11658,7 +11626,7 @@
     },
     {
       "title": "12:00 PM Noon Yoga",
-      "url": "https://www.hollyspringsnc.us/Calendar.aspx?EID=16020&month=12&year=2026&day=24&calType=0",
+      "url": "https://www.hollyspringsnc.us/Calendar.aspx?EID=16020&month=12&year=2026&day=25&calType=0",
       "venue": "W.E. Hunt Recreation Center",
       "time_hint": "12:00 PM",
       "time_end": "",
@@ -11674,7 +11642,7 @@
     },
     {
       "title": "5:30 PM Zumba",
-      "url": "https://www.hollyspringsnc.us/Calendar.aspx?EID=12441&month=12&year=2026&day=24&calType=0",
+      "url": "https://www.hollyspringsnc.us/Calendar.aspx?EID=12441&month=12&year=2026&day=25&calType=0",
       "venue": "W.E. Hunt Recreation Center",
       "time_hint": "5:30 PM",
       "time_end": "",
@@ -11722,7 +11690,7 @@
     },
     {
       "title": "Free Children's Movies at the Holly Springs Cultural Center",
-      "url": "https://www.hollyspringsnc.us/Calendar.aspx?EID=15999&month=12&year=2026&day=24&calType=0",
+      "url": "https://www.hollyspringsnc.us/Calendar.aspx?EID=15999&month=12&year=2026&day=25&calType=0",
       "venue": "Holly Springs Cultural Center",
       "time_hint": "10:00 AM",
       "time_end": "",
@@ -11751,22 +11719,6 @@
       "day_hint": "tue",
       "date_hint": "Dec 29",
       "event_date": "2026-12-29"
-    },
-    {
-      "title": "Christmas Holiday (Observed)",
-      "url": "https://www.hollyspringsnc.us/1706",
-      "venue": "Event Location",
-      "time_hint": "12:00 AM",
-      "time_end": "",
-      "cost": "",
-      "source": "hollysprings",
-      "city": "Holly Springs",
-      "tags": [
-        "Town Holidays"
-      ],
-      "day_hint": "thu",
-      "date_hint": "Dec 24",
-      "event_date": "2026-12-24"
     },
     {
       "title": "Christmas Holiday (Observed)",
@@ -21641,6 +21593,134 @@
       "event_date": "2027-03-24"
     },
     {
+      "title": "Yoga Flow for All",
+      "url": "https://www.hollyspringsnc.us/Calendar.aspx?EID=16587&month=3&year=2027&day=25&calType=0",
+      "venue": "W.E. Hunt Recreation Center",
+      "time_hint": "9:00 AM",
+      "time_end": "10:00 AM",
+      "cost": "",
+      "source": "hollysprings",
+      "city": "Holly Springs",
+      "tags": [
+        "Fitness Calendar"
+      ],
+      "day_hint": "thu",
+      "date_hint": "Mar 25",
+      "event_date": "2027-03-25"
+    },
+    {
+      "title": "Cardio & Strength Intervals",
+      "url": "https://www.hollyspringsnc.us/Calendar.aspx?EID=15508&month=3&year=2027&day=25&calType=0",
+      "venue": "W.E. Hunt Recreation Center",
+      "time_hint": "10:00 AM",
+      "time_end": "11:00 AM",
+      "cost": "",
+      "source": "hollysprings",
+      "city": "Holly Springs",
+      "tags": [
+        "Fitness Calendar"
+      ],
+      "day_hint": "thu",
+      "date_hint": "Mar 25",
+      "event_date": "2027-03-25"
+    },
+    {
+      "title": "Strength & Stretch",
+      "url": "https://www.hollyspringsnc.us/Calendar.aspx?EID=15615&month=3&year=2027&day=25&calType=0",
+      "venue": "W.E. Hunt Recreation Center",
+      "time_hint": "11:00 AM",
+      "time_end": "12:00 PM",
+      "cost": "",
+      "source": "hollysprings",
+      "city": "Holly Springs",
+      "tags": [
+        "Fitness Calendar"
+      ],
+      "day_hint": "thu",
+      "date_hint": "Mar 25",
+      "event_date": "2027-03-25"
+    },
+    {
+      "title": "Yoga with Weights",
+      "url": "https://www.hollyspringsnc.us/Calendar.aspx?EID=10345&month=3&year=2027&day=25&calType=0",
+      "venue": "W.E. Hunt Recreation Center",
+      "time_hint": "6:00 PM",
+      "time_end": "7:00 PM",
+      "cost": "",
+      "source": "hollysprings",
+      "city": "Holly Springs",
+      "tags": [
+        "Fitness Calendar"
+      ],
+      "day_hint": "thu",
+      "date_hint": "Mar 25",
+      "event_date": "2027-03-25"
+    },
+    {
+      "title": "Horseshoes Club, 9A-10:30A, Womble Park",
+      "url": "https://www.hollyspringsnc.us/Calendar.aspx?EID=14355&month=3&year=2027&day=25&calType=0",
+      "venue": "Womble Park Horseshoe Pits",
+      "time_hint": "9:00 AM",
+      "time_end": "10:30 AM",
+      "cost": "",
+      "source": "hollysprings",
+      "city": "Holly Springs",
+      "tags": [
+        "Senior Programming"
+      ],
+      "day_hint": "thu",
+      "date_hint": "Mar 25",
+      "event_date": "2027-03-25"
+    },
+    {
+      "title": "Senior Walking Club, 9-9:45A, Hunt Center",
+      "url": "https://www.hollyspringsnc.us/Calendar.aspx?EID=14412&month=3&year=2027&day=25&calType=0",
+      "venue": "W.E. Hunt Recreation Center\r\nWalking Track",
+      "time_hint": "9:00 AM",
+      "time_end": "9:45 AM",
+      "cost": "",
+      "source": "hollysprings",
+      "city": "Holly Springs",
+      "tags": [
+        "Senior Programming"
+      ],
+      "day_hint": "thu",
+      "date_hint": "Mar 25",
+      "event_date": "2027-03-25"
+    },
+    {
+      "title": "Fit Advantage, 10A-10:45A, Hunt Center",
+      "url": "https://www.hollyspringsnc.us/Calendar.aspx?EID=16262&month=3&year=2027&day=25&calType=0",
+      "venue": "W.E. Hunt Recreation Center",
+      "time_hint": "10:00 AM",
+      "time_end": "10:45 AM",
+      "cost": "",
+      "source": "hollysprings",
+      "city": "Holly Springs",
+      "tags": [
+        "Senior Programming"
+      ],
+      "day_hint": "thu",
+      "date_hint": "Mar 25",
+      "event_date": "2027-03-25"
+    },
+    {
+      "title": "Hand and Foot, 1-4P Cultural Center",
+      "url": "https://www.hollyspringsnc.us/Calendar.aspx?EID=16496&month=3&year=2027&day=25&calType=0",
+      "venue": "Cultural Center | Carolina Room",
+      "time_hint": "1:00 PM",
+      "time_end": "4:00 PM",
+      "cost": "",
+      "source": "hollysprings",
+      "city": "Holly Springs",
+      "tags": [
+        "Senior Programming"
+      ],
+      "day_hint": "thu",
+      "date_hint": "Mar 25",
+      "event_date": "2027-03-25"
+    },
+    {
       "title": "Fitness +",
       "url": "https://www.hollyspringsnc.us/Calendar.aspx?EID=13473&month=12&year=2026&day=28&calType=0",
       "venue": "W.E. Hunt Recreation Center",
@@ -21881,24 +21961,8 @@
       "event_date": "2026-12-30"
     },
     {
-      "title": "Christmas Holiday Observed (Solid Waste Schedule Delayed)",
-      "url": "https://www.apexnc.org/Calendar.aspx?EID=4620&month=12&year=2026&day=24&calType=0",
-      "venue": "Event Location",
-      "time_hint": "12:00 AM",
-      "time_end": "",
-      "cost": "",
-      "source": "apex",
-      "city": "Apex",
-      "tags": [
-        "Holidays"
-      ],
-      "day_hint": "thu",
-      "date_hint": "Dec 24",
-      "event_date": "2026-12-24"
-    },
-    {
       "title": "Christmas Holiday Observed (No Changes to Trash / Recycling)",
-      "url": "https://www.apexnc.org/Calendar.aspx?EID=4621&month=12&year=2026&day=24&calType=0",
+      "url": "https://www.apexnc.org/Calendar.aspx?EID=4621&month=12&year=2026&day=25&calType=0",
       "venue": "Event Location",
       "time_hint": "12:00 AM",
       "time_end": "",
@@ -22554,22 +22618,6 @@
     },
     {
       "title": "Christmas Holiday Observed (Solid Waste Schedule Delayed)",
-      "url": "https://www.apexnc.org/Calendar.aspx?EID=4620&month=12&year=2026&day=24&calType=0",
-      "venue": "",
-      "time_hint": "",
-      "time_end": "",
-      "cost": "",
-      "source": "apex",
-      "city": "Apex",
-      "tags": [
-        "Holidays"
-      ],
-      "day_hint": "thu",
-      "date_hint": "Dec 24",
-      "event_date": "2026-12-24"
-    },
-    {
-      "title": "Christmas Holiday Observed (Solid Waste Schedule Delayed)",
       "url": "https://www.apexnc.org/Calendar.aspx?EID=4620&month=12&year=2026&day=25&calType=0",
       "venue": "",
       "time_hint": "",
@@ -22890,22 +22938,6 @@
     },
     {
       "title": "Closed for Christmas",
-      "url": "https://www.fuquay-varina.org/Calendar.aspx?EID=9372&month=12&year=2026&day=24&calType=0",
-      "venue": "",
-      "time_hint": "8:00 AM",
-      "time_end": "5:00 PM",
-      "cost": "",
-      "source": "fuquayvarina",
-      "city": "Fuquay-Varina",
-      "tags": [
-        "Main Calendar"
-      ],
-      "day_hint": "thu",
-      "date_hint": "Dec 24",
-      "event_date": "2026-12-24"
-    },
-    {
-      "title": "Closed for Christmas",
       "url": "https://www.fuquay-varina.org/Calendar.aspx?EID=9557&month=12&year=2026&day=25&calType=0",
       "venue": "",
       "time_hint": "8:00 AM",
@@ -22938,7 +22970,7 @@
     },
     {
       "title": "Kwanzaa Celebration",
-      "url": "https://www.carrboronc.gov/Calendar.aspx?EID=9592&month=12&year=2026&day=24&calType=0",
+      "url": "https://www.carrboronc.gov/Calendar.aspx?EID=9592&month=12&year=2026&day=25&calType=0",
       "venue": "Drakeford Library Complex",
       "time_hint": "4:00 PM",
       "time_end": "",
@@ -22953,24 +22985,8 @@
       "event_date": "2026-12-27"
     },
     {
-      "title": "Library Closed",
-      "url": "https://www.townofclaytonnc.org/Calendar.aspx?EID=2670&month=12&year=2026&day=24&calType=0",
-      "venue": "Hocutt-Ellington Memorial Library",
-      "time_hint": "12:00 AM",
-      "time_end": "",
-      "cost": "",
-      "source": "clayton",
-      "city": "Clayton",
-      "tags": [
-        "Library"
-      ],
-      "day_hint": "thu",
-      "date_hint": "Dec 24",
-      "event_date": "2026-12-24"
-    },
-    {
       "title": "Library Closing at 5pm",
-      "url": "https://www.townofclaytonnc.org/Calendar.aspx?EID=2671&month=12&year=2026&day=24&calType=0",
+      "url": "https://www.townofclaytonnc.org/Calendar.aspx?EID=2671&month=12&year=2026&day=25&calType=0",
       "venue": "Hocutt-Ellington Memorial Library",
       "time_hint": "5:00 PM",
       "time_end": "",
@@ -22986,7 +23002,7 @@
     },
     {
       "title": "Toddler Read & Play | Registration Required",
-      "url": "https://www.townofclaytonnc.org/Calendar.aspx?EID=2580&month=12&year=2026&day=24&calType=0",
+      "url": "https://www.townofclaytonnc.org/Calendar.aspx?EID=2580&month=12&year=2026&day=25&calType=0",
       "venue": "Hocutt-Ellington Memorial Library",
       "time_hint": "10:30 AM",
       "time_end": "",
@@ -23002,7 +23018,7 @@
     },
     {
       "title": "Preschool Read & Play | Registration Required",
-      "url": "https://www.townofclaytonnc.org/Calendar.aspx?EID=2608&month=12&year=2026&day=24&calType=0",
+      "url": "https://www.townofclaytonnc.org/Calendar.aspx?EID=2608&month=12&year=2026&day=25&calType=0",
       "venue": "Hocutt-Ellington Memorial Library",
       "time_hint": "10:30 AM",
       "time_end": "",
@@ -23015,72 +23031,6 @@
       "day_hint": "wed",
       "date_hint": "Dec 30",
       "event_date": "2026-12-30"
-    },
-    {
-      "title": "Town of Clayton Closed in Observance of Christmas Holiday",
-      "url": "https://www.townofclaytonnc.org/Calendar.aspx?EID=2852&month=12&year=2026&day=24&calType=0",
-      "venue": "Event Location",
-      "time_hint": "12:00 AM",
-      "time_end": "",
-      "cost": "",
-      "source": "clayton",
-      "city": "Clayton",
-      "tags": [
-        "TOWN OF CLAYTON HOLIDAY SCHEDULE"
-      ],
-      "day_hint": "thu",
-      "date_hint": "Dec 24",
-      "event_date": "2026-12-24"
-    },
-    {
-      "title": "Marbles is Closed",
-      "url": "https://marbleskidsmuseum.org/event/48819/",
-      "venue": "",
-      "time_hint": "4:00 AM",
-      "time_end": "3:59 AM",
-      "cost": "",
-      "source": "marbles",
-      "city": "",
-      "tags": [],
-      "day_hint": "thu",
-      "date_hint": "Dec 24",
-      "event_date": "2026-12-24"
-    },
-    {
-      "title": "The Polar Express 3D",
-      "url": "https://marbleskidsmuseum.org/event/49105/",
-      "venue": "",
-      "time_hint": "12:30 PM",
-      "time_end": "2:10 PM",
-      "cost": "",
-      "source": "marbles",
-      "city": "",
-      "tags": [
-        "3D",
-        "IMAX",
-        "IMAX Feature"
-      ],
-      "day_hint": "thu",
-      "date_hint": "Dec 24",
-      "event_date": "2026-12-24"
-    },
-    {
-      "title": "Dune: Part Three",
-      "url": "https://marbleskidsmuseum.org/event/47904/",
-      "venue": "",
-      "time_hint": "3:00 PM",
-      "time_end": "5:20 PM",
-      "cost": "",
-      "source": "marbles",
-      "city": "",
-      "tags": [
-        "2D",
-        "IMAX",
-        "IMAX Feature"
-      ],
-      "day_hint": "thu",
-      "date_hint": "Dec 24",
-      "event_date": "2026-12-24"
     },
     {
       "title": "Marbles is Closed",
@@ -25147,6 +25097,22 @@
       "day_hint": "thu",
       "date_hint": "Jan 14",
       "event_date": "2027-01-14"
+    },
+    {
+      "title": "Museum Admission",
+      "url": "https://marbleskidsmuseum.org/event/48925/",
+      "venue": "",
+      "time_hint": "4:00 AM",
+      "time_end": "3:59 AM",
+      "cost": "",
+      "source": "marbles",
+      "city": "",
+      "tags": [
+        "Museum Admission"
+      ],
+      "day_hint": "fri",
+      "date_hint": "Jan 15",
+      "event_date": "2027-01-15"
     },
     {
       "title": "School’s Out Camp",
@@ -27387,6 +27353,22 @@
       "day_hint": "tue",
       "date_hint": "Mar 23",
       "event_date": "2027-03-23"
+    },
+    {
+      "title": "Mosses of Duke Forest",
+      "url": "https://gardens.duke.edu/event/mosses-of-duke-forest/",
+      "venue": "Duke Forest",
+      "time_hint": "10:00 AM",
+      "time_end": "12:00 PM",
+      "cost": "$26",
+      "source": "dukegardens",
+      "city": "",
+      "tags": [
+        "Adult Programs"
+      ],
+      "day_hint": "thu",
+      "date_hint": "Mar 25",
+      "event_date": "2027-03-25"
     }
   ]
 }
