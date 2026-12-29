@@ -124,6 +124,13 @@ def _time_minutes(value):
     return hour * 60 + int(m.group(2) or 0)
 
 
+def _fmt_clock(hour, minute, ampm):
+    h = int(hour) % 12
+    if h == 0:
+        h = 12
+    return f"{h}:{minute or '00'} {str(ampm).upper()}"
+
+
 def _https_url(value, base=""):
     value = (value or "").strip()
     if not value:
@@ -515,8 +522,21 @@ def scrape_raleigh_api():
             continue
         try:
             dt = datetime.fromisoformat(start_str.replace("Z", "+00:00"))
+            if dt.tzinfo is None:
+                dt = dt.replace(tzinfo=timezone.utc)
+            dt = dt.astimezone(ET)
         except Exception:
             continue
+        end_str = e.get("end", "")
+        dt_end = None
+        if end_str:
+            try:
+                dt_end = datetime.fromisoformat(end_str.replace("Z", "+00:00"))
+                if dt_end.tzinfo is None:
+                    dt_end = dt_end.replace(tzinfo=timezone.utc)
+                dt_end = dt_end.astimezone(ET)
+            except Exception:
+                dt_end = None
         event_date = dt.date()
         if not _day_in_range(event_date, start_date, end_date):
             continue
@@ -526,7 +546,7 @@ def scrape_raleigh_api():
             "venue": "",
             "city": "Raleigh",
             "time_hint": dt.strftime("%I:%M %p").lstrip("0") if (dt.hour or dt.minute) else "",
-            "time_end": "",
+            "time_end": dt_end.strftime("%I:%M %p").lstrip("0") if dt_end and (dt_end.hour or dt_end.minute) else "",
             "cost": "",
             "source": "raleighnc",
             "tags": ["city"],
@@ -682,6 +702,18 @@ def scrape_civicplus(source_name, base, city, months_ahead=3):
             s = get(e["url"])
         except Exception:
             continue
+        header_txt = " ".join(
+            el.parent.get_text(" ", strip=True)
+            for el in s.select(".specificDetailHeader")
+            if "Time:" in el.get_text(" ", strip=True))
+        if not header_txt:
+            header_txt = s.get_text(" ", strip=True)
+        tm = re.search(r"Time:\s*(\d{1,2}:\d{2}\s*[AP]M)\s*[-–—]\s*(\d{1,2}:\d{2}\s*[AP]M)", header_txt)
+        if tm:
+            if not e.get("time_hint"):
+                e["time_hint"] = tm.group(1)
+            if not e.get("time_end"):
+                e["time_end"] = tm.group(2)
         desc_el = s.select_one('[itemprop="description"]')
         desc = clean_text(desc_el.get_text(" ", strip=True)) if desc_el else ""
         if not desc:
@@ -814,10 +846,13 @@ def scrape_tec(source_name, base, per_page=50):
     events = _dedupe_raw(events)
     cache = {}
     for e in events:
-        if e.get("description"):
+        needs_time = (source_name == "marbles"
+                      and "school" in e.get("title", "").lower()
+                      and "camp" in e.get("title", "").lower())
+        if e.get("description") and not needs_time:
             _store_cache(e, cache)
             continue
-        if _apply_cached(e, cache):
+        if not needs_time and _apply_cached(e, cache):
             continue
         if not e.get("url") or not _detail_budget("tec"):
             continue
@@ -825,6 +860,15 @@ def scrape_tec(source_name, base, per_page=50):
             s = get(e["url"])
         except Exception:
             continue
+        if needs_time:
+            txt = s.get_text(" ", strip=True)
+            tm = re.search(
+                r"Ages?\s+\d+\s*[-–—]\s*\d+\s*"
+                r"(\d{1,2})(?::(\d{2}))?\s*(am|pm)\s*[-–—]\s*"
+                r"(\d{1,2})(?::(\d{2}))?\s*(am|pm)", txt, re.I)
+            if tm:
+                e["time_hint"] = _fmt_clock(tm.group(1), tm.group(2), tm.group(3))
+                e["time_end"] = _fmt_clock(tm.group(4), tm.group(5), tm.group(6))
         desc = _meta(s, 'meta[name="description"]', 'meta[property="og:description"]')
         if source_name == "ncartmuseum":
             content = s.select_one(".entry-content")
@@ -858,7 +902,7 @@ def scrape_tec(source_name, base, per_page=50):
                     break
             if paras:
                 desc = " ".join(paras)
-        if desc:
+        if desc and not e.get("description"):
             e["description"] = clean_description(desc)
         img = _meta(s, 'meta[property="og:image"]', 'meta[name="twitter:image"]')
         if img and not e.get("image"):
@@ -908,8 +952,18 @@ def scrape_naturalsciences():
                     break
             if paras:
                 desc = " ".join(paras)
-        dm = re.search(r"(\w+day),?\s+(\w+)\s+(\d{1,2}),\s+(\d{4})", txt)
-        tm = re.search(r"(\d{1,2}:\d{2}\s*[ap]m)(?:\s*-\s*(\d{1,2}:\d{2}\s*[ap]m))?", txt, re.I)
+        info_items = [clean_text(el.get_text(" ", strip=True)) for el in s.select(".info-content-item")]
+        dm = None
+        tm = None
+        for item in info_items:
+            if not dm:
+                dm = re.search(r"(\w+day),?\s+(\w+)\s+(\d{1,2}),\s+(\d{4})", item)
+            if not tm:
+                tm = re.search(r"(\d{1,2}:\d{2}\s*[ap]m)(?:\s*-\s*(\d{1,2}:\d{2}\s*[ap]m))?", item, re.I)
+        if not dm:
+            dm = re.search(r"(\w+day),?\s+(\w+)\s+(\d{1,2}),\s+(\d{4})", txt)
+        if not tm:
+            tm = re.search(r"(\d{1,2}:\d{2}\s*[ap]m)(?:\s*-\s*(\d{1,2}:\d{2}\s*[ap]m))?", txt, re.I)
         if not dm:
             continue
         mon = {"january": 1, "february": 2, "march": 3, "april": 4,
@@ -1265,6 +1319,7 @@ def scrape_dixpark():
     events = _dedupe_raw(events)
     events.sort(key=lambda e: e.get("event_date", "9999"))
     cache = {}
+    extra_events = []
     for e in events:
         if _apply_cached(e, cache):
             continue
@@ -1291,7 +1346,43 @@ def scrape_dixpark():
             ages = extract_ages(" ".join([e["title"], e.get("description", "")]))
             if ages:
                 e["ages"] = ages
+        series = re.search(r"All Dates in this Series\s+(.+?)\s+To Top", txt)
+        if series:
+            for sm in re.finditer(
+                    r"(January|February|March|April|May|June|July|August|September|October|November|December)"
+                    r"\s+(\d{1,2})\s+(\d{1,2}:\d{2}\s*[AP]M)\s*-\s*(\d{1,2}:\d{2}\s*[AP]M)",
+                    series.group(1)):
+                mon = {"january": 1, "february": 2, "march": 3, "april": 4,
+                       "may": 5, "june": 6, "july": 7, "august": 8,
+                       "september": 9, "october": 10, "november": 11,
+                       "december": 12}[sm.group(1).lower()]
+                year = int(e["event_date"][:4])
+                try:
+                    d = date(year, mon, int(sm.group(2)))
+                except ValueError:
+                    continue
+                if d < start_date:
+                    try:
+                        d = date(year + 1, mon, int(sm.group(2)))
+                    except ValueError:
+                        continue
+                if not _day_in_range(d, start_date, end_date):
+                    continue
+                if d.isoformat() == e["event_date"] and sm.group(3) == e.get("time_hint", ""):
+                    continue
+                extra = dict(e)
+                extra["event_date"] = d.isoformat()
+                extra["day_hint"] = d.strftime("%a").lower()[:3]
+                extra["date_hint"] = _date_hint(d)
+                extra["time_hint"] = sm.group(3)
+                extra["time_end"] = sm.group(4)
+                extra["tags"] = list(e.get("tags", []))
+                extra_events.append(extra)
         _store_cache(e, cache)
+    if extra_events:
+        events.extend(extra_events)
+        events = _dedupe_raw(events)
+        events.sort(key=lambda e: e.get("event_date", "9999"))
     return events
 
 
@@ -1375,6 +1466,20 @@ def scrape_dpac():
     return events
 
 
+def _rlt_show_time(show_times, d):
+    wd = d.strftime("%A")
+    weekdays = "Monday|Tuesday|Wednesday|Thursday|Friday|Saturday|Sunday"
+    pattern = (rf"\b{wd}s?\b(?:\s*,\s*(?:and\s+)?(?:{weekdays})s?)*"
+               rf"\s*(?:at\s*)?([0-9][0-9:apm\s,&]*)")
+    m = re.search(pattern, show_times, re.I)
+    if not m:
+        return ""
+    tm = re.search(r"(\d{1,2})(?::(\d{2}))?\s*([ap]m)", m.group(1), re.I)
+    if not tm:
+        return ""
+    return _fmt_clock(tm.group(1), tm.group(2), tm.group(3))
+
+
 def scrape_raleighlittletheatre():
     """Raleigh Little Theatre shows listing (one request, crawl-delay respected)."""
     events = []
@@ -1411,6 +1516,17 @@ def scrape_raleighlittletheatre():
         event_date = max(d0, start_date)
         if not _day_in_range(event_date, start_date, end_date):
             continue
+        time_hint = ""
+        try:
+            detail = get(href)
+            detail_txt = detail.get_text(" ", strip=True)
+            sm = re.search(
+                r"Show Times:\s*(.+?)\s*(?:Audio Description:|Sensory-Friendly:|Single Ticket|$)",
+                detail_txt)
+            if sm:
+                time_hint = _rlt_show_time(sm.group(1), d0)
+        except Exception:
+            pass
         desc = clean_text(txt)
         desc = re.sub(r"^.*?\d{1,2}\s*-\s*\w+\s+\d{1,2},\s*\d{4}\s*", "", desc)
         image = ""
@@ -1424,7 +1540,7 @@ def scrape_raleighlittletheatre():
             "url": href,
             "venue": "Raleigh Little Theatre",
             "city": "Raleigh",
-            "time_hint": "",
+            "time_hint": time_hint,
             "time_end": "",
             "cost": "",
             "source": "raleighlittletheatre",

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T00:59:52-05:00",
+  "generated_at": "2026-12-29T01:27:45-05:00",
   "weekend": {
     "fri": "2027-01-01",
     "sat": "2027-01-02",
@@ -168,8 +168,8 @@
       "title": "Live Animal Feeding: Lobster",
       "days": [],
       "date": "2026-12-29",
-      "start": "10:00 AM",
-      "end": "",
+      "start": "1:30 PM",
+      "end": "1:45 PM",
       "venue": "NC Museum of Natural Sciences",
       "city": "Raleigh",
       "cost": "",
@@ -189,7 +189,7 @@
       "image": "",
       "category": "nature",
       "ages": "",
-      "popularity_score": 50,
+      "popularity_score": 44,
       "rank_score": 61,
       "rank_reasons": [
         "Animals"
@@ -304,7 +304,7 @@
       "days": [],
       "date": "2026-12-29",
       "start": "9:00 AM",
-      "end": "6:00 PM",
+      "end": "5:00 PM",
       "venue": "Marbles Kids Museum",
       "city": "Raleigh",
       "cost": "",
@@ -438,12 +438,12 @@
       "days": [],
       "date": "2026-12-29",
       "start": "10:30 AM",
-      "end": "",
+      "end": "11:30 AM",
       "venue": "Hocutt-Ellington Memorial Library",
       "city": "Clayton",
       "cost": "",
       "cost_condition": "",
-      "url": "https://www.townofclaytonnc.org/Calendar.aspx?EID=2580&month=12&year=2026&day=28&calType=0",
+      "url": "https://www.townofclaytonnc.org/Calendar.aspx?EID=2580&month=12&year=2026&day=29&calType=0",
       "source": "clayton",
       "indoor": true,
       "family_score": 70,
@@ -456,7 +456,7 @@
       "image": "https://www.claytonnc.gov/ImageRepository/Document?documentID=7834",
       "category": "play",
       "ages": "Toddlers",
-      "popularity_score": 26,
+      "popularity_score": 20,
       "rank_score": 51,
       "rank_reasons": [
         "Hands-on"
@@ -853,40 +853,6 @@
       "editor_pick": false
     },
     {
-      "id": "live-animal-feeding-ocean-habitat",
-      "title": "Live Animal Feeding: Lobster",
-      "days": [],
-      "date": "2026-12-30",
-      "start": "10:00 AM",
-      "end": "",
-      "venue": "NC Museum of Natural Sciences",
-      "city": "Raleigh",
-      "cost": "",
-      "cost_condition": "",
-      "url": "https://naturalsciences.org/calendar/event/live-animal-feeding-ocean-habitat-30",
-      "source": "naturalsciences",
-      "indoor": true,
-      "family_score": 69,
-      "why": "Join us for a live feeding of the marine life in the Our Changing Oceans aquarium and meet our Living Collections staff.",
-      "tags": [
-        "animals",
-        "indoor",
-        "museum",
-        "science"
-      ],
-      "description": "Join us for a live feeding of the marine life in the Our Changing Oceans aquarium and meet our Living Collections staff. Species currently in our 10,000-gallon aquarium include angelfish, tangs, grunts and balloonfish.",
-      "image": "",
-      "category": "nature",
-      "ages": "",
-      "popularity_score": 50,
-      "rank_score": 61,
-      "rank_reasons": [
-        "Animals"
-      ],
-      "recurring": false,
-      "editor_pick": false
-    },
-    {
       "id": "children-s-scavenger-hunt-north-regional",
       "title": "Children's Scavenger Hunt @ North Regional",
       "days": [],
@@ -915,6 +881,40 @@
       "popularity_score": 36,
       "rank_score": 61,
       "rank_reasons": [],
+      "recurring": false,
+      "editor_pick": false
+    },
+    {
+      "id": "live-animal-feeding-ocean-habitat",
+      "title": "Live Animal Feeding – Ocean Habitat",
+      "days": [],
+      "date": "2026-12-30",
+      "start": "10:45 AM",
+      "end": "11:00 AM",
+      "venue": "NC Museum of Natural Sciences",
+      "city": "Raleigh",
+      "cost": "",
+      "cost_condition": "",
+      "url": "https://naturalsciences.org/calendar/event/live-animal-feeding-ocean-habitat-30",
+      "source": "naturalsciences",
+      "indoor": true,
+      "family_score": 69,
+      "why": "Join us for a live feeding of the marine life in the Our Changing Oceans aquarium and meet our Living Collections staff.",
+      "tags": [
+        "animals",
+        "indoor",
+        "museum",
+        "science"
+      ],
+      "description": "Join us for a live feeding of the marine life in the Our Changing Oceans aquarium and meet our Living Collections staff. Species currently in our 10,000-gallon aquarium include angelfish, tangs, grunts and balloonfish.",
+      "image": "",
+      "category": "nature",
+      "ages": "",
+      "popularity_score": 44,
+      "rank_score": 61,
+      "rank_reasons": [
+        "Animals"
+      ],
       "recurring": false,
       "editor_pick": false
     },
@@ -958,7 +958,7 @@
       "days": [],
       "date": "2026-12-30",
       "start": "9:00 AM",
-      "end": "6:00 PM",
+      "end": "5:00 PM",
       "venue": "Marbles Kids Museum",
       "city": "Raleigh",
       "cost": "",
@@ -1086,16 +1086,16 @@
     },
     {
       "id": "preschool-read-play-registration-required",
-      "title": "Toddler Read & Play | Registration Required",
+      "title": "Preschool Read & Play | Registration Required",
       "days": [],
       "date": "2026-12-30",
       "start": "10:30 AM",
-      "end": "",
+      "end": "11:30 AM",
       "venue": "Hocutt-Ellington Memorial Library",
       "city": "Clayton",
       "cost": "",
       "cost_condition": "",
-      "url": "https://www.townofclaytonnc.org/Calendar.aspx?EID=2608&month=12&year=2026&day=28&calType=0",
+      "url": "https://www.townofclaytonnc.org/Calendar.aspx?EID=2608&month=12&year=2026&day=29&calType=0",
       "source": "clayton",
       "indoor": true,
       "family_score": 70,
@@ -1108,7 +1108,7 @@
       "image": "https://www.claytonnc.gov/ImageRepository/Document?documentID=7834",
       "category": "play",
       "ages": "Preschool",
-      "popularity_score": 26,
+      "popularity_score": 20,
       "rank_score": 51,
       "rank_reasons": [
         "Hands-on"
@@ -1937,6 +1937,39 @@
       "editor_pick": false
     },
     {
+      "id": "first-night-at-city-of-raleigh-museum",
+      "title": "First Night at City of Raleigh Museum",
+      "days": [],
+      "date": "2026-12-31",
+      "start": "6:00 PM",
+      "end": "9:00 PM",
+      "venue": "",
+      "city": "Raleigh",
+      "cost": "",
+      "cost_condition": "",
+      "url": "https://raleighnc.gov/parks-and-recreation/events/first-night-city-raleigh-museum",
+      "source": "raleighnc",
+      "indoor": true,
+      "family_score": 62,
+      "why": "",
+      "tags": [
+        "city",
+        "indoor",
+        "museum"
+      ],
+      "description": "",
+      "image": "",
+      "category": "museums",
+      "ages": "",
+      "popularity_score": 26,
+      "rank_score": 51,
+      "rank_reasons": [
+        "One weekend only"
+      ],
+      "recurring": false,
+      "editor_pick": false
+    },
+    {
       "id": "mamma-mia",
       "title": "MAMMA MIA!",
       "days": [],
@@ -2305,7 +2338,7 @@
       ],
       "date": "2027-01-01",
       "start": "9:30 AM",
-      "end": "11:00 AM",
+      "end": "",
       "venue": "Falls Lake State Recreation Area, Rolling View Access, Shelter 13",
       "city": "Durham",
       "cost": "Free",
@@ -2328,7 +2361,7 @@
       "category": "nature",
       "ages": "",
       "popularity_score": 62,
-      "rank_score": 80,
+      "rank_score": 79,
       "rank_reasons": [
         "Free",
         "One weekend only"
@@ -4208,19 +4241,7 @@
       "rank_score": 59,
       "rank_reasons": [],
       "recurring": false,
-      "editor_pick": false,
-      "showtimes": [
-        {
-          "start": "1:00 PM",
-          "end": "2:00 PM",
-          "url": "https://raleighparent.com/event/emancipation-day-trolley-oberlin-village-tour-on-jan-9-2027/"
-        },
-        {
-          "start": "6:00 PM",
-          "end": "",
-          "url": "https://raleighnc.gov/parks-and-recreation/events/emancipation-day-trolley-oberlin-village-tour-0"
-        }
-      ]
+      "editor_pick": false
     },
     {
       "id": "winter-native-medicinal-plants-pine",
@@ -6335,7 +6356,7 @@
       "days": [],
       "date": "2027-01-18",
       "start": "9:00 AM",
-      "end": "6:00 PM",
+      "end": "5:00 PM",
       "venue": "Marbles Kids Museum",
       "city": "Raleigh",
       "cost": "",
@@ -6368,7 +6389,7 @@
       "days": [],
       "date": "2027-01-19",
       "start": "9:00 AM",
-      "end": "6:00 PM",
+      "end": "5:00 PM",
       "venue": "Marbles Kids Museum",
       "city": "Raleigh",
       "cost": "",
@@ -7338,7 +7359,7 @@
     },
     {
       "id": "living-in-color-opening-reception",
-      "title": "Living in Color: Meet the Artists",
+      "title": "Living In Color Opening Reception",
       "days": [],
       "date": "2027-01-30",
       "start": "1:30 PM",
@@ -7361,8 +7382,8 @@
       "image": "",
       "category": "arts",
       "ages": "",
-      "popularity_score": 26,
-      "rank_score": 48,
+      "popularity_score": 20,
+      "rank_score": 47,
       "rank_reasons": [],
       "recurring": false,
       "editor_pick": false
@@ -7916,9 +7937,9 @@
       "category": "arts",
       "ages": "",
       "popularity_score": 26,
-      "rank_score": 48,
+      "rank_score": 42,
       "rank_reasons": [],
-      "recurring": false,
+      "recurring": true,
       "editor_pick": false
     },
     {
@@ -9515,7 +9536,7 @@
       "days": [],
       "date": "2027-02-15",
       "start": "9:00 AM",
-      "end": "6:00 PM",
+      "end": "5:00 PM",
       "venue": "Marbles Kids Museum",
       "city": "Raleigh",
       "cost": "",
@@ -9543,11 +9564,11 @@
       "editor_pick": false
     },
     {
-      "id": "finding-nemo",
+      "id": "rlt-finding-nemo-2027-02-19",
       "title": "Finding Nemo at Raleigh Little Theatre",
       "days": [],
       "date": "2027-02-19",
-      "start": "Time TBA",
+      "start": "7:30 PM",
       "end": "",
       "venue": "Cantey V. Sutton Theatre, Raleigh Little Theatre",
       "city": "Raleigh",
@@ -9556,7 +9577,7 @@
       "url": "https://raleighlittletheatre.org/shows/finding-nemo/",
       "source": "raleighlittletheatre",
       "indoor": true,
-      "family_score": 78,
+      "family_score": 79,
       "why": "A polished, kid-length musical based on a familiar movie; tickets are $23-26 for adults and $20-23 for kids 12 and under, so book ahead for weekend shows.",
       "tags": [
         "theatre",
@@ -9568,8 +9589,8 @@
       "image": "https://raleighlittletheatre.org/wp-content/uploads/2026/06/banners-resized-for-secondary-web-position-20-1024x410.png",
       "category": "shows",
       "ages": "",
-      "popularity_score": 68,
-      "rank_score": 81,
+      "popularity_score": 80,
+      "rank_score": 84,
       "rank_reasons": [],
       "recurring": false,
       "editor_pick": true
@@ -9641,6 +9662,37 @@
         "Close to Holly Springs"
       ],
       "recurring": false,
+      "editor_pick": false
+    },
+    {
+      "id": "living-in-color-meet-the-artists",
+      "title": "Living in Color: Meet the Artists",
+      "days": [],
+      "date": "2027-02-19",
+      "start": "6:00 PM",
+      "end": "7:00 PM",
+      "venue": "The Chapel",
+      "city": "Raleigh",
+      "cost": "",
+      "cost_condition": "",
+      "url": "https://dixpark.org/event/living-color-meet-artists",
+      "source": "dixpark",
+      "indoor": false,
+      "family_score": 54,
+      "why": "",
+      "tags": [
+        "outdoor",
+        "park",
+        "raleigh"
+      ],
+      "description": "",
+      "image": "",
+      "category": "arts",
+      "ages": "",
+      "popularity_score": 26,
+      "rank_score": 42,
+      "rank_reasons": [],
+      "recurring": true,
       "editor_pick": false
     },
     {
@@ -10924,7 +10976,7 @@
       "days": [],
       "date": "2027-03-10",
       "start": "9:00 AM",
-      "end": "6:00 PM",
+      "end": "5:00 PM",
       "venue": "Marbles Kids Museum",
       "city": "Raleigh",
       "cost": "",
@@ -11266,7 +11318,7 @@
       "title": "Museum Movie Night: Back to the Future",
       "days": [],
       "date": "2027-03-19",
-      "start": "5:30 PM",
+      "start": "6:30 PM",
       "end": "11:00 PM",
       "venue": "North Carolina Museum of Natural Sciences, WRAL 3D Theater",
       "city": "Raleigh",
@@ -11474,7 +11526,7 @@
       "days": [],
       "date": "2027-03-26",
       "start": "9:00 AM",
-      "end": "6:00 PM",
+      "end": "5:00 PM",
       "venue": "Marbles Kids Museum",
       "city": "Raleigh",
       "cost": "",

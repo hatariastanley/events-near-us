@@ -628,7 +628,7 @@ def fmt_time(value):
 
 def is_all_day_span(start, end):
     s, en = time_key(start), time_key(end)
-    if not s or not en:
+    if not re.fullmatch(r"\d{2}:\d{2}", s) or not re.fullmatch(r"\d{2}:\d{2}", en):
         return False
     sm = int(s[:2]) * 60 + int(s[3:])
     em = int(en[:2]) * 60 + int(en[3:])
@@ -1252,8 +1252,20 @@ TITLE_GENERIC = {
 
 
 def _significant_title_tokens(title):
-    toks = set(re.findall(r"[a-z0-9]+", norm(title)))
+    text = re.sub(r"\bn\.?\s*c\.?\b", "north carolina", norm(title))
+    toks = set(re.findall(r"[a-z0-9]+", text))
     return {t for t in toks if len(t) >= 4 and t not in TITLE_GENERIC}
+
+
+def _title_conflict(a, b):
+    """True when both titles carry distinct significant words (e.g. Toddler vs Preschool)."""
+    ta = _significant_title_tokens(a.get("title", ""))
+    tb = _significant_title_tokens(b.get("title", ""))
+    venue_tokens = set(re.findall(r"[a-z0-9]+", norm(a.get("venue", "")))) | set(
+        re.findall(r"[a-z0-9]+", norm(b.get("venue", ""))))
+    ta -= venue_tokens
+    tb -= venue_tokens
+    return bool(ta - tb) and bool(tb - ta)
 
 
 VS_RE = re.compile(r"\b(.+?)\s+vs\.?\s+(.+)$", re.I)
@@ -1283,6 +1295,8 @@ def _same_event(a, b):
         return True
     if _show_title(a.get("title", "")) == _show_title(b.get("title", "")):
         return True
+    if _title_conflict(a, b):
+        return False
     if titles_similar(a.get("title", ""), b.get("title", "")):
         return _time_compatible(a, b)
     if _sports_conflict(a.get("title", ""), b.get("title", "")):
@@ -1851,6 +1865,8 @@ def _run_match(a, b):
     if not _location_compatible(a, b):
         return False
     if _edition_conflict(a.get("title", ""), b.get("title", "")):
+        return False
+    if _title_conflict(a, b):
         return False
     if titles_similar(a.get("title", ""), b.get("title", "")):
         return True

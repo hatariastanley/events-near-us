@@ -307,7 +307,7 @@
       "title": "First Day Hike at Falls Lake (Rolling View)",
       "date": "2027-01-01",
       "start": "9:30 AM",
-      "end": "11:00 AM",
+      "end": "",
       "venue": "Falls Lake State Recreation Area, Rolling View Access, Shelter 13",
       "city": "Durham",
       "cost": "Free",
@@ -1610,7 +1610,7 @@
       "id": "nc-museum-natural-sciences-movie-night-2027-03-19",
       "title": "Museum Movie Night: Back to the Future",
       "date": "2027-03-19",
-      "start": "5:30 PM",
+      "start": "6:30 PM",
       "end": "11:00 PM",
       "venue": "North Carolina Museum of Natural Sciences, WRAL 3D Theater",
       "city": "Raleigh",
@@ -1786,6 +1786,34 @@
       "image": "",
       "category": "festivals",
       "ages": ""
+    },
+    {
+      "id": "rlt-finding-nemo-2027-02-19",
+      "title": "Finding Nemo at Raleigh Little Theatre",
+      "date": "2027-02-19",
+      "start": "7:30 PM",
+      "end": "",
+      "venue": "Cantey V. Sutton Theatre, Raleigh Little Theatre",
+      "city": "Raleigh",
+      "cost": "$23-26 adults; $20-23 children 12 & under",
+      "cost_condition": "",
+      "url": "https://raleighlittletheatre.org/shows/finding-nemo/",
+      "indoor": true,
+      "tags": [
+        "theatre",
+        "kids",
+        "musical",
+        "shows"
+      ],
+      "description": "Disney and Pixar's Finding Nemo becomes a 60-minute family musical designed for young audiences, following Marlin and Dory across the ocean to find Nemo. The score is by the songwriting team behind Frozen and Coco, and the show runs February 19 through March 7.",
+      "image": "",
+      "category": "shows",
+      "ages": "",
+      "why": "A polished, kid-length musical based on a familiar movie; tickets are $23-26 for adults and $20-23 for kids 12 and under, so book ahead for weekend shows.",
+      "verified_at": "2026-12-29",
+      "source_urls": [
+        "https://raleighlittletheatre.org/shows/finding-nemo/"
+      ]
     }
   ]
 }

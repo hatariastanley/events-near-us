@@ -24,7 +24,7 @@ tags, description, image, category, ages, why, verified_at, source_urls`.
 
 ## Notes
 
-- 60 dated entries as of 2026-12-28.
+- 61 dated entries as of 2026-12-29.
 - Fuquay-Varina's Adaptive Egg Hunt date and details come from the town's 2027
   January-April program brochure; the town's older Easter Events page still shows 2026 dates.
 - First Day Hikes are free to access in January per NC State Parks fee pages.
@@ -32,3 +32,6 @@ tags, description, image, category, ages, why, verified_at, source_urls`.
 - Some official sites block automated requests (403/406) or have an expired TLS cert
   (`raleighstpats.org`); those were verified through browser-style fetches or official
   search listings.
+- 2026-12-29 audit: added Finding Nemo on Feb 19 at 7:30 PM from the official RLT show
+  times; corrected Museum Movie Night start to 6:30 PM (official event time); cleared
+  the Falls Lake First Day Hike end time because the official page lists only 9:30 AM.
