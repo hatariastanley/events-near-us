@@ -1558,6 +1558,38 @@
       "ages": "8 and under"
     },
     {
+      "id": "fuquay-varina-adaptive-egg-hunt-2027-03-19",
+      "title": "Adaptive Egg Hunt",
+      "date": "2027-03-19",
+      "start": "4:30 PM",
+      "end": "6:00 PM",
+      "venue": "Hilltop Needmore Town Park Community Center",
+      "city": "Fuquay-Varina",
+      "cost": "Free",
+      "cost_condition": "Pre-registration required",
+      "url": "https://www.fuquay-varina.org/DocumentCenter/View/17941/2027-January---April-Brochure-",
+      "indoor": true,
+      "tags": [
+        "free",
+        "easter",
+        "egg-hunt",
+        "sensory-friendly",
+        "inclusive",
+        "kids",
+        "family"
+      ],
+      "description": "Fuquay-Varina's sensory-friendly egg hunt is designed for kids ages 10 and under, with games, crafts, an indoor egg hunt, and a photo op area. Pre-registration is required, and parents or guardians stay with their child for the whole event.",
+      "image": "",
+      "category": "festivals",
+      "ages": "10 and under",
+      "why": "A free, sensory-friendly option for kids who prefer a calmer egg hunt; register in advance through the town's 2027 January-April brochure.",
+      "verified_at": "2026-12-28",
+      "source_urls": [
+        "https://www.fuquay-varina.org/DocumentCenter/View/17941/2027-January---April-Brochure-",
+        "https://www.fuquay-varina.org/311/Programs"
+      ]
+    },
+    {
       "id": "nc-museum-natural-sciences-movie-night-2027-03-19",
       "title": "Museum Movie Night: Back to the Future",
       "date": "2027-03-19",

@@ -24,7 +24,9 @@ tags, description, image, category, ages, why, verified_at, source_urls`.
 
 ## Notes
 
-- 59 dated entries as of 2026-12-28.
+- 60 dated entries as of 2026-12-28.
+- Fuquay-Varina's Adaptive Egg Hunt date and details come from the town's 2027
+  January-April program brochure; the town's older Easter Events page still shows 2026 dates.
 - First Day Hikes are free to access in January per NC State Parks fee pages.
 - NC Museum of History is closed for renovation; its AACC festival is at the NC Museum of Art.
 - Some official sites block automated requests (403/406) or have an expired TLS cert
