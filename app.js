@@ -26,7 +26,7 @@ const CATEGORY_LABELS = {
 const CATEGORIES = Object.keys(CATEGORY_LABELS);
 
 /* Hosts that refuse cross-origin embedding (hotlink / CORP blocking). */
-const BLOCKED_IMAGE_HOSTS = new Set(["raleighparent.com", "marbleskidsmuseum.org"]);
+const BLOCKED_IMAGE_HOSTS = new Set(["raleighparent.com", "marbleskidsmuseum.org", "media.d3.nhle.com"]);
 
 /* Flat category illustrations (inline SVG, no emoji). Main shapes use
  * currentColor so they follow the theme ink; accents use the palette. */
@@ -58,9 +58,19 @@ function safeUrl(u) {
   return /^https:\/\//i.test(s) ? s : (/^http:\/\//i.test(s) ? s : "");
 }
 
+const ET_ZONE = "America/New_York";
+const _etDateFmt = new Intl.DateTimeFormat("en-CA", { timeZone: ET_ZONE, year: "numeric", month: "2-digit", day: "2-digit" });
+const _etTimeFmt = new Intl.DateTimeFormat("en-GB", { timeZone: ET_ZONE, hour: "2-digit", minute: "2-digit", hour12: false });
+
 function todayISO() {
-  const d = new Date();
-  return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`;
+  return _etDateFmt.format(new Date());
+}
+
+function nowMinutesET() {
+  const parts = _etTimeFmt.formatToParts(new Date());
+  const h = Number(parts.find((x) => x.type === "hour")?.value || 0);
+  const m = Number(parts.find((x) => x.type === "minute")?.value || 0);
+  return h * 60 + m;
 }
 
 function addDaysISO(iso, days) {
@@ -209,22 +219,22 @@ function isStubLink(e) {
   return !e.date && noTime && !e.venue && !e.city && !e.cost;
 }
 
-const today = todayISO();
 function isOver(e) {
-  if (e.date && e.date < today) return true;
-  if (e.date === today) {
-    const t = parseTime(e.end || e.start || "");
-    if (t) {
-      const now = new Date();
-      return t.h * 60 + t.min <= now.getHours() * 60 + now.getMinutes();
-    }
+  const t0 = todayISO();
+  if (e.date && e.date < t0) return true;
+  if (e.date === t0) {
+    const now = nowMinutesET();
+    const end = parseTime(e.end || "");
+    if (end) return end.h * 60 + end.min <= now;
+    const start = parseTime(e.start || "");
+    if (start) return start.h * 60 + start.min <= now;
   }
   return false;
 }
 
 /* ---------- state & URL ---------- */
 
-const state = { weekend: 0, day: "all", free: false, ind: "", cat: "", sort: "best", q: "", event: null };
+const state = { weekend: 0, day: "all", free: false, ind: "", cat: "", sort: "best", q: "", event: null, place: null };
 let dialogPushed = false;
 let lastStripWeekend = -1;
 let controlsBound = false;
@@ -239,6 +249,7 @@ function serializeState() {
   if (state.sort !== "best") p.set("sort", state.sort);
   if (state.q) p.set("q", state.q);
   if (state.event) p.set("e", state.event);
+  if (state.place) p.set("p", state.place);
   const s = p.toString();
   return `${location.pathname}${s ? `?${s}` : ""}`;
 }
@@ -253,6 +264,7 @@ function readStateFromURL() {
   state.sort = ["best", "soon", "near"].includes(p.get("sort")) ? p.get("sort") : "best";
   state.q = (p.get("q") || "").slice(0, 80);
   state.event = p.get("e") || null;
+  state.place = p.get("p") || null;
 }
 
 function pushState() {
@@ -294,7 +306,7 @@ function weekendForOffset(offset) {
   const sunOff = feedSun ? Math.round((new Date(feedSun + "T12:00:00") - new Date(feedWeekend.fri + "T12:00:00")) / 86400000) : 2;
   let weeks = 0;
   let sun = addDaysISO(feedWeekend.fri, sunOff);
-  while (sun < today && weeks < 52) {
+  while (sun < todayISO() && weeks < 52) {
     weeks += 1;
     sun = addDaysISO(feedWeekend.fri, sunOff + weeks * 7);
   }
@@ -369,7 +381,7 @@ function usableImage(e) {
   try {
     const u = new URL(url);
     const host = u.hostname.replace(/^www\./i, "").toLowerCase();
-    if (BLOCKED_IMAGE_HOSTS.has(host)) return "";
+    if ([...BLOCKED_IMAGE_HOSTS].some((b) => host === b || host.endsWith(`.${b}`))) return "";
     if (/(logo|favicon)[^/]*$/i.test(u.pathname) || /\.svg$/i.test(u.pathname)) return "";
   } catch { return ""; }
   return url;
@@ -483,26 +495,39 @@ function renderBestBets(picks) {
   }).join("");
 }
 
+const DAY_NAMES = { fri: "Friday", sat: "Saturday", sun: "Sunday" };
+
 function renderDayList(day, list, dates) {
   const section = $(`section-${day}`);
   const container = $(`cards-${day}`);
+  const alsoWrap = $(`also-${day}`);
   const moreBtn = $(`more-${day}`);
   if (list.length === 0) {
     const isSelectedDay = state.day === day;
     section.hidden = !isSelectedDay;
     container.innerHTML = isSelectedDay ? `<p class="day-empty">Nothing matches here yet.</p>` : "";
+    alsoWrap.hidden = true;
+    alsoWrap.innerHTML = "";
     moreBtn.hidden = true;
     return;
   }
   section.hidden = state.day !== "all" && state.day !== day;
-  const shown = list.slice(0, visibleCounts[day]);
-  container.innerHTML = shown.map((it) => {
-    if (it.kind === "compact" || it.kind === "bet") {
-      return compactRow(it.e, dates[day], { when: `${rangeLabel(it.e._groupDates || [dates[day]])}, ${timeLabel(it.e, true)}` });
-    }
-    return evtRow(it.e, dates[day], { when: timeLabel(it.e) });
-  }).join("");
-  const rest = list.length - shown.length;
+  const also = list.filter((it) => it.kind !== "full");
+  const full = list.filter((it) => it.kind === "full");
+  if (also.length) {
+    alsoWrap.hidden = false;
+    const allBet = also.every((it) => it.kind === "bet");
+    const heading = `Also on ${DAY_NAMES[day]}${allBet ? ", from Best bets" : ""}`;
+    alsoWrap.innerHTML = `<p class="also-heading">${escapeHtml(heading)}</p>
+      <div class="also-list">${also.map((it) => compactRow(it.e, dates[day], { when: `${rangeLabel(it.e._groupDates || [dates[day]])}, ${timeLabel(it.e, true)}` })).join("")}</div>`;
+  } else {
+    alsoWrap.hidden = true;
+    alsoWrap.innerHTML = "";
+  }
+  const shown = full.slice(0, visibleCounts[day]);
+  container.innerHTML = shown.map((it) => evtRow(it.e, dates[day], { when: timeLabel(it.e) })).join("");
+  container.hidden = shown.length === 0;
+  const rest = full.length - shown.length;
   moreBtn.hidden = rest <= 0;
   if (rest > 0) {
     moreBtn.textContent = `Show ${rest} more ${rest === 1 ? "event" : "events"}`;
@@ -562,7 +587,7 @@ function renderWeekend() {
   let beforeGroups = [];
   if (state.day === "all") {
     const beforeRaw = pool.filter((e) => {
-      if (!e.date || e.date <= today || e.date >= dates.fri) return false;
+      if (!e.date || e.date < todayISO() || e.date >= dates.fri) return false;
       if (e.date < addDaysISO(dates.fri, -7)) return false;
       const wd = new Date(e.date + "T12:00:00").getDay();
       return wd >= 1 && wd <= 4;
@@ -623,25 +648,39 @@ function renderWeekend() {
   syncWeekStrip();
 }
 
+function shortPlaceCost(cost) {
+  const c = String(cost || "").trim();
+  if (!c) return "";
+  if (/^free\b/i.test(c)) return "Free";
+  const nums = c.match(/\$[\d.]+/g) || [];
+  if (!nums.length) return c.length > 22 ? `${c.slice(0, 20).trim()}…` : c;
+  return nums.length > 1 ? `From ${nums[0]}` : nums[0];
+}
+
+function placeId(p, i) { return p.id || `place-${i}`; }
+
 function renderPlaces() {
   const section = $("places-section");
   lastPlaces = (places && places.places) || [];
   if (!lastPlaces.length) { section.hidden = true; return; }
   section.hidden = false;
   const shown = lastPlaces.slice(0, placeLimit);
-  $("places-grid").innerHTML = shown.map((p) => {
+  $("places-grid").innerHTML = shown.map((p, i) => {
     const icon = CAT_ICONS[p.category] || DEFAULT_ICON;
-    const url = safeUrl(p.url);
-    const meta = [p.city, p.cost, p.ages].filter(Boolean).map(escapeHtml).join(", ");
+    const url = usableImage(p);
+    const thumb = url
+      ? `<span class="evt-thumb place-thumb has-img"><img src="${escapeAttr(url)}" alt="" loading="lazy" decoding="async" width="160" height="120" referrerpolicy="no-referrer" class="evt-img"><svg class="cat-ico" viewBox="0 0 24 24" aria-hidden="true">${icon}</svg></span>`
+      : `<span class="evt-thumb place-thumb no-img"><svg class="cat-ico" viewBox="0 0 24 24" aria-hidden="true">${icon}</svg></span>`;
+    const meta = [p.city, shortPlaceCost(p.cost), p.ages].filter(Boolean).map(escapeHtml).join(", ");
     return `<article class="place">
-      <span class="place-tile"><svg class="cat-ico" viewBox="0 0 24 24" aria-hidden="true">${icon}</svg></span>
-      <div class="place-body">
-        <h3>${escapeHtml(p.name)}</h3>
-        ${meta ? `<p class="place-meta">${meta}</p>` : ""}
-        ${p.description ? `<p class="place-desc">${escapeHtml(p.description)}</p>` : ""}
-        ${p.why ? `<p class="place-why">${escapeHtml(p.why)}</p>` : ""}
-        ${url ? `<a class="plain-link" href="${escapeAttr(url)}" target="_blank" rel="noopener">Visit site</a>` : ""}
-      </div>
+      <button type="button" class="place-btn" data-pid="${escapeAttr(placeId(p, i))}" aria-haspopup="dialog">
+        ${thumb}
+        <span class="place-body">
+          <span class="place-name">${escapeHtml(p.name)}</span>
+          ${meta ? `<span class="place-meta">${meta}</span>` : ""}
+          ${p.why ? `<span class="place-why">${escapeHtml(p.why)}</span>` : ""}
+        </span>
+      </button>
     </article>`;
   }).join("");
   const more = $("more-places");
@@ -650,13 +689,48 @@ function renderPlaces() {
   if (rest > 0) more.textContent = `Show ${rest} more ${rest === 1 ? "place" : "places"}`;
 }
 
+function resolvePlace(id) {
+  if (!id) return null;
+  return lastPlaces.find((p, i) => placeId(p, i) === id || p.name === id) || null;
+}
+
+function openPlaceDialog(p) {
+  const dlg = $("event-dialog");
+  const icon = CAT_ICONS[p.category] || DEFAULT_ICON;
+  const url = usableImage(p);
+  const id = placeId(p, lastPlaces.indexOf(p));
+  state.place = id;
+  state.event = null;
+  const mapUrl = p.city ? `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent([p.name, p.city].join(", "))}` : "";
+  const shareUrl = `${location.origin}${location.pathname}${serializeState()}`;
+  $("dialog-inner").innerHTML = `
+    <div class="dlg-media${url ? " has-img" : ""}">${url ? `<img src="${escapeAttr(url)}" alt="" width="640" height="360" loading="lazy" decoding="async" referrerpolicy="no-referrer" class="evt-img"><svg class="cat-ico banner-ico" viewBox="0 0 24 24" aria-hidden="true">${icon}</svg>` : `<svg class="cat-ico banner-ico" viewBox="0 0 24 24" aria-hidden="true">${icon}</svg>`}</div>
+    <div class="dlg-body">
+      <p class="evt-cat">Good any weekend</p>
+      <h2 id="dialog-title">${escapeHtml(p.name)}</h2>
+      ${p.city ? `<p class="dlg-where">${escapeHtml(p.city)}</p>` : ""}
+      ${p.cost ? `<p class="dlg-line">${escapeHtml(p.cost)}</p>` : ""}
+      ${p.ages ? `<p class="dlg-line">Ages: ${escapeHtml(p.ages)}</p>` : ""}
+      ${p.description ? `<p class="dlg-desc">${escapeHtml(p.description)}</p>` : ""}
+      ${p.why ? `<p class="dlg-desc"><strong>${escapeHtml(p.why)}</strong></p>` : ""}
+      <div class="dlg-actions">
+        ${safeUrl(p.url) ? `<a class="mini-btn solid" href="${escapeAttr(safeUrl(p.url))}" target="_blank" rel="noopener">Official site</a>` : ""}
+        ${mapUrl ? `<a class="mini-btn" href="${escapeAttr(mapUrl)}" target="_blank" rel="noopener">Map</a>` : ""}
+        <button type="button" class="mini-btn ghost" id="share-btn" data-share="${escapeAttr(shareUrl)}">Copy link</button>
+        <button type="button" class="mini-btn ghost" id="dialog-close">Close</button>
+      </div>
+    </div>`;
+  if (!dlg.open) dlg.showModal();
+}
+
 function renderWoodcreek() {
   const section = $("woodcreek-section");
   if (!woodcreekData || !woodcreekData.events) { section.hidden = true; return; }
   section.hidden = false;
   const events = woodcreekData.events.filter((e) => e.date);
-  const upcoming = events.filter((e) => e.date >= today).sort((a, b) => (a.date < b.date ? -1 : 1));
-  const past = events.filter((e) => e.date < today).sort((a, b) => (a.date < b.date ? 1 : -1));
+  const t0 = todayISO();
+  const upcoming = events.filter((e) => e.date >= t0).sort((a, b) => (a.date < b.date ? -1 : 1));
+  const past = events.filter((e) => e.date < t0).sort((a, b) => (a.date < b.date ? 1 : -1));
   const list = $("woodcreek-list");
   const pastWrap = $("woodcreek-past");
   if (upcoming.length) {
@@ -720,6 +794,7 @@ function openDialog(e) {
   const showtimes = slots && slots.length > 1 ? slots : null;
   const key = eventKey(e, e.date || "");
   state.event = e.id || key;
+  state.place = null;
   EVT_BY_KEY[key] = e;
   EVT_BY_ID.set(e.id || key, e);
   const shareUrl = `${location.origin}${location.pathname}${serializeState()}`;
@@ -765,6 +840,7 @@ function closeDialogViaHistory() {
     history.back();
   } else {
     state.event = null;
+    state.place = null;
     history.replaceState({ tfw: true }, "", serializeState());
     $("event-dialog").close();
   }
@@ -790,6 +866,10 @@ function resolveEvent(idOrKey) {
 
 function syncDialog() {
   const dlg = $("event-dialog");
+  if (state.place) {
+    const p = resolvePlace(state.place);
+    if (p) { openPlaceDialog(p); return; }
+  }
   const target = resolveEvent(state.event);
   if (target) openDialog(target);
   else if (dlg.open) dlg.close();
@@ -1197,6 +1277,18 @@ document.addEventListener("click", (ev) => {
     return;
   }
   if (ev.target.closest("#dialog-close")) { closeDialogViaHistory(); return; }
+  const placeBtn = ev.target.closest(".place-btn");
+  if (placeBtn) {
+    const p = resolvePlace(placeBtn.dataset.pid);
+    if (p) {
+      state.place = placeBtn.dataset.pid;
+      state.event = null;
+      pushState();
+      dialogPushed = true;
+      openPlaceDialog(p);
+    }
+    return;
+  }
   const openBtn = ev.target.closest(".evt-btn");
   if (openBtn) {
     const e = EVT_BY_KEY[openBtn.dataset.key] || EVT_BY_ID.get(openBtn.dataset.eid);
@@ -1212,12 +1304,19 @@ document.addEventListener("click", (ev) => {
   if (more && more.open && !more.contains(ev.target)) more.open = false;
 });
 
-// Images fade in when decoded; on error the illustration underneath stays put.
+// Images fade in when decoded; tiny or logo-like images fall back to the
+// illustration instead of showing a badge.
 document.addEventListener("load", (ev) => {
   const img = ev.target;
-  if (img instanceof HTMLImageElement && img.classList.contains("evt-img")) {
-    img.closest(".evt-thumb, .dlg-media")?.classList.add("img-loaded");
-  }
+  if (!(img instanceof HTMLImageElement) || !img.classList.contains("evt-img")) return;
+  const w = img.naturalWidth || 0, h = img.naturalHeight || 0;
+  const ratio = h ? w / h : 0;
+  const logoLike = !w || !h || w < 400 || h < 250
+    || (w < 700 && ratio < 1.15)
+    || /logo|icon|badge|ticket/i.test(img.currentSrc || img.src);
+  const wrap = img.closest(".evt-thumb, .dlg-media");
+  if (logoLike) { img.remove(); wrap?.classList.add("img-failed"); return; }
+  wrap?.classList.add("img-loaded");
 }, true);
 
 document.addEventListener("error", (ev) => {
@@ -1245,6 +1344,34 @@ window.addEventListener("popstate", () => {
 });
 
 /* ---------- boot ---------- */
+
+const SOURCE_LABELS = {
+  morehead: "Morehead Planetarium", ncartmuseum: "NC Museum of Art", marbles: "Marbles Kids Museum",
+  raleighparent: "Raleigh Parent", curated: "editor picks", durhamlib: "Durham County Library",
+  hollysprings: "Town of Holly Springs", wakegov: "Wake County", ncparks: "NC State Parks",
+  chapelhilllib: "Chapel Hill Public Library", dpac: "DPAC", carypark: "Cary Parks & Recreation",
+  naturalsciences: "NC Museum of Natural Sciences", clayton: "Town of Clayton", dixpark: "Dorothea Dix Park",
+  raleighlittletheatre: "Raleigh Little Theatre", raleighnc: "City of Raleigh",
+};
+
+function renderFooter() {
+  const el = $("foot-note");
+  if (!el) return;
+  const counts = {};
+  for (const e of allEvents) {
+    const src = String(e.source || "").trim();
+    if (src) counts[src] = (counts[src] || 0) + 1;
+  }
+  const labels = Object.entries(counts)
+    .sort((a, b) => b[1] - a[1])
+    .map(([k]) => SOURCE_LABELS[k] || k.charAt(0).toUpperCase() + k.slice(1));
+  const unique = [...new Set(labels)];
+  const credit = unique.length
+    ? `Events gathered from ${unique.slice(0, -1).join(", ")}${unique.length > 1 ? `, and ${unique[unique.length - 1]}` : unique[0]}. `
+    : "Events gathered from local listings. ";
+  el.innerHTML = `${escapeHtml(credit)}Listings refresh Monday 7am, Thursday 6pm, and Friday 1pm ET. ` +
+    `Always verify times and prices with the venue before heading out. Place details come from each venue's own site.`;
+}
 
 function injectEventJsonLd() {
   if (document.querySelector('script[data-tfw-jsonld]')) return;
@@ -1321,6 +1448,7 @@ async function main() {
     }
 
     injectEventJsonLd();
+    renderFooter();
     renderPlaces();
     renderWoodcreek();
     bindControls();

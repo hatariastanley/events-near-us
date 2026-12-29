@@ -12,28 +12,30 @@ data/places.json         → "Good any weekend" evergreen destinations
 ```
 
 - **Frontend:** vanilla HTML/CSS/JS, no build step. Reads `data/events.json`, `data/places.json`, and `data/woodcreek_events.json`.
-- **Pipeline:** Python scraper collects raw listings; a scheduled agent session (Mon + Thu) dedupes, scores, and writes `data/events.json` per `REFRESH.md`.
+- **Pipeline:** Python scraper collects raw listings; a scheduled run dedupes, scores, and writes `data/events.json` per `REFRESH.md`. The workflow refreshes Monday 7am, Thursday 6pm, and Friday 1pm ET (`.github/workflows/refresh.yml`).
 - **Hosting:** GitHub Pages, repo root on `main`.
 
 ## What the page shows
 
 - **Best bets** — the top five for the chosen weekend by `rank_score` with variety: at most two per category, no repeated titles, and recurring programs only fill leftover slots. One large lead card plus four smaller ones. An event that runs on two or three days appears once here (e.g. "Fri–Sat, 5:30 PM"). Reflected by the active filters.
 - **Before the weekend** — notable Monday–Thursday events between today and the chosen Friday (New Year's Eve, school holidays), collapsed by title+venue across dates ("Wed–Thu, 4:30 PM"), ranked, four at a time then "Show N more". Titled with the actual dates, e.g. "Before the weekend, Dec 30–31".
-- **Friday / Saturday / Sunday** — sorted by `rank_score`, six at a time, then "Show N more". Same-title showtimes on the same date collapse into one row. An event already shown as a full card or best bet appears as a compact one-line row in its day list, so nothing is repeated as a second full card.
-- **Good any weekend** — evergreen family destinations from `data/places.json` (optional; the section hides if the file is missing). Six at a time, then "Show N more".
+- **Friday / Saturday / Sunday** — a full-width "Also on Friday, from Best bets" list of compact one-line rows first (best bets and events already shown as full cards on an earlier day), then the full cards sorted by `rank_score`, six at a time, then "Show N more". Compact rows do not count toward the six. Same-title showtimes on the same date collapse into one row.
+- **Good any weekend** — evergreen family destinations from `data/places.json` (optional; the section hides if the file is missing). Each card uses its own category illustration or image, one short why and a short price; opening it shows the full details in the same dialog as events. Six at a time, then "Show N more".
 - **Woodcreek neighborhood** — quiet section for the HOA feed. Upcoming events show first; when only past events exist the page says so plainly and tucks them into a "Recent past events" disclosure.
 - The count line totals what is on the page: weekend events plus the Before-the-weekend groups.
 
-Every card opens a native `<dialog>` with the full description, ages, price conditions, showtimes, a map link, the official listing, Google Calendar / `.ics` actions, and a share link. Cards, filters, weekend, search, and the open dialog all live in the URL, so views are deep-linkable and Back works.
+Every event card opens a native `<dialog>` with the full description, ages, price conditions, showtimes, a map link, the official listing, Google Calendar / `.ics` actions, and a share link. Place cards open the same dialog with their full description and official site (`?p=<place id>`). Cards, filters, weekend, search, and the open dialog all live in the URL, so views are deep-linkable and Back works.
+
+All "today" and end-time logic uses **America/New_York**, regardless of the device timezone: an event that has not ended yet stays listed, and the current weekend stays current through Sunday night.
 
 ### Controls
 
-- **Weekend strip** — horizontally scrollable dates, one per weekend in the feed.
+- **Weekend strip** — horizontally scrollable dates, one per weekend in the feed. On wide screens arrow buttons appear when it scrolls; on touch widths the chips bleed off the edge instead.
 - **Search**, **Free**, **Indoors / Outdoors**, **day**, and **category** combine; **Clear all** appears when anything is active.
 - On desktop the sticky bar is two rows: search + Free/Indoors/Outdoors + Sort & distance, then day + category chips.
 - On mobile the sticky bar is one row (search + Filters); the Filters button opens a panel with the primary chips, day, category, and Sort & distance. Choosing a day or category closes it.
 - **Sort & distance** — Best match, Soonest, Nearest, and an optional ZIP for distance labels (geocoded via api.zippopotam.us, no key, stored in `localStorage`).
-- The weekend strip scrolls horizontally with arrow buttons at its edges; later chips show just the date range.
+- Later weekend chips show just the date range (no repeated "Weekend").
 
 ### Data contract (additive on top of the original `events.json`)
 
@@ -107,7 +109,8 @@ Serve over HTTP rather than opening `index.html` directly — the page fetches J
 - Gabarito for headings, Figtree for text (loaded from Google Fonts).
 - 44px touch targets, visible focus rings, `prefers-reduced-motion` respected, all data HTML-escaped, only `http(s)` URLs rendered as links/images.
 - Category illustrations are inline SVG, never emoji; agency logos and SVGs are skipped in favour of the illustration.
-- Event photos load with `referrerpolicy="no-referrer"`. Two hosts (`raleighparent.com`, `marbleskidsmuseum.org`) refuse cross-origin embedding, so their images are skipped (`BLOCKED_IMAGE_HOSTS` in `app.js`) and the category illustration is shown instead. Any other host that fails falls back the same way.
+- Event photos load with `referrerpolicy="no-referrer"`. Hosts that refuse cross-origin embedding (`raleighparent.com`, `marbleskidsmuseum.org`, `media.d3.nhle.com`) are skipped (`BLOCKED_IMAGE_HOSTS` in `app.js`) and the category illustration is shown instead. Any other host that fails, or returns a tiny/square logo-like image (under 400px wide or 250px tall, or portrait/square under 700px, or a URL containing logo/icon/badge/ticket), also falls back to the illustration.
+- The footer credits the sources actually present in `data/events.json` (`source` values) and states the workflow's real refresh schedule.
 
 ## Docs
 

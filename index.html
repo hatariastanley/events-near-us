@@ -144,18 +144,21 @@
 
       <section class="day-section" data-day="fri" id="section-fri" aria-labelledby="heading-fri" hidden>
         <h2 id="heading-fri" class="day-heading"><span>Friday</span><span class="day-date" id="date-fri"></span></h2>
+        <div class="also-wrap" id="also-fri" hidden></div>
         <div class="day-list" id="cards-fri"></div>
         <button type="button" class="show-more" id="more-fri" data-day="fri" hidden></button>
       </section>
 
       <section class="day-section" data-day="sat" id="section-sat" aria-labelledby="heading-sat" hidden>
         <h2 id="heading-sat" class="day-heading"><span>Saturday</span><span class="day-date" id="date-sat"></span></h2>
+        <div class="also-wrap" id="also-sat" hidden></div>
         <div class="day-list" id="cards-sat"></div>
         <button type="button" class="show-more" id="more-sat" data-day="sat" hidden></button>
       </section>
 
       <section class="day-section" data-day="sun" id="section-sun" aria-labelledby="heading-sun" hidden>
         <h2 id="heading-sun" class="day-heading"><span>Sunday</span><span class="day-date" id="date-sun"></span></h2>
+        <div class="also-wrap" id="also-sun" hidden></div>
         <div class="day-list" id="cards-sun"></div>
         <button type="button" class="show-more" id="more-sun" data-day="sun" hidden></button>
       </section>
@@ -192,14 +195,7 @@
   </dialog>
 
   <footer class="site-foot">
-    <p class="foot-note">Events gathered from
-      <a href="https://stufftodoinrdu.com/">Stuff To Do in RDU</a>,
-      <a href="https://rt.kidsoutandabout.com/">Kids Out and About</a>,
-      <a href="https://raleighparent.com/">Raleigh Parent</a>,
-      <a href="https://triangleonthecheap.com/">Triangle on the Cheap</a>, and
-      <a href="https://www.axios.com/local/raleigh">Axios Raleigh</a>.
-      Listings refresh Monday and Thursday. Always verify times and prices with the venue before heading out.
-    </p>
+    <p class="foot-note" id="foot-note">Events gathered from local listings. Listings refresh Monday 7am, Thursday 6pm, and Friday 1pm ET. Always verify times and prices with the venue before heading out.</p>
   </footer>
 
   <script src="app.js"></script>

@@ -504,7 +504,7 @@ a { color: var(--sky-deep); }
 main {
   max-width: var(--wrap);
   margin: 0 auto;
-  padding: 12px var(--pad) 56px;
+  padding: 12px var(--pad) 18px;
 }
 
 .result-count {
@@ -796,6 +796,15 @@ main {
   color: var(--ink-soft);
 }
 
+.also-wrap { margin-bottom: 8px; }
+.also-heading {
+  margin: 0 0 5px;
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: var(--ink-soft);
+}
+.also-list { display: grid; grid-template-columns: 1fr; gap: 6px; }
+
 .day-list {
   display: grid;
   grid-template-columns: 1fr;
@@ -846,55 +855,48 @@ main {
 }
 
 .place {
-  display: flex;
-  gap: 10px;
-  padding: 10px;
   border: 2px solid var(--line);
   border-radius: var(--radius);
   background: var(--surface);
+  overflow: hidden;
 }
-
-.place-tile {
-  flex: 0 0 44px;
-  width: 44px;
-  height: 44px;
-  border-radius: 10px;
-  background: var(--sky-tint);
+.place-btn {
   display: flex;
-  align-items: center;
-  justify-content: center;
+  gap: 10px;
+  width: 100%;
+  padding: 10px;
+  border: 0;
+  border-radius: inherit;
+  background: transparent;
+  color: var(--ink);
+  text-align: left;
+  cursor: pointer;
 }
-.place-tile .cat-ico { width: 32px; height: 32px; color: var(--ink); }
-
-.place-body { min-width: 0; }
-.place-body h3 { font-size: 0.98rem; font-weight: 700; line-height: 1.22; overflow-wrap: anywhere; }
-.place-meta { margin: 1px 0 0; font-size: 0.78rem; color: var(--ink-soft); }
-.place-desc, .place-why {
-  margin: 3px 0 0;
-  font-size: 0.84rem;
-  line-height: 1.32;
+.place-btn:hover { background: var(--surface-2); }
+.place-thumb { flex: 0 0 52px; width: 52px; height: 52px; }
+.place-thumb .cat-ico { width: 40px; height: 40px; }
+.place-body { display: flex; flex-direction: column; gap: 1px; min-width: 0; }
+.place-name {
+  font-family: var(--font-head);
+  font-size: 0.98rem;
+  font-weight: 700;
+  line-height: 1.2;
+  overflow-wrap: anywhere;
+}
+.place-meta { font-size: 0.78rem; color: var(--ink-soft); }
+.place-why {
+  font-size: 0.82rem;
+  line-height: 1.3;
   overflow-wrap: anywhere;
   display: -webkit-box;
   -webkit-line-clamp: 2;
   -webkit-box-orient: vertical;
   overflow: hidden;
 }
-.place-why { font-weight: 600; }
-.plain-link {
-  display: inline-flex;
-  align-items: center;
-  min-height: 44px;
-  margin-top: 0;
-  font-size: 0.84rem;
-  font-weight: 700;
-  color: var(--sky-deep);
-  text-decoration: underline;
-  text-underline-offset: 3px;
-}
 
 /* Woodcreek */
 
-.woodcreek-section { margin-bottom: 24px; }
+.woodcreek-section { margin-bottom: 0; }
 
 .woodcreek-list { display: grid; gap: 8px; }
 
@@ -1142,6 +1144,8 @@ main {
 }
 
 @media (max-width: 1023px) {
+  .strip-btn { display: none !important; }
+  .week-strip.is-scrollable { padding-left: var(--pad); padding-right: 0; }
   .more-toggle .more-label { display: inline; }
   .more-opts { width: 100%; }
   .more-toggle { width: 100%; justify-content: flex-start; }
@@ -1165,7 +1169,6 @@ main {
   .evt-dialog { max-height: 92vh; }
   .compact-when { font-size: 0.76rem; }
   .day-heading { font-size: 1.18rem; }
-  .place-desc { -webkit-line-clamp: 2; }
   .site-head h1 { font-size: 1.12rem; }
   .head-note { font-size: 0.74rem; }
 }
