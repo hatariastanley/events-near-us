@@ -160,25 +160,28 @@ function groupKeyOf(e) {
   return `${normalizeTitle(e.title)}|${shortVenue(e).toLowerCase()}`;
 }
 
-/* Effective showtime slots for an event: each keeps its own end; the event's
- * overall end closes the last slot. */
+/* Showtime contract: `showtimes` is a sorted array of {start, end, url}
+ * (2+ sessions, each end and url its own, "" when unknown); top-level
+ * start/end/url mirror the first session. Old string entries are tolerated. */
 function timeSlots(e) {
   let raw;
   if (Array.isArray(e.showtimes) && e.showtimes.length) {
-    raw = e.showtimes.filter(Boolean).map((s) => (typeof s === "string" ? { start: s, end: "" } : { start: s.start || "", end: s.end || "" }));
+    raw = e.showtimes.filter(Boolean).map((s) => (typeof s === "string"
+      ? { start: s, end: "", url: e.url || "" }
+      : { start: s.start || "", end: s.end || "", url: s.url || "" }));
   } else if (Array.isArray(e._showtimes) && e._showtimes.length) {
-    raw = e._showtimes.map((s) => ({ start: s.start || "", end: s.end || "" }));
+    raw = e._showtimes.map((s) => ({ start: s.start || "", end: s.end || "", url: s.url || "" }));
   } else if (e.start) {
-    raw = [{ start: e.start, end: e.end || "" }];
+    raw = [{ start: e.start, end: e.end || "", url: e.url || "" }];
   } else {
     return [];
   }
-  const overallEnd = e.end && e.end !== e.start ? e.end : "";
-  return raw.map((slot, i) => ({
-    start: slot.start || "",
-    end: slot.end || (i === raw.length - 1 ? overallEnd : ""),
-    url: slot.url || e.url || "",
-  }));
+  return raw
+    .map((slot) => ({ start: slot.start || "", end: slot.end || "", url: slot.url || "" }))
+    .sort((a, b) => {
+      const ma = minutesOf(a.start), mb = minutesOf(b.start);
+      return (ma === null ? 9999 : ma) - (mb === null ? 9999 : mb);
+    });
 }
 
 const slotsFor = timeSlots;
@@ -197,45 +200,34 @@ function minutesLabel(mins) {
   return `${h}:${String(mi).padStart(2, "0")} ${ap}`;
 }
 
-/* End of one slot in minutes from the event date's midnight. Known slot ends
- * win (an end earlier than the start is past midnight); an unknown end is
- * estimated at 3 hours; the event's overall end caps every slot. */
+/* A session's own end in minutes from midnight. Unknown when there is no end
+ * or when the end is at/before the start but later than 3 AM; an end at or
+ * before the start is overnight only when it falls by 3 AM. */
+function slotEndMinutes(slot) {
+  const st = minutesOf(slot.start);
+  if (st === null) return null;
+  const raw = minutesOf(slot.end || "");
+  if (raw === null) return null;
+  if (raw > st) return raw;
+  if (raw <= 180) return raw + 1440;
+  return null;
+}
+
+/* Hiding only: an unknown end is estimated at 3 hours (never displayed/exported). */
 function slotBounds(e, slot) {
   const st = minutesOf(slot.start);
   if (st === null) return null;
-  let en = minutesOf(slot.end || "");
-  if (en === null) en = st + 180;
-  else if (en < st) en += 1440;
-  const overall = e.end && e.end !== e.start ? minutesOf(e.end) : null;
-  if (overall !== null) {
-    let oe = overall;
-    if (oe <= st) oe += 1440;
-    en = Math.min(en, oe);
-  }
-  return { start: st, end: en };
+  const en = slotEndMinutes(slot);
+  return { start: st, end: en === null ? st + 180 : en };
 }
 
-/* Calendar exports use the slot's own end; when only the overall end is known
- * its duration (last end - last start) applies to every slot; with no end at
- * all the entry is one hour and flagged so the description says so. The
- * 3-hour estimate in slotBounds is only for hiding, never exported. */
+/* Calendar export: the session's own end; unknown -> 1 hour + note. */
 function calendarSlotBounds(slots, index) {
   const slot = slots[index];
   const st = minutesOf(slot.start);
   if (st === null) return null;
-  let en = minutesOf(slot.end || "");
-  let missing = false;
-  if (en === null) {
-    const last = slots[slots.length - 1];
-    const ls = minutesOf(last.start);
-    const le = minutesOf(last.end || "");
-    const duration = ls !== null && le !== null && le > ls ? le - ls : 60;
-    en = st + duration;
-    missing = !(ls !== null && le !== null && le > ls);
-  } else if (en < st) {
-    en += 1440;
-  }
-  return { start: st, end: en, missing };
+  const en = slotEndMinutes(slot);
+  return en === null ? { start: st, end: st + 60, missing: true } : { start: st, end: en, missing: false };
 }
 
 function timeLabel(e, compact = false) {
@@ -914,7 +906,7 @@ function openDialog(e, opts = {}) {
       ${showCost || cond ? `<p class="dlg-line">${showCost ? escapeHtml(costText) : ""}${showCost && cond ? " — " : ""}${cond ? `<span class="${caution ? "caution-text" : ""}">${escapeHtml(cond)}</span>` : ""}</p>` : ""}
       ${reasonChips(e, 3) ? `<p class="dlg-reasons">${reasonChips(e, 3)}</p>` : ""}
       ${desc ? `<p class="dlg-desc">${escapeHtml(desc)}</p>` : ""}
-      ${showtimes ? `<div class="dlg-showtimes"><p class="opt-label">Showtimes</p>${showtimes.map((t) => `<p>${escapeHtml(t.start)}</p>`).join("")}</div>` : ""}
+      ${showtimes ? `<div class="dlg-showtimes"><p class="opt-label">Showtimes</p>${showtimes.map((t) => `<p class="showtime-line"><span>${escapeHtml(t.start)}${t.end ? `–${escapeHtml(t.end)}` : ""}</span>${safeUrl(t.url) ? ` <a href="${escapeAttr(safeUrl(t.url))}" target="_blank" rel="noopener">Details</a>` : ""}</p>`).join("")}</div>` : ""}
       <div class="dlg-actions">
         ${safeUrl(e.url) ? `<a class="mini-btn solid" href="${escapeAttr(safeUrl(e.url))}" target="_blank" rel="noopener">Official listing</a>` : ""}
         ${mapUrl ? `<a class="mini-btn" href="${escapeAttr(mapUrl)}" target="_blank" rel="noopener">Map</a>` : ""}
@@ -1141,15 +1133,15 @@ function slotCalendarEvent(event, slot, index) {
   return Object.assign({}, event, {
     start: slot.start,
     end: b ? minutesLabel(b.end) : "",
+    url: slot.url || event.url || "",
     _endMissing: Boolean(b && b.missing),
   });
 }
 
 function singleCalendarEvent(event) {
-  const s = String(event.start || "");
-  const allDay = !s || /all\s*day/i.test(s);
-  const missing = !allDay && (!String(event.end || "").trim() || event.end === event.start);
-  return Object.assign({}, event, { _endMissing: missing });
+  const slots = timeSlots(event);
+  if (!slots.length) return event;
+  return slotCalendarEvent(event, slots[0], 0);
 }
 
 function calendarButtons(event, dateStr, key, variant = "") {
@@ -1159,9 +1151,11 @@ function calendarButtons(event, dateStr, key, variant = "") {
     const rows = times.map((t, i) => {
       const label = t.start || "Time TBA";
       const g = buildGoogleCalUrl(slotCalendarEvent(event, t, i), dateStr);
+      const slotUrl = safeUrl(t.url);
       return `<p class="showtime-row"><span class="showtime-label">${escapeHtml(label)}</span>
-        ${g ? `<a href="${escapeAttr(g)}" target="_blank" rel="noopener" class="mini-btn" aria-label="Add the ${escapeAttr(label)} showing to Google Calendar">Google</a>` : ""}
-        <button type="button" class="mini-btn" data-ics="${escapeAttr(key)}" data-date="${escapeAttr(dateStr)}" data-slot="${i}" aria-label="Download .ics for the ${escapeAttr(label)} showing">.ics</button></p>`;
+        ${slotUrl ? `<a href="${escapeAttr(slotUrl)}" target="_blank" rel="noopener" class="mini-btn" aria-label="Details for the ${escapeAttr(label)} session">Details</a>` : ""}
+        ${g ? `<a href="${escapeAttr(g)}" target="_blank" rel="noopener" class="mini-btn" aria-label="Add the ${escapeAttr(label)} session to Google Calendar">Google</a>` : ""}
+        <button type="button" class="mini-btn" data-ics="${escapeAttr(key)}" data-date="${escapeAttr(dateStr)}" data-slot="${i}" aria-label="Download .ics for the ${escapeAttr(label)} session">.ics</button></p>`;
     }).join("");
     return `<div class="cal-links merged"><p class="opt-label">Add a showtime</p>${rows}</div>`;
   }
