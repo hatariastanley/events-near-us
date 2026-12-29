@@ -1,0 +1,620 @@
+{
+  "events": [
+    {
+      "id": "ujima-kwanzaa-celebration-2026-12-28",
+      "title": "UJIMA: Roots, Culture & Community: Kwanzaa Celebration",
+      "date": "2026-12-28",
+      "start": "1:00 PM",
+      "end": "",
+      "venue": "Fletcher Opera Theater, Martin Marietta Center for the Performing Arts",
+      "city": "Raleigh",
+      "cost": "Free",
+      "cost_condition": "Advance registration requested",
+      "url": "https://www.martinmariettacenter.com/events/detail/ujima-roots-culture-community-kwanzaa-celebration",
+      "indoor": true,
+      "tags": [
+        "free",
+        "kwanzaa",
+        "black-history",
+        "music",
+        "arts",
+        "family"
+      ],
+      "description": "Celebrate the 60th anniversary of Kwanzaa with live performances by Teli Shabu of The Magic of African Rhythm, a visit from illustrator Dare Coulter, and a youth art exhibition from Southeast Raleigh High School students. Kids can join interactive genealogy activities and help with a community quilt project while families explore African-inspired merchandise and the Ujima Community Impact Awards.",
+      "image": "https://www.martinmariettacenter.com/assets/img/a-group-of-performers-are-shown-on-a-stage-they-are-holding-drums-and-dancing-808-c6b65f5a74.png",
+      "category": "community",
+      "ages": "",
+      "why": "A free, intergenerational Kwanzaa program with hands-on crafts and performances; advance registration is requested and the 1 p.m. start is a school-holiday weekday.",
+      "verified_at": "2026-12-28",
+      "source_urls": [
+        "https://www.martinmariettacenter.com/events/detail/ujima-roots-culture-community-kwanzaa-celebration"
+      ]
+    },
+    {
+      "id": "mamma-mia-dpac-2026-12-29",
+      "title": "Mamma Mia! (Touring)",
+      "date": "2026-12-29",
+      "start": "7:30 PM",
+      "end": "",
+      "venue": "DPAC (Durham Performing Arts Center)",
+      "city": "Durham",
+      "cost": "Tickets start at $50 (+ tax)",
+      "cost_condition": "Children under 6 not allowed",
+      "url": "https://www.dpacnc.com/events/detail/mamma-mia-2026",
+      "indoor": true,
+      "tags": [
+        "theatre",
+        "musical",
+        "touring",
+        "indoor"
+      ],
+      "description": "The ABBA jukebox musical lands at DPAC for a holiday-week run, telling the story of a bride-to-be on a Greek island who invites three men from her mother's past to her wedding. It is a full-length Broadway touring show with live music and big dance numbers rather than a kids' production.",
+      "image": "https://www.dpacnc.com/assets/img/MammaMia780x400revised-f59ab30df5.png",
+      "category": "shows",
+      "ages": "6+",
+      "why": "A crowd-pleasing touring musical for families with older kids; tickets start at $50 and children under 6 are not admitted, so it is a pricier night out.",
+      "verified_at": "2026-12-28",
+      "source_urls": [
+        "https://www.dpacnc.com/events/detail/mamma-mia-2026"
+      ]
+    },
+    {
+      "id": "holly-springs-free-childrens-movie-2026-12-30",
+      "title": "Free Children's Movies at the Holly Springs Cultural Center",
+      "date": "2026-12-30",
+      "start": "10:00 AM",
+      "end": "",
+      "venue": "Holly Springs Cultural Center",
+      "city": "Holly Springs",
+      "cost": "Free",
+      "cost_condition": "Concessions available for purchase",
+      "url": "https://www.hollyspringsnc.gov/Calendar.aspx?EID=15999",
+      "indoor": true,
+      "tags": [
+        "free",
+        "movie",
+        "holiday",
+        "indoor"
+      ],
+      "description": "The town's free family movie series returns to the Cultural Center theatre for a 10 a.m. school-holiday screening. Concessions are available for purchase, and the town runs these free screenings on most Wednesdays.",
+      "image": "",
+      "category": "shows",
+      "ages": "",
+      "why": "A free, low-effort holiday-week movie right in Holly Springs; the specific film is not listed on the town page, so call the box office before you go.",
+      "verified_at": "2026-12-28",
+      "source_urls": [
+        "https://www.hollyspringsnc.gov/Calendar.aspx?EID=15999"
+      ]
+    },
+    {
+      "id": "downtown-cary-park-noon-years-eve-2026-12-31",
+      "title": "Noon Year's Eve at Downtown Cary Park",
+      "date": "2026-12-31",
+      "start": "10:00 AM",
+      "end": "1:00 PM",
+      "venue": "Downtown Cary Park, Academy Pavilion",
+      "city": "Cary",
+      "cost": "Free",
+      "cost_condition": "",
+      "url": "https://downtowncarypark.com/things-to-do/calendar/w_noon-years-eve",
+      "indoor": false,
+      "tags": [
+        "free",
+        "holiday",
+        "new-years-eve",
+        "crafts",
+        "kids"
+      ],
+      "description": "The park's free Art Cart celebration lets little makers craft custom party blowers and sequin fireworks art while festive music plays. Families gather for a countdown to noon, so kids get the New Year's thrill without staying up late.",
+      "image": "",
+      "category": "festivals",
+      "ages": "",
+      "why": "Free and close to home in Cary, with crafts and a noon countdown; it is outdoors at the Academy Pavilion, so dress for December weather.",
+      "verified_at": "2026-12-28",
+      "source_urls": [
+        "https://downtowncarypark.com/things-to-do/calendar/w_noon-years-eve"
+      ]
+    },
+    {
+      "id": "marbles-noon-years-eve-2026-12-31",
+      "title": "Noon Year's Eve at Marbles Kids Museum",
+      "date": "2026-12-31",
+      "start": "10:00 AM",
+      "end": "2:00 PM",
+      "venue": "Marbles Kids Museum",
+      "city": "Raleigh",
+      "cost": "$9.50-$12.50",
+      "cost_condition": "Included with museum admission; under age 1 free",
+      "url": "https://marbleskidsmuseum.org/production/noon-years-eve/",
+      "indoor": true,
+      "tags": [
+        "holiday",
+        "new-years-eve",
+        "play",
+        "museum",
+        "kids"
+      ],
+      "description": "Marbles counts down to noon with a bubble wrap pop in Curiosity Square, two quiet countdowns in Under the Waves, and a full morning of crafts, games, music, and dragon dancing. Kids can make noise makers and hats, try family ice fishing, and learn about lucky foods and New Year traditions from around the world.",
+      "image": "",
+      "category": "play",
+      "ages": "",
+      "why": "A kid-timed New Year's celebration included with museum admission; the museum closes at 2 p.m. that day and the noon countdown gets busy.",
+      "verified_at": "2026-12-28",
+      "source_urls": [
+        "https://marbleskidsmuseum.org/production/noon-years-eve/",
+        "https://marbleskidsmuseum.org/production/museum-admission/"
+      ]
+    },
+    {
+      "id": "life-science-noon-years-eve-2026-12-31",
+      "title": "Noon Year's Eve at the Museum of Life and Science",
+      "date": "2026-12-31",
+      "start": "10:00 AM",
+      "end": "1:00 PM",
+      "venue": "Museum of Life and Science",
+      "city": "Durham",
+      "cost": "Included with museum admission",
+      "cost_condition": "Museum closes at 3 p.m. on Dec. 31",
+      "url": "https://www.lifeandscience.org/explore/noon-years-eve/",
+      "indoor": null,
+      "tags": [
+        "holiday",
+        "new-years-eve",
+        "museum",
+        "science",
+        "kids"
+      ],
+      "description": "Celebrate 2027 at noon with a wishing tree, New Year's crafts, and festive hands-on science across the museum campus. Countdown stations at noon include a sensory-friendly option in the Gateway Park Program Tent.",
+      "image": "https://www.lifeandscience.org/wp-content/uploads/2021/11/22_Noon-Years-Eve-1800x750-1.png",
+      "category": "museums",
+      "ages": "",
+      "why": "A science-minded noon countdown included with admission; the museum closes at 3 p.m., so plan to arrive early and expect holiday crowds.",
+      "verified_at": "2026-12-28",
+      "source_urls": [
+        "https://www.lifeandscience.org/explore/noon-years-eve/",
+        "https://www.lifeandscience.org/visit/"
+      ]
+    },
+    {
+      "id": "first-night-raleigh-2026-12-31",
+      "title": "First Night Raleigh 2027",
+      "date": "2026-12-31",
+      "start": "2:00 PM",
+      "end": "12:00 AM",
+      "venue": "Downtown Raleigh (Fayetteville Street & City Plaza)",
+      "city": "Raleigh",
+      "cost": "$17.43 adults; $16 children 6+",
+      "cost_condition": "Children 5 and under free",
+      "url": "https://www.artsplosure.org/events",
+      "indoor": false,
+      "tags": [
+        "new-years-eve",
+        "festival",
+        "music",
+        "parade",
+        "fireworks"
+      ],
+      "description": "Downtown Raleigh's New Year's Eve arts festival runs from 2 p.m. to midnight with a Children's Celebration from 2 to 7 p.m. featuring dance parties, performances, slides, and craft stations. Families can also catch the 6 p.m. People's Procession & Parade, ride the Ferris wheel, and watch the early acorn drop at 7 p.m. or the midnight countdown.",
+      "image": "https://static1.squarespace.com/static/5ef4abc25622935ab7fb13be/t/5f28491ab310105940f467d5/1596475679234/47943357087_b8402622a1_k.jpg?format=1500w",
+      "category": "festivals",
+      "ages": "",
+      "why": "A full afternoon and evening of family programming with an early 7 p.m. acorn drop; tickets are required for rides and venues, and downtown crowds and parking are the main tradeoff.",
+      "verified_at": "2026-12-28",
+      "source_urls": [
+        "https://www.artsplosure.org/events",
+        "https://www.visitraleigh.com/event/first-night-raleigh-2027/113238/"
+      ]
+    },
+    {
+      "id": "kwanzaa-fest-durham-2027-01-01",
+      "title": "41st Annual Kwanzaa Fest",
+      "date": "2027-01-01",
+      "start": "12:00 PM",
+      "end": "5:30 PM",
+      "venue": "Durham Armory",
+      "city": "Durham",
+      "cost": "Free",
+      "cost_condition": "Donations of canned goods and toiletries welcome",
+      "url": "https://www.aadekwanzaafest.com/event-details-registration/41st-kwanzaa-fest",
+      "indoor": true,
+      "tags": [
+        "free",
+        "kwanzaa",
+        "black-history",
+        "festival",
+        "music",
+        "kids"
+      ],
+      "description": "The African American Dance Ensemble's free Kwanzaa festival opens its doors at noon, with a Children's Village drum circle at 12:30 p.m., face painting, and arts and crafts. Performances begin at 2 p.m. and include dance, music, poetry, and a vendor marketplace.",
+      "image": "https://static.wixstatic.com/media/d20f7e_dec90cfe959f48a79c14df38e0c8ad38~mv2.png/v1/fill/w_1024,h_1536,al_c/d20f7e_dec90cfe959f48a79c14df38e0c8ad38~mv2.png",
+      "category": "festivals",
+      "ages": "",
+      "why": "A free, family-focused Kwanzaa celebration with a dedicated children's village; the Durham Armory fills up, so arrive near noon for the drum circle.",
+      "verified_at": "2026-12-28",
+      "source_urls": [
+        "https://www.aadekwanzaafest.com/event-details-registration/41st-kwanzaa-fest",
+        "https://www.aadekwanzaafest.com/kwanzaafest"
+      ]
+    },
+    {
+      "id": "first-day-hike-eno-river-2027-01-01",
+      "title": "First Day Hike at Eno River State Park",
+      "date": "2027-01-01",
+      "start": "2:00 PM",
+      "end": "",
+      "venue": "Eno River State Park, Fews Ford Access, Loop Parking Lot",
+      "city": "Durham",
+      "cost": "Free",
+      "cost_condition": "",
+      "url": "https://events.dncr.nc.gov/event/first-day-hike-223",
+      "indoor": false,
+      "tags": [
+        "free",
+        "hike",
+        "nature",
+        "new-years-day",
+        "outdoor",
+        "state-park"
+      ],
+      "description": "The Eno River Association hosts its traditional New Year's afternoon hike with a short 1.5-2.5 mile option or a longer 3-4 mile route. Hikers are invited to stay for post-hike refreshments and fellowship.",
+      "image": "",
+      "category": "nature",
+      "ages": "",
+      "why": "A free, choose-your-distance hike with refreshments; the park notes this event is usually very busy, so arrive early for parking.",
+      "verified_at": "2026-12-28",
+      "source_urls": [
+        "https://events.dncr.nc.gov/event/first-day-hike-223"
+      ]
+    },
+    {
+      "id": "first-day-hike-umstead-2027-01-01",
+      "title": "First Day Hike Scavenger Hunt at William B. Umstead State Park",
+      "date": "2027-01-01",
+      "start": "8:00 AM",
+      "end": "5:00 PM",
+      "venue": "William B. Umstead State Park, Crabtree Creek Entrance & Visitor Center",
+      "city": "Raleigh",
+      "cost": "Free",
+      "cost_condition": "",
+      "url": "https://events.dncr.nc.gov/event/1st-day-hike-4428",
+      "indoor": false,
+      "tags": [
+        "free",
+        "hike",
+        "nature",
+        "new-years-day",
+        "outdoor",
+        "state-park",
+        "scavenger-hunt"
+      ],
+      "description": "Pick up a self-guided family scavenger hunt sheet at the Visitor Center, choose a trail, and explore at your own pace. Completed sheets earn a prize, and the Visitor Center is open 8 a.m. to 5 p.m.",
+      "image": "",
+      "category": "nature",
+      "ages": "",
+      "why": "A flexible, self-paced way to get kids outside on New Year's Day; it is self-guided, so bring snacks and plan for winter trail conditions.",
+      "verified_at": "2026-12-28",
+      "source_urls": [
+        "https://events.dncr.nc.gov/event/1st-day-hike-4428"
+      ]
+    },
+    {
+      "id": "first-day-hike-jordan-lake-2027-01-01",
+      "title": "First Day Hike at Jordan Lake (Ebenezer Church)",
+      "date": "2027-01-01",
+      "start": "9:00 AM",
+      "end": "10:30 AM",
+      "venue": "Jordan Lake State Recreation Area, Ebenezer Church Day Use Area",
+      "city": "Apex",
+      "cost": "Free",
+      "cost_condition": "",
+      "url": "https://events.dncr.nc.gov/event/2027-first-day-hike-9665",
+      "indoor": false,
+      "tags": [
+        "free",
+        "hike",
+        "nature",
+        "new-years-day",
+        "outdoor",
+        "state-park"
+      ],
+      "description": "Start 2027 with a relaxed, ranger-guided hike of about one mile from the Ebenezer Church Day Use Area. The moderate route is designed to be approachable for families, with time for conversation and seasonal nature stops.",
+      "image": "",
+      "category": "nature",
+      "ages": "",
+      "why": "Free, close to Apex, and an easy one-mile pace for kids; bring water and snacks, and expect a chilly January morning.",
+      "verified_at": "2026-12-28",
+      "source_urls": [
+        "https://events.dncr.nc.gov/event/2027-first-day-hike-9665"
+      ]
+    },
+    {
+      "id": "first-day-hike-falls-lake-2027-01-01",
+      "title": "First Day Hike at Falls Lake (Rolling View)",
+      "date": "2027-01-01",
+      "start": "9:30 AM",
+      "end": "11:00 AM",
+      "venue": "Falls Lake State Recreation Area, Rolling View Access, Shelter 13",
+      "city": "Durham",
+      "cost": "Free",
+      "cost_condition": "",
+      "url": "https://events.dncr.nc.gov/event/first-day-hike-at-falls-lake-state-recreation-area-rolling-view-access",
+      "indoor": false,
+      "tags": [
+        "free",
+        "hike",
+        "nature",
+        "new-years-day",
+        "outdoor",
+        "state-park"
+      ],
+      "description": "A guided moderate hike of about 2.6 miles starts at Shelter 13 in the Rolling View section and includes a short stretch of the Mountains-to-Sea Trail. Rangers open with a brief introduction and make a few stops along the way for education and reflection.",
+      "image": "",
+      "category": "nature",
+      "ages": "",
+      "why": "A free guided New Year's Day hike on a scenic trail; 2.6 miles is a real walk for younger kids, so bring water and comfortable shoes.",
+      "verified_at": "2026-12-28",
+      "source_urls": [
+        "https://events.dncr.nc.gov/event/first-day-hike-at-falls-lake-state-recreation-area-rolling-view-access"
+      ]
+    },
+    {
+      "id": "apex-superfun-saturday-2027-01-02",
+      "title": "SuperFun Saturday at The Halle",
+      "date": "2027-01-02",
+      "start": "10:30 AM",
+      "end": "12:30 PM",
+      "venue": "Halle Cultural Arts Center",
+      "city": "Apex",
+      "cost": "Free",
+      "cost_condition": "",
+      "url": "https://www.apexnc.org/1994/SuperFun-Saturday",
+      "indoor": true,
+      "tags": [
+        "free",
+        "crafts",
+        "arts",
+        "kids",
+        "drop-in"
+      ],
+      "description": "Drop in for free arts and crafts for children ages 4-12 at The Halle, with no registration required. Parents or guardians must stay with their children, and the program runs on the first and third Saturday of most months.",
+      "image": "",
+      "category": "arts",
+      "ages": "4-12",
+      "why": "Free, close to Holly Springs, and no registration needed; it is a drop-in craft morning, so arrive early for a table and expect a family crowd.",
+      "verified_at": "2026-12-28",
+      "source_urls": [
+        "https://www.apexnc.org/1994/SuperFun-Saturday"
+      ]
+    },
+    {
+      "id": "nc-symphony-epic-adventures-2027-01-02",
+      "title": "NC Symphony: Epic Adventures from Narnia & More",
+      "date": "2027-01-02",
+      "start": "1:00 PM",
+      "end": "",
+      "venue": "Meymandi Concert Hall, Martin Marietta Center for the Performing Arts",
+      "city": "Raleigh",
+      "cost": "Starting at $40",
+      "cost_condition": "",
+      "url": "https://ncsymphony.org/events/epic-adventures-1pm/",
+      "indoor": true,
+      "tags": [
+        "music",
+        "symphony",
+        "family",
+        "indoor"
+      ],
+      "description": "The North Carolina Symphony plays music from Frozen, The Chronicles of Narnia, and The Lord of the Rings in a family-friendly Young People's Concert. A second performance follows at 4 p.m. in Meymandi Concert Hall.",
+      "image": "https://ncsymphony.org/wp-content/uploads/2026/10/YPC2-NEW-EH.jpg",
+      "category": "shows",
+      "ages": "",
+      "why": "A big-orchestra introduction to fantasy soundtracks with a 1 p.m. start; tickets start around $40 and the hall is downtown, so plan parking ahead.",
+      "verified_at": "2026-12-28",
+      "source_urls": [
+        "https://ncsymphony.org/events/epic-adventures-1pm/",
+        "https://www.ncsymphony.org/concert-calendar/"
+      ]
+    },
+    {
+      "id": "festibull-of-lights-2027-01-02",
+      "title": "FestiBull of Lights",
+      "date": "2027-01-02",
+      "start": "5:30 PM",
+      "end": "9:00 PM",
+      "venue": "Durham Bulls Athletic Park",
+      "city": "Durham",
+      "cost": "From $12",
+      "cost_condition": "Train ride add-on $5 per person",
+      "url": "https://www.milb.com/durham/news/festibull-of-lights-coming-back-to-durham-bulls-athletic-park-this-holiday-season",
+      "indoor": false,
+      "tags": [
+        "holiday",
+        "lights",
+        "festival",
+        "outdoor",
+        "train"
+      ],
+      "description": "The Durham Bulls' ballpark transforms into a walk-through holiday light show with thousands of twinkling lights synchronized to festive music. Kids can meet Santa, ride the NC By Train Holiday Express, make seasonal crafts, and roast s'mores; January 2 is the final night of the season.",
+      "image": "https://img.mlbstatic.com/milb-images/image/upload/t_2x1/t_w1536/milb/aoofaftraqixcoa7gm5x.jpg",
+      "category": "festivals",
+      "ages": "",
+      "why": "A ballpark light walk with a train ride and s'mores; January 2 is the last night, so expect a crowd and dress warmly for the outdoor stroll.",
+      "verified_at": "2026-12-28",
+      "source_urls": [
+        "https://www.milb.com/durham/news/festibull-of-lights-coming-back-to-durham-bulls-athletic-park-this-holiday-season"
+      ]
+    },
+    {
+      "id": "nc-chinese-lantern-festival-2027-01-02",
+      "title": "NC Chinese Lantern Festival",
+      "date": "2027-01-02",
+      "start": "6:00 PM",
+      "end": "10:00 PM",
+      "venue": "Koka Booth Amphitheatre",
+      "city": "Cary",
+      "cost": "Varies by ticket type",
+      "cost_condition": "Children 2 and under free; prices increase on the day of visit",
+      "url": "https://www.boothamphitheatre.com/nc-chinese-lantern-festival/",
+      "indoor": false,
+      "tags": [
+        "festival",
+        "holiday",
+        "lights",
+        "culture",
+        "outdoor"
+      ],
+      "description": "Wander through larger-than-life illuminated lantern displays created by Chinese artisans, each built from hundreds of pieces and thousands of LED lights. Nightly cultural arts performances run on the main stage, and the festival's eleventh year continues through January 10, 2027.",
+      "image": "https://www.boothamphitheatre.com/wp-content/uploads/2026/11/600x600-CLF-Dragon-.png",
+      "category": "festivals",
+      "ages": "",
+      "why": "A spectacular walk-through light display close to Holly Springs; it is outdoors after dark, ticket prices vary by night, and holiday weekends draw crowds.",
+      "verified_at": "2026-12-28",
+      "source_urls": [
+        "https://www.boothamphitheatre.com/nc-chinese-lantern-festival/"
+      ]
+    },
+    {
+      "id": "hurricanes-vs-predators-2027-01-02",
+      "title": "Carolina Hurricanes vs. Nashville Predators",
+      "date": "2027-01-02",
+      "start": "7:00 PM",
+      "end": "",
+      "venue": "Lenovo Center",
+      "city": "Raleigh",
+      "cost": "",
+      "cost_condition": "",
+      "url": "https://www.nhl.com/hurricanes/tickets/",
+      "indoor": true,
+      "tags": [
+        "hockey",
+        "sports",
+        "nhl",
+        "indoor"
+      ],
+      "description": "The defending Stanley Cup champion Hurricanes host the Nashville Predators in a Saturday-night home game at Lenovo Center. It is a full NHL game with promotions, mascot appearances, and loud arena energy.",
+      "image": "https://media.d3.nhle.com/image/private/t_ratio16_9-size50/prd/aw74q2ybwibwjejqjiaw.jpg",
+      "category": "sports",
+      "ages": "",
+      "why": "Big-league hockey close to home; tickets are sold through the team and resale market, and a 7 p.m. puck drop plus arena crowds make it a late, pricey night for younger kids.",
+      "verified_at": "2026-12-28",
+      "source_urls": [
+        "https://www.nhl.com/hurricanes/tickets/"
+      ]
+    },
+    {
+      "id": "holly-springs-farmers-market-2027-01-02",
+      "title": "Holly Springs Farmers Market: Welcome In The New Year With Fitness",
+      "date": "2027-01-02",
+      "start": "9:00 AM",
+      "end": "12:00 PM",
+      "venue": "Holly Springs Cultural Center",
+      "city": "Holly Springs",
+      "cost": "Free",
+      "cost_condition": "",
+      "url": "https://www.hollyspringsnc.gov/Calendar.aspx?EID=16541",
+      "indoor": true,
+      "tags": [
+        "free",
+        "farmers-market",
+        "community",
+        "fitness"
+      ],
+      "description": "The winter farmers market moves indoors to the Cultural Center, and this week Hunt Recreation Center staff are on hand to talk fitness passes and youth sports signups. Families can shop local vendors and learn about baseball, softball, and soccer registration.",
+      "image": "",
+      "category": "food",
+      "ages": "",
+      "why": "A free, local Saturday-morning errand with kids in tow; it is a market rather than a big event, so go for the vendors and rec info.",
+      "verified_at": "2026-12-28",
+      "source_urls": [
+        "https://www.hollyspringsnc.gov/Calendar.aspx?EID=16541"
+      ]
+    },
+    {
+      "id": "marbles-canes-skills-series-2027-01-09",
+      "title": "Canes Skills Series at Marbles Kids Museum",
+      "date": "2027-01-09",
+      "start": "10:00 AM",
+      "end": "12:00 PM",
+      "venue": "Marbles Kids Museum, Curiosity Square",
+      "city": "Raleigh",
+      "cost": "$9.50-$12.50",
+      "cost_condition": "Included with museum admission",
+      "url": "https://marbleskidsmuseum.org/production/canes-skills-series/",
+      "indoor": true,
+      "tags": [
+        "play",
+        "museum",
+        "hockey",
+        "sports",
+        "kids"
+      ],
+      "description": "Kids can practice hockey skills and check out real hockey gear in Curiosity Square with the Carolina Hurricanes' community relations team. The drop-in activity is included with museum admission and runs 10 a.m. to noon.",
+      "image": "",
+      "category": "play",
+      "ages": "",
+      "why": "A hockey-themed add-on included with Marbles admission; it is a two-hour drop-in station, so pair it with open play and expect Saturday crowds.",
+      "verified_at": "2026-12-28",
+      "source_urls": [
+        "https://marbleskidsmuseum.org/production/canes-skills-series/"
+      ]
+    },
+    {
+      "id": "emancipation-day-demos-2027-01-09",
+      "title": "Documenting Freedom: Historical Demonstrations",
+      "date": "2027-01-09",
+      "start": "10:00 AM",
+      "end": "4:00 PM",
+      "venue": "Dr. M. T. Pope House Museum",
+      "city": "Raleigh",
+      "cost": "Free",
+      "cost_condition": "",
+      "url": "https://www.cityofraleighmuseum.org/event/emancipation-day/",
+      "indoor": true,
+      "tags": [
+        "free",
+        "black-history",
+        "history",
+        "museum",
+        "emancipation-day"
+      ],
+      "description": "For Emancipation Day, the Pope House Museum hosts UNC's Wilson Library and the NC Civil War Center for historical demonstrations, including original documents from the Pope Family Papers. It is a free drop-in way to see history up close during the museum's Emancipation Day observance.",
+      "image": "",
+      "category": "museums",
+      "ages": "",
+      "why": "A free, drop-in history stop with original documents and demonstrations; the material is historical rather than hands-on, so it suits kids who can linger and read.",
+      "verified_at": "2026-12-28",
+      "source_urls": [
+        "https://www.cityofraleighmuseum.org/event/emancipation-day/"
+      ]
+    },
+    {
+      "id": "ncma-family-friendly-tours-2027-01-09",
+      "title": "Family-Friendly Tours at the NC Museum of Art",
+      "date": "2027-01-09",
+      "start": "10:30 AM",
+      "end": "11:00 AM",
+      "venue": "North Carolina Museum of Art, West Building",
+      "city": "Raleigh",
+      "cost": "Free",
+      "cost_condition": "",
+      "url": "https://ncartmuseum.org/event/family-friendly-tours-8/",
+      "indoor": true,
+      "tags": [
+        "free",
+        "art",
+        "museum",
+        "tour",
+        "kids"
+      ],
+      "description": "A 30-minute playful gallery tour designed for kids ages 5-11 and their adult companions. Families look closely at a few works and find new favorites alongside old friends.",
+      "image": "https://ncartmuseum.org/wp-content/uploads/2026/04/Family-Tour-image-2048x1536-1.jpg",
+      "category": "arts",
+      "ages": "5-11",
+      "why": "Free and short enough for young attention spans; the tour is best for ages 5-11 and space can be limited, so check in early.",
+      "verified_at": "2026-12-28",
+      "source_urls": [
+        "https://ncartmuseum.org/event/family-friendly-tours-8/"
+      ]
+    }
+  ]
+}
