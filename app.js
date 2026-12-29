@@ -213,23 +213,62 @@ function eventKey(e, dateStr) {
   return `${(e.id || "event").replace(/[^a-z0-9-]/gi, "") || "event"}-${dateStr || "nodate"}-${h.toString(36)}`;
 }
 
+/* A shareable occurrence token: id | date | start (start disambiguates
+ * same-day showings). Older links carry the id only. */
+function occToken(e, dateStr) {
+  const date = dateStr || e.date || "";
+  const id = e.id || normalizeTitle(e.title);
+  return [id, date, e.start || ""].join("|");
+}
+
+function parseOccToken(token) {
+  const parts = String(token || "").split("|");
+  return { id: parts[0] || "", date: parts[1] || "", start: parts[2] || "" };
+}
+
 /* Navigation/category stubs scraped as "events" carry no details at all. */
 function isStubLink(e) {
   const noTime = !e.start || e.start === "Time TBA";
   return !e.date && noTime && !e.venue && !e.city && !e.cost;
 }
 
+function timeSlots(e) {
+  if (Array.isArray(e.showtimes) && e.showtimes.length) {
+    return e.showtimes.map((s) => (typeof s === "string" ? { start: s, end: "" } : s));
+  }
+  if (Array.isArray(e._showtimes) && e._showtimes.length) return e._showtimes;
+  if (e.start) return [{ start: e.start, end: e.end || "" }];
+  return [];
+}
+
+function minutesOf(t) {
+  const p = parseTime(t || "");
+  return p ? p.h * 60 + p.min : null;
+}
+
+/* An event is over when the last open showtime has ended. A known end wins;
+ * an end earlier than the start belongs to the next day; an unknown end keeps
+ * the event listed for three hours after its start. All-day and timeless
+ * events last the whole day, and past dates are always over. */
 function isOver(e) {
   const t0 = todayISO();
   if (e.date && e.date < t0) return true;
-  if (e.date === t0) {
-    const now = nowMinutesET();
-    const end = parseTime(e.end || "");
-    if (end) return end.h * 60 + end.min <= now;
-    const start = parseTime(e.start || "");
-    if (start) return start.h * 60 + start.min <= now;
+  if (!e.date || e.date > t0) return false;
+  const now = nowMinutesET();
+  const slots = timeSlots(e);
+  if (!slots.length) return false;
+  let anyOpen = false;
+  for (const slot of slots) {
+    const st = minutesOf(slot.start);
+    if (st === null) { anyOpen = true; continue; } // all-day / no start yet
+    const en = minutesOf(slot.end || "");
+    let overAt;
+    if (en !== null && en > st) overAt = en;
+    else if (en !== null && en < st) overAt = en + 1440; // ends after midnight
+    else overAt = st + 180;
+    if (now < overAt) anyOpen = true;
   }
-  return false;
+  return !anyOpen;
 }
 
 /* ---------- state & URL ---------- */
@@ -434,7 +473,7 @@ function evtRow(e, dateStr, opts = {}) {
   const distPill = dist != null ? `<span class="pill dist">${dist} mi</span>` : "";
   const why = opts.lead ? (e.description || e.why || "") : (e.why || "");
   return `<article class="evt${opts.lead ? " lead" : ""}">
-    <button type="button" class="evt-btn" data-eid="${escapeAttr(id)}" data-key="${escapeAttr(key)}" aria-haspopup="dialog">
+    <button type="button" class="evt-btn" data-eid="${escapeAttr(id)}" data-key="${escapeAttr(key)}" data-occ="${escapeAttr(occToken(e, dateStr))}" aria-haspopup="dialog">
       ${thumbHtml(e, opts.lead)}
       <span class="evt-text">
         <span class="evt-title">${escapeHtml(e.title)}</span>
@@ -453,7 +492,7 @@ function compactRow(e, dateStr, opts = {}) {
   const id = e.id || key;
   const icon = CAT_ICONS[e.category] || DEFAULT_ICON;
   return `<article class="evt compact">
-    <button type="button" class="evt-btn compact-btn" data-eid="${escapeAttr(id)}" data-key="${escapeAttr(key)}" aria-haspopup="dialog">
+    <button type="button" class="evt-btn compact-btn" data-eid="${escapeAttr(id)}" data-key="${escapeAttr(key)}" data-occ="${escapeAttr(occToken(e, dateStr))}" aria-haspopup="dialog">
       <span class="mini-ico"><svg viewBox="0 0 24 24" aria-hidden="true">${icon}</svg></span>
       <span class="compact-title">${escapeHtml(e.title)}</span>
       <span class="compact-when">${escapeHtml(opts.when || timeLabel(e))}</span>
@@ -781,7 +820,7 @@ function mapLink(e) {
 
 function weekendDatesSet(wkDates, date) { return wkDates.includes(date); }
 
-function openDialog(e) {
+function openDialog(e, opts = {}) {
   const dlg = $("event-dialog");
   const inner = $("dialog-inner");
   const icon = CAT_ICONS[e.category] || DEFAULT_ICON;
@@ -793,7 +832,6 @@ function openDialog(e) {
   const desc = e.description || e.why || "";
   const showtimes = slots && slots.length > 1 ? slots : null;
   const key = eventKey(e, e.date || "");
-  state.event = e.id || key;
   state.place = null;
   EVT_BY_KEY[key] = e;
   EVT_BY_ID.set(e.id || key, e);
@@ -815,6 +853,7 @@ function openDialog(e) {
     <div class="dlg-body">
       <p class="evt-cat">${escapeHtml(CATEGORY_LABELS[e.category] || "Event")}</p>
       <h2 id="dialog-title">${escapeHtml(e.title)}</h2>
+      ${opts.passed ? `<p class="dlg-passed">This event has already ended.</p>` : ""}
       <p class="dlg-when"><strong>${when}</strong></p>
       ${placeLabel(e) ? `<p class="dlg-where">${escapeHtml(placeLabel(e))}</p>` : ""}
       ${alsoOn.length ? `<p class="dlg-line">Also on ${escapeHtml(alsoOn.join(" and "))}.</p>` : ""}
@@ -826,7 +865,7 @@ function openDialog(e) {
       <div class="dlg-actions">
         ${safeUrl(e.url) ? `<a class="mini-btn solid" href="${escapeAttr(safeUrl(e.url))}" target="_blank" rel="noopener">Official listing</a>` : ""}
         ${mapUrl ? `<a class="mini-btn" href="${escapeAttr(mapUrl)}" target="_blank" rel="noopener">Map</a>` : ""}
-        ${calendarButtons(e, e.date || "", key, "dlg")}
+        ${opts.passed ? "" : calendarButtons(e, e.date || "", key, "dlg")}
         <button type="button" class="mini-btn ghost" id="share-btn" data-share="${escapeAttr(shareUrl)}">Copy link</button>
         <button type="button" class="mini-btn ghost" id="dialog-close">Close</button>
       </div>
@@ -846,22 +885,57 @@ function closeDialogViaHistory() {
   }
 }
 
-function resolveEvent(idOrKey) {
-  if (!idOrKey) return null;
-  if (EVT_BY_KEY[idOrKey]) return EVT_BY_KEY[idOrKey];
-  const matches = allEvents.filter((e) => (e.id || "") === idOrKey);
-  if (!matches.length) return null;
-  const wk = weekendForOffset(state.weekend);
-  const inWk = matches.filter((e) => e.date && Object.values(wk).includes(e.date));
-  const pool = inWk.length ? inWk : matches;
-  const byDate = new Map();
-  for (const e of pool) {
-    if (!byDate.has(e.date)) byDate.set(e.date, []);
-    byDate.get(e.date).push(e);
+function openMissingDialog(info) {
+  const dlg = $("event-dialog");
+  $("dialog-inner").innerHTML = `
+    <div class="dlg-body">
+      <p class="evt-cat">Event link</p>
+      <h2 id="dialog-title">${escapeHtml(info.title || "Event not found")}</h2>
+      <p class="dlg-desc">This event has already passed${info.date ? ` (${escapeHtml(fmtFullDate(info.date))})` : ""} and is no longer on the list.</p>
+      <div class="dlg-actions"><button type="button" class="mini-btn ghost" id="dialog-close">Close</button></div>
+    </div>`;
+  if (!dlg.open) dlg.showModal();
+}
+
+function sortByOccurrence(a, b) {
+  const da = a.date || "", db = b.date || "";
+  if (da !== db) return da < db ? -1 : 1;
+  const sa = minutesOf(a.start), sb = minutesOf(b.start);
+  return (sa === null ? 9999 : sa) - (sb === null ? 9999 : sb);
+}
+
+/* Resolves an occurrence token exactly (id|date|start). Old id-only links
+ * fall back to the next upcoming occurrence; when everything has passed a
+ * result with passed:true is returned so the dialog can say so. */
+function resolveOccurrence(token) {
+  if (!token) return null;
+  const { id, date, start } = parseOccToken(token);
+  const matches = allEvents.filter((e) => (e.id || normalizeTitle(e.title)) === id);
+  if (date) {
+    const exact = matches.filter((e) => e.date === date);
+    if (exact.length) {
+      let pool = exact;
+      if (start) {
+        const byStart = exact.filter((e) => (e.start || "") === start);
+        if (byStart.length) pool = byStart;
+      }
+      const merged = mergeShowtimes(pool, date)[0];
+      return { event: merged, passed: isOver(merged) };
+    }
+    if (matches.length) {
+      return { missing: true, title: matches[0].title, date };
+    }
+    return null;
   }
-  const slotCount = (arr) => Math.max(...arr.map((x) => (slotsFor(x) || []).length));
-  const best = [...byDate.entries()].sort((a, b) => slotCount(b[1]) - slotCount(a[1]) || (a[0] < b[0] ? -1 : 1))[0];
-  return mergeShowtimes(best[1], best[0])[0];
+  if (!matches.length) return null;
+  const upcoming = matches.filter((e) => !isOver(e)).sort(sortByOccurrence);
+  if (upcoming.length) {
+    const best = upcoming[0];
+    const sameDay = upcoming.filter((e) => e.date === best.date);
+    return { event: mergeShowtimes(sameDay, best.date)[0], passed: false };
+  }
+  const latest = [...matches].sort((a, b) => sortByOccurrence(b, a))[0];
+  return { event: latest, passed: true };
 }
 
 function syncDialog() {
@@ -870,9 +944,12 @@ function syncDialog() {
     const p = resolvePlace(state.place);
     if (p) { openPlaceDialog(p); return; }
   }
-  const target = resolveEvent(state.event);
-  if (target) openDialog(target);
-  else if (dlg.open) dlg.close();
+  if (state.event) {
+    const r = resolveOccurrence(state.event);
+    if (r && r.event) { openDialog(r.event, { passed: r.passed }); return; }
+    if (r && r.missing) { openMissingDialog(r); return; }
+  }
+  if (dlg.open) dlg.close();
 }
 
 /* ---------- calendar actions (Google Calendar + .ics) ---------- */
@@ -1293,10 +1370,11 @@ document.addEventListener("click", (ev) => {
   if (openBtn) {
     const e = EVT_BY_KEY[openBtn.dataset.key] || EVT_BY_ID.get(openBtn.dataset.eid);
     if (e) {
-      state.event = e.id || openBtn.dataset.eid;
+      state.event = openBtn.dataset.occ || occToken(e, e.date);
+      state.place = null;
       pushState();
       dialogPushed = true;
-      openDialog(e);
+      openDialog(e, { passed: isOver(e) });
     }
     return;
   }

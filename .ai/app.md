@@ -1,6 +1,6 @@
 # app.js
 
-> Last updated: 2026-12-29 (v3 finishing pass) | Protection: STANDARD
+> Last updated: 2026-12-29 (v4 review fixes) | Protection: STANDARD
 
 ## Purpose
 
@@ -10,7 +10,7 @@ Fetches `data/events.json` (plus optional `data/places.json` and `data/woodcreek
 
 - Loads `events.json`; stamps header with the one-line pitch + `generated_at` date; hides past events (ended today included).
 - **Weekend strip**: one option per weekend in the feed; dates derived from `data.weekend` and rolled forward to the current week (ET). `state.weekend` 0 = this weekend. Arrow buttons appear only on ≥1024px when the strip scrolls (`.is-scrollable` adds side padding); below 1024px the arrows are hidden and chips bleed off the edge. Later chips show the range only.
-- **Time**: all today/end-time logic uses the device-independent `America/New_York` timezone (`todayISO()` via `Intl.DateTimeFormat("en-CA")`, `nowMinutesET()`). `isOver()` hides events whose end (or start if no end) has passed today; "All day" stays. The current weekend holds through Sunday night.
+- **Time**: all today/end-time logic uses the device-independent `America/New_York` timezone (`todayISO()` via `Intl.DateTimeFormat("en-CA")`, `nowMinutesET()`). `isOver()` evaluates every slot from `timeSlots(e)` (`showtimes[]`, merged `_showtimes`, or `start`/`end`): a known end wins; an end earlier than the start ends after midnight; an unknown end lasts 3 hours after the start; a missing/"All day" start lasts the whole day; the event is over only when every slot is over; past dates are always over. The current weekend holds through Sunday night.
 - **Filters** (combine; live in URL): search `q`, `free=1`, `in=in|out`, `day=fri|sat|sun`, `cat=<category>`, `sort=best|soon|near`, `w=<weekend>`, `e=<event id>`. `Clear all` shows when anything is active. `pushState` on discrete changes; search uses `replaceState` debounce. `popstate` re-reads URL and re-renders (Back works for filters, weekends, dialog).
 - **Controls layout**: desktop (CSS ≥1024px) uses a grid: search + primary chips + Sort & distance on row 1, day + category chips on row 2 (`display: contents` exposes panel children to the grid). Mobile: one sticky row (search + Filters toggle); the toggle adds `.is-open` to `#controls`, showing `#filter-panel`; choosing a day/category closes it. Category labels are short (`Arts`, `Sports`, `Food`). Day chips are `Any day / Fri / Sat / Sun`.
 - **Grouping**: `groupItems()` groups by `normalizeTitle + shortVenue`. Best bets pick from weekend groups (max 2/category, unique title, non-recurring first). Day lists map each event to its group: best-bet groups become compact one-line rows; a multi-day group is a full card on its first day and compact on the others. Before-the-weekend groups span Mon–Thu dates, show at most 4 (`beforeLimit`), "Show N more" adds 4.
@@ -41,3 +41,4 @@ Fetches `data/events.json` (plus optional `data/places.json` and `data/woodcreek
 - 2026-11-13: Near-home sort fix — family_score primary, distance tiebreak.
 - 2026-12-29: Full frontend redesign for the "better UX" pass — replaced tabs+chips+cards with weekend strip, combined filters, Best bets, day lists, dialog, places, quiet Woodcreek; URL state; accessible controls; rank reasons replace the score badge.
 - 2026-12-29 v2 (parent review): collapsed repeated events across days and Mon–Thu dates; compact mobile cards (~150px, page 6257px at 375px); two-row desktop controls and mobile filter panel; redrawn bunting + larger illustrations; logo/blocked-host image skipping; visible weekend-strip scroll buttons; count line includes Before the weekend.
+- 2026-12-29 v4 (final review): slot-aware `isOver` (last showtime, 3-hour grace, past-midnight ends, all-day); occurrence tokens in URLs/`data-occ`, exact resolution, next-upcoming fallback for old id links, passed/missing dialog messages; ET clock regression checks (17:00/18:00/20:35/23:30) and 206/206 multi-date round-trips verified in `~/.capy/work/regress_final.mjs`.

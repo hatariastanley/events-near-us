@@ -1009,6 +1009,15 @@ main {
 .dlg-reasons { margin: 0; overflow-wrap: anywhere; }
 
 .dlg-when { font-size: 0.94rem; }
+.dlg-passed {
+  margin: 0;
+  padding: 8px 10px;
+  border-radius: 10px;
+  background: var(--brick-tint);
+  color: var(--brick);
+  font-size: 0.88rem;
+  font-weight: 700;
+}
 .dlg-where { font-size: 0.9rem; color: var(--ink-soft); }
 .dlg-line { font-size: 0.9rem; }
 .caution-text { color: var(--brick); font-weight: 600; }

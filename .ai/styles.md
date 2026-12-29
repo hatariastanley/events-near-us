@@ -25,6 +25,7 @@ Park-map theme for Triangle Family Weekend: cool white paper, deep pine ink, Car
 - `.woodcreek-section { margin-bottom: 0 }` and `main` bottom padding 18px keep the footer close under the Woodcreek disclosure; `.week-strip.is-scrollable` padding only applies ≥1024px (arrows hidden ≤1023px).
 - `.evt-dialog` native dialog max 640px / 92vh; media 16:9 (16:6 on mobile).
 - Images: `.evt-img { opacity: 0 }` → `.img-loaded` shows it over the illustration; `.img-failed` removes it.
+- `.dlg-passed` is a brick-tinted inline notice at the top of the dialog for ended occurrences.
 
 ## What It Does
 
