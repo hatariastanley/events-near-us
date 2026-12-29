@@ -278,7 +278,7 @@ def base_title(title):
     key = title_key(t)
     if ":" in t:
         head = title_key(t.split(":", 1)[0])
-        if len(head) >= 10:
+        if len(head) >= 10 and head not in {"notes on view"}:
             return head
     return key
 

@@ -1332,12 +1332,12 @@
       "title": "FairyTale Tea at Marbles Kids Museum",
       "date": "2027-02-20",
       "start": "9:30 AM",
-      "end": "",
+      "end": "11:00 AM",
       "venue": "Venture Hall, Marbles IMAX building",
       "city": "Raleigh",
       "cost": "$30 general; $27 members",
       "cost_condition": "All attendees need a ticket; museum admission not included",
-      "url": "https://marbleskidsmuseum.org/production/fairytale-tea/",
+      "url": "https://marbleskidsmuseum.org/event/49122/",
       "indoor": true,
       "tags": [
         "play",
@@ -1354,6 +1354,23 @@
       "verified_at": "2026-12-28",
       "source_urls": [
         "https://marbleskidsmuseum.org/production/fairytale-tea/"
+      ],
+      "showtimes": [
+        {
+          "start": "9:30 AM",
+          "end": "11:00 AM",
+          "url": "https://marbleskidsmuseum.org/event/49122/"
+        },
+        {
+          "start": "12:30 PM",
+          "end": "2:00 PM",
+          "url": "https://marbleskidsmuseum.org/event/49123/"
+        },
+        {
+          "start": "3:30 PM",
+          "end": "5:00 PM",
+          "url": "https://marbleskidsmuseum.org/event/49124/"
+        }
       ]
     },
     {

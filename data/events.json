@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T00:46:27-05:00",
+  "generated_at": "2026-12-29T00:59:52-05:00",
   "weekend": {
     "fri": "2027-01-01",
     "sat": "2027-01-02",
@@ -81,8 +81,16 @@
       "recurring": false,
       "editor_pick": true,
       "showtimes": [
-        "4:30 PM",
-        "6:00 PM"
+        {
+          "start": "4:30 PM",
+          "end": "",
+          "url": "https://raleighparent.com/event/north-carolina-chinese-lantern-festival-on-dec-29-2026/"
+        },
+        {
+          "start": "6:00 PM",
+          "end": "10:00 PM",
+          "url": "https://raleighparent.com/event/north-carolina-chinese-lantern-festival-on-dec-29-2026-Z7r9jZ/"
+        }
       ]
     },
     {
@@ -728,8 +736,16 @@
       "recurring": false,
       "editor_pick": true,
       "showtimes": [
-        "4:30 PM",
-        "6:00 PM"
+        {
+          "start": "4:30 PM",
+          "end": "",
+          "url": "https://raleighparent.com/event/north-carolina-chinese-lantern-festival-on-dec-30-2026/"
+        },
+        {
+          "start": "6:00 PM",
+          "end": "10:00 PM",
+          "url": "https://raleighparent.com/event/north-carolina-chinese-lantern-festival-on-dec-30-2026-Z7r9jZ/"
+        }
       ]
     },
     {
@@ -1483,8 +1499,16 @@
       "recurring": false,
       "editor_pick": true,
       "showtimes": [
-        "4:30 PM",
-        "6:00 PM"
+        {
+          "start": "4:30 PM",
+          "end": "",
+          "url": "https://raleighparent.com/event/north-carolina-chinese-lantern-festival-on-dec-31-2026/"
+        },
+        {
+          "start": "6:00 PM",
+          "end": "10:00 PM",
+          "url": "https://raleighparent.com/event/north-carolina-chinese-lantern-festival-on-dec-31-2026-Z7r9jZ/"
+        }
       ]
     },
     {
@@ -2738,7 +2762,7 @@
       ],
       "date": "2027-01-02",
       "start": "11:00 AM",
-      "end": "5:00 PM",
+      "end": "1:00 PM",
       "venue": "Main Library (300 N. Roxboro St)",
       "city": "Durham",
       "cost": "",
@@ -2768,8 +2792,16 @@
       "recurring": false,
       "editor_pick": false,
       "showtimes": [
-        "11:00 AM",
-        "3:00 PM"
+        {
+          "start": "11:00 AM",
+          "end": "1:00 PM",
+          "url": "https://durhamcountylibrary.libcal.com/event/17189173"
+        },
+        {
+          "start": "3:00 PM",
+          "end": "5:00 PM",
+          "url": "https://durhamcountylibrary.libcal.com/event/17189174"
+        }
       ]
     },
     {
@@ -2852,7 +2884,7 @@
       ],
       "date": "2027-01-02",
       "start": "10:00 AM",
-      "end": "12:00 PM",
+      "end": "10:30 AM",
       "venue": "Oberlin Regional Library",
       "city": "Raleigh",
       "cost": "",
@@ -2877,8 +2909,16 @@
       "recurring": false,
       "editor_pick": false,
       "showtimes": [
-        "10:00 AM",
-        "11:30 AM"
+        {
+          "start": "10:00 AM",
+          "end": "10:30 AM",
+          "url": "https://www.wake.gov/events/circle-and-square-theatre-performance"
+        },
+        {
+          "start": "11:30 AM",
+          "end": "12:00 PM",
+          "url": "https://www.wake.gov/events/circle-and-square-theatre-performance-0"
+        }
       ]
     },
     {
@@ -3122,8 +3162,16 @@
       "recurring": false,
       "editor_pick": false,
       "showtimes": [
-        "2:00 PM",
-        "7:30 PM"
+        {
+          "start": "2:00 PM",
+          "end": "",
+          "url": "https://www.dpacnc.com/events/detail/mamma-mia-2026"
+        },
+        {
+          "start": "7:30 PM",
+          "end": "",
+          "url": "https://www.dpacnc.com/events/detail/mamma-mia-2026"
+        }
       ]
     },
     {
@@ -3543,8 +3591,16 @@
       "recurring": false,
       "editor_pick": false,
       "showtimes": [
-        "1:00 PM",
-        "6:30 PM"
+        {
+          "start": "1:00 PM",
+          "end": "",
+          "url": "https://www.dpacnc.com/events/detail/mamma-mia-2026"
+        },
+        {
+          "start": "6:30 PM",
+          "end": "",
+          "url": "https://www.dpacnc.com/events/detail/mamma-mia-2026"
+        }
       ]
     },
     {
@@ -4128,7 +4184,7 @@
       "days": [],
       "date": "2027-01-09",
       "start": "1:00 PM",
-      "end": "",
+      "end": "2:00 PM",
       "venue": "Pope House Museum",
       "city": "Raleigh",
       "cost": "$6 to $10",
@@ -4149,13 +4205,21 @@
       "category": "museums",
       "ages": "",
       "popularity_score": 44,
-      "rank_score": 58,
+      "rank_score": 59,
       "rank_reasons": [],
       "recurring": false,
       "editor_pick": false,
       "showtimes": [
-        "1:00 PM",
-        "6:00 PM"
+        {
+          "start": "1:00 PM",
+          "end": "2:00 PM",
+          "url": "https://raleighparent.com/event/emancipation-day-trolley-oberlin-village-tour-on-jan-9-2027/"
+        },
+        {
+          "start": "6:00 PM",
+          "end": "",
+          "url": "https://raleighnc.gov/parks-and-recreation/events/emancipation-day-trolley-oberlin-village-tour-0"
+        }
       ]
     },
     {
@@ -4457,6 +4521,49 @@
       "editor_pick": false
     },
     {
+      "id": "notes-on-view-katie-glumac",
+      "title": "Notes on View: Katie Glumac",
+      "days": [],
+      "date": "2027-01-09",
+      "start": "11:00 AM",
+      "end": "12:00 PM",
+      "venue": "West Building",
+      "city": "Raleigh",
+      "cost": "",
+      "cost_condition": "",
+      "url": "https://ncartmuseum.org/event/notes-on-view-katie-glumac/",
+      "source": "ncartmuseum",
+      "indoor": true,
+      "family_score": 69,
+      "why": "Join violinist Katie Glumac for a captivating performance as she brings soulful melodies, heartfelt expression, and emotional depth to the galleries through her powerful and authentic artistry.",
+      "tags": [
+        "indoor",
+        "music",
+        "performances & concerts"
+      ],
+      "description": "Join violinist Katie Glumac for a captivating performance as she brings soulful melodies, heartfelt expression, and emotional depth to the galleries through her powerful and authentic artistry. This is a free event in the gallery. Seating is available but limited to first come, first served. About the performer Violinist Katie Glumac is renowned for her soulful sound. She captivates audiences with her ability to infuse deep emotion and authenticity into her music. Her playing is transformative, taking the audience on a journey to experience the story behind the music’s lines.",
+      "image": "https://ncartmuseum.org/wp-content/uploads/2026/11/Katie-Glumac.jpg",
+      "category": "shows",
+      "ages": "",
+      "popularity_score": 28,
+      "rank_score": 39,
+      "rank_reasons": [],
+      "recurring": false,
+      "editor_pick": false,
+      "showtimes": [
+        {
+          "start": "11:00 AM",
+          "end": "12:00 PM",
+          "url": "https://ncartmuseum.org/event/notes-on-view-katie-glumac/"
+        },
+        {
+          "start": "2:00 PM",
+          "end": "3:00 PM",
+          "url": "https://ncartmuseum.org/event/notes-on-view-katie-glumac-2/"
+        }
+      ]
+    },
+    {
       "id": "supermassive-black-holes",
       "title": "Supermassive Black Holes",
       "days": [],
@@ -4612,41 +4719,6 @@
       ],
       "recurring": true,
       "editor_pick": false
-    },
-    {
-      "id": "notes-on-view-katie-glumac",
-      "title": "Notes on View: Katie Glumac",
-      "days": [],
-      "date": "2027-01-09",
-      "start": "11:00 AM",
-      "end": "3:00 PM",
-      "venue": "West Building",
-      "city": "Raleigh",
-      "cost": "",
-      "cost_condition": "",
-      "url": "https://ncartmuseum.org/event/notes-on-view-katie-glumac/",
-      "source": "ncartmuseum",
-      "indoor": true,
-      "family_score": 69,
-      "why": "Join violinist Katie Glumac for a captivating performance as she brings soulful melodies, heartfelt expression, and emotional depth to the galleries through her powerful and authentic artistry.",
-      "tags": [
-        "indoor",
-        "music",
-        "performances & concerts"
-      ],
-      "description": "Join violinist Katie Glumac for a captivating performance as she brings soulful melodies, heartfelt expression, and emotional depth to the galleries through her powerful and authentic artistry. This is a free event in the gallery. Seating is available but limited to first come, first served. About the performer Violinist Katie Glumac is renowned for her soulful sound. She captivates audiences with her ability to infuse deep emotion and authenticity into her music. Her playing is transformative, taking the audience on a journey to experience the story behind the music’s lines.",
-      "image": "https://ncartmuseum.org/wp-content/uploads/2026/11/Katie-Glumac.jpg",
-      "category": "shows",
-      "ages": "",
-      "popularity_score": 34,
-      "rank_score": 34,
-      "rank_reasons": [],
-      "recurring": true,
-      "editor_pick": false,
-      "showtimes": [
-        "11:00 AM",
-        "2:00 PM"
-      ]
     },
     {
       "id": "original-artwork-reveal-at-saint-andrews-presbyterian-church",
@@ -8023,7 +8095,7 @@
       "days": [],
       "date": "2027-02-06",
       "start": "11:00 AM",
-      "end": "1:00 PM",
+      "end": "",
       "venue": "East Building, Level B",
       "city": "Raleigh",
       "cost": "",
@@ -8044,13 +8116,21 @@
       "category": "shows",
       "ages": "",
       "popularity_score": 34,
-      "rank_score": 60,
+      "rank_score": 59,
       "rank_reasons": [],
       "recurring": false,
       "editor_pick": false,
       "showtimes": [
-        "11:00 AM",
-        "1:00 PM"
+        {
+          "start": "11:00 AM",
+          "end": "",
+          "url": "https://ncartmuseum.org/event/in-motion-in-time-in-the-space-between/"
+        },
+        {
+          "start": "1:00 PM",
+          "end": "",
+          "url": "https://ncartmuseum.org/event/in-motion-in-time-in-the-space-between-2/"
+        }
       ]
     },
     {
@@ -8735,8 +8815,16 @@
       "recurring": false,
       "editor_pick": true,
       "showtimes": [
-        "10:00 AM",
-        "1:00 PM"
+        {
+          "start": "10:00 AM",
+          "end": "12:00 PM",
+          "url": "https://ncartmuseum.org/event/family-studio-guerilla-mural-making/"
+        },
+        {
+          "start": "1:00 PM",
+          "end": "3:00 PM",
+          "url": "https://ncartmuseum.org/event/family-studio-guerilla-mural-making-2/"
+        }
       ]
     },
     {
@@ -8838,8 +8926,16 @@
       "recurring": false,
       "editor_pick": false,
       "showtimes": [
-        "3:00 PM",
-        "8:00 PM"
+        {
+          "start": "3:00 PM",
+          "end": "",
+          "url": "https://raleighparent.com/event/north-carolina-symphony-dancing-in-the-street-the-music-of-motown-on-feb-13-2027/"
+        },
+        {
+          "start": "8:00 PM",
+          "end": "",
+          "url": "https://raleighparent.com/event/north-carolina-symphony-dancing-in-the-street-the-music-of-motown-on-feb-13-2027-G5eVZ_/"
+        }
       ]
     },
     {
@@ -8940,12 +9036,55 @@
       "editor_pick": false
     },
     {
+      "id": "notes-on-view-gail-ann-schroeder",
+      "title": "Notes on View: Gail Ann Schroeder",
+      "days": [],
+      "date": "2027-02-13",
+      "start": "11:00 AM",
+      "end": "12:00 PM",
+      "venue": "West Building",
+      "city": "Raleigh",
+      "cost": "",
+      "cost_condition": "",
+      "url": "https://ncartmuseum.org/event/notes-on-view-gail-ann-schroeder/",
+      "source": "ncartmuseum",
+      "indoor": true,
+      "family_score": 69,
+      "why": "Join violinist Katie Glumac for a captivating performance as she brings soulful melodies, heartfelt expression, and emotional depth to the galleries through her powerful and authentic artistry.",
+      "tags": [
+        "indoor",
+        "music",
+        "performances & concerts"
+      ],
+      "description": "Join violinist Katie Glumac for a captivating performance as she brings soulful melodies, heartfelt expression, and emotional depth to the galleries through her powerful and authentic artistry. This is a free event in the gallery. Seating is available but limited to first come, first served. About the performer Violinist Katie Glumac is renowned for her soulful sound. She captivates audiences with her ability to infuse deep emotion and authenticity into her music. Her playing is transformative, taking the audience on a journey to experience the story behind the music’s lines.",
+      "image": "https://ncartmuseum.org/wp-content/uploads/2026/11/Notes-on-View-Gail-Ann-Schroeder.png",
+      "category": "shows",
+      "ages": "",
+      "popularity_score": 28,
+      "rank_score": 39,
+      "rank_reasons": [],
+      "recurring": false,
+      "editor_pick": false,
+      "showtimes": [
+        {
+          "start": "11:00 AM",
+          "end": "12:00 PM",
+          "url": "https://ncartmuseum.org/event/notes-on-view-gail-ann-schroeder/"
+        },
+        {
+          "start": "2:00 PM",
+          "end": "3:00 PM",
+          "url": "https://ncartmuseum.org/event/notes-on-view-gail-ann-schroeder-2/"
+        }
+      ]
+    },
+    {
       "id": "carolina-skies-valentine-edition",
       "title": "Carolina Skies: Valentine Edition",
       "days": [],
       "date": "2027-02-13",
       "start": "6:00 PM",
-      "end": "8:30 PM",
+      "end": "7:00 PM",
       "venue": "Morehead Planetarium & Science Center",
       "city": "Chapel Hill",
       "cost": "",
@@ -8971,8 +9110,16 @@
       "recurring": true,
       "editor_pick": false,
       "showtimes": [
-        "6:00 PM",
-        "7:30 PM"
+        {
+          "start": "6:00 PM",
+          "end": "7:00 PM",
+          "url": "https://moreheadplanetarium.org/calendar/carolina-skies-valentine-edition-21/"
+        },
+        {
+          "start": "7:30 PM",
+          "end": "8:30 PM",
+          "url": "https://moreheadplanetarium.org/calendar/carolina-skies-valentine-edition-22/"
+        }
       ]
     },
     {
@@ -9131,41 +9278,6 @@
       ],
       "recurring": true,
       "editor_pick": false
-    },
-    {
-      "id": "notes-on-view-gail-ann-schroeder",
-      "title": "Notes on View: Katie Glumac",
-      "days": [],
-      "date": "2027-02-13",
-      "start": "11:00 AM",
-      "end": "3:00 PM",
-      "venue": "West Building",
-      "city": "Raleigh",
-      "cost": "",
-      "cost_condition": "",
-      "url": "https://ncartmuseum.org/event/notes-on-view-gail-ann-schroeder/",
-      "source": "ncartmuseum",
-      "indoor": true,
-      "family_score": 69,
-      "why": "Join violinist Katie Glumac for a captivating performance as she brings soulful melodies, heartfelt expression, and emotional depth to the galleries through her powerful and authentic artistry.",
-      "tags": [
-        "indoor",
-        "music",
-        "performances & concerts"
-      ],
-      "description": "Join violinist Katie Glumac for a captivating performance as she brings soulful melodies, heartfelt expression, and emotional depth to the galleries through her powerful and authentic artistry. This is a free event in the gallery. Seating is available but limited to first come, first served. About the performer Violinist Katie Glumac is renowned for her soulful sound. She captivates audiences with her ability to infuse deep emotion and authenticity into her music. Her playing is transformative, taking the audience on a journey to experience the story behind the music’s lines.",
-      "image": "https://ncartmuseum.org/wp-content/uploads/2026/11/Notes-on-View-Gail-Ann-Schroeder.png",
-      "category": "shows",
-      "ages": "",
-      "popularity_score": 34,
-      "rank_score": 34,
-      "rank_reasons": [],
-      "recurring": true,
-      "editor_pick": false,
-      "showtimes": [
-        "11:00 AM",
-        "2:00 PM"
-      ]
     },
     {
       "id": "carolina-ballet-presents-giselle",
@@ -9569,12 +9681,12 @@
       "days": [],
       "date": "2027-02-20",
       "start": "9:30 AM",
-      "end": "5:00 PM",
+      "end": "11:00 AM",
       "venue": "Venture Hall, Marbles IMAX building",
       "city": "Raleigh",
       "cost": "$30 general; $27 members",
       "cost_condition": "All attendees need a ticket; museum admission not included",
-      "url": "https://marbleskidsmuseum.org/production/fairytale-tea/",
+      "url": "https://marbleskidsmuseum.org/event/49122/",
       "source": "marbles",
       "indoor": true,
       "family_score": 80,
@@ -9596,9 +9708,21 @@
       "recurring": false,
       "editor_pick": true,
       "showtimes": [
-        "9:30 AM",
-        "12:30 PM",
-        "3:30 PM"
+        {
+          "start": "9:30 AM",
+          "end": "11:00 AM",
+          "url": "https://marbleskidsmuseum.org/event/49122/"
+        },
+        {
+          "start": "12:30 PM",
+          "end": "2:00 PM",
+          "url": "https://marbleskidsmuseum.org/event/49123/"
+        },
+        {
+          "start": "3:30 PM",
+          "end": "5:00 PM",
+          "url": "https://marbleskidsmuseum.org/event/49124/"
+        }
       ]
     },
     {
@@ -9808,7 +9932,7 @@
       "days": [],
       "date": "2027-02-21",
       "start": "9:30 AM",
-      "end": "5:00 PM",
+      "end": "11:00 AM",
       "venue": "Venture Hall, Marbles IMAX building",
       "city": "Raleigh",
       "cost": "$30 general; $27 members",
@@ -9835,9 +9959,21 @@
       "recurring": false,
       "editor_pick": true,
       "showtimes": [
-        "9:30 AM",
-        "12:30 PM",
-        "3:30 PM"
+        {
+          "start": "9:30 AM",
+          "end": "11:00 AM",
+          "url": "https://marbleskidsmuseum.org/event/49125/"
+        },
+        {
+          "start": "12:30 PM",
+          "end": "2:00 PM",
+          "url": "https://marbleskidsmuseum.org/event/49126/"
+        },
+        {
+          "start": "3:30 PM",
+          "end": "5:00 PM",
+          "url": "https://marbleskidsmuseum.org/event/49127/"
+        }
       ]
     },
     {

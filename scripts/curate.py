@@ -1238,6 +1238,7 @@ TITLE_GENERIC = {
     "storytime", "story", "time", "event", "events", "annual", "free", "night",
     "day", "weekend", "live", "show", "concert", "series", "presents", "edition",
     "special", "program", "programs", "class", "workshop", "camp", "party",
+    "notes", "view",
     "north", "carolina", "symphony", "music", "dancing", "street", "motown",
     "band", "orchestra", "ensemble", "choir", "chorus", "performing", "arts",
     "center", "theatre", "theater", "museum", "gallery", "park", "library",
@@ -1317,6 +1318,113 @@ def _completeness(e):
     return score
 
 
+def _session_minutes(value):
+    k = time_key(value)
+    if not re.fullmatch(r"\d{2}:\d{2}", k):
+        return None
+    return int(k[:2]) * 60 + int(k[3:])
+
+
+def _clean_session_end(start, end):
+    """Return end only when it is a valid same-day/overnight session end."""
+    if not end:
+        return ""
+    if norm(start) == "all day" or norm(end) == "all day":
+        return end if norm(start) == "all day" else ""
+    sm, em = _session_minutes(start), _session_minutes(end)
+    if sm is None or em is None:
+        return end
+    if em == sm:
+        return ""
+    if em > sm:
+        duration = em - sm
+    else:
+        if em > 3 * 60:
+            return ""
+        duration = em + 24 * 60 - sm
+    if duration > 12 * 60:
+        return ""
+    return end
+
+
+def _normalize_showtimes(showtimes):
+    out = []
+    for item in showtimes or []:
+        if isinstance(item, str):
+            start, end, url = item, "", ""
+        elif isinstance(item, dict):
+            start = item.get("start", "") or ""
+            end = item.get("end", "") or ""
+            url = item.get("url", "") or ""
+        else:
+            continue
+        start = fmt_time(start) if start else ""
+        end = fmt_time(end) if end else ""
+        if not start or start == "Time TBA":
+            continue
+        end = _clean_session_end(start, end)
+        out.append({"start": start, "end": end, "url": url})
+    out.sort(key=lambda s: (time_key(s["start"]), s["start"]))
+    return out
+
+
+def _sessions_from_event(e):
+    sessions = []
+    if isinstance(e.get("showtimes"), list):
+        for item in e["showtimes"]:
+            if isinstance(item, dict):
+                sessions.append({
+                    "start": item.get("start", "") or "",
+                    "end": item.get("end", "") or "",
+                    "url": item.get("url", "") or "",
+                })
+            elif isinstance(item, str):
+                sessions.append({"start": item, "end": "", "url": ""})
+    start = e.get("start", "") or ""
+    if start and start != "Time TBA":
+        sessions.append({"start": start, "end": e.get("end", "") or "", "url": e.get("url", "") or ""})
+    elif not sessions:
+        sessions.append({"start": start, "end": e.get("end", "") or "", "url": e.get("url", "") or ""})
+    return sessions
+
+
+def _merge_sessions(session_rows):
+    real = [s for s in session_rows if s.get("start") and s.get("start") != "Time TBA"]
+    if not real:
+        return []
+    groups = {}
+    order = []
+    for s in real:
+        key = time_key(s["start"])
+        if key not in groups:
+            groups[key] = {"start": fmt_time(s["start"]), "end": "", "url": ""}
+            order.append(key)
+        g = groups[key]
+        end = _clean_session_end(g["start"], s.get("end", ""))
+        if not g["end"] and end:
+            g["end"] = end
+        if not g["url"] and s.get("url"):
+            g["url"] = s["url"]
+    sessions = [groups[k] for k in order]
+    sessions.sort(key=lambda s: (time_key(s["start"]), s["start"]))
+    return sessions
+
+
+def _apply_sessions(primary, sessions):
+    sessions = _normalize_showtimes(sessions)
+    if len(sessions) >= 2:
+        primary["showtimes"] = sessions
+        primary["start"] = sessions[0]["start"]
+        primary["end"] = sessions[0]["end"]
+        primary["url"] = sessions[0]["url"]
+    else:
+        primary.pop("showtimes", None)
+        if sessions:
+            primary["start"] = sessions[0]["start"]
+            primary["end"] = sessions[0]["end"]
+            primary["url"] = sessions[0]["url"]
+
+
 def _merge_cluster(cluster):
     ordered = sorted(cluster, key=lambda e: (
         -bool(e.get("editor_pick")), -bool(e.get("_curated_fields")),
@@ -1347,13 +1455,18 @@ def _merge_cluster(cluster):
         if donor.get("indoor") is not None and primary.get("indoor") is None:
             primary["indoor"] = donor["indoor"]
     primary["title"] = best_title
-    starts = sorted({m.get("start", "") for m in ordered if m.get("start") and m.get("start") != "Time TBA"},
-                    key=time_key)
-    if len(starts) > 1:
-        primary["showtimes"] = starts
-        primary["start"] = starts[0]
-        ends = [m.get("end", "") for m in ordered if m.get("end")]
-        primary["end"] = max(ends, key=time_key) if len(ends) == len(ordered) else ""
+    curated_showtimes = None
+    for member in ordered:
+        if "showtimes" in (member.get("_curated_fields") or set()) and member.get("showtimes"):
+            curated_showtimes = _normalize_showtimes(member.get("showtimes"))
+            break
+    if curated_showtimes:
+        _apply_sessions(primary, curated_showtimes)
+    else:
+        session_rows = []
+        for member in ordered:
+            session_rows.extend(_sessions_from_event(member))
+        _apply_sessions(primary, _merge_sessions(session_rows))
     primary["_sources"] = sorted(s for s in sources if s)
     if reddit_rank is not None:
         primary["_reddit_rank"] = reddit_rank
@@ -1394,7 +1507,7 @@ def merge_duplicate_events(events):
 CURATED_FIELDS = (
     "id", "title", "date", "start", "end", "venue", "city", "cost",
     "cost_condition", "url", "indoor", "tags", "description", "image",
-    "category", "ages", "why",
+    "category", "ages", "why", "showtimes",
 )
 
 
@@ -1479,6 +1592,12 @@ def merge_curated(events, curated, wkmap, today):
                     merged[field] = value
                     curated_fields.add(field)
                     continue
+                if field == "showtimes":
+                    normalized = _normalize_showtimes(value)
+                    if normalized:
+                        merged["showtimes"] = normalized
+                        curated_fields.add("showtimes")
+                    continue
                 if value in ("", None, []) and merged.get(field) not in ("", None, []):
                     continue
                 merged[field] = value
@@ -1495,9 +1614,21 @@ def merge_curated(events, curated, wkmap, today):
                               "url", "image", "ages", "category", "indoor", "tags"):
                     if not merged.get(field) and donor.get(field):
                         merged[field] = donor[field]
+                if not merged.get("showtimes") and donor.get("showtimes"):
+                    merged["showtimes"] = _normalize_showtimes(donor["showtimes"])
                 if donor.get("description") and len(donor["description"]) > len(merged.get("description") or ""):
                     merged["description"] = donor["description"]
                 removed.add(idx)
+            if merged.get("showtimes"):
+                first = merged["showtimes"][0]
+                if "showtimes" not in curated_fields and time_key(merged.get("start", "")) == time_key(first["start"]):
+                    if merged.get("end"):
+                        first["end"] = _clean_session_end(first["start"], merged["end"])
+                    if merged.get("url"):
+                        first["url"] = merged["url"]
+                merged["start"] = first["start"]
+                merged["end"] = first["end"]
+                merged["url"] = first["url"]
             merged["_sources"] = sorted(s for s in sources if s)
             events[best_idx] = merged
             used.add(best_idx)
@@ -1533,6 +1664,13 @@ def merge_curated(events, curated, wkmap, today):
             }
             if "why" in item:
                 ev["_curated_why"] = item["why"]
+            if item.get("showtimes"):
+                normalized = _normalize_showtimes(item.get("showtimes"))
+                if normalized:
+                    ev["showtimes"] = normalized
+                    ev["start"] = normalized[0]["start"]
+                    ev["end"] = normalized[0]["end"]
+                    ev["url"] = normalized[0]["url"]
             added.append(ev)
     return [e for i, e in enumerate(events) if i not in removed] + added
 
@@ -1800,13 +1938,22 @@ def propagate_run_fields(events):
                     if canonical.get(field) not in ("", None, []):
                         e[field] = canonical[field]
                         fields.add(field)
-                if (curated_end and not e.get("end") and canonical_start_key
-                        and time_key(e.get("start", "")) == canonical_start_key):
-                    e["end"] = curated_end
-                    fields.add("end")
+                if curated_end and canonical_start_key:
+                    if e.get("showtimes"):
+                        for session in e["showtimes"]:
+                            if time_key(session.get("start", "")) == canonical_start_key:
+                                if not session.get("end"):
+                                    session["end"] = curated_end
+                                    fields.add("end")
+                                break
+                    elif not e.get("end") and time_key(e.get("start", "")) == canonical_start_key:
+                        e["end"] = curated_end
+                        fields.add("end")
                 e["_curated_fields"] = fields
                 if canonical.get("_curated_why") is not None:
                     e["_curated_why"] = canonical["_curated_why"]
+            if e.get("showtimes"):
+                _apply_sessions(e, e["showtimes"])
             out.append(e)
     return out
 
@@ -1860,6 +2007,19 @@ def finalize_events(events, feed_dates, today):
                 start, end = "All day", ""
             e["start"] = start or "Time TBA"
             e["end"] = end
+        if e.get("showtimes"):
+            sessions = _normalize_showtimes(e.get("showtimes"))
+            if len(sessions) >= 2:
+                e["showtimes"] = sessions
+                e["start"] = sessions[0]["start"]
+                e["end"] = sessions[0]["end"]
+                e["url"] = sessions[0]["url"]
+            else:
+                e.pop("showtimes", None)
+                if sessions:
+                    e["start"] = sessions[0]["start"]
+                    e["end"] = sessions[0]["end"]
+                    e["url"] = sessions[0]["url"]
         if "ages" not in curated:
             e["ages"] = normalize_ages(e.get("ages", "")) or extract_ages(
                 " ".join([e.get("title", ""), e.get("description", ""),

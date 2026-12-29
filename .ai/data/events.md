@@ -22,7 +22,7 @@ New shared-contract fields on every event:
 - `rank_reasons` — array of 0–3 actionable true phrases (`Free`, `Close to Holly Springs`, `One weekend only`, `Last chance`, `Hands-on`, `Animals`, `No signup needed`); `One weekend only` only for single-weekend marquee/seasonal specials
 - `recurring` — boolean (runs most weeks or appears on 3+ distinct weekends)
 - `editor_pick` — boolean (from/matched `data/curated_events.json`)
-- `showtimes` — optional additive array of start times when the same show/venue has multiple showtimes on one date
+- `showtimes` — optional array of session objects `{start, end, url}`, one per session, sorted by start, present only when there are 2+ sessions. Each `end` and `url` is that session's own (`""` when unknown). Top-level `start`, `end`, and `url` mirror the FIRST session; no field carries the last session's end.
 
 ## Important Notes / NEVER Change
 
@@ -32,6 +32,7 @@ New shared-contract fields on every event:
 - `start:"All day"` marks true all-day events (was a 4AM→3:59AM sentinel).
 - `free` tag only when every attendee is free; conditional admission gets no tag and its carve-out text lives in `cost_condition`.
 - `why` is specific copy derived from the real description (or curated `why`); venue-only/location-label text and orphan-pronoun sentences are rejected; `""` rather than filler.
+- Multi-session events: `showtimes` is present only for 2+ sessions; top-level `start`/`end`/`url` always mirror the first session. Session ends must be after their start (overnight only when ending by 3 AM), no session may exceed 12 hours except all-day, and sessions must not overlap.
 - `cost` holds price only; prose and age gates live in `cost_condition`. Titles have trailing time ranges stripped; `city` is filled from known venues when missing.
 - `rank_score` is the sort key; `family_score` remains the rubric-based family-fit score.
 - 2026-12-29: `data/curated_events.json` is merged when present (curated values win, empty curated fields fall back to scraped non-empty fields except curated `why`, past dates expire, `editor_pick: true`). Unexpired curated events always survive quotas/score floors/limits.

@@ -75,12 +75,17 @@ class DedupeTests(unittest.TestCase):
         self.assertIn("Valentine Edition", merged[0]["title"])
 
     def test_same_show_different_showtimes_collapse_with_showtimes(self):
-        a = ev(start="4:30 PM")
-        b = ev(start="6:00 PM", url="https://example.com/b")
+        a = ev(start="4:30 PM", end="5:30 PM", url="https://example.com/a")
+        b = ev(start="6:00 PM", end="7:30 PM", url="https://example.com/b")
         merged = curate.merge_duplicate_events([a, b])
         self.assertEqual(len(merged), 1)
         self.assertEqual(merged[0]["start"], "4:30 PM")
-        self.assertEqual(merged[0]["showtimes"], ["4:30 PM", "6:00 PM"])
+        self.assertEqual(merged[0]["end"], "5:30 PM")
+        self.assertEqual(merged[0]["url"], "https://example.com/a")
+        self.assertEqual(merged[0]["showtimes"], [
+            {"start": "4:30 PM", "end": "5:30 PM", "url": "https://example.com/a"},
+            {"start": "6:00 PM", "end": "7:30 PM", "url": "https://example.com/b"},
+        ])
 
     def test_edition_different_showtimes_stay_separate(self):
         a = ev(title="Carolina Skies", start="4:30 PM")
