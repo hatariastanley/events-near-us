@@ -2,42 +2,63 @@
 
 Two refresh tiers:
 
-1. **Automatic (baseline):** `.github/workflows/refresh.yml` runs the scraper + `scripts/curate.py` on GitHub Actions every **Mon 7am + Thu 6pm ET** and commits `data/events.json`. Deterministic ranking — decent, not great.
-2. **Agent pass (better):** the runbook below. An LLM curation run produces real `why` text, accurate day assignments, and better dedupe. Run it whenever you want a better list — it overwrites the Actions output.
+1. **Automatic (baseline):** `.github/workflows/refresh.yml` runs the unit tests, the scraper, and `scripts/curate.py` on GitHub Actions every **Mon 7am + Thu 6pm + Fri 1pm ET** and commits `data/events.json` and `data/raw_events.json`.
+2. **Agent pass (better):** the runbook below. An LLM curation run can add hand-verified `data/curated_events.json` entries (real `why` text, exact dates/times, corrected venues) and re-run `curate.py`; curated values win over scraped values.
 
 ## Agent runbook (the LLM pass)
 
-1. **Collect raw listings**
+1. **Run the tests and collect raw listings**
    ```bash
    pip install -r requirements.txt   # first run only
+   python -m unittest discover -s tests -v
    python scripts/fetch_events.py --days 90
+   python scripts/curate.py
    ```
-   Check `data/raw_events.json`. If `failed_sources` is non-empty, note which sources broke — the curation step compensates by reading them directly. If `partial_sources` is non-empty, treat that source's coverage as incomplete and fill gaps directly.
+   Check `data/raw_events.json`. If `failed_sources` is non-empty, note which sources broke — the curation step compensates by reading them directly. If `partial_sources` is non-empty, treat that source's coverage as incomplete and fill gaps directly. `skipped_sources` lists sources intentionally skipped for robots.txt reasons (currently `fun4raleighkids`, whose robots.txt disallows `/calendar/`).
 
 2. **Read non-scraped sources directly** (these publish late-week or resist scraping):
    - Axios Raleigh "what to do this weekend" — search `site:axios.com/local/raleigh what to do this weekend`
    - Town of Cary / Apex / Holly Springs parks & rec event calendars
    - `data/raw_events.json` for everything else
 
-3. **Merge + dedupe.** Same event appearing on multiple sources → keep one entry, prefer the canonical event/venue URL. Never fabricate a URL — when no direct event page exists, link the source's listing page.
+3. **Merge + dedupe.** Same event appearing on multiple sources → keep one entry, prefer the canonical event/venue URL. Never fabricate a URL — when no direct event page exists, link the source's listing page. `curate.py` dedupes cross-source and differently titled copies (presenter prefixes, edition subtitles) on the same date/time/venue.
 
-4. **Normalize + rank** into the `data/events.json` schema (see `docs/plans/`). For each event write:
-   - `days` — array subset of `["fri","sat","sun"]` for weekend events; use `[]` for dated events outside this weekend
-   - `date` — ISO `YYYY-MM-DD` for every event with a known date (required for the upcoming-weekend views)
-   - `family_score` — per the rubric in `docs/brainstorms/` (kid appeal ~5–10: 35, whole-family appeal: 20, cost: 15, ease/drop-in: 15, proximity to Holly Springs/Apex/Cary: 15)
-   - `why` — one sentence, the honest family sell (mention trade-offs: cost, scare factor, crowds)
-   - `tags` — include `scary` for haunts/spooky events and `free` where applicable
-   - Scary/adult events stay in the list but score low — parents want to know they exist, not have them hidden.
+4. **Optional hand-verified overrides: `data/curated_events.json`**
+   - Shape: `{"events":[{id,title,date,start,end,venue,city,cost,cost_condition,url,indoor,tags,description,image,category,ages,why,verified_at,source_urls[]}]}` — one entry per date.
+   - `curate.py` merges it when present (missing file is fine), matches entries to scraped events by date/title/venue, lets curated values win, sets `editor_pick: true`, and expires past dates.
+   - Only add facts you verified on the source page. Unknown stays `""`.
 
-5. **Write `data/events.json`** with fresh `generated_at` (local ISO time), `weekend` dates (next Fri–Sun), and `range` covering the next 90 days.
+5. **Normalize + rank** into the `data/events.json` schema (see `docs/plans/`). Every event carries:
+   - `days` — array subset of `["fri","sat","sun"]` for the current weekend; `[]` for dated events outside this weekend and for notable Mon–Thu events (New Year's Eve, school holidays such as MLK Day)
+   - `date` — ISO `YYYY-MM-DD` for every event with a known date
+   - `family_score` — per the rubric in `docs/brainstorms/` (kid appeal 35, whole-family 20, cost 15, ease 15, proximity 15)
+   - `rank_score` — 0–100, THE sort key: family fit (45%), specialness (20%), popularity (15%), listing quality (10%), editor-pick bonus (+10), minus penalties for enrolment classes, adult-leaning listings, scary content, missing dates, etc.
+   - `popularity_score` — 0–100 cross-source coverage, major venues, marquee keywords, r/raleigh roundup prominence, multi-day runs
+   - `rank_reasons` — up to 3 short, true parent-readable phrases (`Free`, `Close to Holly Springs`, `One weekend only`, …)
+   - `description` — plain text 0–600 chars from the source, `""` if none
+   - `image` — https URL or `""`
+   - `category` — one of `shows`, `museums`, `nature`, `festivals`, `arts`, `sports`, `storytime`, `play`, `food`, `community`
+   - `ages` — only when the source states it (`All ages`, `5+`, …), else `""`
+   - `recurring` — true when the event runs most weeks (not a one-off multi-day run)
+   - `editor_pick` — true when it came from or matched `data/curated_events.json`
+   - `why` — one specific sentence (or short sentence group) derived from the real description (or curated `why`); `""` rather than filler
+   - `showtimes` — optional additive array of start times when the same show/venue has multiple showtimes on one date
+   - `tags` — include `scary` for haunts/spooky events, `free` where unconditional, `indoor`/`outdoor` where evidenced
+   - Scary events stay in the list but score low. Non-events and clearly adult listings (adult fitness, senior clubs, business hours, wedding shows, parent workshops, alcohol/nightlife, late-night 9pm+ events without a kid signal, R-rated films, meetings/workdays) are dropped.
 
-6. **Commit and push:**
+6. **Write `data/events.json`** with fresh `generated_at` (America/New_York ISO time), `weekend` dates (current/upcoming Fri–Sun), and `range` covering the next 90 days.
+
+7. **Commit and push:**
    ```bash
    git add data/events.json data/raw_events.json
    git commit -m "Refresh weekend events (Fri–Sun)"
    git push
    ```
    GitHub Pages redeploys automatically.
+
+## Sources
+
+Structured sources include Raleigh Parent, Wake County (libraries/parks), City of Raleigh API, Marbles, Morehead Planetarium, Duke Gardens, NC Museum of Art (The Events Calendar APIs), NC Museum of Natural Sciences, Chapel Hill Public Library, Durham County Library (iCal), NC State Parks (DNCR Localist API), Dix Park, Downtown Cary Park, DPAC, Raleigh Little Theatre, and CivicPlus town calendars (Holly Springs, Apex, Fuquay-Varina, Carrboro, Clayton, Orange County). Each source is isolated so one failure never fails the run; robots.txt and per-domain rate limits are respected, and detail-page fetches are capped and cached by show/venue.
 
 ## Guardrails
 
