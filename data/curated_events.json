@@ -615,6 +615,682 @@
       "source_urls": [
         "https://ncartmuseum.org/event/family-friendly-tours-8/"
       ]
+    },
+    {
+      "id": "morrisville-mlk-kids-of-hope-2027-01-11",
+      "title": "MLK Kids of Hope",
+      "date": "2027-01-11",
+      "start": "4:00 PM",
+      "end": "5:00 PM",
+      "venue": "Cedar Fork Community Center",
+      "city": "Morrisville",
+      "cost": "Free",
+      "cost_condition": "",
+      "url": "https://www.morrisvillenc.gov/Events-directory/MLK-Kids-of-Hope",
+      "indoor": true,
+      "tags": [
+        "free",
+        "mlk",
+        "black-history",
+        "crafts",
+        "kids"
+      ],
+      "description": "Kids are invited to a hands-on MLK workshop where they talk about who Dr. King was and why his message still matters, then make a craft inspired by his dream. It is a simple, creative way for children to learn, share, and celebrate kindness and equality.",
+      "image": "",
+      "category": "community",
+      "ages": "",
+      "why": "Free, close to home in Morrisville, and a gentle way to introduce Dr. King to younger kids; it is a one-hour weekday workshop, so plan around school pickup.",
+      "verified_at": "2026-12-28",
+      "source_urls": [
+        "https://www.morrisvillenc.gov/Events-directory/MLK-Kids-of-Hope",
+        "https://www.visitraleigh.com/event/mlk-kids-of-hope/111784/"
+      ]
+    },
+    {
+      "id": "apex-mlk-black-author-exhibit-2027-01-15",
+      "title": "MLK Weekend: Black Author Exhibit & Creative Contest Ceremony",
+      "date": "2027-01-15",
+      "start": "6:30 PM",
+      "end": "",
+      "venue": "Apex Senior Center",
+      "city": "Apex",
+      "cost": "Free",
+      "cost_condition": "",
+      "url": "https://www.apexnc.org/1657/Martin-Luther-King-Jr-Weekend-Events",
+      "indoor": true,
+      "tags": [
+        "free",
+        "mlk",
+        "black-history",
+        "authors",
+        "arts",
+        "community"
+      ],
+      "description": "The Town of Apex opens its MLK commemoration weekend with a showcase of local Black authors, a K-12 creative contest awards ceremony, and an artist exhibit by Tracey Page. Spoken-word artist Dasan Ahanu performs, and light refreshments are served.",
+      "image": "",
+      "category": "community",
+      "ages": "",
+      "why": "A free, local kickoff to MLK weekend with student awards and spoken word; it is an evening program at the Senior Center, so it suits kids who can sit through a ceremony.",
+      "verified_at": "2026-12-28",
+      "source_urls": [
+        "https://www.apexnc.org/1657/Martin-Luther-King-Jr-Weekend-Events"
+      ]
+    },
+    {
+      "id": "cary-dreamfest-tellebration-2027-01-16",
+      "title": "MLK Dreamfest: Tellebration Children's Program",
+      "date": "2027-01-16",
+      "start": "10:00 AM",
+      "end": "12:00 PM",
+      "venue": "Page-Walker Arts & History Center",
+      "city": "Cary",
+      "cost": "Free",
+      "cost_condition": "",
+      "url": "https://www.carync.gov/Home/Components/Calendar/Event/27307/151",
+      "indoor": true,
+      "tags": [
+        "free",
+        "mlk",
+        "black-history",
+        "storytime",
+        "crafts",
+        "kids"
+      ],
+      "description": "Award-winning storyteller Willa Brigham shares inspiring stories based on the message and legacy of Dr. Martin Luther King Jr. The free children's program includes hands-on craft activities.",
+      "image": "",
+      "category": "storytime",
+      "ages": "",
+      "why": "Free storytelling and crafts close to home in Cary; it is a seated program, so it works best for kids who enjoy listening to stories.",
+      "verified_at": "2026-12-28",
+      "source_urls": [
+        "https://www.carync.gov/Home/Components/Calendar/Event/27307/151",
+        "https://www.carync.gov/recreation-enjoyment/events/holiday-events/dreamfest"
+      ]
+    },
+    {
+      "id": "paw-patrol-live-2027-01-16",
+      "title": "PAW Patrol Live! A Mighty Adventure",
+      "date": "2027-01-16",
+      "start": "10:00 AM",
+      "end": "",
+      "venue": "Raleigh Memorial Auditorium, Martin Marietta Center for the Performing Arts",
+      "city": "Raleigh",
+      "cost": "",
+      "cost_condition": "Any child who has celebrated a first birthday needs a paid ticket",
+      "url": "https://www.martinmariettacenter.com/events/detail/paw-patrol-live-a-mighty-adventure",
+      "indoor": true,
+      "tags": [
+        "shows",
+        "kids",
+        "puppets",
+        "family"
+      ],
+      "description": "Chase, Marshall, Skye, and the rest of the Mighty Pups take the stage in a new live adventure with heroic action, catchy songs, and interactive fun. The show runs four performances over MLK weekend, including 10 a.m. and 2 p.m. on Saturday and 11 a.m. and 3 p.m. on Sunday.",
+      "image": "https://www.martinmariettacenter.com/assets/img/a-graphic-with-the-paw-patrol-dogs-in-the-center-the-words-paw-patrol-live-a-mighty-adventure-is-in-the-center808-4c621a16ad.jpg",
+      "category": "shows",
+      "ages": "",
+      "why": "A big-stage show built for preschoolers and early elementary kids; tickets are sold through Ticketmaster, and any child who has had a first birthday needs a paid ticket.",
+      "verified_at": "2026-12-28",
+      "source_urls": [
+        "https://www.martinmariettacenter.com/events/detail/paw-patrol-live-a-mighty-adventure"
+      ]
+    },
+    {
+      "id": "glow-lantern-parade-2027-01-16",
+      "title": "GLOW Under the Silver Moon Lantern Parade: Our Town",
+      "date": "2027-01-16",
+      "start": "6:00 PM",
+      "end": "7:30 PM",
+      "venue": "Downtown Cary Park, Frantz Square Lawn",
+      "city": "Cary",
+      "cost": "Free",
+      "cost_condition": "",
+      "url": "https://downtowncarypark.com/things-to-do/calendar/w_glow-under-the-silver-moon-parade-our-town-2",
+      "indoor": false,
+      "tags": [
+        "free",
+        "lantern-parade",
+        "arts",
+        "outdoor",
+        "family"
+      ],
+      "description": "Cary's sixth annual community lantern parade kicks off the GLOW light-installation season with hundreds of handcrafted paper lanterns gathering on the Frantz Square Lawn. Music and entertainment come from the Bulltown Strutters, One Tribe Rhythms, and more, and the parade is free to watch or join.",
+      "image": "",
+      "category": "festivals",
+      "ages": "",
+      "why": "A free, magical winter parade close to Holly Springs; it is outdoors after dark, so bundle up and leave pets and candle-lit lanterns at home.",
+      "verified_at": "2026-12-28",
+      "source_urls": [
+        "https://downtowncarypark.com/things-to-do/calendar/w_glow-under-the-silver-moon-parade-our-town-2",
+        "https://www.carync.gov/glow"
+      ]
+    },
+    {
+      "id": "cary-dreamfest-cultural-arts-2027-01-16",
+      "title": "Dreamfest Cultural Arts Performance: Donna Washington",
+      "date": "2027-01-16",
+      "start": "6:30 PM",
+      "end": "",
+      "venue": "Cary Arts Center",
+      "city": "Cary",
+      "cost": "Free",
+      "cost_condition": "",
+      "url": "https://www.carync.gov/Home/Components/Calendar/Event/27319/151",
+      "indoor": true,
+      "tags": [
+        "free",
+        "mlk",
+        "black-history",
+        "storytelling",
+        "music",
+        "arts"
+      ],
+      "description": "Cary's Dreamfest evening opens with Art Zone crafting at 5 p.m. and live music at 6 p.m., followed by a 6:30 p.m. one-woman show from master storyteller Donna Washington. The program is free general admission with no tickets required.",
+      "image": "",
+      "category": "shows",
+      "ages": "",
+      "why": "A free evening of storytelling and music for all ages; arrive early for parking, and the 6:30 p.m. showtime is on the later side for young kids.",
+      "verified_at": "2026-12-28",
+      "source_urls": [
+        "https://www.carync.gov/Home/Components/Calendar/Event/27319/151",
+        "https://www.carync.gov/recreation-enjoyment/events/holiday-events/dreamfest"
+      ]
+    },
+    {
+      "id": "apex-mlk-unity-march-2027-01-16",
+      "title": "MLK Unity March & Breakfast Reception",
+      "date": "2027-01-16",
+      "start": "8:00 AM",
+      "end": "",
+      "venue": "Apex First Baptist Church to Apex Town Hall Campus",
+      "city": "Apex",
+      "cost": "Free",
+      "cost_condition": "",
+      "url": "https://www.apexnc.org/1657/Martin-Luther-King-Jr-Weekend-Events",
+      "indoor": false,
+      "tags": [
+        "free",
+        "mlk",
+        "black-history",
+        "parade",
+        "community",
+        "outdoor"
+      ],
+      "description": "Families gather at Apex First Baptist Church at 8 a.m. before the 9 a.m. march down Salem Street toward Town Hall Campus, led by Funk Nation. Around 9:30 a.m., a commemoration breakfast reception at the Apex Senior Center features speakers, a community choir, and local churches.",
+      "image": "",
+      "category": "community",
+      "ages": "",
+      "why": "A free, walkable community march that kids can join; Salem Street closes from 9 to 10 a.m., and the event runs rain or shine, so dress for the weather.",
+      "verified_at": "2026-12-28",
+      "source_urls": [
+        "https://www.apexnc.org/1657/Martin-Luther-King-Jr-Weekend-Events"
+      ]
+    },
+    {
+      "id": "vietnamese-tet-festival-2027-01-17",
+      "title": "Vietnamese Tet Festival 2027",
+      "date": "2027-01-17",
+      "start": "10:00 AM",
+      "end": "6:30 PM",
+      "venue": "Dorton Arena, NC State Fairgrounds",
+      "city": "Raleigh",
+      "cost": "$15 online; $20 at door",
+      "cost_condition": "Free for children under 7 and seniors 70+",
+      "url": "http://vietraleigh.org/tet.html",
+      "indoor": true,
+      "tags": [
+        "festival",
+        "lunar-new-year",
+        "culture",
+        "food",
+        "kids"
+      ],
+      "description": "The Vietnamese American Association of Raleigh's Tet festival fills Dorton Arena with parades, lion dances, cultural performances, martial arts demonstrations, and Vietnamese food. It is a full-day, indoor celebration of Lunar New Year for the whole family.",
+      "image": "https://assets.simpleviewinc.com/sv-raleigh/image/fetch/c_limit,h_1200,q_75,w_1200/https://assets.simpleviewinc.com/simpleview/image/upload/crm/raleigh/Tet_F853DA38-B816-4C9A-94C674C6A8652150_f8543a4f-920a-ed67-065a4b9258ea7b56.png",
+      "category": "festivals",
+      "ages": "",
+      "why": "A lively, indoor Tet celebration with lion dances and food; admission is $15 online or $20 at the door, and children under 7 get in free.",
+      "verified_at": "2026-12-28",
+      "source_urls": [
+        "http://vietraleigh.org/tet.html",
+        "https://www.visitraleigh.com/event/vietnamese-tet-festival-2027/113267/",
+        "https://www.ncagr.gov/divisions/ncstatefair/events"
+      ]
+    },
+    {
+      "id": "holly-springs-unity-weekend-2027-01-17",
+      "title": "Unity Weekend Memorial Walk & Afternoon Program",
+      "date": "2027-01-17",
+      "start": "2:00 PM",
+      "end": "",
+      "venue": "Oak Hall Shopping Center to Holly Springs Cultural Center",
+      "city": "Holly Springs",
+      "cost": "Free",
+      "cost_condition": "",
+      "url": "https://www.hollyspringsnc.gov/Calendar.aspx?EID=17984",
+      "indoor": false,
+      "tags": [
+        "free",
+        "mlk",
+        "black-history",
+        "community",
+        "walk"
+      ],
+      "description": "The Holly Springs Martin Luther King Jr. Committee leads a 2 p.m. memorial walk starting at Oak Hall Shopping Center, followed by a 3:30 p.m. afternoon program at the Holly Springs Cultural Center. It is a local, community-organized Unity Weekend celebration.",
+      "image": "",
+      "category": "community",
+      "ages": "",
+      "why": "A free, close-to-home way to mark MLK weekend with a walk and program; it is community-organized, so check hsmlk.org for program details.",
+      "verified_at": "2026-12-28",
+      "source_urls": [
+        "https://www.hollyspringsnc.gov/Calendar.aspx?EID=17984"
+      ]
+    },
+    {
+      "id": "hurricanes-vs-golden-knights-2027-01-17",
+      "title": "Carolina Hurricanes vs. Vegas Golden Knights",
+      "date": "2027-01-17",
+      "start": "6:00 PM",
+      "end": "",
+      "venue": "Lenovo Center",
+      "city": "Raleigh",
+      "cost": "",
+      "cost_condition": "",
+      "url": "https://www.nhl.com/hurricanes/tickets/",
+      "indoor": true,
+      "tags": [
+        "hockey",
+        "sports",
+        "nhl",
+        "indoor"
+      ],
+      "description": "The Hurricanes host the Vegas Golden Knights in a Sunday-evening rematch of the last two Stanley Cup finalists. It is a marquee NHL matchup with a 6 p.m. puck drop and a loud, full arena.",
+      "image": "https://media.d3.nhle.com/image/private/t_ratio16_9-size50/prd/aw74q2ybwibwjejqjiaw.jpg",
+      "category": "sports",
+      "ages": "",
+      "why": "A big rivalry-style hockey game on a Sunday evening; tickets are in high demand and the 6 p.m. start makes it a late night for younger kids.",
+      "verified_at": "2026-12-28",
+      "source_urls": [
+        "https://www.nhl.com/hurricanes/tickets/"
+      ]
+    },
+    {
+      "id": "cary-mlk-5k-walk-2027-01-18",
+      "title": "MLK 5K Walk 4 Hope",
+      "date": "2027-01-18",
+      "start": "10:00 AM",
+      "end": "12:00 PM",
+      "venue": "Mt. Zion Church",
+      "city": "Cary",
+      "cost": "Free",
+      "cost_condition": "",
+      "url": "https://www.carync.gov/Home/Components/Calendar/Event/27454/151",
+      "indoor": false,
+      "tags": [
+        "free",
+        "mlk",
+        "walk",
+        "community",
+        "outdoor"
+      ],
+      "description": "Mt. Zion Church and the Town of Cary host a short program at 10 a.m. before a 5K community walk steps off at 10:20 a.m. Participants are asked to bring non-perishable food and pet food for Neighbor Up.",
+      "image": "",
+      "category": "community",
+      "ages": "",
+      "why": "A free, family-friendly walk that pairs movement with giving back; it is outdoors in January and the route is a full 5K, so plan for cold weather and little legs.",
+      "verified_at": "2026-12-28",
+      "source_urls": [
+        "https://www.carync.gov/Home/Components/Calendar/Event/27454/151"
+      ]
+    },
+    {
+      "id": "apex-mlk-day-of-service-2027-01-18",
+      "title": "MLK National Day of Service",
+      "date": "2027-01-18",
+      "start": "9:00 AM",
+      "end": "11:00 AM",
+      "venue": "John M. Brown Community Center",
+      "city": "Apex",
+      "cost": "Free",
+      "cost_condition": "",
+      "url": "https://www.apexnc.org/1657/Martin-Luther-King-Jr-Weekend-Events",
+      "indoor": true,
+      "tags": [
+        "free",
+        "mlk",
+        "volunteer",
+        "community",
+        "kids"
+      ],
+      "description": "Families can pack bagged lunches and write letters of support for Brown Bag Ministries, or help assemble care kits for nursing home and assisted-living residents. Doors open at 8:45 a.m. and packing starts around 9 a.m.",
+      "image": "",
+      "category": "community",
+      "ages": "",
+      "why": "A free, hands-on service morning that gives kids a concrete way to help; it is a volunteer activity rather than entertainment, and projects may finish early if participation is high.",
+      "verified_at": "2026-12-28",
+      "source_urls": [
+        "https://www.apexnc.org/1657/Martin-Luther-King-Jr-Weekend-Events"
+      ]
+    },
+    {
+      "id": "ncma-artful-story-time-2027-01-20",
+      "title": "Artful Story Time: Ready for Ramadan",
+      "date": "2027-01-20",
+      "start": "10:30 AM",
+      "end": "11:00 AM",
+      "venue": "North Carolina Museum of Art, East Building",
+      "city": "Raleigh",
+      "cost": "Free",
+      "cost_condition": "Free with registration",
+      "url": "https://ncartmuseum.org/event/artful-story-time-ready-for-ramadan/",
+      "indoor": true,
+      "tags": [
+        "free",
+        "storytime",
+        "art",
+        "museum",
+        "kids"
+      ],
+      "description": "Come look, listen, and move as families connect original works of art with children's books, led this month by readers from Artist Ummah. The program prepares families for Ramadan with books, movement, and hands-on activities, and is best for children ages 18 months to 4 years.",
+      "image": "https://ncartmuseum.org/wp-content/uploads/2026/04/RAMADAN-STORYTIME-scaled-1.jpeg",
+      "category": "storytime",
+      "ages": "18 months-4 years",
+      "why": "A free, gentle story time in the galleries for toddlers and preschoolers; registration is required and the program is best for ages 18 months to 4.",
+      "verified_at": "2026-12-28",
+      "source_urls": [
+        "https://ncartmuseum.org/event/artful-story-time-ready-for-ramadan/"
+      ]
+    },
+    {
+      "id": "morehead-magic-tree-house-2027-01-23",
+      "title": "Magic Tree House Space Mission at Morehead Planetarium",
+      "date": "2027-01-23",
+      "start": "10:30 AM",
+      "end": "11:30 AM",
+      "venue": "Morehead Planetarium and Science Center",
+      "city": "Chapel Hill",
+      "cost": "$14.95 children; $16.95 adults",
+      "cost_condition": "Includes general admission and planetarium show; under 3 free",
+      "url": "https://moreheadplanetarium.org/show/magic-tree-house-space-mission/",
+      "indoor": true,
+      "tags": [
+        "planetarium",
+        "museum",
+        "science",
+        "kids",
+        "shows"
+      ],
+      "description": "Jack and Annie from the Magic Tree House book series travel through the planetarium dome to solve a mysterious riddle, with narration from series author Mary Pope Osborne. The fulldome show is recommended for ages 5 and up.",
+      "image": "",
+      "category": "museums",
+      "ages": "5+",
+      "why": "A book-based planetarium show that works well for early elementary kids; tickets include museum admission, and the show is recommended for ages 5 and up.",
+      "verified_at": "2026-12-28",
+      "source_urls": [
+        "https://moreheadplanetarium.org/show/magic-tree-house-space-mission/",
+        "https://moreheadplanetarium.org/calendar/2027-01-23/",
+        "https://moreheadplanetarium.org/visit/"
+      ]
+    },
+    {
+      "id": "ncma-art-on-the-dot-2027-01-23",
+      "title": "Art on the Dot at the NC Museum of Art",
+      "date": "2027-01-23",
+      "start": "2:30 PM",
+      "end": "4:30 PM",
+      "venue": "North Carolina Museum of Art, West Building",
+      "city": "Raleigh",
+      "cost": "Free",
+      "cost_condition": "",
+      "url": "https://ncartmuseum.org/event/art-on-the-dot-3/2027-01-23/",
+      "indoor": true,
+      "tags": [
+        "free",
+        "art",
+        "museum",
+        "tour",
+        "kids"
+      ],
+      "description": "Art on the Dot is the NCMA's bite-size tour experience: a docent leads visitors through about three works of art in 30-minute rounds starting at 2:30 p.m. on weekends, with short breaks between rounds.",
+      "image": "https://ncartmuseum.org/wp-content/uploads/2026/05/DI25424-51-2048x1363-1.jpg",
+      "category": "arts",
+      "ages": "",
+      "why": "Free, flexible gallery time that kids can sample in 30-minute chunks; it is a guided tour rather than hands-on art-making, so it suits kids who can look and listen.",
+      "verified_at": "2026-12-28",
+      "source_urls": [
+        "https://ncartmuseum.org/event/art-on-the-dot-3/2027-01-23/"
+      ]
+    },
+    {
+      "id": "rlt-inside-out-and-backwards-2027-01-23",
+      "title": "Inside Out and Backwards at Raleigh Little Theatre",
+      "date": "2027-01-23",
+      "start": "3:00 PM",
+      "end": "",
+      "venue": "Gaddy-Goodwin Teaching Theatre, Raleigh Little Theatre",
+      "city": "Raleigh",
+      "cost": "$10 adults; $5 children under 12",
+      "cost_condition": "",
+      "url": "https://raleighlittletheatre.org/shows/inside-out-and-backwards/",
+      "indoor": true,
+      "tags": [
+        "theatre",
+        "kids",
+        "shows",
+        "indoor"
+      ],
+      "description": "A joyful, almost entirely physical children's theatre piece about two siblings getting ready for bed and getting spectacularly distracted along the way. The 30-minute show turns a folding problem into make-believe trips to mountains, ski slopes, and a desert island, with floor seating and room for kids to move.",
+      "image": "",
+      "category": "shows",
+      "ages": "0-5",
+      "why": "A short, gentle first-theatre experience built for ages 0-5; tickets are $10 for adults and $5 for kids, and capacity is limited to 50 per show.",
+      "verified_at": "2026-12-28",
+      "source_urls": [
+        "https://raleighlittletheatre.org/shows/inside-out-and-backwards/"
+      ]
+    },
+    {
+      "id": "hurricanes-vs-ducks-2027-01-23",
+      "title": "Carolina Hurricanes vs. Anaheim Ducks",
+      "date": "2027-01-23",
+      "start": "7:00 PM",
+      "end": "",
+      "venue": "Lenovo Center",
+      "city": "Raleigh",
+      "cost": "",
+      "cost_condition": "",
+      "url": "https://www.nhl.com/hurricanes/tickets/",
+      "indoor": true,
+      "tags": [
+        "hockey",
+        "sports",
+        "nhl",
+        "indoor"
+      ],
+      "description": "The Hurricanes host the Anaheim Ducks in a Saturday-night home game at Lenovo Center. It is a full NHL game with promotions, mascot appearances, and loud arena energy.",
+      "image": "https://media.d3.nhle.com/image/private/t_ratio16_9-size50/prd/aw74q2ybwibwjejqjiaw.jpg",
+      "category": "sports",
+      "ages": "",
+      "why": "A Saturday-night hockey option close to home; tickets are sold through the team and resale market, and the 7 p.m. start is late for younger kids.",
+      "verified_at": "2026-12-28",
+      "source_urls": [
+        "https://www.nhl.com/hurricanes/tickets/"
+      ]
+    },
+    {
+      "id": "ncma-pop-up-art-quilt-collage-2027-01-24",
+      "title": "Pop-Up Art: Quilt Collage at the NC Museum of Art",
+      "date": "2027-01-24",
+      "start": "12:00 PM",
+      "end": "3:00 PM",
+      "venue": "North Carolina Museum of Art, West Building",
+      "city": "Raleigh",
+      "cost": "Free",
+      "cost_condition": "",
+      "url": "https://ncartmuseum.org/event/pop-up-art-quilt-collage/",
+      "indoor": true,
+      "tags": [
+        "free",
+        "art",
+        "crafts",
+        "museum",
+        "kids"
+      ],
+      "description": "Drop in for free art-making for all ages and create a mini paper quilt inspired by textile arts on view in the galleries. The activity runs noon to 3 p.m. and is designed for families to make together.",
+      "image": "https://ncartmuseum.org/wp-content/uploads/2026/11/12.2022-2-SOULS-GROWN-DEEP-WITHERSPOON-Housetop.jpeg",
+      "category": "arts",
+      "ages": "",
+      "why": "Free, drop-in art-making with no registration; it is a come-and-go craft table, so it pairs well with a short gallery walk.",
+      "verified_at": "2026-12-28",
+      "source_urls": [
+        "https://ncartmuseum.org/event/pop-up-art-quilt-collage/"
+      ]
+    },
+    {
+      "id": "nc-museum-history-revolutionary-war-adventure-2027-01-24",
+      "title": "Revolutionary War Adventure",
+      "date": "2027-01-24",
+      "start": "2:00 PM",
+      "end": "3:00 PM",
+      "venue": "West Regional Library",
+      "city": "Cary",
+      "cost": "Free",
+      "cost_condition": "",
+      "url": "https://www.ncmuseumofhistory.org/news/events/revolutionary-war-adventure",
+      "indoor": true,
+      "tags": [
+        "free",
+        "history",
+        "museum",
+        "kids",
+        "hands-on"
+      ],
+      "description": "Kids choose whether to be a Patriot or a Loyalist and step back into 1770s North Carolina, making choices that direct their journey through the American Revolution. Along the way they play tavern games, write with a quill pen, and sample period food.",
+      "image": "",
+      "category": "museums",
+      "ages": "Grades 6-8",
+      "why": "A free, hands-on history program close to home in Cary; it is aimed at grades 6-8, so younger siblings may find the choices and reading above their level.",
+      "verified_at": "2026-12-28",
+      "source_urls": [
+        "https://www.ncmuseumofhistory.org/news/events/revolutionary-war-adventure"
+      ]
+    },
+    {
+      "id": "aacc-2027-01-30",
+      "title": "26th Annual African American Cultural Celebration",
+      "date": "2027-01-30",
+      "start": "10:30 AM",
+      "end": "4:00 PM",
+      "venue": "North Carolina Museum of Art",
+      "city": "Raleigh",
+      "cost": "Free",
+      "cost_condition": "",
+      "url": "https://www.ncmuseumofhistory.org/news/events/26th-annual-african-american-cultural-celebration",
+      "indoor": true,
+      "tags": [
+        "free",
+        "black-history",
+        "festival",
+        "music",
+        "arts",
+        "community"
+      ],
+      "description": "The NC Museum of History's signature Black History Month kickoff brings together authors, artists, musicians, filmmakers, scholars, and community organizations for a day of demonstrations, presentations, and performances. This year's in-person festival is hosted at the North Carolina Museum of Art.",
+      "image": "",
+      "category": "festivals",
+      "ages": "",
+      "why": "A free, full-day celebration with performances and hands-on demonstrations; it is a busy, multi-venue event, so pick a few highlights and expect crowds.",
+      "verified_at": "2026-12-28",
+      "source_urls": [
+        "https://www.ncmuseumofhistory.org/news/events/26th-annual-african-american-cultural-celebration"
+      ]
+    },
+    {
+      "id": "harry-potter-in-concert-2027-01-30",
+      "title": "Harry Potter and the Prisoner of Azkaban in Concert",
+      "date": "2027-01-30",
+      "start": "2:00 PM",
+      "end": "",
+      "venue": "DPAC (Durham Performing Arts Center)",
+      "city": "Durham",
+      "cost": "",
+      "cost_condition": "Children under 6 not allowed",
+      "url": "https://www.dpacnc.com/events/detail/harry_potter_in_concert2027",
+      "indoor": true,
+      "tags": [
+        "shows",
+        "concert",
+        "film",
+        "family",
+        "indoor"
+      ],
+      "description": "The film Harry Potter and the Prisoner of Azkaban plays on the big screen while a live orchestra performs the score in sync. The Saturday matinee at 2 p.m. is one of two performances, with the other on Friday at 7:30 p.m.",
+      "image": "https://www.dpacnc.com/assets/img/HP3_DURHAM_VENUE_780x400-67344b78b1.jpg",
+      "category": "shows",
+      "ages": "6+",
+      "why": "A live-orchestra movie experience for families with older kids; children under 6 are not allowed, and the film's darker moments may be intense for younger viewers.",
+      "verified_at": "2026-12-28",
+      "source_urls": [
+        "https://www.dpacnc.com/events/detail/harry_potter_in_concert2027"
+      ]
+    },
+    {
+      "id": "cafa-lunar-new-year-gala-2027-01-30",
+      "title": "CAFA's 2027 Lunar New Year Gala",
+      "date": "2027-01-30",
+      "start": "6:30 PM",
+      "end": "",
+      "venue": "Raleigh Memorial Auditorium, Martin Marietta Center for the Performing Arts",
+      "city": "Raleigh",
+      "cost": "$25.52-$68.12",
+      "cost_condition": "",
+      "url": "https://www.martinmariettacenter.com/events/detail/cafas-2027-lunar-new-year-gala",
+      "indoor": true,
+      "tags": [
+        "lunar-new-year",
+        "culture",
+        "shows",
+        "music",
+        "dance"
+      ],
+      "description": "The Chinese American Friendship Association celebrates the Year of the Goat with Chinese dances, traditional music, Kung Fu, Chinese opera, K-pop, and other cultural performances. It is an evening stage show in Raleigh Memorial Auditorium.",
+      "image": "https://www.martinmariettacenter.com/assets/img/a-photo-of-four-dancers-they-are-wearing-brightly-colored-dresses-and-holding-bright-color-flags-they-background-is-a-chinese-temple-with-budha-shown-535-ba37e593c4.jpg",
+      "category": "shows",
+      "ages": "",
+      "why": "A festive, family-friendly Lunar New Year stage show; tickets range from about $25 to $68, and the 6:30 p.m. start makes it an evening out.",
+      "verified_at": "2026-12-28",
+      "source_urls": [
+        "https://www.martinmariettacenter.com/events/detail/cafas-2027-lunar-new-year-gala",
+        "https://asiacarolinas.org/whats-on/january-30-cafas-lunar-new-year-gala"
+      ]
+    },
+    {
+      "id": "hurricanes-vs-kings-2027-01-30",
+      "title": "Carolina Hurricanes vs. Los Angeles Kings",
+      "date": "2027-01-30",
+      "start": "7:00 PM",
+      "end": "",
+      "venue": "Lenovo Center",
+      "city": "Raleigh",
+      "cost": "",
+      "cost_condition": "",
+      "url": "https://www.nhl.com/hurricanes/tickets/",
+      "indoor": true,
+      "tags": [
+        "hockey",
+        "sports",
+        "nhl",
+        "indoor"
+      ],
+      "description": "The Hurricanes host the Los Angeles Kings in a Saturday-night home game at Lenovo Center. It is a full NHL game with promotions, mascot appearances, and loud arena energy.",
+      "image": "https://media.d3.nhle.com/image/private/t_ratio16_9-size50/prd/aw74q2ybwibwjejqjiaw.jpg",
+      "category": "sports",
+      "ages": "",
+      "why": "A Saturday-night hockey option close to home; tickets are sold through the team and resale market, and the 7 p.m. start is late for younger kids.",
+      "verified_at": "2026-12-28",
+      "source_urls": [
+        "https://www.nhl.com/hurricanes/tickets/"
+      ]
     }
   ]
 }
