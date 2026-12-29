@@ -215,16 +215,36 @@ function slotBounds(e, slot) {
   return { start: st, end: en };
 }
 
+/* Calendar exports use the slot's own end; when only the overall end is known
+ * its duration (last end - last start) applies to every slot; with no end at
+ * all the entry is one hour and flagged so the description says so. The
+ * 3-hour estimate in slotBounds is only for hiding, never exported. */
+function calendarSlotBounds(slots, index) {
+  const slot = slots[index];
+  const st = minutesOf(slot.start);
+  if (st === null) return null;
+  let en = minutesOf(slot.end || "");
+  let missing = false;
+  if (en === null) {
+    const last = slots[slots.length - 1];
+    const ls = minutesOf(last.start);
+    const le = minutesOf(last.end || "");
+    const duration = ls !== null && le !== null && le > ls ? le - ls : 60;
+    en = st + duration;
+    missing = !(ls !== null && le !== null && le > ls);
+  } else if (en < st) {
+    en += 1440;
+  }
+  return { start: st, end: en, missing };
+}
+
 function timeLabel(e, compact = false) {
   const slots = timeSlots(e);
   if (!slots.length) return "Time TBA";
   if (slots.length > 1) {
-    const first = String(slots[0].start || "").trim();
-    const last = slots[slots.length - 1];
-    const lastEnd = String(last.end || "").trim();
-    if (!compact && lastEnd && lastEnd !== first) return `${first}–${lastEnd}`;
-    const more = slots.length - 1;
-    return compact ? `${first} +${more}` : `${first} + ${more} more`;
+    const starts = slots.map((slot) => String(slot.start || "").trim()).filter(Boolean);
+    if (!starts.length) return "Time TBA";
+    return compact ? `${starts[0]} +${starts.length - 1}` : starts.join(", ");
   }
   const s = String(slots[0].start || "").trim();
   const en = String(slots[0].end || "").trim();
@@ -1024,12 +1044,18 @@ function calSpan(event, dateStr) {
   return { allDay: false, start: st, end: en };
 }
 
+function calendarDescription(event) {
+  const parts = [event.description || event.why || "", event.url ? `Details: ${event.url}` : ""].filter(Boolean);
+  if (event._endMissing) parts.push("End time not listed");
+  return parts.join("\n\n");
+}
+
 function buildGoogleCalUrl(event, dateStr) {
   const span = calSpan(event, dateStr);
   if (!span) return null;
   const title = event.title || "Event";
   const location = [event.venue, event.city].filter(Boolean).join(", ");
-  const description = [event.description || event.why || "", event.url ? `Details: ${event.url}` : ""].filter(Boolean).join("\n\n");
+  const description = calendarDescription(event);
   const params = new URLSearchParams({
     action: "TEMPLATE", text: title, dates: `${span.start}/${span.end}`, location, details: description, ctz: "America/New_York",
   });
@@ -1065,7 +1091,7 @@ function buildIcsContent(event, dateStr) {
   if (!span) return null;
   const title = event.title || "Event";
   const location = [event.venue, event.city].filter(Boolean).join(", ");
-  const description = [event.description || event.why || "", event.url ? `Details: ${event.url}` : ""].filter(Boolean).join("\n\n");
+  const description = calendarDescription(event);
   const slotTag = (event.start || "allday").replace(/[^a-z0-9]/gi, "");
   const uid = `${eventKey(event, dateStr)}-${slotTag}@trianglefamilyweekend`;
   const now = new Date();
@@ -1106,12 +1132,24 @@ function downloadIcs(event, dateStr) {
   URL.revokeObjectURL(url);
 }
 
-function slotCalendarEvent(event, slot) {
-  const b = slotBounds(event, slot);
+function slotCalendarEvent(event, slot, index) {
+  const slots = timeSlots(event);
+  let i = typeof index === "number" ? index : slots.findIndex((x) => x === slot);
+  if (i < 0) i = slots.findIndex((x) => x.start === slot.start && x.end === slot.end);
+  if (i < 0) i = Math.max(0, slots.indexOf(slot));
+  const b = calendarSlotBounds(slots, i);
   return Object.assign({}, event, {
     start: slot.start,
     end: b ? minutesLabel(b.end) : "",
+    _endMissing: Boolean(b && b.missing),
   });
+}
+
+function singleCalendarEvent(event) {
+  const s = String(event.start || "");
+  const allDay = !s || /all\s*day/i.test(s);
+  const missing = !allDay && (!String(event.end || "").trim() || event.end === event.start);
+  return Object.assign({}, event, { _endMissing: missing });
 }
 
 function calendarButtons(event, dateStr, key, variant = "") {
@@ -1120,15 +1158,17 @@ function calendarButtons(event, dateStr, key, variant = "") {
   if (times) {
     const rows = times.map((t, i) => {
       const label = t.start || "Time TBA";
-      const g = buildGoogleCalUrl(slotCalendarEvent(event, t), dateStr);
+      const g = buildGoogleCalUrl(slotCalendarEvent(event, t, i), dateStr);
       return `<p class="showtime-row"><span class="showtime-label">${escapeHtml(label)}</span>
         ${g ? `<a href="${escapeAttr(g)}" target="_blank" rel="noopener" class="mini-btn" aria-label="Add the ${escapeAttr(label)} showing to Google Calendar">Google</a>` : ""}
         <button type="button" class="mini-btn" data-ics="${escapeAttr(key)}" data-date="${escapeAttr(dateStr)}" data-slot="${i}" aria-label="Download .ics for the ${escapeAttr(label)} showing">.ics</button></p>`;
     }).join("");
     return `<div class="cal-links merged"><p class="opt-label">Add a showtime</p>${rows}</div>`;
   }
+  const single = singleCalendarEvent(event);
+  const singleUrl = buildGoogleCalUrl(single, dateStr);
   return `<span class="cal-links ${variant}">
-    ${buildGoogleCalUrl(event, dateStr) ? `<a href="${escapeAttr(buildGoogleCalUrl(event, dateStr))}" target="_blank" rel="noopener" class="mini-btn" title="Add to Google Calendar">Google Calendar</a>` : ""}
+    ${singleUrl ? `<a href="${escapeAttr(singleUrl)}" target="_blank" rel="noopener" class="mini-btn" title="Add to Google Calendar">Google Calendar</a>` : ""}
     <button type="button" class="mini-btn" data-ics="${escapeAttr(key)}" data-date="${escapeAttr(dateStr)}" title="Download .ics for Apple or Outlook">.ics file</button>
   </span>`;
 }
@@ -1375,7 +1415,7 @@ document.addEventListener("click", (ev) => {
     if (e) {
       const slot = icsBtn.dataset.slot;
       const slots = timeSlots(e);
-      const target = slot != null && slots[slot] ? slotCalendarEvent(e, slots[slot]) : e;
+      const target = slot != null && slots[slot] ? slotCalendarEvent(e, slots[slot], Number(slot)) : singleCalendarEvent(e);
       downloadIcs(target, icsBtn.dataset.date);
     }
     return;
