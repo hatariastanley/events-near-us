@@ -16,28 +16,31 @@ const TOWN_COORDS = {
   "Clayton": [35.650, -78.456], "Youngsville": [36.025, -78.474], "Pittsboro": [35.720, -79.177],
   "Sanford": [35.480, -79.180], "Zebulon": [35.824, -78.315],
 };
-const HOME_TOWN = TOWN_COORDS["Holly Springs"]; // default origin for "Nearest"
+const HOME_TOWN = TOWN_COORDS["Holly Springs"];
 
 const CATEGORY_LABELS = {
   shows: "Shows", museums: "Museums", nature: "Nature", festivals: "Festivals",
-  arts: "Arts & crafts", sports: "Sports & rec", storytime: "Storytime",
-  play: "Play", food: "Food & markets", community: "Community",
+  arts: "Arts", sports: "Sports", storytime: "Storytime",
+  play: "Play", food: "Food", community: "Community",
 };
 const CATEGORIES = Object.keys(CATEGORY_LABELS);
 
-/* Flat category illustrations (inline SVG, no emoji). Main shape uses
- * currentColor so it follows the theme ink; accents stay sun/sky. */
+/* Hosts that refuse cross-origin embedding (hotlink / CORP blocking). */
+const BLOCKED_IMAGE_HOSTS = new Set(["raleighparent.com", "marbleskidsmuseum.org"]);
+
+/* Flat category illustrations (inline SVG, no emoji). Main shapes use
+ * currentColor so they follow the theme ink; accents use the palette. */
 const CAT_ICONS = {
-  shows: '<path d="M12 3.2l2.1 4.6 5 .6-3.7 3.4.9 4.9-4.3-2.4-4.3 2.4.9-4.9L4.9 8.4l5-.6z" fill="currentColor"/><circle cx="18.6" cy="18.6" r="2.1" fill="#FFC93C"/>',
-  museums: '<path d="M4 9.6 12 4l8 5.6v1.6H4zM5.4 13h2.6v6.4H5.4zm5.3 0h2.6v6.4h-2.6zm5.3 0h2.6v6.4H16zM3.6 19.4h16.8V21H3.6z" fill="currentColor"/>',
-  nature: '<path d="M12 3.4 7.4 10h2L6 15.4h4.2v3.2h3.6v-3.2H18L14.6 10h2z" fill="currentColor"/><circle cx="18.8" cy="5" r="2.3" fill="#FFC93C"/>',
-  festivals: '<path d="M3.4 6.2c5.8 2.6 11.4 2.6 17.2 0l.6 1.7c-6.1 2.8-12.3 2.8-18.4 0z" fill="currentColor"/><path d="M5.4 8.4l1 3.4 1.8-2.6zM10.2 9.6l1 3.4 1.7-2.7zM15 9.5l1 3.4 1.7-2.7z" fill="#B6402C"/>',
-  arts: '<path d="M12 4.2c-4.4 0-7.8 3.1-7.8 7.1 0 4.1 3.3 6.6 6.6 6.6 1.6 0 2.1-.8 2.1-1.6 0-1.3-1.3-1.4-1.3-2.6 0-.9.7-1.5 1.7-1.5h2.6c2 0 3.9-1.5 3.9-3.8 0-2.5-3-4.2-7.8-4.2zM8 8.2a1.3 1.3 0 1 1 0 2.6 1.3 1.3 0 0 1 0-2.6zm4-1.2a1.3 1.3 0 1 1 0 2.6 1.3 1.3 0 0 1 0-2.6zm4.2 1.2a1.3 1.3 0 1 1 0 2.6 1.3 1.3 0 0 1 0-2.6z" fill="currentColor"/>',
-  sports: '<circle cx="12" cy="12" r="8" fill="currentColor"/><path d="M12 8.2l3.4 2.5-1.3 4H9.9l-1.3-4z" fill="#FFC93C"/>',
-  storytime: '<path d="M12 6.2c-1.8-1.4-4.1-2-6.6-2v13.4c2.5 0 4.8.6 6.6 2 1.8-1.4 4.1-2 6.6-2V4.2c-2.5 0-4.8.6-6.6 2zm-1 10.5c-1.3-.7-3-1.1-4.8-1.2V6.3c1.8.1 3.5.5 4.8 1.3zm6.8-1.2c-1.8.1-3.5.5-4.8 1.2V7.6c1.3-.8 3-1.2 4.8-1.3z" fill="currentColor"/>',
-  play: '<rect x="4" y="13" width="7" height="7" rx="1.4" fill="currentColor"/><rect x="13" y="13" width="7" height="7" rx="1.4" fill="#7BB5E0"/><rect x="8.5" y="5" width="7" height="7" rx="1.4" fill="#FFC93C"/>',
-  food: '<path d="M12 7.6c-3.6 0-5.8 2.4-5.8 5.8 0 3.5 2.3 6.2 5.8 6.2s5.8-2.7 5.8-6.2c0-3.4-2.2-5.8-5.8-5.8z" fill="currentColor"/><path d="M12.2 3.2c.2 1.5-.8 2.8-2.4 3 0-1.6 1-2.7 2.4-3z" fill="#3E7A44"/><path d="M12 6.9c.4-1.7 1.5-2.6 3-2.7" stroke="#3E7A44" stroke-width="1.6" fill="none" stroke-linecap="round"/>',
-  community: '<path d="M4.4 11.4 10 7l5.6 4.4v8H4.4zM14.8 11.4 20 7.4V19h-5.2v-7.6z" fill="currentColor"/><rect x="7.6" y="13" width="2.8" height="2.8" fill="#FFC93C"/>',
+  shows: '<path d="M10.6 2.8 13 8.2l5.8.6-4.3 3.9 1.2 5.7-5.1-2.9-5.1 2.9 1.2-5.7L2.4 8.8 8.2 8.2z" fill="currentColor"/><path d="M19 14.5l.9 2.1 2.1.9-2.1.9-.9 2.1-.9-2.1-2.1-.9 2.1-.9z" fill="#FFC93C"/>',
+  museums: '<path d="M12 2.6 22 8.4v1.8H2V8.4z" fill="currentColor"/><rect x="4.2" y="11.4" width="2.8" height="7" fill="currentColor"/><rect x="8.8" y="11.4" width="2.8" height="7" fill="currentColor"/><rect x="12.4" y="11.4" width="2.8" height="7" fill="currentColor"/><rect x="17" y="11.4" width="2.8" height="7" fill="currentColor"/><rect x="2.4" y="19.2" width="19.2" height="2.2" rx="0.6" fill="currentColor"/>',
+  nature: '<path d="M10.5 2.4 5 9.6h2.6L4 15.6h4.4v3.6h4.2v-3.6H17l-3.6-6h2.6z" fill="currentColor"/><circle cx="18.6" cy="5.2" r="2.6" fill="#FFC93C"/><path d="M15.8 19.2h6V21h-6z" fill="currentColor"/>',
+  festivals: '<path d="M2.4 5.2q9.6 4.6 19.2 0" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><path d="M4.4 6.6 7.8 6.9 5.7 12.2z" fill="#FFC93C"/><path d="M8.6 6.8l3.4.2-1.9 5.4z" fill="#B6402C"/><path d="M12.8 6.9l3.4-.1-1.7 5.3z" fill="#7BB5E0"/><path d="M17 6.7l3.2-.5-1.3 5.4z" fill="#FFC93C"/>',
+  arts: '<path d="M12 3.2C6.7 3.2 2.8 6.8 2.8 11.4c0 4.7 3.8 7.6 7.5 7.6 1.9 0 2.4-.9 2.4-1.9 0-1.5-1.5-1.6-1.5-3 0-1 .8-1.7 1.9-1.7h3c2.3 0 4.5-1.8 4.5-4.4 0-2.9-3.4-4.8-8.6-4.8zm-4.5 4.6a1.5 1.5 0 1 1 0 3 1.5 1.5 0 0 1 0-3zm4.4-1.4a1.5 1.5 0 1 1 0 3 1.5 1.5 0 0 1 0-3zm4.8 1.4a1.5 1.5 0 1 1 0 3 1.5 1.5 0 0 1 0-3z" fill="currentColor"/><circle cx="18.8" cy="18.8" r="2.4" fill="#FFC93C"/>',
+  sports: '<circle cx="12" cy="12" r="9.2" fill="currentColor"/><path d="M12 7.8l4 2.9-1.5 4.7h-5L8 10.7z" fill="#FFC93C"/>',
+  storytime: '<path d="M12 6.4C9.9 4.8 7.4 4.1 4.6 4.1v14.6c2.8 0 5.3.7 7.4 2.2 2.1-1.5 4.6-2.2 7.4-2.2V4.1c-2.8 0-5.3.7-7.4 2.3zm-1 11.4c-1.5-.8-3.3-1.2-5.2-1.3V6.2c1.9.1 3.7.5 5.2 1.4zm7.4-1.3c-1.9.1-3.7.5-5.2 1.3V7.6c1.5-.9 3.3-1.3 5.2-1.4z" fill="currentColor"/>',
+  play: '<rect x="2.8" y="12.4" width="8.2" height="8.2" rx="1.6" fill="currentColor"/><rect x="13" y="12.4" width="8.2" height="8.2" rx="1.6" fill="#7BB5E0"/><rect x="7.9" y="3.4" width="8.2" height="8.2" rx="1.6" fill="#FFC93C"/>',
+  food: '<path d="M12 7.2c-4.2 0-6.8 2.8-6.8 6.8 0 4.1 2.7 7.2 6.8 7.2s6.8-3.1 6.8-7.2c0-4-2.6-6.8-6.8-6.8z" fill="currentColor"/><path d="M12.4 2.6c.2 1.7-.9 3.2-2.8 3.4 0-1.8 1.1-3.1 2.8-3.4z" fill="#3E7A44"/><path d="M12 6.8c.5-1.9 1.7-2.9 3.4-3.1" stroke="#3E7A44" stroke-width="1.8" fill="none" stroke-linecap="round"/>',
+  community: '<path d="M2.6 11.2 8.4 6.4l5.8 4.8v9.4H2.6zM14.2 11.4l6.8-5.2V20.6h-6.8z" fill="currentColor"/><rect x="5.8" y="13.4" width="3" height="3" fill="#FFC93C"/>',
 };
 const DEFAULT_ICON = CAT_ICONS.community;
 
@@ -66,6 +69,18 @@ function addDaysISO(iso, days) {
   return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`;
 }
 
+function monthDay(iso) {
+  return new Date(iso + "T12:00:00").toLocaleDateString("en-US", { month: "short", day: "numeric" });
+}
+
+function weekdayShort(iso) {
+  return new Date(iso + "T12:00:00").toLocaleDateString("en-US", { weekday: "short" });
+}
+
+function weekdayLong(iso) {
+  return new Date(iso + "T12:00:00").toLocaleDateString("en-US", { weekday: "long" });
+}
+
 function parseTime(timeStr) {
   if (!timeStr) return null;
   const m = String(timeStr).match(/(\d{1,2})(?::(\d{2}))?\s*(am|pm)?/i);
@@ -81,8 +96,7 @@ function parseTime(timeStr) {
 const rankScore = (e) => (typeof e.rank_score === "number" ? e.rank_score : (typeof e.family_score === "number" ? e.family_score : 0));
 
 function eventDistanceMi(e) {
-  let origin = HOME_TOWN;
-  if (home) origin = [home.lat, home.lng];
+  const origin = home ? [home.lat, home.lng] : HOME_TOWN;
   let coords = TOWN_COORDS[e.city];
   if (!coords) {
     const hay = `${e.city || ""} ${e.venue || ""} ${e.title || ""}`.toLowerCase();
@@ -104,6 +118,66 @@ async function geocodeZip(zip) {
   const place = data.places?.[0];
   if (!place) throw new Error("ZIP not found");
   return { zip, lat: parseFloat(place.latitude), lng: parseFloat(place.longitude) };
+}
+
+/* ---------- text cleanup for cards ---------- */
+
+const CITY_NAMES = new Set(["durham", "raleigh", "cary", "apex", "holly springs", "chapel hill", "garner",
+  "morrisville", "wake forest", "fuquay-varina", "carrboro", "pittsboro", "sanford", "hillsborough",
+  "zebulon", "clayton", "knightdale", "wendell", "youngsville", "new hill", "research triangle park", "rtp"]);
+
+function shortVenue(e) {
+  let v = String(e.venue || "").replace(/\s*\([^)]*\)/g, " ").replace(/\s+/g, " ").trim();
+  if (!v) return "";
+  const parts = v.split(/\s*,\s*/).filter(Boolean);
+  for (let i = parts.length - 1; i >= 0; i--) {
+    const p = parts[i].trim();
+    if (!p) continue;
+    if (/^\d/.test(p) || CITY_NAMES.has(p.toLowerCase()) || /^nc\s*\d{5}$/i.test(p)) continue;
+    v = p;
+    break;
+  }
+  v = v.replace(/\s+[-–]\s+(children'?s|room|area|meeting|program|story)\b.*$/i, "").trim();
+  v = v.replace(/\s+\d{2,}\s+\S.*$/, "").trim();
+  return v || String(e.venue || "");
+}
+
+function normalizeTitle(t) {
+  return String(t || "").toLowerCase().replace(/\s+/g, " ").trim();
+}
+
+function groupKeyOf(e) {
+  return `${normalizeTitle(e.title)}|${shortVenue(e).toLowerCase()}`;
+}
+
+function slotsFor(e) {
+  if (e._showtimes && e._showtimes.length > 1) return e._showtimes;
+  if (Array.isArray(e.showtimes) && e.showtimes.length) {
+    return e.showtimes.filter(Boolean).map((s) => ({ start: s, end: "", url: e.url }));
+  }
+  if (e._showtimes && e._showtimes.length === 1) return e._showtimes;
+  return null;
+}
+
+function timeLabel(e, compact = false) {
+  const slots = slotsFor(e);
+  if (slots && slots.length > 1) {
+    const first = slots[0].start || "Time TBA";
+    const more = slots.length - 1;
+    return compact ? `${first} +${more}` : `${first} + ${more} more`;
+  }
+  const s = String(e.start || "").trim();
+  if (slots && slots.length === 1 && slots[0].start) return slots[0].start;
+  if (!s || /^time tba$/i.test(s)) return "Time TBA";
+  if (/^all\s*day$/i.test(s)) return "All day";
+  return e.end ? `${s}–${e.end}` : s;
+}
+
+function rangeLabel(dates) {
+  const ds = [...new Set(dates)].sort();
+  if (!ds.length) return "";
+  if (ds.length === 1) return weekdayShort(ds[0]);
+  return `${weekdayShort(ds[0])}–${weekdayShort(ds[ds.length - 1])}`;
 }
 
 /* ---------- data loading ---------- */
@@ -152,6 +226,8 @@ function isOver(e) {
 
 const state = { weekend: 0, day: "all", free: false, ind: "", cat: "", sort: "best", q: "", event: null };
 let dialogPushed = false;
+let lastStripWeekend = -1;
+let controlsBound = false;
 
 function serializeState() {
   const p = new URLSearchParams();
@@ -185,7 +261,6 @@ function pushState() {
 
 /* ---------- selection pipeline ---------- */
 
-const dateOf = (e) => e.date || "";
 function inChosenWeekend(e, dates, day) {
   if (e.date) return !dates[day] || e.date === dates[day];
   // Legacy day-only events match only the feed's own weekend.
@@ -195,9 +270,9 @@ function inChosenWeekend(e, dates, day) {
 }
 
 function isFreeEvent(e) {
-  if ((e.tags || []).some((t) => /free/i.test(t))) return true;
+  if ((e.tags || []).some((t) => /^free/i.test(String(t)))) return true;
   const c = String(e.cost || "").trim().toLowerCase();
-  return /free/.test(c) || /^\$?0(\.00)?$/.test(c);
+  return /^free\b/.test(c) || /^\$?0(\.00)?$/.test(c);
 }
 
 function matchesFilters(e) {
@@ -236,36 +311,10 @@ function weekendOffsetsAvailable() {
   return n;
 }
 
-function weekendLabel(offset, dates) {
-  const start = new Date(dates.fri + "T12:00:00");
-  const end = new Date(dates.sun + "T12:00:00");
-  const sm = start.toLocaleDateString("en-US", { month: "short" });
-  const em = end.toLocaleDateString("en-US", { month: "short" });
-  const range = sm === em ? `${sm} ${start.getDate()}–${end.getDate()}` : `${sm} ${start.getDate()} – ${em} ${end.getDate()}`;
-  if (offset === 0) return `this weekend, ${range}`;
-  if (offset === 1) return `next weekend, ${range}`;
-  return `the weekend of ${range}`;
-}
-
-function sortEvents(list) {
-  const key = (e) => rankScore(e);
-  if (state.sort === "soon") {
-    return list.sort((a, b) => {
-      if (a.date !== b.date) return a.date < b.date ? -1 : 1;
-      const ta = parseTime(a.start), tb = parseTime(b.start);
-      const ma = ta ? ta.h * 60 + ta.min : 9999, mb = tb ? tb.h * 60 + tb.min : 9999;
-      if (ma !== mb) return ma - mb;
-      return key(b) - key(a);
-    });
-  }
-  if (state.sort === "near") {
-    return list.sort((a, b) => {
-      const da = eventDistanceMi(a) ?? 9999, db = eventDistanceMi(b) ?? 9999;
-      if (da !== db) return da - db;
-      return key(b) - key(a);
-    });
-  }
-  return list.sort((a, b) => key(b) - key(a) || (a.date < b.date ? -1 : a.date > b.date ? 1 : 0));
+function weekendRangeLabel(dates) {
+  const a = new Date(dates.fri + "T12:00:00"), b = new Date(dates.sun + "T12:00:00");
+  const sm = a.toLocaleDateString("en-US", { month: "short" }), em = b.toLocaleDateString("en-US", { month: "short" });
+  return sm === em ? `${sm} ${a.getDate()}–${b.getDate()}` : `${sm} ${a.getDate()} – ${em} ${b.getDate()}`;
 }
 
 function mergeShowtimes(events, dateStr) {
@@ -285,23 +334,59 @@ function mergeShowtimes(events, dateStr) {
   return merged;
 }
 
+function groupItems(items) {
+  const map = new Map();
+  for (const it of items) {
+    const key = groupKeyOf(it.e);
+    let g = map.get(key);
+    if (!g) { g = { key, rep: it.e, dates: new Set(), days: new Set(), items: [] }; map.set(key, g); }
+    g.items.push(it);
+    if (it.e.date) g.dates.add(it.e.date);
+    if (it.day) g.days.add(it.day);
+    if (rankScore(it.e) > rankScore(g.rep)) g.rep = it.e;
+  }
+  return [...map.values()];
+}
+
+function withGroup(g) {
+  return Object.assign({}, g.rep, { _groupDates: [...g.dates].sort() });
+}
+
 /* ---------- rendering ---------- */
 
 const PAGE_SIZE = 6;
+const BEFORE_PAGE = 4;
+const PLACE_PAGE = 6;
 const visibleCounts = { fri: PAGE_SIZE, sat: PAGE_SIZE, sun: PAGE_SIZE };
+let beforeLimit = BEFORE_PAGE;
+let placeLimit = PLACE_PAGE;
+let lastBeforeGroups = [];
+let lastPlaces = [];
+
+function usableImage(e) {
+  const url = safeUrl(e.image);
+  if (!url) return "";
+  try {
+    const u = new URL(url);
+    const host = u.hostname.replace(/^www\./i, "").toLowerCase();
+    if (BLOCKED_IMAGE_HOSTS.has(host)) return "";
+    if (/(logo|favicon)[^/]*$/i.test(u.pathname) || /\.svg$/i.test(u.pathname)) return "";
+  } catch { return ""; }
+  return url;
+}
 
 function thumbHtml(e, large = false) {
-  const url = safeUrl(e.image);
+  const url = usableImage(e);
   const icon = CAT_ICONS[e.category] || DEFAULT_ICON;
   if (url) {
-    return `<span class="evt-thumb has-img${large ? " large" : ""}"><img src="${escapeAttr(url)}" alt="" loading="lazy" decoding="async" width="320" height="180" class="evt-img"><svg class="cat-ico" viewBox="0 0 24 24" aria-hidden="true">${icon}</svg></span>`;
+    return `<span class="evt-thumb has-img${large ? " large" : ""}"><img src="${escapeAttr(url)}" alt="" loading="lazy" decoding="async" width="320" height="180" referrerpolicy="no-referrer" class="evt-img"><svg class="cat-ico" viewBox="0 0 24 24" aria-hidden="true">${icon}</svg></span>`;
   }
-  return `<span class="evt-thumb${large ? " large" : ""} no-img"><svg class="cat-ico" viewBox="0 0 24 24" aria-hidden="true">${icon}</svg></span>`;
+  return `<span class="evt-thumb no-img${large ? " large" : ""}"><svg class="cat-ico" viewBox="0 0 24 24" aria-hidden="true">${icon}</svg></span>`;
 }
 
 function reasonChips(e, max = 2) {
   const chips = [];
-  const freeShown = isFreeEvent(e);
+  const freeShown = isFreeEvent(e) && String(e.cost || "").trim() !== "";
   const catLabel = (CATEGORY_LABELS[e.category] || "").toLowerCase();
   const reasons = (Array.isArray(e.rank_reasons) ? e.rank_reasons : [])
     .filter((r) => typeof r === "string" && r.trim())
@@ -313,89 +398,89 @@ function reasonChips(e, max = 2) {
 }
 
 function priceChip(e) {
-  const cost = String(e.cost || "").trim();
-  if (/free/i.test(cost) || (e.tags || []).some((t) => /free/i.test(t))) return '<span class="pill free">Free</span>';
-  if (!cost || /^see listing/i.test(cost)) return "";
-  return `<span class="pill">${escapeHtml(cost)}</span>`;
+  const c = String(e.cost || "").trim();
+  if (!c || /^contact\s+for\s+pricing/i.test(c)) return "";
+  if (/^free\b/i.test(c) || isFreeEvent(e)) return '<span class="pill free">Free</span>';
+  const text = c.length > 26 ? `${c.slice(0, 24).trim()}…` : c;
+  return `<span class="pill cost">${escapeHtml(text)}</span>`;
+}
+
+function placeLabel(e) {
+  const v = shortVenue(e);
+  const city = String(e.city || "").trim();
+  if (v && city && !v.toLowerCase().includes(city.toLowerCase())) return `${v}, ${city}`;
+  return v || city;
 }
 
 function evtRow(e, dateStr, opts = {}) {
   const key = eventKey(e, dateStr);
   EVT_BY_KEY[key] = e;
   const id = e.id || key;
-  if (!EVT_BY_ID.has(id)) EVT_BY_ID.set(id, e);
-  const time = e._showtimes && e._showtimes.length > 1
-    ? e._showtimes.map((t) => (t.end ? `${t.start}–${t.end}` : t.start || "Time TBA")).join(", ")
-    : e.end ? `${e.start || ""}–${e.end}` : (e.start || "Time TBA");
-  const cityLow = (e.city || "").trim().toLowerCase();
-  const cityHead = new RegExp(`^${cityLow.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}(\\s|$)`);
-  const venueHasCity = !!(e.venue && cityLow) && (
-    e.venue.trim().toLowerCase().endsWith(cityLow)
-    || e.venue.split(",").some((p) => {
-      const c = p.trim().toLowerCase();
-      return c === cityLow || cityHead.test(c);
-    }));
-  const place = [e.venue, venueHasCity ? "" : e.city].filter(Boolean).join(", ");
-  const dist = eventDistanceMi(e);
-  const distPill = home && dist != null ? `<span class="pill dist">${dist} mi</span>` : "";
-  const cond = e.cost_condition || e.condition || e.admission_note || e.charge_conditions || "";
-  const catLabel = CATEGORY_LABELS[e.category] || "";
-  const dateLabel = opts.showDate && dateStr
-    ? new Date(dateStr + "T12:00:00").toLocaleDateString("en-US", { weekday: "short", month: "short", day: "numeric" })
-    : "";
+  const when = opts.when || timeLabel(e);
+  const place = placeLabel(e);
+  const dist = home ? eventDistanceMi(e) : null;
+  const distPill = dist != null ? `<span class="pill dist">${dist} mi</span>` : "";
+  const why = opts.lead ? (e.description || e.why || "") : (e.why || "");
   return `<article class="evt${opts.lead ? " lead" : ""}">
     <button type="button" class="evt-btn" data-eid="${escapeAttr(id)}" data-key="${escapeAttr(key)}" aria-haspopup="dialog">
       ${thumbHtml(e, opts.lead)}
       <span class="evt-text">
-        ${catLabel ? `<span class="evt-cat">${escapeHtml(catLabel)}</span>` : ""}
         <span class="evt-title">${escapeHtml(e.title)}</span>
-        <span class="evt-when">${dateLabel ? `<strong>${escapeHtml(dateLabel)}</strong>, ` : ""}${escapeHtml(time)}</span>
+        <span class="evt-when">${escapeHtml(when)}</span>
         ${place ? `<span class="evt-where">${escapeHtml(place)}</span>` : ""}
-        ${opts.lead && (e.description || e.why) ? `<span class="evt-why">${escapeHtml(e.description || e.why)}</span>` : ""}
-        ${!opts.lead && e.why ? `<span class="evt-why">${escapeHtml(e.why)}</span>` : ""}
-        <span class="evt-chips">${priceChip(e)}${cond ? `<span class="pill cond">${escapeHtml(cond)}</span>` : ""}${distPill}${reasonChips(e)}</span>
+        ${why ? `<span class="evt-why">${escapeHtml(why)}</span>` : ""}
+        <span class="evt-chips">${priceChip(e)}${distPill}${reasonChips(e, window.matchMedia("(max-width: 639px)").matches ? 1 : 2)}</span>
       </span>
     </button>
   </article>`;
 }
 
-function bestBets(pool, dates) {
-  // Top 5 by rank with variety: max two per category, no repeated title,
-  // recurring programs only used to fill leftover slots.
+function compactRow(e, dateStr, opts = {}) {
+  const key = eventKey(e, dateStr);
+  EVT_BY_KEY[key] = e;
+  const id = e.id || key;
+  const icon = CAT_ICONS[e.category] || DEFAULT_ICON;
+  return `<article class="evt compact">
+    <button type="button" class="evt-btn compact-btn" data-eid="${escapeAttr(id)}" data-key="${escapeAttr(key)}" aria-haspopup="dialog">
+      <span class="mini-ico"><svg viewBox="0 0 24 24" aria-hidden="true">${icon}</svg></span>
+      <span class="compact-title">${escapeHtml(e.title)}</span>
+      <span class="compact-when">${escapeHtml(opts.when || timeLabel(e))}</span>
+    </button>
+  </article>`;
+}
+
+function pickBestBets(groups) {
   const picked = [];
   const catCount = {};
   const titles = new Set();
-  const capOk = (e) => {
-    const c = e.category || "";
+  const ok = (g) => {
+    const c = g.rep.category || "";
     if ((catCount[c] || 0) >= 2) return false;
-    if (titles.has(e.title)) return false;
+    if (titles.has(normalizeTitle(g.rep.title))) return false;
     return true;
   };
-  const take = (e) => {
-    picked.push(e);
-    catCount[e.category || ""] = (catCount[e.category || ""] || 0) + 1;
-    titles.add(e.title);
+  const take = (g) => {
+    picked.push(g);
+    catCount[g.rep.category || ""] = (catCount[g.rep.category || ""] || 0) + 1;
+    titles.add(normalizeTitle(g.rep.title));
   };
-  const pass = (allowRecurring, limit) => {
-    for (const e of pool) {
-      if (picked.length >= limit) break;
-      if (picked.includes(e) || !capOk(e)) continue;
-      if (e.recurring && !allowRecurring) continue;
-      take(e);
-    }
-  };
-  pass(false, 5);
-  pass(true, 5);
+  const sorted = [...groups].sort((a, b) => rankScore(b.rep) - rankScore(a.rep));
+  for (const g of sorted) { if (picked.length >= 5) break; if (g.rep.recurring || !ok(g)) continue; take(g); }
+  for (const g of sorted) { if (picked.length >= 5) break; if (picked.includes(g) || !ok(g)) continue; take(g); }
   return picked;
 }
 
-function renderBestBets(picks, dates) {
+function renderBestBets(picks) {
   const section = $("best-bets");
-  if (picks.length === 0) { section.hidden = true; return; }
+  if (!picks.length) { section.hidden = true; return; }
   section.hidden = false;
-  const lead = picks[0];
-  $("bets-lead").innerHTML = evtRow(lead, lead.date || "", { lead: true, showDate: true });
-  $("bets-list").innerHTML = picks.slice(1, 5).map((e) => evtRow(e, e.date || "", { showDate: true })).join("");
+  const when = (g) => `${rangeLabel([...g.dates])}, ${timeLabel(g.rep)}`;
+  const lead = withGroup(picks[0]);
+  $("bets-lead").innerHTML = evtRow(lead, lead.date || "", { lead: true, when: when(picks[0]) });
+  $("bets-list").innerHTML = picks.slice(1, 5).map((g) => {
+    const e = withGroup(g);
+    return evtRow(e, e.date || "", { when: when(g) });
+  }).join("");
 }
 
 function renderDayList(day, list, dates) {
@@ -411,7 +496,12 @@ function renderDayList(day, list, dates) {
   }
   section.hidden = state.day !== "all" && state.day !== day;
   const shown = list.slice(0, visibleCounts[day]);
-  container.innerHTML = shown.map((e) => evtRow(e, dates[day])).join("");
+  container.innerHTML = shown.map((it) => {
+    if (it.kind === "compact" || it.kind === "bet") {
+      return compactRow(it.e, dates[day], { when: `${rangeLabel(it.e._groupDates || [dates[day]])}, ${timeLabel(it.e, true)}` });
+    }
+    return evtRow(it.e, dates[day], { when: timeLabel(it.e) });
+  }).join("");
   const rest = list.length - shown.length;
   moreBtn.hidden = rest <= 0;
   if (rest > 0) {
@@ -420,76 +510,144 @@ function renderDayList(day, list, dates) {
   }
 }
 
-function renderBefore(list) {
+function renderBefore(groups, dates) {
   const section = $("before-section");
-  if (state.day !== "all" || list.length === 0) { section.hidden = true; return; }
+  lastBeforeGroups = groups;
+  if (state.day !== "all" || groups.length === 0) { section.hidden = true; return; }
   section.hidden = false;
-  $("cards-before").innerHTML = list.map((e) => evtRow(e, e.date || "", { showDate: true })).join("");
+  const allDates = [...new Set(groups.flatMap((g) => [...g.dates]))].sort();
+  const first = allDates[0], last = allDates[allDates.length - 1];
+  const monthOf = (iso) => iso.slice(0, 7);
+  const label = first === last ? monthDay(first)
+    : monthOf(first) === monthOf(last) ? `${monthDay(first)}–${monthDay(last).split(" ")[1]}`
+    : `${monthDay(first)} – ${monthDay(last)}`;
+  $("before-heading").textContent = `Before the weekend, ${label}`;
+  const shown = groups.slice(0, beforeLimit);
+  $("cards-before").innerHTML = shown.map((g) => {
+    const e = withGroup(g);
+    const starts = new Set(g.items.map((it) => timeLabel(it.e)));
+    const when = `${rangeLabel([...g.dates])}, ${starts.size === 1 ? timeLabel(g.rep) : "times vary"}`;
+    return evtRow(e, e.date || "", { when });
+  }).join("");
+  const moreBtn = $("more-before");
+  const rest = groups.length - shown.length;
+  moreBtn.hidden = rest <= 0;
+  if (rest > 0) moreBtn.textContent = `Show ${rest} more ${rest === 1 ? "event" : "events"}`;
 }
 
 function renderWeekend() {
   const dates = weekendForOffset(state.weekend);
   for (const day of ["fri", "sat", "sun"]) {
     const el = $(`date-${day}`);
-    if (el && dates[day]) el.textContent = new Date(dates[day] + "T12:00:00").toLocaleDateString("en-US", { month: "long", day: "numeric" });
+    if (el && dates[day]) el.textContent = monthDay(dates[day]);
   }
   const pool = allEvents.filter((e) => !isStubLink(e) && !isOver(e) && matchesFilters(e));
+
+  // Per-day lists, deduped by showtime within the day.
   const dayEvents = {};
-  let total = 0;
+  const entries = [];
   for (const day of ["fri", "sat", "sun"]) {
-    const list = pool.filter((e) => inChosenWeekend(e, dates, day));
-    dayEvents[day] = mergeShowtimes(list, dates[day]);
-    sortEvents(dayEvents[day]);
-    total += dayEvents[day].length;
+    const raw = pool.filter((e) => inChosenWeekend(e, dates, day));
+    const merged = mergeShowtimes(raw, dates[day]);
+    dayEvents[day] = merged;
+    for (const e of merged) entries.push({ e, day });
   }
-  // Mon–Thu events in the week before the chosen weekend.
-  const before = state.day === "all"
-    ? pool.filter((e) => {
-        if (!e.date || e.date >= dates.fri || e.date < addDaysISO(dates.fri, -7) || e.date < today) return false;
-        const wd = new Date(e.date + "T12:00:00").getDay();
-        return wd >= 1 && wd <= 4;
-      })
-    : [];
-  sortEvents(before);
-  const betPool = state.day === "all"
-    ? [...dayEvents.fri, ...dayEvents.sat, ...dayEvents.sun]
-    : [...dayEvents[state.day]];
-  renderBestBets(bestBets(betPool.sort((a, b) => rankScore(b) - rankScore(a)), dates), dates);
-  renderBefore(before);
-  for (const day of ["fri", "sat", "sun"]) renderDayList(day, dayEvents[day], dates);
+  const groups = groupItems(entries);
+  const betGroups = pickBestBets(groups.filter((g) => state.day === "all" || g.days.has(state.day)));
+  const betKeys = new Set(betGroups.map((g) => g.key));
+  const fullDay = {};
+  for (const g of groups) fullDay[g.key] = ["fri", "sat", "sun"].find((d) => g.days.has(d));
+
+  // Before the weekend: Mon–Thu events between tomorrow and the chosen Friday.
+  let beforeGroups = [];
+  if (state.day === "all") {
+    const beforeRaw = pool.filter((e) => {
+      if (!e.date || e.date <= today || e.date >= dates.fri) return false;
+      if (e.date < addDaysISO(dates.fri, -7)) return false;
+      const wd = new Date(e.date + "T12:00:00").getDay();
+      return wd >= 1 && wd <= 4;
+    });
+    beforeGroups = groupItems(beforeRaw.map((e) => ({ e, day: null })));
+    if (state.sort === "soon") beforeGroups.sort((a, b) => ([...a.dates][0] < [...b.dates][0] ? -1 : 1));
+    else if (state.sort === "near") beforeGroups.sort((a, b) => (eventDistanceMi(a.rep) ?? 9999) - (eventDistanceMi(b.rep) ?? 9999));
+    else beforeGroups.sort((a, b) => rankScore(b.rep) - rankScore(a.rep));
+  }
+
+  renderBestBets(betGroups);
+  renderBefore(beforeGroups, dates);
+
+  const dayLists = {};
+  let weekendTotal = 0;
+  for (const day of ["fri", "sat", "sun"]) {
+    const list = dayEvents[day].map((e) => {
+      const key = groupKeyOf(e);
+      const g = groups.find((x) => x.key === key);
+      const dated = g ? Object.assign({}, e, { _groupDates: [...g.dates].sort() }) : e;
+      const kind = betKeys.has(key) ? "bet" : (fullDay[key] === day ? "full" : "compact");
+      return { e: dated, kind };
+    });
+    list.sort((a, b) => {
+      if (state.sort === "soon") {
+        const ta = parseTime(a.e.start), tb = parseTime(b.e.start);
+        return (ta ? ta.h * 60 + ta.min : 9999) - (tb ? tb.h * 60 + tb.min : 9999) || rankScore(b.e) - rankScore(a.e);
+      }
+      if (state.sort === "near") return (eventDistanceMi(a.e) ?? 9999) - (eventDistanceMi(b.e) ?? 9999) || rankScore(b.e) - rankScore(a.e);
+      return rankScore(b.e) - rankScore(a.e);
+    });
+    dayLists[day] = list;
+    weekendTotal += list.length;
+    renderDayList(day, list, dates);
+  }
 
   const empty = $("empty-state");
-  if (total === 0 && before.length === 0) {
-    const label = weekendLabel(state.weekend, dates);
+  if (weekendTotal === 0 && beforeGroups.length === 0) {
     empty.textContent = state.q
-      ? `Nothing matches “${state.q}” for ${label}. Try clearing a filter or choosing another weekend.`
-      : `No events listed yet for ${label}. Check back after the next refresh (Monday and Thursday).`;
+      ? `Nothing matches “${state.q}” for ${weekendRangeLabel(dates)}. Try clearing a filter or choosing another weekend.`
+      : `No events listed yet for ${weekendRangeLabel(dates)}. Check back after the next refresh (Monday and Thursday).`;
     empty.hidden = false;
   } else {
     empty.hidden = true;
   }
-  $("result-count").textContent = `${total} event${total === 1 ? "" : "s"} for ${weekendLabel(state.weekend, dates)}`;
+
+  const count = $("result-count");
+  if (state.day !== "all") {
+    const dayName = { fri: "Friday", sat: "Saturday", sun: "Sunday" }[state.day];
+    const n = dayLists[state.day].length;
+    count.textContent = `${n} event${n === 1 ? "" : "s"} on ${dayName}, ${monthDay(dates[state.day])}`;
+  } else {
+    let text = `${weekendTotal} event${weekendTotal === 1 ? "" : "s"} for this weekend, ${weekendRangeLabel(dates)}`;
+    if (beforeGroups.length) text += `, plus ${beforeGroups.length} before the weekend`;
+    count.textContent = text;
+  }
+
   syncWeekStrip();
 }
 
 function renderPlaces() {
   const section = $("places-section");
-  if (!places || !places.places || places.places.length === 0) { section.hidden = true; return; }
+  lastPlaces = (places && places.places) || [];
+  if (!lastPlaces.length) { section.hidden = true; return; }
   section.hidden = false;
-  $("places-grid").innerHTML = places.places.map((p) => {
+  const shown = lastPlaces.slice(0, placeLimit);
+  $("places-grid").innerHTML = shown.map((p) => {
     const icon = CAT_ICONS[p.category] || DEFAULT_ICON;
     const url = safeUrl(p.url);
+    const meta = [p.city, p.cost, p.ages].filter(Boolean).map(escapeHtml).join(", ");
     return `<article class="place">
       <span class="place-tile"><svg class="cat-ico" viewBox="0 0 24 24" aria-hidden="true">${icon}</svg></span>
       <div class="place-body">
         <h3>${escapeHtml(p.name)}</h3>
-        <p class="place-meta">${[p.city, p.cost, p.ages].filter(Boolean).map(escapeHtml).join(", ")}</p>
+        ${meta ? `<p class="place-meta">${meta}</p>` : ""}
         ${p.description ? `<p class="place-desc">${escapeHtml(p.description)}</p>` : ""}
         ${p.why ? `<p class="place-why">${escapeHtml(p.why)}</p>` : ""}
         ${url ? `<a class="plain-link" href="${escapeAttr(url)}" target="_blank" rel="noopener">Visit site</a>` : ""}
       </div>
     </article>`;
   }).join("");
+  const more = $("more-places");
+  const rest = lastPlaces.length - shown.length;
+  more.hidden = rest <= 0;
+  if (rest > 0) more.textContent = `Show ${rest} more ${rest === 1 ? "place" : "places"}`;
 }
 
 function renderWoodcreek() {
@@ -523,10 +681,9 @@ function renderWoodcreek() {
 function woodcreekRow(e, past) {
   const key = eventKey(e, e.date);
   EVT_BY_KEY[key] = e;
-  EVT_BY_ID.set(e.id || key, e);
   const when = new Date(e.date + "T12:00:00").toLocaleDateString("en-US", { weekday: "short", month: "short", day: "numeric" });
   const time = e.end ? `${e.start}–${e.end}` : e.start || "";
-  return `<article class="wc-row">
+  return `<div class="wc-row">
     <div class="wc-text">
       <h3>${escapeHtml(e.title)}</h3>
       <p>${escapeHtml(when)}${time ? `, ${escapeHtml(time)}` : ""}${e.venue ? `, ${escapeHtml(e.venue)}` : ""}</p>
@@ -548,43 +705,49 @@ function mapLink(e) {
   return `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(q)}`;
 }
 
+function weekendDatesSet(wkDates, date) { return wkDates.includes(date); }
+
 function openDialog(e) {
   const dlg = $("event-dialog");
   const inner = $("dialog-inner");
   const icon = CAT_ICONS[e.category] || DEFAULT_ICON;
-  const url = safeUrl(e.image);
-  const time = e._showtimes && e._showtimes.length > 1
-    ? ""
-    : (e.end ? `${e.start || "Time TBA"}–${e.end}` : (e.start || "Time TBA"));
-  const when = e.date ? `${fmtFullDate(e.date)}${time ? `, ${escapeHtml(time)}` : ""}` : escapeHtml(time || "");
+  const url = usableImage(e);
+  const slots = slotsFor(e);
+  const when = e.date ? `${escapeHtml(fmtFullDate(e.date))}, ${escapeHtml(timeLabel(e))}` : escapeHtml(timeLabel(e));
   const mapUrl = mapLink(e);
   const cond = e.cost_condition || e.condition || e.admission_note || e.charge_conditions || "";
   const desc = e.description || e.why || "";
-  const showtimes = (e._showtimes && e._showtimes.length > 1) ? e._showtimes : null;
-  const wkDates = weekendForOffset(state.weekend);
-  const alsoOn = ["fri", "sat", "sun"]
-    .filter((d) => wkDates[d] && wkDates[d] !== e.date)
-    .filter((d) => allEvents.some((o) => o.date === wkDates[d] && o.title === e.title && (o.venue || "") === (e.venue || "")))
-    .map((d) => new Date(wkDates[d] + "T12:00:00").toLocaleDateString("en-US", { weekday: "long" }));
+  const showtimes = slots && slots.length > 1 ? slots : null;
   const key = eventKey(e, e.date || "");
   state.event = e.id || key;
   EVT_BY_KEY[key] = e;
   EVT_BY_ID.set(e.id || key, e);
   const shareUrl = `${location.origin}${location.pathname}${serializeState()}`;
+  let groupDates = e._groupDates || [];
+  if (!groupDates.length && e.date) {
+    const wkDates = Object.values(weekendForOffset(state.weekend));
+    const k = groupKeyOf(e);
+    const matches = allEvents.filter((o) => o.date && groupKeyOf(o) === k && weekendDatesSet(wkDates, o.date)).map((o) => o.date);
+    groupDates = [...new Set([e.date, ...matches])].sort();
+  }
+  const alsoOn = groupDates.filter((d) => d && d !== e.date).map((d) => weekdayLong(d));
+  const costText = String(e.cost || "").trim();
+  const showCost = costText && !/^contact\s+for\s+pricing/i.test(costText);
+  const caution = /21\+|adults only|scary|not suitable/i.test(cond);
 
   inner.innerHTML = `
-    <div class="dlg-media${url ? " has-img" : ""}">${url ? `<img src="${escapeAttr(url)}" alt="" width="640" height="360" loading="lazy" decoding="async" class="evt-img"><svg class="cat-ico banner-ico" viewBox="0 0 24 24" aria-hidden="true">${icon}</svg>` : `<svg class="cat-ico banner-ico" viewBox="0 0 24 24" aria-hidden="true">${icon}</svg>`}</div>
+    <div class="dlg-media${url ? " has-img" : ""}">${url ? `<img src="${escapeAttr(url)}" alt="" width="640" height="360" loading="lazy" decoding="async" referrerpolicy="no-referrer" class="evt-img"><svg class="cat-ico banner-ico" viewBox="0 0 24 24" aria-hidden="true">${icon}</svg>` : `<svg class="cat-ico banner-ico" viewBox="0 0 24 24" aria-hidden="true">${icon}</svg>`}</div>
     <div class="dlg-body">
       <p class="evt-cat">${escapeHtml(CATEGORY_LABELS[e.category] || "Event")}</p>
       <h2 id="dialog-title">${escapeHtml(e.title)}</h2>
-      ${when ? `<p class="dlg-when"><strong>${when}</strong></p>` : ""}
-      ${e.venue || e.city ? `<p class="dlg-where">${escapeHtml([e.venue, e.city].filter(Boolean).join(", "))}</p>` : ""}
+      <p class="dlg-when"><strong>${when}</strong></p>
+      ${placeLabel(e) ? `<p class="dlg-where">${escapeHtml(placeLabel(e))}</p>` : ""}
       ${alsoOn.length ? `<p class="dlg-line">Also on ${escapeHtml(alsoOn.join(" and "))}.</p>` : ""}
       ${e.ages ? `<p class="dlg-line">Ages: ${escapeHtml(e.ages)}</p>` : ""}
-      ${e.cost || cond ? `<p class="dlg-line">${e.cost ? escapeHtml(e.cost) : ""}${cond ? (e.cost ? " — " : "") + `<span class="caution-text">${escapeHtml(cond)}</span>` : ""}</p>` : ""}
+      ${showCost || cond ? `<p class="dlg-line">${showCost ? escapeHtml(costText) : ""}${showCost && cond ? " — " : ""}${cond ? `<span class="${caution ? "caution-text" : ""}">${escapeHtml(cond)}</span>` : ""}</p>` : ""}
       ${reasonChips(e, 3) ? `<p class="dlg-reasons">${reasonChips(e, 3)}</p>` : ""}
       ${desc ? `<p class="dlg-desc">${escapeHtml(desc)}</p>` : ""}
-      ${showtimes ? `<div class="dlg-showtimes"><p class="opt-label">Showtimes</p>${showtimes.map((t) => `<p>${escapeHtml(t.end ? `${t.start}–${t.end}` : t.start || "Time TBA")}</p>`).join("")}</div>` : ""}
+      ${showtimes ? `<div class="dlg-showtimes"><p class="opt-label">Showtimes</p>${showtimes.map((t) => `<p>${escapeHtml(t.start)}</p>`).join("")}</div>` : ""}
       <div class="dlg-actions">
         ${safeUrl(e.url) ? `<a class="mini-btn solid" href="${escapeAttr(safeUrl(e.url))}" target="_blank" rel="noopener">Official listing</a>` : ""}
         ${mapUrl ? `<a class="mini-btn" href="${escapeAttr(mapUrl)}" target="_blank" rel="noopener">Map</a>` : ""}
@@ -620,18 +783,16 @@ function resolveEvent(idOrKey) {
     if (!byDate.has(e.date)) byDate.set(e.date, []);
     byDate.get(e.date).push(e);
   }
-  const best = [...byDate.entries()].sort((a, b) => b[1].length - a[1].length || (a[0] < b[0] ? -1 : 1))[0];
+  const slotCount = (arr) => Math.max(...arr.map((x) => (slotsFor(x) || []).length));
+  const best = [...byDate.entries()].sort((a, b) => slotCount(b[1]) - slotCount(a[1]) || (a[0] < b[0] ? -1 : 1))[0];
   return mergeShowtimes(best[1], best[0])[0];
 }
 
 function syncDialog() {
   const dlg = $("event-dialog");
   const target = resolveEvent(state.event);
-  if (target) {
-    openDialog(target);
-  } else if (dlg.open) {
-    dlg.close();
-  }
+  if (target) openDialog(target);
+  else if (dlg.open) dlg.close();
 }
 
 /* ---------- calendar actions (Google Calendar + .ics) ---------- */
@@ -690,18 +851,16 @@ function icsEscape(s) {
 }
 
 function icsFold(line) {
-  // RFC 5545: lines longer than 75 octets are folded with CRLF + space.
   const enc = new TextEncoder();
   if (enc.encode(line).length <= 75) return line;
   const out = [];
-  let cur = "", curLen = 0, limit = 75;
+  let cur = "", curLen = 0;
   for (const ch of line) {
     const n = enc.encode(ch).length;
-    if (curLen + n > limit) {
+    if (curLen + n > 75) {
       out.push(cur);
       cur = " " + ch;
       curLen = 1 + n;
-      limit = 75;
     } else {
       cur += ch;
       curLen += n;
@@ -758,12 +917,13 @@ function downloadIcs(event, dateStr) {
 }
 
 function calendarButtons(event, dateStr, key, variant = "") {
-  const times = event._showtimes && event._showtimes.length > 1 ? event._showtimes : null;
-  const gcalUrl = buildGoogleCalUrl(event, dateStr);
+  const slots = slotsFor(event);
+  const times = slots && slots.length > 1 ? slots : null;
   if (times) {
     const rows = times.map((t, i) => {
-      const label = t.end ? `${t.start}–${t.end}` : t.start || "Time TBA";
-      const g = buildGoogleCalUrl(Object.assign({}, event, t), dateStr);
+      const label = t.start || "Time TBA";
+      const slotEvent = Object.assign({}, event, { start: t.start, end: t.end || "" });
+      const g = buildGoogleCalUrl(slotEvent, dateStr);
       return `<p class="showtime-row"><span class="showtime-label">${escapeHtml(label)}</span>
         ${g ? `<a href="${escapeAttr(g)}" target="_blank" rel="noopener" class="mini-btn" aria-label="Add the ${escapeAttr(label)} showing to Google Calendar">Google</a>` : ""}
         <button type="button" class="mini-btn" data-ics="${escapeAttr(key)}" data-date="${escapeAttr(dateStr)}" data-slot="${i}" aria-label="Download .ics for the ${escapeAttr(label)} showing">.ics</button></p>`;
@@ -771,12 +931,16 @@ function calendarButtons(event, dateStr, key, variant = "") {
     return `<div class="cal-links merged"><p class="opt-label">Add a showtime</p>${rows}</div>`;
   }
   return `<span class="cal-links ${variant}">
-    ${gcalUrl ? `<a href="${escapeAttr(gcalUrl)}" target="_blank" rel="noopener" class="mini-btn" title="Add to Google Calendar">Google Calendar</a>` : ""}
+    ${buildGoogleCalUrl(event, dateStr) ? `<a href="${escapeAttr(buildGoogleCalUrl(event, dateStr))}" target="_blank" rel="noopener" class="mini-btn" title="Add to Google Calendar">Google Calendar</a>` : ""}
     <button type="button" class="mini-btn" data-ics="${escapeAttr(key)}" data-date="${escapeAttr(dateStr)}" title="Download .ics for Apple or Outlook">.ics file</button>
   </span>`;
 }
 
 /* ---------- controls & events ---------- */
+
+function activeFilterCount() {
+  return (state.free ? 1 : 0) + (state.ind ? 1 : 0) + (state.cat ? 1 : 0) + (state.day !== "all" ? 1 : 0) + (state.sort !== "best" || home ? 1 : 0) + (state.q ? 1 : 0);
+}
 
 function anyFilterActive() {
   return state.free || state.ind || state.cat || state.day !== "all" || state.sort !== "best" || state.q;
@@ -807,11 +971,26 @@ function syncControls() {
   if (document.activeElement !== search) search.value = state.q;
   $("clear-all").hidden = !anyFilterActive();
   $("more-dot").hidden = !(state.sort !== "best" || home);
+  const n = activeFilterCount();
+  const badge = $("filter-count");
+  badge.hidden = n === 0;
+  badge.textContent = String(n);
+  $("filter-toggle").setAttribute("aria-label", n ? `Filters, ${n} active` : "Filters");
   const zipStatus = $("zip-status");
   if (home) zipStatus.textContent = `Sorting from ${home.zip}.`;
 }
 
-let lastStripWeekend = -1;
+function updateStripButtons() {
+  const strip = $("week-strip");
+  const prev = $("strip-prev"), next = $("strip-next");
+  const scrollable = strip.scrollWidth > strip.clientWidth + 4;
+  const atStart = strip.scrollLeft <= 2;
+  const atEnd = strip.scrollLeft >= strip.scrollWidth - strip.clientWidth - 2;
+  strip.classList.toggle("is-scrollable", scrollable);
+  prev.hidden = !scrollable || atStart;
+  next.hidden = !scrollable || atEnd;
+}
+
 function syncWeekStrip() {
   const strip = $("week-strip");
   if (!strip.children.length) return;
@@ -826,6 +1005,7 @@ function syncWeekStrip() {
       strip.scrollTo({ left: Math.max(0, left), behavior: "smooth" });
     }
   });
+  updateStripButtons();
 }
 
 function buildWeekStrip() {
@@ -839,13 +1019,8 @@ function buildWeekStrip() {
     btn.className = "week-opt";
     btn.dataset.w = String(i);
     btn.setAttribute("aria-pressed", "false");
-    const start = new Date(dates.fri + "T12:00:00");
-    const end = new Date(dates.sun + "T12:00:00");
-    const sm = start.toLocaleDateString("en-US", { month: "short" });
-    const em = end.toLocaleDateString("en-US", { month: "short" });
-    const range = sm === em ? `${sm} ${start.getDate()}–${end.getDate()}` : `${sm} ${start.getDate()} – ${em} ${end.getDate()}`;
-    const small = i === 0 ? "This weekend" : i === 1 ? "Next weekend" : "Weekend";
-    btn.innerHTML = `<span class="wk-name">${escapeHtml(small)}</span><span class="wk-range">${escapeHtml(range)}</span>`;
+    const name = i === 0 ? "This weekend" : i === 1 ? "Next weekend" : "";
+    btn.innerHTML = `${name ? `<span class="wk-name">${escapeHtml(name)}</span>` : ""}<span class="wk-range">${escapeHtml(weekendRangeLabel(dates))}</span>`;
     frag.appendChild(btn);
   }
   strip.appendChild(frag);
@@ -853,15 +1028,23 @@ function buildWeekStrip() {
 
 function rerender(push) {
   visibleCounts.fri = visibleCounts.sat = visibleCounts.sun = PAGE_SIZE;
+  beforeLimit = BEFORE_PAGE;
   syncControls();
   renderWeekend();
   if (push) pushState();
 }
 
-let controlsBound = false;
 function bindControls() {
   if (controlsBound) return;
   controlsBound = true;
+
+  $("filter-toggle").addEventListener("click", () => {
+    const controls = $("controls");
+    const open = !controls.classList.contains("is-open");
+    controls.classList.toggle("is-open", open);
+    $("filter-toggle").setAttribute("aria-expanded", String(open));
+  });
+
   $("primary-filters").addEventListener("click", (ev) => {
     const chip = ev.target.closest(".chip[data-filter]");
     if (!chip) return;
@@ -877,7 +1060,7 @@ function bindControls() {
     if (!chip || chip.dataset.day === state.day) return;
     state.day = chip.dataset.day;
     rerender(true);
-    document.getElementById("main").scrollIntoView({ behavior: "smooth", block: "start" });
+    closeMobileFilters();
   });
 
   $("cat-filters").addEventListener("click", (ev) => {
@@ -885,6 +1068,7 @@ function bindControls() {
     if (!chip || chip.dataset.cat === state.cat) return;
     state.cat = chip.dataset.cat;
     rerender(true);
+    closeMobileFilters();
   });
 
   $("sort-group").addEventListener("click", (ev) => {
@@ -909,14 +1093,6 @@ function bindControls() {
     }, 250);
   });
 
-  const rail = $("filter-rail");
-  rail.addEventListener("wheel", (ev) => {
-    if (Math.abs(ev.deltaY) <= Math.abs(ev.deltaX)) return;
-    if (rail.scrollWidth <= rail.clientWidth) return;
-    ev.preventDefault();
-    rail.scrollLeft += ev.deltaY;
-  }, { passive: false });
-
   $("week-strip").addEventListener("click", (ev) => {
     const btn = ev.target.closest(".week-opt");
     if (!btn || Number(btn.dataset.w) === state.weekend) return;
@@ -924,7 +1100,13 @@ function bindControls() {
     rerender(true);
   });
 
-  document.querySelectorAll(".show-more").forEach((btn) => {
+  const smoothScroll = (dir) => $("week-strip").scrollBy({ left: dir * Math.max(200, $("week-strip").clientWidth * 0.7), behavior: "smooth" });
+  $("strip-prev").addEventListener("click", () => smoothScroll(-1));
+  $("strip-next").addEventListener("click", () => smoothScroll(1));
+  $("week-strip").addEventListener("scroll", updateStripButtons, { passive: true });
+  window.addEventListener("resize", updateStripButtons);
+
+  document.querySelectorAll(".show-more[data-day]").forEach((btn) => {
     btn.addEventListener("click", () => {
       const day = btn.dataset.day;
       visibleCounts[day] += PAGE_SIZE;
@@ -932,6 +1114,16 @@ function bindControls() {
       const first = $(`cards-${day}`).children[visibleCounts[day] - PAGE_SIZE];
       if (first) first.querySelector("button")?.focus();
     });
+  });
+
+  $("more-before").addEventListener("click", () => {
+    beforeLimit += BEFORE_PAGE;
+    renderWeekend();
+  });
+
+  $("more-places").addEventListener("click", () => {
+    placeLimit += PLACE_PAGE;
+    renderPlaces();
   });
 
   $("zip-form").addEventListener("submit", async (ev) => {
@@ -970,6 +1162,13 @@ function bindControls() {
   $("retry-btn").addEventListener("click", () => main());
 }
 
+function closeMobileFilters() {
+  if (window.matchMedia("(max-width: 1023px)").matches) {
+    $("controls").classList.remove("is-open");
+    $("filter-toggle").setAttribute("aria-expanded", "false");
+  }
+}
+
 /* ---------- delegated listeners ---------- */
 
 document.addEventListener("click", (ev) => {
@@ -978,7 +1177,8 @@ document.addEventListener("click", (ev) => {
     const e = EVT_BY_KEY[icsBtn.dataset.ics];
     if (e) {
       const slot = icsBtn.dataset.slot;
-      const target = slot != null && e._showtimes && e._showtimes[slot] ? Object.assign({}, e, e._showtimes[slot]) : e;
+      const slots = slotsFor(e);
+      const target = slot != null && slots && slots[slot] ? Object.assign({}, e, { start: slots[slot].start, end: slots[slot].end || "" }) : e;
       downloadIcs(target, icsBtn.dataset.date);
     }
     return;
@@ -1006,10 +1206,20 @@ document.addEventListener("click", (ev) => {
       dialogPushed = true;
       openDialog(e);
     }
+    return;
   }
+  const more = $("more-opts");
+  if (more && more.open && !more.contains(ev.target)) more.open = false;
 });
 
-// Broken images fall back to their category illustration.
+// Images fade in when decoded; on error the illustration underneath stays put.
+document.addEventListener("load", (ev) => {
+  const img = ev.target;
+  if (img instanceof HTMLImageElement && img.classList.contains("evt-img")) {
+    img.closest(".evt-thumb, .dlg-media")?.classList.add("img-loaded");
+  }
+}, true);
+
 document.addEventListener("error", (ev) => {
   const img = ev.target;
   if (img instanceof HTMLImageElement && img.classList.contains("evt-img")) {
@@ -1026,19 +1236,12 @@ $("event-dialog").addEventListener("click", (ev) => {
   if (ev.target === $("event-dialog")) closeDialogViaHistory();
 });
 
-document.addEventListener("click", (ev) => {
-  const more = $("more-opts");
-  if (more.open && !more.contains(ev.target)) more.open = false;
-});
-
 window.addEventListener("popstate", () => {
-  const wasOpen = $("event-dialog").open;
   dialogPushed = false;
   readStateFromURL();
   syncControls();
   renderWeekend();
   syncDialog();
-  if (!wasOpen && !state.event) $("event-dialog").close();
 });
 
 /* ---------- boot ---------- */
@@ -1055,7 +1258,7 @@ function injectEventJsonLd() {
       const ev = { "@type": "Event", name: e.title, startDate: e.date };
       if (e.url) ev.url = e.url;
       if (e.venue || e.city) ev.location = { "@type": "Place", name: [e.venue, e.city].filter(Boolean).join(", ") };
-      if (e.cost) ev.offers = { "@type": "Offer", price: e.cost };
+      if (e.cost && !/^contact for pricing/i.test(e.cost)) ev.offers = { "@type": "Offer", price: e.cost };
       return ev;
     });
   if (!items.length) return;
@@ -1095,14 +1298,9 @@ async function main() {
     feedWeekend = data.weekend || {};
 
     const generated = data.generated_at
-      ? new Date(data.generated_at).toLocaleDateString("en-US", { month: "long", day: "numeric" })
+      ? new Date(data.generated_at).toLocaleDateString("en-US", { month: "short", day: "numeric" })
       : "";
-    $("updated-stamp").textContent = `Kid-friendly events this weekend near Holly Springs, Apex, and Cary.${generated ? ` Updated ${generated}.` : ""}`;
-
-    for (const day of ["fri", "sat", "sun"]) {
-      const iso = weekendForOffset(0)[day];
-      if (iso) $(`date-${day}`).textContent = new Date(iso + "T12:00:00").toLocaleDateString("en-US", { month: "long", day: "numeric" });
-    }
+    $("updated-stamp").textContent = `Kid-friendly events near Holly Springs, Apex & Cary${generated ? `, updated ${generated}.` : "."}`;
 
     buildCategoryChips();
     buildWeekStrip();
@@ -1132,6 +1330,7 @@ async function main() {
     syncControls();
     renderWeekend();
     syncDialog();
+    updateStripButtons();
   } catch (err) {
     $("loading-state").hidden = true;
     $("error-state").hidden = false;

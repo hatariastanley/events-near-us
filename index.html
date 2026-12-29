@@ -35,69 +35,84 @@
     <div class="head-inner">
       <div class="brand">
         <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="7" fill="#FFC93C"/><circle cx="16" cy="15" r="6.5" fill="#12352F"/><path d="M16 3.5v4M16 23.5v4M4.5 15h4M23.5 15h4" stroke="#12352F" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <div>
+        <div class="brand-text">
           <h1>Triangle Family Weekend</h1>
-          <p class="head-note" id="updated-stamp">Kid-friendly events this weekend near Holly Springs, Apex, and Cary.</p>
+          <p class="head-note" id="updated-stamp">Kid-friendly events near Holly Springs, Apex &amp; Cary.</p>
         </div>
       </div>
     </div>
   </header>
 
   <nav class="week-strip-wrap" aria-label="Choose a weekend">
-    <div class="week-strip" id="week-strip"></div>
+    <div class="week-strip-shell">
+      <button type="button" class="strip-btn prev" id="strip-prev" aria-label="Earlier weekends" hidden>‹</button>
+      <div class="week-strip" id="week-strip"></div>
+      <button type="button" class="strip-btn next" id="strip-next" aria-label="Later weekends" hidden>›</button>
+    </div>
   </nav>
 
   <div class="controls" id="controls">
-    <div class="controls-inner">
-      <div class="controls-row search-row">
+    <div class="controls-inner" id="controls-inner">
+      <div class="top-row">
         <div class="search-wrap">
           <svg class="search-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6" fill="none" stroke="currentColor" stroke-width="2.2"/><path d="M15.2 15.2 20 20" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>
           <input id="search-input" type="search" autocomplete="off" placeholder="Search events, places, towns"
                  aria-label="Search events" enterkeyhint="search">
         </div>
-        <div class="chip-row primary-row" id="primary-filters" role="group" aria-label="Filters">
-          <button type="button" class="chip" data-filter="free" aria-pressed="false">Free</button>
-          <button type="button" class="chip" data-filter="indoor" aria-pressed="false">Indoors</button>
-          <button type="button" class="chip" data-filter="outdoor" aria-pressed="false">Outdoors</button>
-          <button type="button" class="chip clear-all" id="clear-all" hidden>Clear all</button>
-        </div>
-        <details class="more-opts" id="more-opts">
-          <summary class="more-toggle" aria-label="Sort order and distance options">
-            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M7 12h10M10 17h4" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>
-            <span>Sort &amp; distance</span>
-            <span class="more-dot" id="more-dot" hidden></span>
-          </summary>
-          <div class="more-panel">
-            <div class="opt-block" role="group" aria-label="Sort order">
-              <span class="opt-label">Sort</span>
-              <div class="opt-seg" id="sort-group">
-                <button type="button" class="seg is-active" data-sort="best" aria-pressed="true">Best match</button>
-                <button type="button" class="seg" data-sort="soon" aria-pressed="false">Soonest</button>
-                <button type="button" class="seg" data-sort="near" aria-pressed="false">Nearest</button>
+        <button type="button" class="filter-toggle" id="filter-toggle" aria-expanded="false" aria-controls="filter-panel">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M7 12h10M10 17h4" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>
+          <span>Filters</span>
+          <span class="filter-count" id="filter-count" hidden></span>
+        </button>
+        <div class="filter-panel" id="filter-panel">
+          <div class="panel-row primary-panel-row">
+            <div class="chip-row primary-row" id="primary-filters" role="group" aria-label="Filters">
+              <button type="button" class="chip" data-filter="free" aria-pressed="false">Free</button>
+              <button type="button" class="chip" data-filter="indoor" aria-pressed="false">Indoors</button>
+              <button type="button" class="chip" data-filter="outdoor" aria-pressed="false">Outdoors</button>
+              <button type="button" class="chip clear-all" id="clear-all" hidden>Clear all</button>
+            </div>
+          </div>
+          <div class="panel-row rail-panel-row">
+            <div class="rail" id="filter-rail">
+              <div class="rail-group" id="day-filters" role="group" aria-label="Days">
+                <button type="button" class="chip is-active" data-day="all" aria-pressed="true">Any day</button>
+                <button type="button" class="chip" data-day="fri" aria-pressed="false">Fri</button>
+                <button type="button" class="chip" data-day="sat" aria-pressed="false">Sat</button>
+                <button type="button" class="chip" data-day="sun" aria-pressed="false">Sun</button>
+              </div>
+              <span class="rail-sep" aria-hidden="true"></span>
+              <div class="rail-group" id="cat-filters" role="group" aria-label="Categories">
+                <button type="button" class="chip is-active" data-cat="" aria-pressed="true">All</button>
               </div>
             </div>
-            <form class="opt-block zip-form" id="zip-form">
-              <label class="opt-label" for="zip-input">Distance</label>
-              <input id="zip-input" type="text" inputmode="numeric" maxlength="5" pattern="\d{5}"
-                     placeholder="ZIP code" aria-label="ZIP code for distance sorting">
-              <button type="submit" class="mini-btn">Go</button>
-              <button type="button" class="mini-btn ghost" id="zip-clear" hidden>Clear</button>
-            </form>
-            <p class="opt-hint" id="zip-status" role="status"></p>
           </div>
-        </details>
-      </div>
-      <div class="controls-row rail-row">
-        <div class="rail" id="filter-rail">
-          <div class="rail-group" id="day-filters" role="group" aria-label="Days">
-            <button type="button" class="chip is-active" data-day="all" aria-pressed="true">All weekend</button>
-            <button type="button" class="chip" data-day="fri" aria-pressed="false">Friday</button>
-            <button type="button" class="chip" data-day="sat" aria-pressed="false">Saturday</button>
-            <button type="button" class="chip" data-day="sun" aria-pressed="false">Sunday</button>
-          </div>
-          <span class="rail-sep" aria-hidden="true"></span>
-          <div class="rail-group" id="cat-filters" role="group" aria-label="Categories">
-            <button type="button" class="chip is-active" data-cat="" aria-pressed="true">Everything</button>
+          <div class="panel-row sort-panel-row">
+            <details class="more-opts" id="more-opts">
+              <summary class="more-toggle" aria-label="Sort order and distance options">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M7 12h10M10 17h4" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>
+                <span class="more-label">Sort &amp; distance</span>
+                <span class="more-dot" id="more-dot" hidden></span>
+              </summary>
+              <div class="more-panel">
+                <div class="opt-block" role="group" aria-label="Sort order">
+                  <span class="opt-label">Sort</span>
+                  <div class="opt-seg" id="sort-group">
+                    <button type="button" class="seg is-active" data-sort="best" aria-pressed="true">Best match</button>
+                    <button type="button" class="seg" data-sort="soon" aria-pressed="false">Soonest</button>
+                    <button type="button" class="seg" data-sort="near" aria-pressed="false">Nearest</button>
+                  </div>
+                </div>
+                <form class="opt-block zip-form" id="zip-form">
+                  <label class="opt-label" for="zip-input">Distance</label>
+                  <input id="zip-input" type="text" inputmode="numeric" maxlength="5" pattern="\d{5}"
+                         placeholder="ZIP code" aria-label="ZIP code for distance sorting">
+                  <button type="submit" class="mini-btn">Go</button>
+                  <button type="button" class="mini-btn ghost" id="zip-clear" hidden>Clear</button>
+                </form>
+                <p class="opt-hint" id="zip-status" role="status"></p>
+              </div>
+            </details>
           </div>
         </div>
       </div>
@@ -124,30 +139,32 @@
       <section class="day-section" id="before-section" aria-labelledby="before-heading" hidden>
         <h2 id="before-heading" class="day-heading">Before the weekend</h2>
         <div class="day-list" id="cards-before"></div>
+        <button type="button" class="show-more" id="more-before" hidden></button>
       </section>
 
       <section class="day-section" data-day="fri" id="section-fri" aria-labelledby="heading-fri" hidden>
         <h2 id="heading-fri" class="day-heading"><span>Friday</span><span class="day-date" id="date-fri"></span></h2>
         <div class="day-list" id="cards-fri"></div>
-        <button type="button" class="show-more" id="more-fri" hidden></button>
+        <button type="button" class="show-more" id="more-fri" data-day="fri" hidden></button>
       </section>
 
       <section class="day-section" data-day="sat" id="section-sat" aria-labelledby="heading-sat" hidden>
         <h2 id="heading-sat" class="day-heading"><span>Saturday</span><span class="day-date" id="date-sat"></span></h2>
         <div class="day-list" id="cards-sat"></div>
-        <button type="button" class="show-more" id="more-sat" hidden></button>
+        <button type="button" class="show-more" id="more-sat" data-day="sat" hidden></button>
       </section>
 
       <section class="day-section" data-day="sun" id="section-sun" aria-labelledby="heading-sun" hidden>
         <h2 id="heading-sun" class="day-heading"><span>Sunday</span><span class="day-date" id="date-sun"></span></h2>
         <div class="day-list" id="cards-sun"></div>
-        <button type="button" class="show-more" id="more-sun" hidden></button>
+        <button type="button" class="show-more" id="more-sun" data-day="sun" hidden></button>
       </section>
 
       <section class="places-section" id="places-section" aria-labelledby="places-heading" hidden>
         <h2 id="places-heading" class="day-heading">Good any weekend</h2>
         <p class="section-note" id="places-note"></p>
         <div class="places-grid" id="places-grid"></div>
+        <button type="button" class="show-more" id="more-places" hidden></button>
       </section>
 
       <section class="woodcreek-section" id="woodcreek-section" aria-labelledby="woodcreek-heading" hidden>
