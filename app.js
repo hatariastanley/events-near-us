@@ -607,9 +607,26 @@ function closeDialogViaHistory() {
   }
 }
 
+function resolveEvent(idOrKey) {
+  if (!idOrKey) return null;
+  if (EVT_BY_KEY[idOrKey]) return EVT_BY_KEY[idOrKey];
+  const matches = allEvents.filter((e) => (e.id || "") === idOrKey);
+  if (!matches.length) return null;
+  const wk = weekendForOffset(state.weekend);
+  const inWk = matches.filter((e) => e.date && Object.values(wk).includes(e.date));
+  const pool = inWk.length ? inWk : matches;
+  const byDate = new Map();
+  for (const e of pool) {
+    if (!byDate.has(e.date)) byDate.set(e.date, []);
+    byDate.get(e.date).push(e);
+  }
+  const best = [...byDate.entries()].sort((a, b) => b[1].length - a[1].length || (a[0] < b[0] ? -1 : 1))[0];
+  return mergeShowtimes(best[1], best[0])[0];
+}
+
 function syncDialog() {
   const dlg = $("event-dialog");
-  const target = state.event ? (EVT_BY_ID.get(state.event) || allEvents.find((e) => (e.id || "") === state.event)) : null;
+  const target = resolveEvent(state.event);
   if (target) {
     openDialog(target);
   } else if (dlg.open) {
