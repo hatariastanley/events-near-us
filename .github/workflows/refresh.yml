@@ -6,6 +6,8 @@ on:
     - cron: "0 11 * * 1"
     # Thursday 6:00 PM ET (22:00 UTC) — top-up after weekly roundups publish
     - cron: "0 22 * * 4"
+    # Friday 1:00 PM ET (18:00 UTC) — pick up late-week roundups
+    - cron: "0 18 * * 5"
   workflow_dispatch:
 
 permissions:
@@ -14,6 +16,7 @@ permissions:
 jobs:
   refresh:
     runs-on: ubuntu-latest
+    timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
 
@@ -23,11 +26,38 @@ jobs:
 
       - run: pip install -r requirements.txt
 
+      - name: Run pipeline unit tests
+        run: python -m unittest discover -s tests -v
+
       - name: Fetch raw listings
         run: python scripts/fetch_events.py --days 90
 
       - name: Curate + rank into events.json
         run: python scripts/curate.py
+
+      - name: Guard against empty or collapsed events.json
+        run: |
+          python - <<'PY'
+          import json
+          import subprocess
+          import sys
+          from pathlib import Path
+
+          new_count = len(json.loads(Path("data/events.json").read_text()).get("events", []))
+          if new_count == 0:
+              sys.exit("refusing to commit empty events.json")
+          try:
+              old_text = subprocess.check_output(
+                  ["git", "show", "HEAD:data/events.json"], text=True)
+              old_count = len(json.loads(old_text).get("events", []))
+          except Exception:
+              old_count = 0
+          if old_count and new_count < old_count * 0.4:
+              sys.exit(
+                  f"refusing to commit collapsed events.json: "
+                  f"{new_count} is under 40% of previous {old_count}")
+          print(f"events.json count ok: {old_count} -> {new_count}")
+          PY
 
       - name: Commit if changed
         run: |
