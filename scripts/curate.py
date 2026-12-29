@@ -126,13 +126,14 @@ ALCOHOL_RE = re.compile(
     r"trophy\s+brewing|raleigh\s+brewing|crank\s+arm|boxcar|motorco|cat'?s\s+cradle|"
     r"local\s+506|the\s+cave|nightlight|wicked\s+witch|ruby\s+deluxe|"
     r"berkeley\s+cafe|irregardless|the\s+station|fullsteam|ponysaurus|"
-    r"durham\s+distillery|the\s+haymaker|circa\s+1888)\b")
+    r"durham\s+distillery|the\s+haymaker|circa\s+1888|house\s+of\s+hops)\b")
 ADULT_SHOW_RE = re.compile(
     r"\b(?:drag\s+(?:brunch|show)|burlesque|cabaret|adult\s+comedy|"
     r"comedy\s+club|raleigh\s+improv|improv|stand[- ]?up|emo\s+night|"
     r"gun\s*&\s*knife|gun\s+show|comedian|emo\s+nite|"
     r"jonathan\s+van\s+ness|tig\s+notaro|deon\s+cole|jay\s+leno|red\s+grant|"
-    r"drag\s+queen)\b")
+    r"drag\s+queen|paint\s+and\s+sip|sip\s+and\s+paint|ruth\s+bader\s+ginsburg|"
+    r"all\s+things\s+equal)\b")
 ADULT_LEAN_RE = re.compile(
     r"\b(?:comedy|trivia|bingo|open\s+mic|\bdj\b|lindy|disco|poker|"
     r"book\s+club|book\s+discussion|date\s+night|girls\s+night|ladies\s+night|"
@@ -165,11 +166,11 @@ NOT_EVENT_RE = re.compile(
     r"\bclosing\s+at\b|\bclosing\s+early\b|\bclosed\s+through\b|"
     r"^(?:new\s+year'?s?\s+day|martin\s+luther\s+king,?\s+jr\.?\s+birthday|"
     r"christmas\s+day|thanksgiving\s+day|independence\s+day|memorial\s+day|"
-    r"labor\s+day|veterans\s+day)$")
+    r"labor\s+day|veterans\s+day|good\s+friday)$")
 HARD_EXCLUDE_RE = re.compile(
     r"\b(?:wedding\s+show|bridal\s+show|wedding\s+expo|bridal\s+expo|"
     r"home\s+show|women['’]?s\s+expo|health\s+expo|vaping|puberty|guy\s+talk|"
-    r"parenting|parent\s+workshop|caregiver|dementia|alzheimer|grief|"
+    r"parenting|parent\s+workshop|caregiver|dementia|alzheimer|memory\s+community|memory\s+care|grief|"
     r"support\s+group|blood\s+drive|vaccine|flu\s+shot|health\s+screening|"
     r"medicare|social\s+security|\btax(?:es)?\b|job\s+fair|career\s+fair|"
     r"networking|chamber\s+of\s+commerce|rotary\s+club|board\s+meeting|"
@@ -190,12 +191,23 @@ HARD_EXCLUDE_RE = re.compile(
     r"english\s+conversation|advanced\s+english|conversation\s+and\s+culture|"
     r"blood\s+on\s+the\s+clock\s+tower|perfume\s+blending|ikebana|"
     r"christmas\s+day\s+dinner|holiday\s+dinner|easter\s+brunch|"
-    r"thanksgiving\s+dinner|new\s+year'?s?\s+eve\s+dinner|"
+    r"thanksgiving\s+dinner|new\s+year['’]?s?\s+eve\s+dinner|"
     r"genealogical|historical\s+society|\bmeeting\b|valentine['’]?s?\s+dinner|"
     r"(?:tree\s+pruning|pruning|gardening|landscaping|composting|beekeeping)\s+workshop)\b")
 KID_SIGNAL_RE = re.compile(
     r"\b(?:family|kids?|child|children|youth|toddler|preschool|all\s+ages|"
     r"young\s+children|school[- ]age)\b")
+ADULT_AUDIENCE_RE = re.compile(
+    r"\b(?:adults?\s+only|for\s+adults|adult\s+(?:program|programs|class|classes|"
+    r"workshop|workshops|crafts?|audience|social|education)|grown[- ]?ups?|"
+    r"memory\s+community|memory\s+care)\b")
+AGE_RANGE_RE = re.compile(r"\bages?\s*(\d{1,2})\s*(?:-|–|to)\s*(\d{1,2})\b", re.I)
+AGE_PLUS_RE = re.compile(
+    r"\b(?:ages?|recommended\s+for\s+ages?|for\s+ages?)\s*(\d{1,2})\s*"
+    r"(?:\+|and\s+(?:up|older)|or\s+(?:older|more)|plus)\b", re.I)
+AGE_PLUS_YEARS_RE = re.compile(r"\b(\d{1,2})\s*\+\s*(?:years?|yrs?|age|ages)\b", re.I)
+MIN_AGE_RE = re.compile(r"\b(?:minimum\s+age|must\s+be)\s*(\d{1,2})\b", re.I)
+GRADE_RANGE_RE = re.compile(r"\bgrades?\s*([kK]|\d{1,2})\s*(?:-|–|to)\s*(?:[kK]|\d{1,2})\b", re.I)
 
 
 BOILERPLATE_DESC_RE = re.compile(
@@ -256,11 +268,42 @@ def clean_event_description(value, title="", venue=""):
         d = re.sub(r"\s+" + re.escape(venue) + r"\s*$", "", d, flags=re.I).strip()
     d = re.sub(r"^[@•·\-–—:\s]+", "", d)
     d = re.sub(r"\s+", " ", d).strip()
+    if norm(d) in {norm(title), norm(venue)}:
+        return ""
+    if re.match(
+            r"^(?:january|february|march|april|may|june|july|august|september|october|november|december)"
+            r"\s+location\s*:|^(?:location|date|time|address|venue)\s*:", norm(d)):
+        return ""
     if len(d) < 20:
         return ""
     if len(d) < 180 and BOILERPLATE_DESC_RE.search(norm(d)):
         return ""
     return d
+
+
+def min_age_from_text(text):
+    """Return the minimum stated age (or grade-equivalent age), else None."""
+    if not text:
+        return None
+    m = AGE_RANGE_RE.search(text)
+    if m:
+        return int(m.group(1))
+    m = AGE_PLUS_RE.search(text)
+    if m:
+        return int(m.group(1))
+    m = AGE_PLUS_YEARS_RE.search(text)
+    if m:
+        return int(m.group(1))
+    m = MIN_AGE_RE.search(text)
+    if m:
+        return int(m.group(1))
+    m = GRADE_RANGE_RE.search(text)
+    if m:
+        first = m.group(1)
+        if first.lower() == "k":
+            return 5
+        return int(first) + 5
+    return None
 
 
 def exclusion_reason(e):
@@ -280,6 +323,12 @@ def exclusion_reason(e):
         return "too short"
     if ADULT_AGE_RE.search(all_text):
         return "adult age gate"
+    ages = normalize_ages(e.get("ages", ""))
+    if ages == "Adults" or ADULT_AUDIENCE_RE.search(title + " " + desc):
+        return "adult audience"
+    min_age = min_age_from_text(" ".join([title, desc, cost, norm(e.get("cost_condition", "")), ages]))
+    if min_age is not None and min_age > 10:
+        return "min age over 10"
     if SENIOR_RE.search(title_tags) or "senior programming" in tags:
         return "senior programming"
     if "fitness calendar" in tags:
@@ -613,6 +662,25 @@ def clean_cost(s):
     return raw
 
 
+def split_cost_details(cost):
+    """Split prose/age conditions out of a price field."""
+    c = clean_cost(cost)
+    if not c:
+        return "", ""
+    m = re.match(r"^(\$\s*\d+(?:\.\d+)?(?:\s*[-–]\s*\d+(?:\.\d+)?)?)\s*,\s*(.+)$", c)
+    if m and re.search(
+            r"\b(?:ages?|years?\s+of\s+age|bring|we\s+have|must|minimum|class|"
+            r"participant|registration|required|includes?|free\s+for|under)\b",
+            m.group(2), re.I):
+        return m.group(1).strip(), m.group(2).strip()
+    if not c.startswith("$") and re.search(r"\$\s*\d", c) and re.search(
+            r"\b(?:must|minimum|raise|participant|required|bring|we\s+have)\b", c, re.I):
+        m = re.search(r"\$\s*\d+(?:\.\d+)?(?:\s*[-–]\s*\d+(?:\.\d+)?)?", c)
+        if m:
+            return m.group(0).strip(), c.strip()
+    return c, ""
+
+
 def split_cost_condition(cost):
     c = (cost or "").strip()
     if not c or is_unconditional_free(c) or "free" not in norm(c):
@@ -854,6 +922,40 @@ def listing_quality(e):
     return min(q, 100)
 
 
+ONE_WEEKEND_MARQUEE_RE = re.compile(
+    r"\b(?:festival|fest|parade|fair|carnival|fireworks|lantern|tree\s+lighting|"
+    r"holiday|christmas|new\s+year|year'?s?\s+eve|first\s+night|easter|egg\s+hunt|"
+    r"eggstravaganza|bunny\s+hop|halloween|valentine|kwanzaa|hanukkah|diwali|"
+    r"lunar\s+new\s+year|tet|winterfest|spring\s+fest|spring\s+fling|"
+    r"cherry\s+blossom|dragon\s+boat|state\s+fair|college\s+cup|ncaa|"
+    r"championship|tournament|polar\s+plunge|first\s+day\s+hike|first\s+walk|"
+    r"astronomy\s+days|korea\s*fest|india\s+fest|dreamfest|"
+    r"african\s+american\s+cultural\s+celebration|paw\s+patrol|wild\s+kratts|"
+    r"bluey|harry\s+potter|narnia|symphony|ballet|musical|broadway|cirque|"
+    r"monster\s+truck|rodeo|regatta|marathon|5k|race|festibull|lights|"
+    r"daddy[- ]daughter|sweetheart\s+dance)\b")
+ONE_WEEKEND_EXCLUDE_RE = re.compile(
+    r"\b(?:class|classes|storytime|story\s+time|exhibit|exhibition|game|games|"
+    r"vs\.?|league|open\s+gym|workshop|lesson|practice|club|meeting|tour|tours|"
+    r"market|farmers\s+market|art\s+on\s+the\s+dot|public\s+tour)\b")
+ONE_WEEKEND_ONGOING_RE = re.compile(
+    r"\b(?:on\s+display|on\s+view|through\s+the\s+(?:spring|summer|fall|winter)|"
+    r"continues\s+through|runs\s+through|through\s+(?:january|february|march|april|"
+    r"may|june|july|august|september|october|november|december))\b")
+
+
+def is_one_weekend_marquee(e, count):
+    if count != 1 or e.get("recurring"):
+        return False
+    title = norm(e.get("title", ""))
+    desc = norm(e.get("description", ""))
+    if ONE_WEEKEND_EXCLUDE_RE.search(title):
+        return False
+    if ONE_WEEKEND_ONGOING_RE.search(desc):
+        return False
+    return bool(ONE_WEEKEND_MARQUEE_RE.search(title))
+
+
 def make_rank_reasons(e, date_counts, feed_dates):
     reasons = []
 
@@ -869,7 +971,7 @@ def make_rank_reasons(e, date_counts, feed_dates):
         add("Free")
     if city in CORE_TOWNS:
         add("Close to Holly Springs")
-    if count == 1 and not e.get("recurring"):
+    if is_one_weekend_marquee(e, count):
         add("One weekend only")
     if e.get("_last_chance"):
         add("Last chance")
@@ -893,6 +995,21 @@ def make_why(e):
         r"\1<DOT>", desc)
     sentences = re.split(r"(?<=[.!?])\s+", protected)
     sentences = [x.replace("<DOT>", ".").strip() for x in sentences if x.strip()]
+    title_n = norm(e.get("title", ""))
+    venue_n = norm(e.get("venue", ""))
+    location_label_re = re.compile(
+        r"^(?:january|february|march|april|may|june|july|august|september|october|november|december)"
+        r"\s+location\s*:|^(?:location|date|time|address|venue)\s*:", re.I)
+    orphan_pronoun_re = re.compile(r"^(?:they|it|he|she|her|his|their|its|them)\b", re.I)
+    filtered = []
+    for sentence in sentences:
+        ns = norm(sentence)
+        if not ns or ns in {title_n, venue_n}:
+            continue
+        if location_label_re.match(ns) or orphan_pronoun_re.match(ns):
+            continue
+        filtered.append(sentence)
+    sentences = filtered
     if not sentences:
         return ""
     def sentence_score(sentence):
@@ -1468,11 +1585,15 @@ def normalize_event(e, wkmap, feed_dates, today, notable_dates, range_start, ran
     image = e.get("image", "") or ""
     if not image.startswith("https://"):
         image = ""
-    ages = normalize_ages(e.get("ages", "")) or extract_ages(" ".join([title, desc, " ".join(e.get("tags", []))]))
-    cost = clean_cost(e.get("cost", ""))
+    raw_cost = e.get("cost", "")
+    ages = normalize_ages(e.get("ages", "")) or extract_ages(
+        " ".join([title, desc, " ".join(e.get("tags", [])), raw_cost]))
+    cost, cost_condition = split_cost_details(raw_cost)
     if not cost and "free" in {norm(t) for t in e.get("tags", [])}:
         cost = "Free"
-    cost, cost_condition = split_cost_condition(cost)
+    cost, free_cond = split_cost_condition(cost)
+    if free_cond:
+        cost_condition = "; ".join(x for x in [cost_condition, free_cond] if x)
     start = fmt_time(e.get("time_hint", ""))
     end = fmt_time(e.get("time_end", ""))
     if is_all_day_span(start, end):
@@ -1717,10 +1838,13 @@ def finalize_events(events, feed_dates, today):
             img = e.get("image", "") or ""
             e["image"] = img if img.startswith("https://") else ""
         if "cost" not in curated:
-            cost = clean_cost(e.get("cost", ""))
-            cost, cond = split_cost_condition(cost)
+            cost, cond = split_cost_details(e.get("cost", ""))
+            cost, free_cond = split_cost_condition(cost)
+            if free_cond:
+                cond = "; ".join(x for x in [cond, free_cond] if x)
             e["cost"] = cost
-            e["cost_condition"] = cond
+            if "cost_condition" not in curated:
+                e["cost_condition"] = cond
         if "start" not in curated:
             start = fmt_time(e.get("start", ""))
             end = fmt_time(e.get("end", ""))
@@ -1730,7 +1854,8 @@ def finalize_events(events, feed_dates, today):
             e["end"] = end
         if "ages" not in curated:
             e["ages"] = normalize_ages(e.get("ages", "")) or extract_ages(
-                " ".join([e.get("title", ""), e.get("description", ""), " ".join(e.get("tags", []))]))
+                " ".join([e.get("title", ""), e.get("description", ""),
+                          " ".join(e.get("tags", [])), e.get("cost", ""), e.get("cost_condition", "")]))
         if "category" not in curated:
             e["category"] = classify_category(e)
         if "indoor" not in curated:

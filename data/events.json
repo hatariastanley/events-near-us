@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T00:09:57-05:00",
+  "generated_at": "2026-12-29T00:21:47-05:00",
   "weekend": {
     "fri": "2027-01-01",
     "sat": "2027-01-02",
@@ -143,7 +143,7 @@
         "maker",
         "steam"
       ],
-      "description": "Join the Maker STEAM Team in the Innovation Lab during specified open hours to explore cardboard construction with Makedo kits! Engineer new creations with reusable materials and tools safe for all ages. This is a self-paced activity. You can drop in during the listed Open Lab Hours. Innovation Lab Open Hours: Sunday and Monday: Closed Tuesday: 1pm - 5pm Wednesday: 3pm - 7pm Thursday: 10am -2pm Friday: closed (*different this week) Saturday: 11am - 1pm and 3pm -5pm Hours subject to change based on staffing and programming needs.",
+      "description": "Join the Maker STEAM Team in the Innovation Lab during specified open hours to explore cardboard construction with Makedo kits! Engineer new creations with reusable materials and tools safe for all ages. This is a self-paced activity. You can drop in during the listed Open Lab Hours. Innovation Lab Open Hours: Sunday and Monday: Closed Tuesday: 1pm - 5pm Wednesday: 3pm - 7pm Thursday: 10am - 2pm Friday: closed (*different this week) Saturday: 11am - 1pm and 3pm - 5pm Hours subject to change based on staffing and programming needs.",
       "image": "",
       "category": "arts",
       "ages": "All ages",
@@ -229,13 +229,13 @@
       "start": "2:00 PM",
       "end": "3:00 PM",
       "venue": "Richard B. Harrison Community Library",
-      "city": "",
+      "city": "Raleigh",
       "cost": "",
       "cost_condition": "",
       "url": "https://www.wake.gov/events/lego-party-2",
       "source": "wakegov",
       "indoor": true,
-      "family_score": 70,
+      "family_score": 72,
       "why": "Use your imagination to build something to add to our Lego Winter Wonderland Display.",
       "tags": [
         "community",
@@ -247,9 +247,8 @@
       "category": "play",
       "ages": "Kids",
       "popularity_score": 20,
-      "rank_score": 58,
+      "rank_score": 60,
       "rank_reasons": [
-        "One weekend only",
         "Hands-on"
       ],
       "recurring": false,
@@ -269,7 +268,7 @@
       "url": "https://durhamcountylibrary.libcal.com/event/17977079",
       "source": "durhamlib",
       "indoor": true,
-      "family_score": 66,
+      "family_score": 67,
       "why": "Start your new year off with something bright!",
       "tags": [
         "arts & crafts",
@@ -279,14 +278,13 @@
         "library",
         "steam"
       ],
-      "description": "Start your new year off with something bright! Come make your own neon sign! All materials provided. This program is for tweens andteens.",
+      "description": "Start your new year off with something bright! Come make your own neon sign! All materials provided. This program is for tweens and teens.",
       "image": "",
       "category": "arts",
-      "ages": "",
+      "ages": "Teens",
       "popularity_score": 20,
-      "rank_score": 58,
+      "rank_score": 59,
       "rank_reasons": [
-        "One weekend only",
         "Hands-on"
       ],
       "recurring": false,
@@ -340,14 +338,14 @@
       "source": "durhamlib",
       "indoor": true,
       "family_score": 55,
-      "why": "Return your completedsheet to the East Regional Library when you complete the challenge to pickup your prize!",
+      "why": "Return your completed sheet to the East Regional Library when you complete the challenge to pick up your prize!",
       "tags": [
         "announcements",
         "durham",
         "indoor",
         "library"
       ],
-      "description": "Drop by the East Regional Library to pick up a card for winter reading and win a prize! Open to ages 0-12! Return your completedsheet to the East Regional Library when you complete the challenge to pickup your prize!",
+      "description": "Drop by the East Regional Library to pick up a card for winter reading and win a prize! Open to ages 0-12! Return your completed sheet to the East Regional Library when you complete the challenge to pick up your prize!",
       "image": "",
       "category": "community",
       "ages": "0-12",
@@ -372,7 +370,7 @@
       "source": "durhamlib",
       "indoor": true,
       "family_score": 56,
-      "why": "We'll be using Northstar Digital Literacy, a free onlineresource available to all Durham County Library patrons.",
+      "why": "We'll be using Northstar Digital Literacy, a free online resource available to all Durham County Library patrons.",
       "tags": [
         "class",
         "computer class",
@@ -382,15 +380,14 @@
         "indoor",
         "library"
       ],
-      "description": "Come join a supportive group environment for self-paced digital skills courses. We'll be using Northstar Digital Literacy, a free onlineresource available to all Durham County Library patrons. A library staffmember will be present to get you set up and answer questions as eachparticipant moves through online modules on their own at their own pace. Northstar allows you to track your learning progress and earn badges orcertificates for completing a course. These classes are best for learnerswho have at least basic keyboard and mouse skills.",
+      "description": "Come join a supportive group environment for self-paced digital skills courses. We'll be using Northstar Digital Literacy, a free online resource available to all Durham County Library patrons. A library staff member will be present to get you set up and answer questions as each participant moves through online modules on their own at their own pace. Northstar allows you to track your learning progress and earn badges or certificates for completing a course. These classes are best for learners who have at least basic keyboard and mouse skills.",
       "image": "",
       "category": "community",
       "ages": "",
       "popularity_score": 24,
       "rank_score": 52,
       "rank_reasons": [
-        "Free",
-        "One weekend only"
+        "Free"
       ],
       "recurring": false,
       "editor_pick": false
@@ -422,7 +419,6 @@
       "popularity_score": 30,
       "rank_score": 52,
       "rank_reasons": [
-        "One weekend only",
         "Hands-on"
       ],
       "recurring": false,
@@ -475,7 +471,7 @@
       "source": "durhamlib",
       "indoor": true,
       "family_score": 67,
-      "why": "This fun, mostlysocial gathering is a great time for showing off your latest creation, getting inspiration for your next one, or seeking help when you've hit acrochet roadblock.",
+      "why": "This fun, mostly social gathering is a great time for showing off your latest creation, getting inspiration for your next one, or seeking help when you've hit a crochet roadblock.",
       "tags": [
         "announcements",
         "arts & crafts",
@@ -483,7 +479,7 @@
         "indoor",
         "library"
       ],
-      "description": "Get hooked on crochet with your neighbors at the morning Crochet Club! Love to crochet? Just getting started, and looking forsome tips from an experienced crocheter? Bring your project and yourquestions and join us every Tuesday in the library. This fun, mostlysocial gathering is a great time for showing off your latest creation, getting inspiration for your next one, or seeking help when you've hit acrochet roadblock. Questions? Call the library at 919-560-0236 or email Desiree at dpeterson@dconc.gov.",
+      "description": "Get hooked on crochet with your neighbors at the morning Crochet Club! Love to crochet? Just getting started, and looking for some tips from an experienced crocheter? Bring your project and your questions and join us every Tuesday in the library. This fun, mostly social gathering is a great time for showing off your latest creation, getting inspiration for your next one, or seeking help when you've hit a crochet roadblock. Questions? Call the library at 919-560-0236 or email Desiree at dpeterson@dconc.gov.",
       "image": "",
       "category": "arts",
       "ages": "",
@@ -692,8 +688,7 @@
       "rank_score": 84,
       "rank_reasons": [
         "Free",
-        "Close to Holly Springs",
-        "One weekend only"
+        "Close to Holly Springs"
       ],
       "recurring": false,
       "editor_pick": true
@@ -801,9 +796,7 @@
       "ages": "Kids",
       "popularity_score": 30,
       "rank_score": 63,
-      "rank_reasons": [
-        "One weekend only"
-      ],
+      "rank_reasons": [],
       "recurring": false,
       "editor_pick": false
     },
@@ -831,7 +824,7 @@
         "maker",
         "steam"
       ],
-      "description": "Join the Maker STEAM Team in the Innovation Lab during specified open hours to explore cardboard construction with Makedo kits! Engineer new creations with reusable materials and tools safe for all ages. This is a self-paced activity. You can drop in during the listed Open Lab Hours. Innovation Lab Open Hours: Sunday and Monday: Closed Tuesday: 1pm - 5pm Wednesday: 3pm - 7pm Thursday: 10am -2pm Friday: closed (*different this week) Saturday: 11am - 1pm and 3pm -5pm Hours subject to change based on staffing and programming needs.",
+      "description": "Join the Maker STEAM Team in the Innovation Lab during specified open hours to explore cardboard construction with Makedo kits! Engineer new creations with reusable materials and tools safe for all ages. This is a self-paced activity. You can drop in during the listed Open Lab Hours. Innovation Lab Open Hours: Sunday and Monday: Closed Tuesday: 1pm - 5pm Wednesday: 3pm - 7pm Thursday: 10am - 2pm Friday: closed (*different this week) Saturday: 11am - 1pm and 3pm - 5pm Hours subject to change based on staffing and programming needs.",
       "image": "",
       "category": "arts",
       "ages": "All ages",
@@ -924,21 +917,20 @@
       "source": "durhamlib",
       "indoor": true,
       "family_score": 68,
-      "why": "We will learn how to access The Great Courses and work through \"How to Draw.\" This week, wewill learn about creating and using value in our drawings.",
+      "why": "We will learn how to access The Great Courses and work through \"How to Draw.\" This week, we will learn about creating and using value in our drawings.",
       "tags": [
         "arts & crafts",
         "durham",
         "indoor",
         "library"
       ],
-      "description": "Join us as we go back to the basics! We will learn how to access The Great Courses and work through \"How to Draw.\" This week, wewill learn about creating and using value in our drawings. Please bringpencils and a sketchbook or email dpeterson@dconc.gov if you need supplies. Registration is not required but is encouraged.",
+      "description": "Join us as we go back to the basics! We will learn how to access The Great Courses and work through \"How to Draw.\" This week, we will learn about creating and using value in our drawings. Please bring pencils and a sketchbook or email dpeterson@dconc.gov if you need supplies. Registration is not required but is encouraged.",
       "image": "",
       "category": "arts",
       "ages": "",
       "popularity_score": 30,
       "rank_score": 58,
       "rank_reasons": [
-        "One weekend only",
         "No signup needed"
       ],
       "recurring": false,
@@ -992,14 +984,14 @@
       "source": "durhamlib",
       "indoor": true,
       "family_score": 55,
-      "why": "Return your completedsheet to the East Regional Library when you complete the challenge to pickup your prize!",
+      "why": "Return your completed sheet to the East Regional Library when you complete the challenge to pick up your prize!",
       "tags": [
         "announcements",
         "durham",
         "indoor",
         "library"
       ],
-      "description": "Drop by the East Regional Library to pick up a card for winter reading and win a prize! Open to ages 0-12! Return your completedsheet to the East Regional Library when you complete the challenge to pickup your prize!",
+      "description": "Drop by the East Regional Library to pick up a card for winter reading and win a prize! Open to ages 0-12! Return your completed sheet to the East Regional Library when you complete the challenge to pick up your prize!",
       "image": "",
       "category": "community",
       "ages": "0-12",
@@ -1035,9 +1027,7 @@
       "ages": "",
       "popularity_score": 20,
       "rank_score": 53,
-      "rank_reasons": [
-        "One weekend only"
-      ],
+      "rank_reasons": [],
       "recurring": false,
       "editor_pick": false
     },
@@ -1056,7 +1046,7 @@
       "source": "durhamlib",
       "indoor": true,
       "family_score": 56,
-      "why": "We'll be using Northstar Digital Literacy, a free onlineresource available to all Durham County Library patrons.",
+      "why": "We'll be using Northstar Digital Literacy, a free online resource available to all Durham County Library patrons.",
       "tags": [
         "class",
         "computer class",
@@ -1066,15 +1056,14 @@
         "indoor",
         "library"
       ],
-      "description": "Come join a supportive group environment for self-paced digital skills courses. We'll be using Northstar Digital Literacy, a free onlineresource available to all Durham County Library patrons. A library staffmember will be present to get you set up and answer questions as eachparticipant moves through online modules on their own at their own pace. Northstar allows you to track your learning progress and earn badges orcertificates for completing a course. These classes are best for learnerswho have at least basic keyboard and mouse skills.",
+      "description": "Come join a supportive group environment for self-paced digital skills courses. We'll be using Northstar Digital Literacy, a free online resource available to all Durham County Library patrons. A library staff member will be present to get you set up and answer questions as each participant moves through online modules on their own at their own pace. Northstar allows you to track your learning progress and earn badges or certificates for completing a course. These classes are best for learners who have at least basic keyboard and mouse skills.",
       "image": "",
       "category": "community",
       "ages": "",
       "popularity_score": 24,
       "rank_score": 52,
       "rank_reasons": [
-        "Free",
-        "One weekend only"
+        "Free"
       ],
       "recurring": false,
       "editor_pick": false
@@ -1157,8 +1146,8 @@
       "url": "https://durhamcountylibrary.libcal.com/event/17832813",
       "source": "durhamlib",
       "indoor": true,
-      "family_score": 71,
-      "why": "Join the Maker STEAM team in the 3rd floor Innovation Lab at Main Library for a STEAM (science, technology, engineering, arts, math)storytime followed by an activity.",
+      "family_score": 70,
+      "why": "Join the Maker STEAM team in the 3rd floor Innovation Lab at Main Library for a STEAM (science, technology, engineering, arts, math) storytime followed by an activity.",
       "tags": [
         "animals",
         "durham",
@@ -1166,12 +1155,12 @@
         "library",
         "storytime"
       ],
-      "description": "Join the Maker STEAM team in the 3rd floor Innovation Lab at Main Library for a STEAM (science, technology, engineering, arts, math)storytime followed by an activity. This time, we're reading about secretagent animals with their secret, lesser-known skills and jobs in thenatural world! This program will include a read-aloud story followed bya hands-on activity. These activities are geared towards ages 2-7, allages welcome. Registration is required. Parents/guardians are required tostay with their child/children.",
+      "description": "Join the Maker STEAM team in the 3rd floor Innovation Lab at Main Library for a STEAM (science, technology, engineering, arts, math) storytime followed by an activity. This time, we're reading about secret agent animals with their secret, lesser-known skills and jobs in the natural world! This program will include a read-aloud story followed by a hands-on activity. These activities are geared towards ages 2-7, all ages welcome. Registration is required. Parents/guardians are required to stay with their child/children.",
       "image": "",
       "category": "storytime",
-      "ages": "2-7",
+      "ages": "All ages",
       "popularity_score": 12,
-      "rank_score": 44,
+      "rank_score": 43,
       "rank_reasons": [
         "Hands-on",
         "Animals"
@@ -1202,7 +1191,7 @@
         "story time",
         "storytime"
       ],
-      "description": "Join us for an evening storytime filled with stories, songs, dancing, and coloring! All ages are welcome. All children under theage of 11 must be accompanied by an adult. This storytime is presentedby all of the Children's librarians at Main on a rotating basis. Theschedule is typically: 1st Wednesday of the month: Tina 2nd Wednesday: Laurel 3rd Wednesday: Chloe 4th Wednesday: Miles 5th Wednesday: TBD",
+      "description": "Join us for an evening storytime filled with stories, songs, dancing, and coloring! All ages are welcome. All children under the age of 11 must be accompanied by an adult. This storytime is presented by all of the Children's librarians at Main on a rotating basis. The schedule is typically: 1st Wednesday of the month: Tina 2nd Wednesday: Laurel 3rd Wednesday: Chloe 4th Wednesday: Miles 5th Wednesday: TBD",
       "image": "",
       "category": "storytime",
       "ages": "All ages",
@@ -1549,7 +1538,7 @@
       "source": "durhamlib",
       "indoor": true,
       "family_score": 80,
-      "why": "This daytime eventenables everyone to enjoy the excitement of ringing in the New Year withoutstaying up past bedtime.",
+      "why": "This daytime event enables everyone to enjoy the excitement of ringing in the New Year without staying up past bedtime.",
       "tags": [
         "durham",
         "free",
@@ -1559,7 +1548,7 @@
         "library",
         "social"
       ],
-      "description": "Families with children of all ages are invited to join us at North Regional Library for a Noon Year's Eve party! This daytime eventenables everyone to enjoy the excitement of ringing in the New Year withoutstaying up past bedtime. There will be themed crafts and activities, and acountdown to noon with sparkling cider toasts! This event is free andopen to all; no registration is required. Program details: Date: Thursday, December 31, 2026 Time: 11:30a.m. Location: North Regional Library Address: 221 Milton Rd.",
+      "description": "Families with children of all ages are invited to join us at North Regional Library for a Noon Year's Eve party! This daytime event enables everyone to enjoy the excitement of ringing in the New Year without staying up past bedtime. There will be themed crafts and activities, and a countdown to noon with sparkling cider toasts! This event is free and open to all; no registration is required. Program details: Date: Thursday, December 31, 2026 Time: 11:30a.m. Location: North Regional Library Address: 221 Milton Rd.",
       "image": "",
       "category": "community",
       "ages": "All ages",
@@ -1648,46 +1637,76 @@
       "editor_pick": false
     },
     {
-      "id": "noon-year-s-eve-party-a-countdown-for-kids",
-      "title": "Noon Year's Eve Party: A Countdown for Kids!",
+      "id": "noon-year-s-eve-celebration",
+      "title": "Noon Year's Eve Celebration!",
       "days": [],
       "date": "2026-12-31",
       "start": "11:00 AM",
       "end": "12:00 PM",
-      "venue": "Middle Creek Community Library",
+      "venue": "Duraleigh Road Community Library",
+      "city": "Raleigh",
+      "cost": "",
+      "cost_condition": "",
+      "url": "https://www.wake.gov/events/noon-years-eve-celebration-0",
+      "source": "wakegov",
+      "indoor": true,
+      "family_score": 77,
+      "why": "School age children and their families are invited to celebrate the New Year with indoor \"ice skating\", crafts, and a countdown to 12 Noon!",
+      "tags": [
+        "community",
+        "holiday",
+        "indoor",
+        "libraries"
+      ],
+      "description": "School age children and their families are invited to celebrate the New Year with indoor \"ice skating\", crafts, and a countdown to 12 Noon!",
+      "image": "https://www.wake.gov/themes/custom/paladin/images/WCLogoFullColor.svg",
+      "category": "festivals",
+      "ages": "Kids",
+      "popularity_score": 20,
+      "rank_score": 65,
+      "rank_reasons": [
+        "One weekend only",
+        "Hands-on"
+      ],
+      "recurring": false,
+      "editor_pick": false
+    },
+    {
+      "id": "noon-year-s-eve-party-a-countdown-for-kids",
+      "title": "Noon Year's Eve Party: A Countdown for Kids!",
+      "days": [],
+      "date": "2026-12-31",
+      "start": "11:30 AM",
+      "end": "12:00 PM",
+      "venue": "East Meeting Room, East Regional Library (211 Lick Creek Lane)",
       "city": "Durham",
       "cost": "",
       "cost_condition": "",
-      "url": "https://www.wake.gov/events/noon-years-eve-3",
-      "source": "wakegov",
+      "url": "https://durhamcountylibrary.libcal.com/event/17040030",
+      "source": "durhamlib",
       "indoor": true,
-      "family_score": 74,
-      "why": "Join us starting at 11 am for activities, then we will have a Big Countdown at noon to ring in the new year!",
+      "family_score": 76,
+      "why": "Party at the library with stories, activities, a craft, & dancing as we count down the new year (just a smidge early)!",
       "tags": [
-        "community",
         "durham",
         "holiday",
         "indoor",
-        "libraries",
         "library",
         "story time",
         "storytime"
       ],
-      "description": "New Year's Eve fun with kid-friendly timing! Join us starting at 11 am for activities, then we will have a Big Countdown at noon to ring in the new year! A family event for all ages.",
-      "image": "https://www.wake.gov/themes/custom/paladin/images/WCLogoFullColor.svg",
+      "description": "Party at the library with stories, activities, a craft, & dancing as we count down the new year (just a smidge early)!",
+      "image": "",
       "category": "play",
       "ages": "Kids",
-      "popularity_score": 24,
+      "popularity_score": 22,
       "rank_score": 64,
       "rank_reasons": [
-        "One weekend only"
+        "One weekend only",
+        "Hands-on"
       ],
       "recurring": false,
-      "editor_pick": false,
-      "showtimes": [
-        "11:00 AM",
-        "11:30 AM"
-      ]
+      "editor_pick": false
     },
     {
       "id": "noon-year-s-eve-party",
@@ -1749,7 +1768,7 @@
         "maker",
         "steam"
       ],
-      "description": "Join the Maker STEAM Team in the Innovation Lab during specified open hours to explore cardboard construction with Makedo kits! Engineer new creations with reusable materials and tools safe for all ages. This is a self-paced activity. You can drop in during the listed Open Lab Hours. Innovation Lab Open Hours: Sunday and Monday: Closed Tuesday: 1pm - 5pm Wednesday: 3pm - 7pm Thursday: 10am -2pm Friday: closed (*different this week) Saturday: 11am - 1pm and 3pm -5pm Hours subject to change based on staffing and programming needs.",
+      "description": "Join the Maker STEAM Team in the Innovation Lab during specified open hours to explore cardboard construction with Makedo kits! Engineer new creations with reusable materials and tools safe for all ages. This is a self-paced activity. You can drop in during the listed Open Lab Hours. Innovation Lab Open Hours: Sunday and Monday: Closed Tuesday: 1pm - 5pm Wednesday: 3pm - 7pm Thursday: 10am - 2pm Friday: closed (*different this week) Saturday: 11am - 1pm and 3pm - 5pm Hours subject to change based on staffing and programming needs.",
       "image": "",
       "category": "arts",
       "ages": "All ages",
@@ -1762,36 +1781,36 @@
       "editor_pick": false
     },
     {
-      "id": "noon-year-s-eve-celebration",
-      "title": "Noon Year's Eve Celebration!",
+      "id": "noon-year-s-eve",
+      "title": "Noon Year's Eve",
       "days": [],
       "date": "2026-12-31",
       "start": "11:00 AM",
       "end": "12:00 PM",
-      "venue": "Duraleigh Road Community Library",
-      "city": "",
+      "venue": "Middle Creek Community Library",
+      "city": "Apex",
       "cost": "",
       "cost_condition": "",
-      "url": "https://www.wake.gov/events/noon-years-eve-celebration-0",
+      "url": "https://www.wake.gov/events/noon-years-eve-3",
       "source": "wakegov",
       "indoor": true,
-      "family_score": 74,
-      "why": "School age children and their families are invited to celebrate the New Year with indoor \"ice skating\", crafts, and a countdown to 12 Noon!",
+      "family_score": 70,
+      "why": "Join us starting at 11 am for activities, then we will have a Big Countdown at noon to ring in the new year!",
       "tags": [
         "community",
         "holiday",
         "indoor",
         "libraries"
       ],
-      "description": "School age children and their families are invited to celebrate the New Year with indoor \"ice skating\", crafts, and a countdown to 12 Noon!",
+      "description": "New Year's Eve fun with kid-friendly timing! Join us starting at 11 am for activities, then we will have a Big Countdown at noon to ring in the new year! A family event for all ages.",
       "image": "https://www.wake.gov/themes/custom/paladin/images/WCLogoFullColor.svg",
-      "category": "festivals",
+      "category": "community",
       "ages": "Kids",
       "popularity_score": 20,
       "rank_score": 62,
       "rank_reasons": [
-        "One weekend only",
-        "Hands-on"
+        "Close to Holly Springs",
+        "One weekend only"
       ],
       "recurring": false,
       "editor_pick": false
@@ -1876,53 +1895,20 @@
       "source": "durhamlib",
       "indoor": true,
       "family_score": 55,
-      "why": "Return your completedsheet to the East Regional Library when you complete the challenge to pickup your prize!",
+      "why": "Return your completed sheet to the East Regional Library when you complete the challenge to pick up your prize!",
       "tags": [
         "announcements",
         "durham",
         "indoor",
         "library"
       ],
-      "description": "Drop by the East Regional Library to pick up a card for winter reading and win a prize! Open to ages 0-12! Return your completedsheet to the East Regional Library when you complete the challenge to pickup your prize!",
+      "description": "Drop by the East Regional Library to pick up a card for winter reading and win a prize! Open to ages 0-12! Return your completed sheet to the East Regional Library when you complete the challenge to pick up your prize!",
       "image": "",
       "category": "community",
       "ages": "0-12",
       "popularity_score": 36,
       "rank_score": 53,
       "rank_reasons": [],
-      "recurring": false,
-      "editor_pick": false
-    },
-    {
-      "id": "new-year-s-eve-dinner-at-overlook-at-overlook-restaurant",
-      "title": "New Year’s Eve Dinner at Overlook at Overlook Restaurant",
-      "days": [],
-      "date": "2026-12-31",
-      "start": "5:00 PM",
-      "end": "10:00 PM",
-      "venue": "Residence Inn Raleigh Downtown",
-      "city": "Raleigh",
-      "cost": "$50",
-      "cost_condition": "",
-      "url": "https://raleighparent.com/event/new-years-eve-dinner-at-overlook-on-dec-31-2026/",
-      "source": "raleighparent",
-      "indoor": null,
-      "family_score": 74,
-      "why": "Celebrate New Year’s Eve with a three-course prix fixe dinner at Overlook, located in Downtown Raleigh.",
-      "tags": [
-        "family",
-        "holiday",
-        "new year"
-      ],
-      "description": "Celebrate New Year’s Eve with a three-course prix fixe dinner at Overlook, located in Downtown Raleigh. This dining event provides an elevated seasonal meal for guests looking to enjoy a refined culinary experience before heading out to midnight festivities. The evening begins with house-made focaccia served with herb olive oil and whipped butter. Guests then select their own appetizer, entrée, and dessert from a curated menu featuring diverse options like softshell crab po’boys, beef carpaccio, oxtail risotto, and wild mushroom agnolotti. Tickets are priced at 50 dollars per person.",
-      "image": "https://raleighparent.com/assets/images/events/13672_gallery_6b154e70576f7-medium.webp",
-      "category": "festivals",
-      "ages": "",
-      "popularity_score": 38,
-      "rank_score": 51,
-      "rank_reasons": [
-        "One weekend only"
-      ],
       "recurring": false,
       "editor_pick": false
     },
@@ -1958,6 +1944,41 @@
       "rank_score": 49,
       "rank_reasons": [],
       "recurring": false,
+      "editor_pick": false
+    },
+    {
+      "id": "new-year-s-eve-storytime",
+      "title": "New Year's Eve Storytime",
+      "days": [],
+      "date": "2026-12-31",
+      "start": "11:30 AM",
+      "end": "12:15 PM",
+      "venue": "Eva Perry Regional Library",
+      "city": "Apex",
+      "cost": "",
+      "cost_condition": "",
+      "url": "https://www.wake.gov/events/new-years-eve-storytime",
+      "source": "wakegov",
+      "indoor": true,
+      "family_score": 73,
+      "why": "We will be hosting a New Year’s Eve Bash for preschoolers and their families.",
+      "tags": [
+        "holiday",
+        "indoor",
+        "libraries",
+        "storytime"
+      ],
+      "description": "We will be hosting a New Year’s Eve Bash for preschoolers and their families. Story, music, puppet show and craft to ring in the new year early!",
+      "image": "https://www.wake.gov/themes/custom/paladin/images/WCLogoFullColor.svg",
+      "category": "storytime",
+      "ages": "Kids",
+      "popularity_score": 12,
+      "rank_score": 49,
+      "rank_reasons": [
+        "Close to Holly Springs",
+        "Hands-on"
+      ],
+      "recurring": true,
       "editor_pick": false
     },
     {
@@ -2010,7 +2031,7 @@
       "source": "durhamlib",
       "indoor": true,
       "family_score": 45,
-      "why": "Partnering withentrepreneurs one-on-one, SCORE mentors support small business success byproviding experienced advice, consulting on best practices, and educationon business topics.",
+      "why": "Partnering with entrepreneurs one-on-one, SCORE mentors support small business success by providing experienced advice, consulting on best practices, and education on business topics.",
       "tags": [
         "business",
         "career development",
@@ -2018,50 +2039,14 @@
         "indoor",
         "library"
       ],
-      "description": "Have the beginnings of a business idea? Need some assistance figuring out a path to entrepreneurship? Looking for support to grow yourbusiness? SCORE can help you start, grow or successfully exit abusiness. From diverse backgrounds and industries, SCORE mentors knowwhat it’s like to be a small business owner. Partnering withentrepreneurs one-on-one, SCORE mentors support small business success byproviding experienced advice, consulting on best practices, and educationon business topics.",
+      "description": "Have the beginnings of a business idea? Need some assistance figuring out a path to entrepreneurship? Looking for support to grow your business? SCORE can help you start, grow or successfully exit a business. From diverse backgrounds and industries, SCORE mentors know what it’s like to be a small business owner. Partnering with entrepreneurs one-on-one, SCORE mentors support small business success by providing experienced advice, consulting on best practices, and education on business topics.",
       "image": "",
       "category": "community",
       "ages": "",
       "popularity_score": 20,
       "rank_score": 46,
-      "rank_reasons": [
-        "One weekend only"
-      ],
+      "rank_reasons": [],
       "recurring": false,
-      "editor_pick": false
-    },
-    {
-      "id": "new-year-s-eve-storytime",
-      "title": "New Year's Eve Storytime",
-      "days": [],
-      "date": "2026-12-31",
-      "start": "11:30 AM",
-      "end": "12:15 PM",
-      "venue": "Eva Perry Regional Library",
-      "city": "",
-      "cost": "",
-      "cost_condition": "",
-      "url": "https://www.wake.gov/events/new-years-eve-storytime",
-      "source": "wakegov",
-      "indoor": true,
-      "family_score": 66,
-      "why": "We will be hosting a New Year’s Eve Bash for preschoolers and their families.",
-      "tags": [
-        "holiday",
-        "indoor",
-        "libraries",
-        "storytime"
-      ],
-      "description": "We will be hosting a New Year’s Eve Bash for preschoolers and their families. Story, music, puppet show and craft to ring in the new year early!",
-      "image": "https://www.wake.gov/themes/custom/paladin/images/WCLogoFullColor.svg",
-      "category": "storytime",
-      "ages": "Kids",
-      "popularity_score": 12,
-      "rank_score": 45,
-      "rank_reasons": [
-        "Hands-on"
-      ],
-      "recurring": true,
       "editor_pick": false
     },
     {
@@ -2460,84 +2445,6 @@
       ],
       "date": "2027-01-01",
       "start": "9:00 AM",
-      "end": "3:30 PM",
-      "venue": "Haw River State Park - Iron Ore Belt Access ",
-      "city": "",
-      "cost": "",
-      "cost_condition": "",
-      "url": "https://events.dncr.nc.gov/event/first-day-hike-3352",
-      "source": "ncparks",
-      "indoor": false,
-      "family_score": 75,
-      "why": "Dress for the weather (including layers and sturdy shoes) as this hike is offered \"rain or shine.\" All ages, skill levels, and leashed pets are welcome—come say hi and make the first miles count.",
-      "tags": [
-        "holiday",
-        "nature",
-        "outdoor",
-        "outdoors",
-        "state park"
-      ],
-      "description": "Kick off the first day of 2027 with our First Day Hike! This easy-paced, ranger-guided nature walk will be about 1.5 miles in length on packed-dirt trail terrain and include a stop at the prospecting pit along the Iron Ore Pit Trail. Dress for the weather (including layers and sturdy shoes) as this hike is offered \"rain or shine.\" All ages, skill levels, and leashed pets are welcome—come say hi and make the first miles count.",
-      "image": "https://localist-images.azureedge.net/photos/54602729454362/huge/71decc5422a238bdc03bcfdbe27cd8506d51533e.jpg",
-      "category": "nature",
-      "ages": "All ages",
-      "popularity_score": 38,
-      "rank_score": 65,
-      "rank_reasons": [
-        "One weekend only"
-      ],
-      "recurring": false,
-      "editor_pick": false,
-      "showtimes": [
-        "9:00 AM",
-        "2:00 PM"
-      ]
-    },
-    {
-      "id": "1st-day-hike",
-      "title": "1st Day Hike",
-      "days": [
-        "fri"
-      ],
-      "date": "2027-01-01",
-      "start": "8:00 AM",
-      "end": "5:00 PM",
-      "venue": "Singletary Lake State Park",
-      "city": "",
-      "cost": "",
-      "cost_condition": "",
-      "url": "https://events.dncr.nc.gov/event/1st-day-hike-927",
-      "source": "ncparks",
-      "indoor": false,
-      "family_score": 71,
-      "why": "Come to Singletary Lake State Park and ease into 2026 with a 1-mile easy hike.",
-      "tags": [
-        "holiday",
-        "nature",
-        "outdoor",
-        "outdoors",
-        "state park"
-      ],
-      "description": "Come to Singletary Lake State Park and ease into 2026 with a 1-mile easy hike. This self-guided hike can be worked into your New Year's Day anytime from 8 a.m. to 5 p.m. Park at the Education Building and begin the loop on the paved trail. At the park information sign you can choose to continue forward to the pier or take the sandy path to the right. Either direction will loop you back around to this starting point. Suitable for various skill levels, the trail will offer beautiful views of the lake and surrounding ecosystems.",
-      "image": "https://localist-images.azureedge.net/photos/54666920243064/huge/bee78500c616a0210e7bed6eb3b71b33714f86c0.jpg",
-      "category": "nature",
-      "ages": "",
-      "popularity_score": 30,
-      "rank_score": 61,
-      "rank_reasons": [
-        "One weekend only"
-      ],
-      "recurring": false,
-      "editor_pick": false
-    },
-    {
-      "id": "first-day-hike",
-      "title": "First Day Hike",
-      "days": [
-        "fri"
-      ],
-      "date": "2027-01-01",
-      "start": "9:00 AM",
       "end": "11:00 AM",
       "venue": "Raven Rock State Park",
       "city": "Lillington",
@@ -2748,7 +2655,7 @@
       "rank_reasons": [
         "Free",
         "Close to Holly Springs",
-        "One weekend only"
+        "Hands-on"
       ],
       "recurring": false,
       "editor_pick": true
@@ -2783,9 +2690,7 @@
       "ages": "",
       "popularity_score": 62,
       "rank_score": 70,
-      "rank_reasons": [
-        "One weekend only"
-      ],
+      "rank_reasons": [],
       "recurring": false,
       "editor_pick": true
     },
@@ -2851,7 +2756,7 @@
         "maker",
         "steam"
       ],
-      "description": "Join the Maker STEAM Team in the Innovation Lab during specified open hours to explore cardboard construction with Makedo kits! Engineer new creations with reusable materials and tools safe for all ages. This is a self-paced activity. You can drop in during the listed Open Lab Hours. Innovation Lab Open Hours: Sunday and Monday: Closed Tuesday: 1pm - 5pm Wednesday: 3pm - 7pm Thursday: 10am -2pm Friday: closed (*different this week) Saturday: 11am - 1pm and 3pm -5pm Hours subject to change based on staffing and programming needs.",
+      "description": "Join the Maker STEAM Team in the Innovation Lab during specified open hours to explore cardboard construction with Makedo kits! Engineer new creations with reusable materials and tools safe for all ages. This is a self-paced activity. You can drop in during the listed Open Lab Hours. Innovation Lab Open Hours: Sunday and Monday: Closed Tuesday: 1pm - 5pm Wednesday: 3pm - 7pm Thursday: 10am - 2pm Friday: closed (*different this week) Saturday: 11am - 1pm and 3pm - 5pm Hours subject to change based on staffing and programming needs.",
       "image": "",
       "category": "arts",
       "ages": "All ages",
@@ -2884,7 +2789,7 @@
       "source": "durhamlib",
       "indoor": true,
       "family_score": 72,
-      "why": "Come join us for agreat movie and leave with your very own handmade robot head (and maybe atear or two in your eyes).",
+      "why": "Come join us for a great movie and leave with your very own handmade robot head (and maybe a tear or two in your eyes).",
       "tags": [
         "arts & crafts",
         "durham",
@@ -2894,15 +2799,13 @@
         "movie",
         "movies"
       ],
-      "description": "You are who you choose to be - Hogarth Hughes (The Iron Giant, 1999) Start the new year off the right way at Durham County Main Library with a special showing of The Iron Giant! This one really has itall, with plenty of action, laughs and a deeply emotional finale. Butthat's not all! During the screening, we will be constructing wearablerobot heads out of cardboard boxes and other materials. Come join us for agreat movie and leave with your very own handmade robot head (and maybe atear or two in your eyes). Rated PG for mild violence and language",
+      "description": "You are who you choose to be - Hogarth Hughes (The Iron Giant, 1999) Start the new year off the right way at Durham County Main Library with a special showing of The Iron Giant! This one really has it all, with plenty of action, laughs and a deeply emotional finale. But that's not all! During the screening, we will be constructing wearable robot heads out of cardboard boxes and other materials. Come join us for a great movie and leave with your very own handmade robot head (and maybe a tear or two in your eyes). Rated PG for mild violence and language",
       "image": "",
       "category": "shows",
       "ages": "",
       "popularity_score": 20,
       "rank_score": 61,
-      "rank_reasons": [
-        "One weekend only"
-      ],
+      "rank_reasons": [],
       "recurring": false,
       "editor_pick": false
     },
@@ -2942,6 +2845,43 @@
       "editor_pick": true
     },
     {
+      "id": "circle-and-square-theatre-performance",
+      "title": "Circle and Square Theatre Performance",
+      "days": [
+        "sat"
+      ],
+      "date": "2027-01-02",
+      "start": "10:00 AM",
+      "end": "12:00 PM",
+      "venue": "Oberlin Regional Library",
+      "city": "Raleigh",
+      "cost": "",
+      "cost_condition": "",
+      "url": "https://www.wake.gov/events/circle-and-square-theatre-performance",
+      "source": "wakegov",
+      "indoor": true,
+      "family_score": 74,
+      "why": "Small is All Productions presents: Circle and Square, a play designed for ages 2-5 and their parents/caregivers.",
+      "tags": [
+        "indoor",
+        "libraries",
+        "theater"
+      ],
+      "description": "Small is All Productions presents: Circle and Square, a play designed for ages 2-5 and their parents/caregivers. When Circle and Square meet, they don’t understand each other. With the audience’s help, can they learn to play together? Space is limited. Pick up your free tickets, available at the Youth Services desk 30 minutes before the program.",
+      "image": "https://www.wake.gov/themes/custom/paladin/images/WCLogoFullColor.svg",
+      "category": "shows",
+      "ages": "Kids",
+      "popularity_score": 20,
+      "rank_score": 60,
+      "rank_reasons": [],
+      "recurring": false,
+      "editor_pick": false,
+      "showtimes": [
+        "10:00 AM",
+        "11:30 AM"
+      ]
+    },
+    {
       "id": "bird-watch",
       "title": "Bird Watch",
       "days": [
@@ -2972,51 +2912,11 @@
       "popularity_score": 30,
       "rank_score": 59,
       "rank_reasons": [
-        "One weekend only",
         "Hands-on",
         "Animals"
       ],
       "recurring": false,
       "editor_pick": false
-    },
-    {
-      "id": "circle-and-square-theatre-performance",
-      "title": "Circle and Square Theatre Performance",
-      "days": [
-        "sat"
-      ],
-      "date": "2027-01-02",
-      "start": "10:00 AM",
-      "end": "12:00 PM",
-      "venue": "Oberlin Regional Library",
-      "city": "",
-      "cost": "",
-      "cost_condition": "",
-      "url": "https://www.wake.gov/events/circle-and-square-theatre-performance",
-      "source": "wakegov",
-      "indoor": true,
-      "family_score": 71,
-      "why": "Small is All Productions presents: Circle and Square, a play designed for ages 2-5 and their parents/caregivers.",
-      "tags": [
-        "indoor",
-        "libraries",
-        "theater"
-      ],
-      "description": "Small is All Productions presents: Circle and Square, a play designed for ages 2-5 and their parents/caregivers. When Circle and Square meet, they don’t understand each other. With the audience’s help, can they learn to play together? Space is limited. Pick up your free tickets, available at the Youth Services desk 30 minutes before the program.",
-      "image": "https://www.wake.gov/themes/custom/paladin/images/WCLogoFullColor.svg",
-      "category": "shows",
-      "ages": "Kids",
-      "popularity_score": 20,
-      "rank_score": 57,
-      "rank_reasons": [
-        "One weekend only"
-      ],
-      "recurring": false,
-      "editor_pick": false,
-      "showtimes": [
-        "10:00 AM",
-        "11:30 AM"
-      ]
     },
     {
       "id": "downtown-durham-chess-club",
@@ -3035,7 +2935,7 @@
       "source": "durhamlib",
       "indoor": true,
       "family_score": 62,
-      "why": "The Downtown Durham Chess Club meets on selected Saturdays from 1:30-5:30 pm; check thecalendar for dates.",
+      "why": "The Downtown Durham Chess Club meets on selected Saturdays from 1:30-5:30 pm; check the calendar for dates.",
       "tags": [
         "durham",
         "free",
@@ -3043,15 +2943,14 @@
         "indoor",
         "library"
       ],
-      "description": "Participate in the Royal Game of Chess! The Downtown Durham Chess Club meets on selected Saturdays from 1:30-5:30 pm; check thecalendar for dates. All are welcome to attend regardless of age or skilllevel. Instruction will be provided to beginners and novices. Sets andboards are provided, but you are welcome to bring your own if you wish. Attendance is free. Questions? Email wynnedavis@dconc.gov",
+      "description": "Participate in the Royal Game of Chess! The Downtown Durham Chess Club meets on selected Saturdays from 1:30-5:30 pm; check the calendar for dates. All are welcome to attend regardless of age or skill level. Instruction will be provided to beginners and novices. Sets and boards are provided, but you are welcome to bring your own if you wish. Attendance is free. Questions? Email wynnedavis@dconc.gov",
       "image": "",
       "category": "community",
       "ages": "",
       "popularity_score": 42,
       "rank_score": 57,
       "rank_reasons": [
-        "Free",
-        "One weekend only"
+        "Free"
       ],
       "recurring": false,
       "editor_pick": false
@@ -3085,9 +2984,7 @@
       "ages": "",
       "popularity_score": 38,
       "rank_score": 57,
-      "rank_reasons": [
-        "One weekend only"
-      ],
+      "rank_reasons": [],
       "recurring": false,
       "editor_pick": false
     },
@@ -3108,14 +3005,14 @@
       "source": "durhamlib",
       "indoor": true,
       "family_score": 57,
-      "why": "Return your completedsheet to the East Regional Library when you complete the challenge to pickup your prize!",
+      "why": "Return your completed sheet to the East Regional Library when you complete the challenge to pick up your prize!",
       "tags": [
         "announcements",
         "durham",
         "indoor",
         "library"
       ],
-      "description": "Drop by the East Regional Library to pick up a card for winter reading and win a prize! Open to ages 0-12! Return your completedsheet to the East Regional Library when you complete the challenge to pickup your prize!",
+      "description": "Drop by the East Regional Library to pick up a card for winter reading and win a prize! Open to ages 0-12! Return your completed sheet to the East Regional Library when you complete the challenge to pick up your prize!",
       "image": "",
       "category": "community",
       "ages": "0-12",
@@ -3154,52 +3051,9 @@
       "ages": "",
       "popularity_score": 20,
       "rank_score": 51,
-      "rank_reasons": [
-        "One weekend only"
-      ],
+      "rank_reasons": [],
       "recurring": false,
       "editor_pick": false
-    },
-    {
-      "id": "sewing-level-1-get-to-know-your-sewing-machine",
-      "title": "Sewing Level 1: Get to Know Your Sewing Machine",
-      "days": [
-        "sat"
-      ],
-      "date": "2027-01-02",
-      "start": "10:15 AM",
-      "end": "3:00 PM",
-      "venue": "Craft Habit",
-      "city": "Raleigh",
-      "cost": "$45, 12+ years of age. Bring a friend - we have a 4 person minimum for a class to take place!",
-      "cost_condition": "",
-      "url": "https://raleighparent.com/event/sewing-level-1-get-to-know-your-sewing-machine-on-jan-2-2027/",
-      "source": "raleighparent",
-      "indoor": true,
-      "family_score": 69,
-      "why": "This hands-on workshop is designed to help you master your sewing machine through practical instruction and guided practice.",
-      "tags": [
-        "arts",
-        "arts & crafts",
-        "family",
-        "indoor"
-      ],
-      "description": "This hands-on workshop is designed to help you master your sewing machine through practical instruction and guided practice. You will learn the fundamentals of operating your equipment and building the technical confidence needed for future creative projects like quilting or garment construction. Participants will learn how to set up and thread their machines, wind a bobbin, and change needles correctly. We will cover essential techniques including stitching with a proper seam allowance, using backstitch functions, and adjusting machine settings.",
-      "image": "https://raleighparent.com/assets/images/events/13834_gallery_6b1fda74b3b5a-medium.webp",
-      "category": "arts",
-      "ages": "",
-      "popularity_score": 20,
-      "rank_score": 50,
-      "rank_reasons": [
-        "One weekend only",
-        "Hands-on"
-      ],
-      "recurring": false,
-      "editor_pick": false,
-      "showtimes": [
-        "10:15 AM",
-        "1:00 PM"
-      ]
     },
     {
       "id": "ready-set-school-community-playdates",
@@ -3230,9 +3084,7 @@
       "ages": "Kids",
       "popularity_score": 20,
       "rank_score": 47,
-      "rank_reasons": [
-        "One weekend only"
-      ],
+      "rank_reasons": [],
       "recurring": false,
       "editor_pick": false
     },
@@ -3276,7 +3128,7 @@
     },
     {
       "id": "holly-springs-farmers-market-welcome-in-the-new-year-with-fi",
-      "title": "Holly Springs Farmers Market: Welcome In The New Year With Fitness",
+      "title": "Holly Springs Farmers Market",
       "days": [
         "sat"
       ],
@@ -3290,18 +3142,18 @@
       "url": "https://www.hollyspringsnc.us/Calendar.aspx?EID=16541&month=1&year=2027&day=2&calType=0",
       "source": "hollysprings",
       "indoor": false,
-      "family_score": 68,
-      "why": "",
+      "family_score": 59,
+      "why": "Plan your visit by checking out what's coming to market below including vendors, produce, and events.",
       "tags": [
         "farmers market",
         "holiday",
         "outdoor"
       ],
-      "description": "",
-      "image": "",
-      "category": "festivals",
+      "description": "The Holly Springs Farmers Market is one of the area's few year-round markets! Farmers markets are essential to the livelihood of farmers and food producers. They offer an efficient way for residents to obtain a diversity of healthy foods while directly supporting the local economy. Plan your visit by checking out what's coming to market below including vendors, produce, and events.",
+      "image": "https://www.hollyspringsnc.gov/ImageRepository/Document?documentID=44135",
+      "category": "food",
       "ages": "",
-      "popularity_score": 33,
+      "popularity_score": 39,
       "rank_score": 45,
       "rank_reasons": [
         "Close to Holly Springs"
@@ -3326,7 +3178,7 @@
       "source": "durhamlib",
       "indoor": true,
       "family_score": 70,
-      "why": "Bring the whole family to enjoy interactive stories, action songs, and finger plays, all while spending time with other little oneswithin your community!",
+      "why": "Bring the whole family to enjoy interactive stories, action songs, and finger plays, all while spending time with other little ones within your community!",
       "tags": [
         "durham",
         "indoor",
@@ -3334,7 +3186,7 @@
         "story time",
         "storytime"
       ],
-      "description": "Bring the whole family to enjoy interactive stories, action songs, and finger plays, all while spending time with other little oneswithin your community! Intended ages: 0-5 years old",
+      "description": "Bring the whole family to enjoy interactive stories, action songs, and finger plays, all while spending time with other little ones within your community! Intended ages: 0-5 years old",
       "image": "",
       "category": "storytime",
       "ages": "",
@@ -3342,44 +3194,6 @@
       "rank_score": 43,
       "rank_reasons": [
         "Hands-on"
-      ],
-      "recurring": true,
-      "editor_pick": false
-    },
-    {
-      "id": "deep-space-astronomy",
-      "title": "Deep Space Astronomy",
-      "days": [
-        "sat"
-      ],
-      "date": "2027-01-02",
-      "start": "6:00 PM",
-      "end": "8:00 PM",
-      "venue": "Haw River State Park - Iron Ore Belt Access ",
-      "city": "",
-      "cost": "Free",
-      "cost_condition": "",
-      "url": "https://events.dncr.nc.gov/event/copy-of-deep-sky-astronomy-5687",
-      "source": "ncparks",
-      "indoor": false,
-      "family_score": 68,
-      "why": "Attendees may expect to see closer-than-typical views of the moon, planets, star clusters, and other celestial objects subject to change with time of year and local sky darkness.",
-      "tags": [
-        "free",
-        "nature",
-        "outdoor",
-        "outdoors",
-        "planetarium",
-        "state park"
-      ],
-      "description": "This event is free to attend, but registration is requested. Join local astronomers with the Greensboro Astronomy Club as we observe the night skies over the Iron Ore Belt Access. Attendees may expect to see closer-than-typical views of the moon, planets, star clusters, and other celestial objects subject to change with time of year and local sky darkness. Telescopes and viewing equipment will be set up on site but you may wish to bring your own binoculars or telescope, plus a chair or blanket for seating.",
-      "image": "https://localist-images.azureedge.net/photos/54611662584623/huge/ed90d7e78fe2ebbc017b3716446c7e0ee5d48cce.jpg",
-      "category": "museums",
-      "ages": "",
-      "popularity_score": 46,
-      "rank_score": 42,
-      "rank_reasons": [
-        "Free"
       ],
       "recurring": true,
       "editor_pick": false
@@ -3619,7 +3433,6 @@
       "rank_score": 64,
       "rank_reasons": [
         "Close to Holly Springs",
-        "One weekend only",
         "Hands-on"
       ],
       "recurring": false,
@@ -3635,13 +3448,13 @@
       "start": "2:00 PM",
       "end": "2:45 PM",
       "venue": "Middle Creek Community Library",
-      "city": "",
+      "city": "Apex",
       "cost": "",
       "cost_condition": "",
       "url": "https://www.wake.gov/events/abc-craft-and-learn-665",
       "source": "wakegov",
       "indoor": true,
-      "family_score": 72,
+      "family_score": 79,
       "why": "Children ages 3-5 and their caregivers are invited to participate in an interactive program with an alphabet craft to nurture pre-reading skills through writing and play and to give opportunity to develop fine motor…",
       "tags": [
         "arts & crafts",
@@ -3654,46 +3467,9 @@
       "category": "arts",
       "ages": "Kids",
       "popularity_score": 20,
-      "rank_score": 58,
+      "rank_score": 62,
       "rank_reasons": [
-        "One weekend only",
-        "Hands-on"
-      ],
-      "recurring": false,
-      "editor_pick": false
-    },
-    {
-      "id": "knitting-level-1-intro-to-knitting",
-      "title": "Knitting Level 1: Intro To Knitting",
-      "days": [
-        "sun"
-      ],
-      "date": "2027-01-03",
-      "start": "10:15 AM",
-      "end": "1:15 PM",
-      "venue": "Craft Habit",
-      "city": "Raleigh",
-      "cost": "$70, ages 12+ years of age. Bring a friend - we have a 4 person minimum for a class to take place.",
-      "cost_condition": "",
-      "url": "https://raleighparent.com/event/knitting-level-1-intro-to-knitting-on-jan-3-2027/",
-      "source": "raleighparent",
-      "indoor": true,
-      "family_score": 69,
-      "why": "During this session you will learn essential techniques including casting on, the basic knit stitch, and the purl stitch.",
-      "tags": [
-        "arts",
-        "arts & crafts",
-        "family",
-        "indoor"
-      ],
-      "description": "This hands-on workshop introduces beginners to the fundamentals of knitting. Participants will gain practical skills to begin their own knitting journey in a supportive learning environment. During this session you will learn essential techniques including casting on, the basic knit stitch, and the purl stitch. We will explore different types of yarn and needle materials to help you understand how these choices impact your finished work. You will also practice both Western and Eastern styles of knitting to discover which method feels most comfortable for you.",
-      "image": "https://raleighparent.com/assets/images/events/13836_gallery_6b1fda7af0ac6-medium.webp",
-      "category": "arts",
-      "ages": "",
-      "popularity_score": 12,
-      "rank_score": 48,
-      "rank_reasons": [
-        "One weekend only",
+        "Close to Holly Springs",
         "Hands-on"
       ],
       "recurring": false,
@@ -3729,45 +3505,7 @@
       "ages": "All ages",
       "popularity_score": 30,
       "rank_score": 48,
-      "rank_reasons": [
-        "One weekend only"
-      ],
-      "recurring": false,
-      "editor_pick": false
-    },
-    {
-      "id": "paint-and-sip-starry-night",
-      "title": "Paint and Sip: Starry Night",
-      "days": [
-        "sun"
-      ],
-      "date": "2027-01-03",
-      "start": "1:00 PM",
-      "end": "3:00 PM",
-      "venue": "House of Hops, RDU/Brier Creek",
-      "city": "",
-      "cost": "$43.99",
-      "cost_condition": "",
-      "url": "https://raleighparent.com/event/paint-and-sip-starry-night-on-jan-3-2027/",
-      "source": "raleighparent",
-      "indoor": null,
-      "family_score": 66,
-      "why": "Paint and Sip: Starry Night is a guided painting workshop where participants recreate Van Gogh iconic masterpiece while enjoying their favorite beverages.",
-      "tags": [
-        "arts",
-        "arts & crafts",
-        "family"
-      ],
-      "description": "Paint and Sip: Starry Night is a guided painting workshop where participants recreate Van Gogh iconic masterpiece while enjoying their favorite beverages. Hosted by instructor Celia, this event offers a creative environment for both beginners and experienced artists to learn new techniques in a relaxed social setting. Attendees will receive all necessary painting materials, including canvases, brushes, and acrylic paints, along with step by step instructions to complete their artwork.",
-      "image": "https://raleighparent.com/assets/images/events/13924_gallery_6b25206465b79-medium.webp",
-      "category": "arts",
-      "ages": "",
-      "popularity_score": 20,
-      "rank_score": 47,
-      "rank_reasons": [
-        "One weekend only",
-        "Hands-on"
-      ],
+      "rank_reasons": [],
       "recurring": false,
       "editor_pick": false
     },
@@ -3808,44 +3546,6 @@
         "1:00 PM",
         "6:30 PM"
       ]
-    },
-    {
-      "id": "craft-it-paint-a-birdhouse",
-      "title": "Craft It: Paint a Birdhouse",
-      "days": [
-        "sun"
-      ],
-      "date": "2027-01-03",
-      "start": "2:30 PM",
-      "end": "4:00 PM",
-      "venue": "East Regional Library",
-      "city": "Raleigh",
-      "cost": "",
-      "cost_condition": "",
-      "url": "https://www.wake.gov/events/craft-it-paint-birdhouse",
-      "source": "wakegov",
-      "indoor": true,
-      "family_score": 52,
-      "why": "Note: One registration for either Craft It session is allowed this month.",
-      "tags": [
-        "arts & crafts",
-        "holiday",
-        "indoor",
-        "libraries"
-      ],
-      "description": "New Year means a whole year of new crafts each month. This January, sign up to assemble and paint a birdhouse! Space is limited and registration is required. Note: One registration for either Craft It session is allowed this month. See you then!",
-      "image": "https://www.wake.gov/themes/custom/paladin/images/WCLogoFullColor.svg",
-      "category": "arts",
-      "ages": "Adults",
-      "popularity_score": 30,
-      "rank_score": 46,
-      "rank_reasons": [
-        "One weekend only",
-        "Hands-on",
-        "Animals"
-      ],
-      "recurring": false,
-      "editor_pick": false
     },
     {
       "id": "the-longest-night-a-winter-s-tale",
@@ -3977,39 +3677,6 @@
       "rank_score": 34,
       "rank_reasons": [
         "Free"
-      ],
-      "recurring": true,
-      "editor_pick": false
-    },
-    {
-      "id": "in-the-moment-cultural-activities-for-the-memory-community",
-      "title": "In the Moment: Cultural Activities for the Memory Community",
-      "days": [],
-      "date": "2027-01-08",
-      "start": "1:00 PM",
-      "end": "2:30 PM",
-      "venue": "Museum Park, Welcome Center",
-      "city": "Raleigh",
-      "cost": "",
-      "cost_condition": "",
-      "url": "https://ncartmuseum.org/event/in-the-moment-cultural-activities-for-the-memory-community-8/",
-      "source": "ncartmuseum",
-      "indoor": true,
-      "family_score": 62,
-      "why": "Join the North Carolina Zoo and Botanical Gardens for a journey into the heart of American wildlife to honor the magnificent American Red Wolf.",
-      "tags": [
-        "accessiblity",
-        "indoor"
-      ],
-      "description": "Join the North Carolina Zoo and Botanical Gardens for a journey into the heart of American wildlife to honor the magnificent American Red Wolf. As part of our America 250 celebration, we discover how this iconic native animal shaped our nation’s history through engaging visuals, sounds, and interactive discussion. In the Moment is a program series designed for those living with memory changes and their care partners that inspires collective engagement with a wide breadth of topics, ranging from the arts to the diversity of life on earth.",
-      "image": "https://ncartmuseum.org/wp-content/uploads/2026/08/WO-12315713852_In-the-Moment_19-1.jpg",
-      "category": "community",
-      "ages": "",
-      "popularity_score": 32,
-      "rank_score": 50,
-      "rank_reasons": [
-        "Hands-on",
-        "Animals"
       ],
       "recurring": true,
       "editor_pick": false
@@ -4242,7 +3909,6 @@
       "popularity_score": 52,
       "rank_score": 83,
       "rank_reasons": [
-        "One weekend only",
         "No signup needed"
       ],
       "recurring": false,
@@ -4315,7 +3981,6 @@
       "rank_score": 68,
       "rank_reasons": [
         "Free",
-        "One weekend only",
         "Hands-on"
       ],
       "recurring": false,
@@ -4349,7 +4014,6 @@
       "popularity_score": 44,
       "rank_score": 65,
       "rank_reasons": [
-        "One weekend only",
         "Hands-on"
       ],
       "recurring": false,
@@ -4385,8 +4049,7 @@
       "popularity_score": 24,
       "rank_score": 64,
       "rank_reasons": [
-        "Free",
-        "One weekend only"
+        "Free"
       ],
       "recurring": false,
       "editor_pick": false
@@ -4421,7 +4084,6 @@
       "popularity_score": 22,
       "rank_score": 62,
       "rank_reasons": [
-        "One weekend only",
         "Hands-on"
       ],
       "recurring": false,
@@ -4488,9 +4150,7 @@
       "ages": "",
       "popularity_score": 44,
       "rank_score": 58,
-      "rank_reasons": [
-        "One weekend only"
-      ],
+      "rank_reasons": [],
       "recurring": false,
       "editor_pick": false,
       "showtimes": [
@@ -4526,7 +4186,6 @@
       "popularity_score": 26,
       "rank_score": 58,
       "rank_reasons": [
-        "One weekend only",
         "Hands-on"
       ],
       "recurring": false,
@@ -4561,45 +4220,7 @@
       "rank_score": 57,
       "rank_reasons": [
         "Close to Holly Springs",
-        "One weekend only",
         "Hands-on"
-      ],
-      "recurring": false,
-      "editor_pick": false
-    },
-    {
-      "id": "trails-tales-an-audiobook-walking-group",
-      "title": "Trails & Tales: An Audiobook Walking Group",
-      "days": [],
-      "date": "2027-01-09",
-      "start": "10:00 AM",
-      "end": "11:00 AM",
-      "venue": "Community Center Park, Chapel Hill Public Library",
-      "city": "Chapel Hill",
-      "cost": "Free",
-      "cost_condition": "",
-      "url": "https://www.chapelhillpubliclibrary.org/event/trails-tales-audiobook-walking-group-36285",
-      "source": "chapelhilllib",
-      "indoor": true,
-      "family_score": 59,
-      "why": "January Location: Community Center Park",
-      "tags": [
-        "chapel hill",
-        "free",
-        "indoor",
-        "library",
-        "outdoor"
-      ],
-      "description": "January Location: Community Center Park",
-      "image": "https://www.chapelhillpubliclibrary.org/sites/default/files/2026-11/t%26t_0.jpeg",
-      "category": "nature",
-      "ages": "Adults",
-      "popularity_score": 34,
-      "rank_score": 54,
-      "rank_reasons": [
-        "Free",
-        "One weekend only",
-        "No signup needed"
       ],
       "recurring": false,
       "editor_pick": false
@@ -4638,8 +4259,8 @@
       "editor_pick": false
     },
     {
-      "id": "holly-springs-farmers-market-9-a-m-to-noon",
-      "title": "Holly Springs Farmers Market - 9 a.m. to Noon",
+      "id": "holly-springs-farmers-market",
+      "title": "Holly Springs Farmers Market",
       "days": [],
       "date": "2027-01-09",
       "start": "9:00 AM",
@@ -4652,7 +4273,7 @@
       "source": "hollysprings",
       "indoor": false,
       "family_score": 56,
-      "why": "They offer an efficient way for residents to obtain a diversity of healthy foods while directly supporting the local economy.",
+      "why": "Plan your visit by checking out what's coming to market below including vendors, produce, and events.",
       "tags": [
         "farmers market",
         "outdoor"
@@ -5007,7 +4628,7 @@
       "source": "ncartmuseum",
       "indoor": true,
       "family_score": 69,
-      "why": "Her playing is transformative, taking the audience on a journey to experience the story behind the music’s lines.",
+      "why": "Join violinist Katie Glumac for a captivating performance as she brings soulful melodies, heartfelt expression, and emotional depth to the galleries through her powerful and authentic artistry.",
       "tags": [
         "indoor",
         "music",
@@ -5057,8 +4678,7 @@
       "popularity_score": 24,
       "rank_score": 59,
       "rank_reasons": [
-        "Free",
-        "One weekend only"
+        "Free"
       ],
       "recurring": false,
       "editor_pick": false
@@ -5092,9 +4712,7 @@
       "ages": "",
       "popularity_score": 44,
       "rank_score": 45,
-      "rank_reasons": [
-        "One weekend only"
-      ],
+      "rank_reasons": [],
       "recurring": false,
       "editor_pick": false
     },
@@ -5376,7 +4994,7 @@
       "url": "https://www.morrisvillenc.gov/Events-directory/MLK-Kids-of-Hope",
       "source": "raleighparent",
       "indoor": true,
-      "family_score": 76,
+      "family_score": 81,
       "why": "Free, close to home in Morrisville, and a gentle way to introduce Dr. King to younger kids; it is a one-hour weekday workshop, so plan around school pickup.",
       "tags": [
         "free",
@@ -5388,13 +5006,13 @@
       "description": "Kids are invited to a hands-on MLK workshop where they talk about who Dr. King was and why his message still matters, then make a craft inspired by his dream. It is a simple, creative way for children to learn, share, and celebrate kindness and equality.",
       "image": "https://raleighparent.com/assets/images/events/13599_gallery_6b1159fc9605e-medium.webp",
       "category": "community",
-      "ages": "",
+      "ages": "5-11",
       "popularity_score": 44,
-      "rank_score": 77,
+      "rank_score": 80,
       "rank_reasons": [
         "Free",
         "Close to Holly Springs",
-        "One weekend only"
+        "Hands-on"
       ],
       "recurring": false,
       "editor_pick": true
@@ -5775,8 +5393,7 @@
       "rank_score": 75,
       "rank_reasons": [
         "Free",
-        "Close to Holly Springs",
-        "One weekend only"
+        "Close to Holly Springs"
       ],
       "recurring": false,
       "editor_pick": true
@@ -5848,8 +5465,8 @@
       "editor_pick": false
     },
     {
-      "id": "holly-springs-farmers-market-9-a-m-to-noon",
-      "title": "Holly Springs Farmers Market - 9 a.m. to Noon",
+      "id": "holly-springs-farmers-market",
+      "title": "Holly Springs Farmers Market",
       "days": [],
       "date": "2027-01-16",
       "start": "9:00 AM",
@@ -5862,7 +5479,7 @@
       "source": "hollysprings",
       "indoor": false,
       "family_score": 56,
-      "why": "They offer an efficient way for residents to obtain a diversity of healthy foods while directly supporting the local economy.",
+      "why": "Plan your visit by checking out what's coming to market below including vendors, produce, and events.",
       "tags": [
         "farmers market",
         "outdoor"
@@ -6171,8 +5788,7 @@
       "rank_score": 70,
       "rank_reasons": [
         "Free",
-        "Close to Holly Springs",
-        "One weekend only"
+        "Close to Holly Springs"
       ],
       "recurring": false,
       "editor_pick": true
@@ -6205,9 +5821,7 @@
       "ages": "",
       "popularity_score": 62,
       "rank_score": 70,
-      "rank_reasons": [
-        "One weekend only"
-      ],
+      "rank_reasons": [],
       "recurring": false,
       "editor_pick": true
     },
@@ -6242,7 +5856,6 @@
       "rank_score": 66,
       "rank_reasons": [
         "Free",
-        "One weekend only",
         "Animals"
       ],
       "recurring": false,
@@ -6276,9 +5889,7 @@
       "ages": "",
       "popularity_score": 38,
       "rank_score": 44,
-      "rank_reasons": [
-        "One weekend only"
-      ],
+      "rank_reasons": [],
       "recurring": false,
       "editor_pick": false
     },
@@ -6541,8 +6152,7 @@
       "rank_score": 74,
       "rank_reasons": [
         "Free",
-        "Close to Holly Springs",
-        "One weekend only"
+        "Close to Holly Springs"
       ],
       "recurring": false,
       "editor_pick": true
@@ -6612,7 +6222,6 @@
       "rank_score": 59,
       "rank_reasons": [
         "Close to Holly Springs",
-        "One weekend only",
         "Animals"
       ],
       "recurring": false,
@@ -6644,9 +6253,7 @@
       "ages": "",
       "popularity_score": 32,
       "rank_score": 57,
-      "rank_reasons": [
-        "One weekend only"
-      ],
+      "rank_reasons": [],
       "recurring": false,
       "editor_pick": false
     },
@@ -6743,9 +6350,7 @@
       "ages": "",
       "popularity_score": 20,
       "rank_score": 58,
-      "rank_reasons": [
-        "One weekend only"
-      ],
+      "rank_reasons": [],
       "recurring": false,
       "editor_pick": false
     },
@@ -6839,9 +6444,7 @@
       "ages": "0-5",
       "popularity_score": 46,
       "rank_score": 81,
-      "rank_reasons": [
-        "One weekend only"
-      ],
+      "rank_reasons": [],
       "recurring": false,
       "editor_pick": true
     },
@@ -6873,8 +6476,7 @@
       "popularity_score": 38,
       "rank_score": 62,
       "rank_reasons": [
-        "Close to Holly Springs",
-        "One weekend only"
+        "Close to Holly Springs"
       ],
       "recurring": false,
       "editor_pick": false
@@ -6939,15 +6541,13 @@
       "ages": "",
       "popularity_score": 38,
       "rank_score": 44,
-      "rank_reasons": [
-        "One weekend only"
-      ],
+      "rank_reasons": [],
       "recurring": false,
       "editor_pick": false
     },
     {
-      "id": "holly-springs-farmers-market-9-a-m-to-noon",
-      "title": "Holly Springs Farmers Market - 9 a.m. to Noon",
+      "id": "holly-springs-farmers-market",
+      "title": "Holly Springs Farmers Market",
       "days": [],
       "date": "2027-01-23",
       "start": "9:00 AM",
@@ -6960,7 +6560,7 @@
       "source": "hollysprings",
       "indoor": false,
       "family_score": 56,
-      "why": "They offer an efficient way for residents to obtain a diversity of healthy foods while directly supporting the local economy.",
+      "why": "Plan your visit by checking out what's coming to market below including vendors, produce, and events.",
       "tags": [
         "farmers market",
         "outdoor"
@@ -7199,8 +6799,7 @@
       "rank_score": 83,
       "rank_reasons": [
         "Free",
-        "Close to Holly Springs",
-        "One weekend only"
+        "Close to Holly Springs"
       ],
       "recurring": false,
       "editor_pick": true
@@ -7408,7 +7007,7 @@
       "venue": "DPAC (Durham Performing Arts Center)",
       "city": "Durham",
       "cost": "",
-      "cost_condition": "",
+      "cost_condition": "Children under 6 not allowed",
       "url": "https://raleighparent.com/event/harry-potter-and-the-prisoner-of-azkabantm-in-concert-on-jan-29-2027/",
       "source": "raleighparent",
       "indoor": true,
@@ -7627,7 +7226,6 @@
       "popularity_score": 44,
       "rank_score": 67,
       "rank_reasons": [
-        "One weekend only",
         "Hands-on"
       ],
       "recurring": false,
@@ -7732,8 +7330,8 @@
       "editor_pick": false
     },
     {
-      "id": "holly-springs-farmers-market-9-a-m-to-noon",
-      "title": "Holly Springs Farmers Market - 9 a.m. to Noon",
+      "id": "holly-springs-farmers-market",
+      "title": "Holly Springs Farmers Market",
       "days": [],
       "date": "2027-01-30",
       "start": "9:00 AM",
@@ -7746,7 +7344,7 @@
       "source": "hollysprings",
       "indoor": false,
       "family_score": 56,
-      "why": "They offer an efficient way for residents to obtain a diversity of healthy foods while directly supporting the local economy.",
+      "why": "Plan your visit by checking out what's coming to market below including vendors, produce, and events.",
       "tags": [
         "farmers market",
         "outdoor"
@@ -7963,7 +7561,7 @@
       "end": "11:00 AM",
       "venue": "Heritage Lake Pool",
       "city": "Wake Forest",
-      "cost": "Each participant must raise a minimum of $50 to take the plunge with…",
+      "cost": "$50",
       "cost_condition": "",
       "url": "https://raleighparent.com/event/wfpd-polar-plunge-2027-on-jan-30-2027/",
       "source": "raleighparent",
@@ -8179,7 +7777,6 @@
       "rank_score": 76,
       "rank_reasons": [
         "Free",
-        "One weekend only",
         "Hands-on"
       ],
       "recurring": false,
@@ -8216,7 +7813,6 @@
       "rank_score": 79,
       "rank_reasons": [
         "Free",
-        "One weekend only",
         "Animals"
       ],
       "recurring": false,
@@ -8449,9 +8045,7 @@
       "ages": "",
       "popularity_score": 34,
       "rank_score": 60,
-      "rank_reasons": [
-        "One weekend only"
-      ],
+      "rank_reasons": [],
       "recurring": false,
       "editor_pick": false,
       "showtimes": [
@@ -8460,8 +8054,8 @@
       ]
     },
     {
-      "id": "holly-springs-farmers-market-9-a-m-to-noon",
-      "title": "Holly Springs Farmers Market - 9 a.m. to Noon",
+      "id": "holly-springs-farmers-market",
+      "title": "Holly Springs Farmers Market",
       "days": [],
       "date": "2027-02-06",
       "start": "9:00 AM",
@@ -8474,7 +8068,7 @@
       "source": "hollysprings",
       "indoor": false,
       "family_score": 56,
-      "why": "They offer an efficient way for residents to obtain a diversity of healthy foods while directly supporting the local economy.",
+      "why": "Plan your visit by checking out what's coming to market below including vendors, produce, and events.",
       "tags": [
         "farmers market",
         "outdoor"
@@ -8712,8 +8306,7 @@
       "popularity_score": 46,
       "rank_score": 81,
       "rank_reasons": [
-        "Close to Holly Springs",
-        "One weekend only"
+        "Close to Holly Springs"
       ],
       "recurring": false,
       "editor_pick": true
@@ -8746,8 +8339,7 @@
       "popularity_score": 38,
       "rank_score": 51,
       "rank_reasons": [
-        "Close to Holly Springs",
-        "One weekend only"
+        "Close to Holly Springs"
       ],
       "recurring": false,
       "editor_pick": false
@@ -8947,36 +8539,6 @@
       "editor_pick": true
     },
     {
-      "id": "in-the-moment-cultural-activities-for-the-memory-community",
-      "title": "In the Moment: Cultural Activities for the Memory Community",
-      "days": [],
-      "date": "2027-02-12",
-      "start": "1:00 PM",
-      "end": "2:30 PM",
-      "venue": "East Building, Studios",
-      "city": "Raleigh",
-      "cost": "",
-      "cost_condition": "",
-      "url": "https://ncartmuseum.org/event/in-the-moment-cultural-activities-for-the-memory-community-9/",
-      "source": "ncartmuseum",
-      "indoor": true,
-      "family_score": 59,
-      "why": "Join staff from the North Carolina Museum of History to commemorate the signing of the Declaration of Independence by trying your hand at writing with a quill pen, learning to make a toast the Revolutionary way, and…",
-      "tags": [
-        "accessiblity",
-        "indoor"
-      ],
-      "description": "Join staff from the North Carolina Museum of History to commemorate the signing of the Declaration of Independence by trying your hand at writing with a quill pen, learning to make a toast the Revolutionary way, and drinking tea, of course! In the Moment is a program series designed for those living with memory changes and their care partners that inspires collective engagement with a wide breadth of topics, ranging from the arts to the diversity of life on earth.",
-      "image": "https://ncartmuseum.org/wp-content/uploads/2026/08/WO-12315713852_In-the-Moment_19-1.jpg",
-      "category": "community",
-      "ages": "",
-      "popularity_score": 26,
-      "rank_score": 47,
-      "rank_reasons": [],
-      "recurring": true,
-      "editor_pick": false
-    },
-    {
       "id": "north-carolina-symphony-dancing-in-the-street-the-music-of-m",
       "title": "North Carolina Symphony - Dancing in the Street: The Music Of Motown",
       "days": [],
@@ -9168,7 +8730,6 @@
       "popularity_score": 64,
       "rank_score": 82,
       "rank_reasons": [
-        "One weekend only",
         "Hands-on"
       ],
       "recurring": false,
@@ -9207,45 +8768,10 @@
       "popularity_score": 46,
       "rank_score": 80,
       "rank_reasons": [
-        "Close to Holly Springs",
-        "One weekend only"
+        "Close to Holly Springs"
       ],
       "recurring": false,
       "editor_pick": true
-    },
-    {
-      "id": "all-things-equal-the-life-trials-of-ruth-bader-ginsburg",
-      "title": "All Things Equal: The Life & Trials of Ruth Bader Ginsburg",
-      "days": [],
-      "date": "2027-02-13",
-      "start": "8:00 PM",
-      "end": "",
-      "venue": "Martin Marietta Center for the Performing Arts",
-      "city": "Raleigh",
-      "cost": "",
-      "cost_condition": "",
-      "url": "https://raleighparent.com/event/all-things-equal-the-life-trials-of-ruth-bader-ginsburg-on-feb-13-2027/",
-      "source": "raleighparent",
-      "indoor": true,
-      "family_score": 74,
-      "why": "RBG welcomes a friend of the family to her cozy chambers to convey, over the course of ninety fascinating and often funny minutes, a sense of her life and its many trials: losing her mother the day before she graduated…",
-      "tags": [
-        "arts",
-        "family",
-        "indoor",
-        "theater"
-      ],
-      "description": "Supreme Court Justice? RBG welcomes a friend of the family to her cozy chambers to convey, over the course of ninety fascinating and often funny minutes, a sense of her life and its many trials: losing her mother the day before she graduated as valedictorian of her Brooklyn high school. being one of only nine young women studying law at Harvard while also raising a daughter and helping her husband battle cancer.",
-      "image": "https://raleighparent.com/assets/images/events/13708_gallery_6b17f14fbb932-medium.webp",
-      "category": "shows",
-      "ages": "",
-      "popularity_score": 38,
-      "rank_score": 62,
-      "rank_reasons": [
-        "One weekend only"
-      ],
-      "recurring": false,
-      "editor_pick": false
     },
     {
       "id": "magic-tree-house-space-mission",
@@ -9317,8 +8843,8 @@
       ]
     },
     {
-      "id": "holly-springs-farmers-market-9-a-m-to-noon",
-      "title": "Holly Springs Farmers Market - 9 a.m. to Noon",
+      "id": "holly-springs-farmers-market",
+      "title": "Holly Springs Farmers Market",
       "days": [],
       "date": "2027-02-13",
       "start": "9:00 AM",
@@ -9331,7 +8857,7 @@
       "source": "hollysprings",
       "indoor": false,
       "family_score": 56,
-      "why": "They offer an efficient way for residents to obtain a diversity of healthy foods while directly supporting the local economy.",
+      "why": "Plan your visit by checking out what's coming to market below including vendors, produce, and events.",
       "tags": [
         "farmers market",
         "outdoor"
@@ -9621,7 +9147,7 @@
       "source": "ncartmuseum",
       "indoor": true,
       "family_score": 69,
-      "why": "Her playing is transformative, taking the audience on a journey to experience the story behind the music’s lines.",
+      "why": "Join violinist Katie Glumac for a captivating performance as she brings soulful melodies, heartfelt expression, and emotional depth to the galleries through her powerful and authentic artistry.",
       "tags": [
         "indoor",
         "music",
@@ -9865,8 +9391,8 @@
       "rank_score": 60,
       "rank_reasons": [
         "Close to Holly Springs",
-        "One weekend only",
-        "Animals"
+        "Animals",
+        "No signup needed"
       ],
       "recurring": false,
       "editor_pick": false
@@ -9967,8 +9493,7 @@
       "rank_score": 77,
       "rank_reasons": [
         "Free",
-        "Close to Holly Springs",
-        "One weekend only"
+        "Close to Holly Springs"
       ],
       "recurring": false,
       "editor_pick": true
@@ -10001,8 +9526,7 @@
       "popularity_score": 38,
       "rank_score": 57,
       "rank_reasons": [
-        "Close to Holly Springs",
-        "One weekend only"
+        "Close to Holly Springs"
       ],
       "recurring": false,
       "editor_pick": false
@@ -10139,15 +9663,13 @@
       "ages": "",
       "popularity_score": 28,
       "rank_score": 61,
-      "rank_reasons": [
-        "One weekend only"
-      ],
+      "rank_reasons": [],
       "recurring": false,
       "editor_pick": true
     },
     {
-      "id": "holly-springs-farmers-market-9-a-m-to-noon",
-      "title": "Holly Springs Farmers Market - 9 a.m. to Noon",
+      "id": "holly-springs-farmers-market",
+      "title": "Holly Springs Farmers Market",
       "days": [],
       "date": "2027-02-20",
       "start": "9:00 AM",
@@ -10160,7 +9682,7 @@
       "source": "hollysprings",
       "indoor": false,
       "family_score": 56,
-      "why": "They offer an efficient way for residents to obtain a diversity of healthy foods while directly supporting the local economy.",
+      "why": "Plan your visit by checking out what's coming to market below including vendors, produce, and events.",
       "tags": [
         "farmers market",
         "outdoor"
@@ -10346,9 +9868,7 @@
       "ages": "",
       "popularity_score": 62,
       "rank_score": 70,
-      "rank_reasons": [
-        "One weekend only"
-      ],
+      "rank_reasons": [],
       "recurring": false,
       "editor_pick": true
     },
@@ -10530,7 +10050,7 @@
       "source": "morehead",
       "indoor": true,
       "family_score": 80,
-      "why": "Morehead Planetarium and Science Center",
+      "why": "",
       "tags": [
         "indoor",
         "science for all",
@@ -10540,14 +10060,13 @@
         "unc chapel hill",
         "youth programs"
       ],
-      "description": "Morehead Planetarium and Science Center",
+      "description": "",
       "image": "https://moreheadplanetarium.org/wp-content/uploads/2026/11/image-32.png",
       "category": "museums",
       "ages": "",
       "popularity_score": 44,
       "rank_score": 64,
       "rank_reasons": [
-        "One weekend only",
         "Hands-on"
       ],
       "recurring": false,
@@ -10647,15 +10166,14 @@
       "rank_score": 58,
       "rank_reasons": [
         "Close to Holly Springs",
-        "One weekend only",
         "Hands-on"
       ],
       "recurring": false,
       "editor_pick": false
     },
     {
-      "id": "holly-springs-farmers-market-9-a-m-to-noon",
-      "title": "Holly Springs Farmers Market - 9 a.m. to Noon",
+      "id": "holly-springs-farmers-market",
+      "title": "Holly Springs Farmers Market",
       "days": [],
       "date": "2027-02-27",
       "start": "9:00 AM",
@@ -10668,7 +10186,7 @@
       "source": "hollysprings",
       "indoor": false,
       "family_score": 56,
-      "why": "They offer an efficient way for residents to obtain a diversity of healthy foods while directly supporting the local economy.",
+      "why": "Plan your visit by checking out what's coming to market below including vendors, produce, and events.",
       "tags": [
         "farmers market",
         "outdoor"
@@ -10902,9 +10420,7 @@
       "ages": "",
       "popularity_score": 26,
       "rank_score": 48,
-      "rank_reasons": [
-        "One weekend only"
-      ],
+      "rank_reasons": [],
       "recurring": false,
       "editor_pick": false
     },
@@ -11069,44 +10585,8 @@
       "editor_pick": false
     },
     {
-      "id": "deep-space-astronomy",
-      "title": "Deep Space Astronomy",
-      "days": [],
-      "date": "2027-03-06",
-      "start": "6:30 PM",
-      "end": "8:30 PM",
-      "venue": "Haw River State Park - Iron Ore Belt Access ",
-      "city": "",
-      "cost": "Free",
-      "cost_condition": "",
-      "url": "https://events.dncr.nc.gov/event/copy-of-deep-space-astronomy",
-      "source": "ncparks",
-      "indoor": false,
-      "family_score": 68,
-      "why": "Attendees may expect to see closer-than-typical views of the moon, planets, star clusters, and other celestial objects subject to change with time of year and local sky darkness.",
-      "tags": [
-        "free",
-        "nature",
-        "outdoor",
-        "outdoors",
-        "planetarium",
-        "state park"
-      ],
-      "description": "This event is free to attend, but registration is requested. Join local astronomers with the Greensboro Astronomy Club as we observe the night skies over the Iron Ore Belt Access. Attendees may expect to see closer-than-typical views of the moon, planets, star clusters, and other celestial objects subject to change with time of year and local sky darkness. Telescopes and viewing equipment will be set up on site but you may wish to bring your own binoculars or telescope, plus a chair or blanket for seating.",
-      "image": "https://localist-images.azureedge.net/photos/54611671631662/huge/12d921dda97c6768a435a3e699a514101414db2a.jpg",
-      "category": "museums",
-      "ages": "",
-      "popularity_score": 46,
-      "rank_score": 42,
-      "rank_reasons": [
-        "Free"
-      ],
-      "recurring": true,
-      "editor_pick": false
-    },
-    {
-      "id": "holly-springs-farmers-market-9-a-m-to-noon",
-      "title": "Holly Springs Farmers Market - 9 a.m. to Noon",
+      "id": "holly-springs-farmers-market",
+      "title": "Holly Springs Farmers Market",
       "days": [],
       "date": "2027-03-06",
       "start": "9:00 AM",
@@ -11119,7 +10599,7 @@
       "source": "hollysprings",
       "indoor": false,
       "family_score": 56,
-      "why": "They offer an efficient way for residents to obtain a diversity of healthy foods while directly supporting the local economy.",
+      "why": "Plan your visit by checking out what's coming to market below including vendors, produce, and events.",
       "tags": [
         "farmers market",
         "outdoor"
@@ -11231,9 +10711,7 @@
       "ages": "",
       "popularity_score": 62,
       "rank_score": 70,
-      "rank_reasons": [
-        "One weekend only"
-      ],
+      "rank_reasons": [],
       "recurring": false,
       "editor_pick": true
     },
@@ -11412,8 +10890,8 @@
       "editor_pick": true
     },
     {
-      "id": "holly-springs-farmers-market-9-a-m-to-noon",
-      "title": "Holly Springs Farmers Market - 9 a.m. to Noon",
+      "id": "holly-springs-farmers-market",
+      "title": "Holly Springs Farmers Market",
       "days": [],
       "date": "2027-03-13",
       "start": "9:00 AM",
@@ -11426,7 +10904,7 @@
       "source": "hollysprings",
       "indoor": false,
       "family_score": 56,
-      "why": "They offer an efficient way for residents to obtain a diversity of healthy foods while directly supporting the local economy.",
+      "why": "Plan your visit by checking out what's coming to market below including vendors, produce, and events.",
       "tags": [
         "farmers market",
         "outdoor"
@@ -11677,7 +11155,6 @@
       "popularity_score": 64,
       "rank_score": 71,
       "rank_reasons": [
-        "One weekend only",
         "Hands-on"
       ],
       "recurring": false,
@@ -11758,8 +11235,8 @@
       "editor_pick": true
     },
     {
-      "id": "holly-springs-farmers-market-9-a-m-to-noon",
-      "title": "Holly Springs Farmers Market - 9 a.m. to Noon",
+      "id": "holly-springs-farmers-market",
+      "title": "Holly Springs Farmers Market",
       "days": [],
       "date": "2027-03-20",
       "start": "9:00 AM",
@@ -11772,7 +11249,7 @@
       "source": "hollysprings",
       "indoor": false,
       "family_score": 56,
-      "why": "They offer an efficient way for residents to obtain a diversity of healthy foods while directly supporting the local economy.",
+      "why": "Plan your visit by checking out what's coming to market below including vendors, produce, and events.",
       "tags": [
         "farmers market",
         "outdoor"
@@ -11889,37 +11366,6 @@
       "editor_pick": false
     },
     {
-      "id": "good-friday",
-      "title": "Good Friday",
-      "days": [],
-      "date": "2027-03-26",
-      "start": "4:00 AM",
-      "end": "",
-      "venue": "",
-      "city": "Raleigh",
-      "cost": "",
-      "cost_condition": "",
-      "url": "https://raleighnc.gov/engage-city/events/good-friday-1",
-      "source": "raleighnc",
-      "indoor": null,
-      "family_score": 45,
-      "why": "",
-      "tags": [
-        "city"
-      ],
-      "description": "",
-      "image": "",
-      "category": "community",
-      "ages": "",
-      "popularity_score": 20,
-      "rank_score": 38,
-      "rank_reasons": [
-        "One weekend only"
-      ],
-      "recurring": false,
-      "editor_pick": false
-    },
-    {
       "id": "koreafest-2027-03-27",
       "title": "10th Annual KoreaFest",
       "days": [],
@@ -12025,7 +11471,7 @@
       "rank_reasons": [
         "Free",
         "Close to Holly Springs",
-        "One weekend only"
+        "Hands-on"
       ],
       "recurring": false,
       "editor_pick": true
@@ -12038,13 +11484,13 @@
       "start": "2:00 PM",
       "end": "7:00 PM",
       "venue": "",
-      "city": "",
+      "city": "Raleigh",
       "cost": "Free for High School Students with Student ID",
       "cost_condition": "",
       "url": "https://raleighparent.com/event/lit-for-the-culture-the-next-chapter-on-mar-27-2027/",
       "source": "raleighparent",
       "indoor": null,
-      "family_score": 83,
+      "family_score": 86,
       "why": "Celebrate Women's History Month with an exciting literary and cultural festival featuring Black women authors, book signings, inspiring conversations, Black-owned businesses, music, and community connections.",
       "tags": [
         "family",
@@ -12056,17 +11502,16 @@
       "category": "festivals",
       "ages": "",
       "popularity_score": 36,
-      "rank_score": 66,
+      "rank_score": 68,
       "rank_reasons": [
-        "Free",
-        "One weekend only"
+        "Free"
       ],
       "recurring": false,
       "editor_pick": false
     },
     {
-      "id": "holly-springs-farmers-market-9-a-m-to-noon",
-      "title": "Holly Springs Farmers Market - 9 a.m. to Noon",
+      "id": "holly-springs-farmers-market",
+      "title": "Holly Springs Farmers Market",
       "days": [],
       "date": "2027-03-27",
       "start": "9:00 AM",
@@ -12079,7 +11524,7 @@
       "source": "hollysprings",
       "indoor": false,
       "family_score": 56,
-      "why": "They offer an efficient way for residents to obtain a diversity of healthy foods while directly supporting the local economy.",
+      "why": "Plan your visit by checking out what's coming to market below including vendors, produce, and events.",
       "tags": [
         "farmers market",
         "outdoor"

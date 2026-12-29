@@ -142,6 +142,7 @@ class RegressionTests(unittest.TestCase):
             ev(title="New Year’s Day (Solid Waste Schedule Delayed)"),
             ev(title="Martin Luther King, Jr. Birthday"),
             ev(title="Library Closing at 5pm"),
+            ev(title="Good Friday"),
         ]
         for e in bad:
             self.assertIsNotNone(curate.exclusion_reason(e), e["title"])
@@ -243,6 +244,167 @@ class RegressionTests(unittest.TestCase):
         ]
         out, _ = curate.finalize_events(events, set(), date(2026, 12, 28))
         self.assertTrue(all(e["recurring"] for e in out))
+
+    def test_one_weekend_only_is_reserved_for_single_weekend_marquee_specials(self):
+        cases = [
+            ev(title="Lego Party!", description="Build something for our display."),
+            ev(title="Family Storytime", description="Stories and songs."),
+            ev(title="Wake Forest Guild of Artists Exhibit",
+               description="Come see the exhibit by local artists, on display through the spring."),
+            ev(title="Carolina Hurricanes vs. Vegas Golden Knights",
+               description="The Hurricanes host the Golden Knights."),
+        ]
+        for e in cases:
+            reasons = curate.make_rank_reasons(
+                e, {curate.base_title(e["title"]): 1}, {"2027-01-02"})
+            self.assertNotIn("One weekend only", reasons, e["title"])
+
+        marquee = ev(title="First Night Raleigh 2027",
+                     description="Downtown Raleigh's New Year's Eve arts festival.")
+        reasons = curate.make_rank_reasons(
+            marquee, {curate.base_title(marquee["title"]): 1}, {"2027-01-02"})
+        self.assertIn("One weekend only", reasons)
+
+        recurring = ev(title="First Night Raleigh 2027", recurring=True)
+        reasons = curate.make_rank_reasons(
+            recurring, {curate.base_title(recurring["title"]): 1}, {"2027-01-02"})
+        self.assertNotIn("One weekend only", reasons)
+
+    def test_adult_and_teen_crafts_excluded_but_kids_versions_kept(self):
+        bad = [
+            ev(title="Knitting Level 1: Intro To Knitting",
+               cost="$70, ages 12+ years of age. Bring a friend - we have a 4 person minimum for a class to take place!",
+               description="This hands-on workshop introduces beginners to knitting.",
+               venue="Craft Habit", city="Raleigh", tags=["arts"]),
+            ev(title="Sewing Level 1: Get to Know Your Sewing Machine",
+               cost="$45, 12+ years of age. Bring a friend - we have a 4 person minimum for a class to take place!",
+               description="This hands-on workshop helps you master your sewing machine.",
+               venue="Craft Habit", city="Raleigh", tags=["arts"]),
+            ev(title="Paint and Sip: Starry Night",
+               cost="$43.99", description="A guided painting workshop with beverages.",
+               venue="House of Hops, RDU/Brier Creek", city="Raleigh", tags=["arts"]),
+            ev(title="In the Moment: Cultural Activities for the Memory Community",
+               description="A program series for those living with memory changes and their care partners.",
+               venue="Museum Park", city="Raleigh", tags=["accessiblity"]),
+            ev(title="All Things Equal: The Life & Trials of Ruth Bader Ginsburg",
+               description="RBG welcomes a friend of the family to her cozy chambers.",
+               venue="Martin Marietta Center", city="Raleigh", tags=["arts"]),
+            ev(title="Craft It: Paint a Birdhouse", ages="Adults",
+               description="Sign up to assemble and paint a birdhouse.",
+               venue="East Regional Library", city="Raleigh", tags=["arts"]),
+            ev(title="Trails & Tales: An Audiobook Walking Group", ages="Adults",
+               description="January Location: Community Center Park",
+               venue="Community Center Park", city="Chapel Hill", tags=["library"]),
+            ev(title="New Year’s Eve Dinner at Overlook at Overlook Restaurant",
+               description="Celebrate New Year’s Eve with a three-course prix fixe dinner.",
+               venue="Residence Inn Raleigh Downtown", city="Raleigh", tags=["food"]),
+        ]
+        for e in bad:
+            self.assertIsNotNone(curate.exclusion_reason(e), e["title"])
+
+        good = [
+            ev(title="ABC Craft and Learn", ages="Kids",
+               description="Children ages 3-5 and their caregivers make an alphabet craft.",
+               venue="Holly Springs Community Library", city="Holly Springs", tags=["arts"]),
+            ev(title="Family Studio: Guerilla Mural Making", ages="5-11",
+               cost="$15 general; $12 members",
+               description="Families make a street-art-style mural.",
+               venue="North Carolina Museum of Art", city="Raleigh", tags=["arts"]),
+            ev(title="SuperFun Saturday at The Halle", ages="4-12", cost="Free",
+               description="Drop in for free arts and crafts for children ages 4-12.",
+               venue="Halle Cultural Arts Center", city="Apex", tags=["crafts"]),
+            ev(title="Kids Knitting Club", ages="8-12", cost="$20",
+               description="A knitting class for children ages 8-12.",
+               venue="Cary Arts Center", city="Cary", tags=["arts"]),
+        ]
+        for e in good:
+            self.assertIsNone(curate.exclusion_reason(e), e["title"])
+
+    def test_why_repairs_folded_text_and_rejects_boilerplate_or_orphan_pronouns(self):
+        ical = (
+            "BEGIN:VEVENT\n"
+            "SUMMARY:Noon Year's Eve Party\n"
+            "DESCRIPTION:This daytime event \r\n enables everyone without \r\n staying up.\n"
+            "END:VEVENT\n"
+        )
+        parsed = event_utils.parse_ical(ical)
+        self.assertIn("event enables", parsed[0]["DESCRIPTION"])
+        self.assertIn("without staying", parsed[0]["DESCRIPTION"])
+        self.assertEqual(event_utils.clean_text("event<b>enables</b>"), "event enables")
+
+        self.assertEqual(curate.make_why(ev(
+            title="Science for All Youth Summit",
+            venue="Morehead Planetarium and Science Center",
+            description="@ Morehead Planetarium and Science Center Add to calendar Google Calendar iCalendar Outlook 365 Outlook Live",
+        )), "")
+        self.assertEqual(curate.make_why(ev(
+            title="Trails & Tales: An Audiobook Walking Group",
+            venue="Community Center Park, Chapel Hill Public Library",
+            description="January Location: Community Center Park",
+        )), "")
+        self.assertEqual(curate.make_why(ev(
+            title="Notes on View: Katie Glumac",
+            description="Her playing is transformative, taking the audience on a journey.",
+        )), "")
+        why = curate.make_why(ev(
+            title="Holly Springs Farmers Market",
+            description=(
+                "The Holly Springs Farmers Market is one of the area's few year-round markets! "
+                "Farmers markets are essential to the livelihood of farmers and food producers. "
+                "They offer an efficient way for residents to obtain a diverse selection of healthy foods."
+            ),
+        ))
+        self.assertTrue(why)
+        self.assertNotIn("They offer", why)
+
+    def test_cost_prose_is_split_into_price_and_condition(self):
+        self.assertEqual(
+            curate.split_cost_details(
+                "$70, ages 12+ years of age. Bring a friend - we have a 4 person minimum for a class to take place!"),
+            ("$70", "ages 12+ years of age. Bring a friend - we have a 4 person minimum for a class to take place!"))
+        self.assertEqual(
+            curate.split_cost_details(
+                "$45, 12+ years of age. Bring a friend - we have a 4 person minimum for a class to take place!"),
+            ("$45", "12+ years of age. Bring a friend - we have a 4 person minimum for a class to take place!"))
+        self.assertEqual(
+            curate.split_cost_details("Each participant must raise a minimum of $50 to take the plunge with…"),
+            ("$50", "Each participant must raise a minimum of $50 to take the plunge with…"))
+        self.assertEqual(
+            curate.split_cost_details("$10 adults; $5 children under 12"),
+            ("$10 adults; $5 children under 12", ""))
+
+        e = ev(title="Knitting Level 1: Intro To Knitting",
+               cost="$70, ages 12+ years of age. Bring a friend - we have a 4 person minimum for a class to take place!",
+               description="This hands-on workshop introduces beginners to knitting.")
+        out, _ = curate.finalize_events([e], set(), date(2026, 12, 28))
+        self.assertEqual(out[0]["cost"], "$70")
+        self.assertIn("ages 12+", out[0]["cost_condition"])
+        self.assertEqual(out[0]["ages"], "12+")
+
+    def test_titles_strip_times_and_missing_cities_come_from_venues(self):
+        self.assertEqual(
+            event_utils.clean_title("Holly Springs Farmers Market - 9 a.m. to Noon"),
+            "Holly Springs Farmers Market")
+        self.assertEqual(
+            event_utils.detect_city({"venue": "Richard B. Harrison Community Library"}),
+            "Raleigh")
+        self.assertEqual(
+            event_utils.detect_city({"venue": "Middle Creek Community Library"}),
+            "Apex")
+        self.assertEqual(
+            event_utils.detect_city({"venue": "Haw River State Park - Iron Ore Belt Access"}),
+            "Greensboro")
+        self.assertEqual(
+            event_utils.detect_city({"venue": "Singletary Lake State Park"}),
+            "Kelly")
+        self.assertEqual(
+            event_utils.detect_city({"venue": "", "description": "Lit for the Culture returns to Raleigh on March 27, 2027."}),
+            "Raleigh")
+        e = ev(title="Deep Space Astronomy",
+               venue="Haw River State Park - Iron Ore Belt Access", city="",
+               description="Join local astronomers for an evening under the stars.")
+        out, _ = curate.finalize_events([e], set(), date(2026, 12, 28))
+        self.assertEqual(out[0]["city"], "Greensboro")
 
 
 if __name__ == "__main__":

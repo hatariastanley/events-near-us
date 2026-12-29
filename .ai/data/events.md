@@ -19,7 +19,7 @@ New shared-contract fields on every event:
 - `ages` — only when source states it (`All ages`, `5+`, …), else `""`
 - `popularity_score` — int 0–100
 - `rank_score` — int 0–100, THE sort key
-- `rank_reasons` — array of 0–3 actionable true phrases (`Free`, `Close to Holly Springs`, `One weekend only`, `Last chance`, `Hands-on`, `Animals`, `No signup needed`)
+- `rank_reasons` — array of 0–3 actionable true phrases (`Free`, `Close to Holly Springs`, `One weekend only`, `Last chance`, `Hands-on`, `Animals`, `No signup needed`); `One weekend only` only for single-weekend marquee/seasonal specials
 - `recurring` — boolean (runs most weeks or appears on 3+ distinct weekends)
 - `editor_pick` — boolean (from/matched `data/curated_events.json`)
 - `showtimes` — optional additive array of start times when the same show/venue has multiple showtimes on one date
@@ -31,7 +31,8 @@ New shared-contract fields on every event:
 - `indoor` is tri-state — `null` means no/conflicting evidence (kept out of BOTH Indoors and Outdoors filters by app.js's `===` tests).
 - `start:"All day"` marks true all-day events (was a 4AM→3:59AM sentinel).
 - `free` tag only when every attendee is free; conditional admission gets no tag and its carve-out text lives in `cost_condition`.
-- `why` is specific copy derived from the real description (or curated `why`); `""` rather than filler.
+- `why` is specific copy derived from the real description (or curated `why`); venue-only/location-label text and orphan-pronoun sentences are rejected; `""` rather than filler.
+- `cost` holds price only; prose and age gates live in `cost_condition`. Titles have trailing time ranges stripped; `city` is filled from known venues when missing.
 - `rank_score` is the sort key; `family_score` remains the rubric-based family-fit score.
 - 2026-12-29: `data/curated_events.json` is merged when present (curated values win, empty curated fields fall back to scraped non-empty fields except curated `why`, past dates expire, `editor_pick: true`). Unexpired curated events always survive quotas/score floors/limits.
 - 2026-12-29: Places over 45 miles from Holly Springs are excluded unless curated; 30–45 mile towns are penalized. Routine daily films/tours are demoted below special events.

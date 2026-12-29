@@ -42,6 +42,8 @@ TOWN_ALIASES = {
     "spring lake": "Spring Lake",
     "smithfield": "Smithfield",
     "angier": "Angier",
+    "kelly": "Kelly",
+    "greensboro": "Greensboro",
 }
 
 # Approximate road miles from Holly Springs, NC (used to keep the feed local).
@@ -66,6 +68,8 @@ TOWN_DISTANCE_MILES = {
     "Pinebluff": 55, "Raeford": 55, "Hope Mills": 60, "Fort Liberty": 55,
     "Mount Olive": 45, "Warsaw": 50, "Clinton": 50, "Newton Grove": 35,
     "Mamers": 30,
+    "Kelly": 90,
+    "Greensboro": 70,
 }
 
 
@@ -153,6 +157,14 @@ VENUE_CITY = {
     "dorton arena": "Raleigh",
     "witherspoon campus cinema": "Raleigh",
     "southwest regional library": "Durham",
+    "richard b. harrison community library": "Raleigh",
+    "duraleigh road community library": "Raleigh",
+    "eva perry regional library": "Apex",
+    "oberlin regional library": "Raleigh",
+    "middle creek community library": "Apex",
+    "house of hops": "Raleigh",
+    "haw river state park": "Greensboro",
+    "singletary lake state park": "Kelly",
 }
 
 ADDRESS_RE = re.compile(
@@ -232,6 +244,13 @@ def clean_title(t):
     t = re.sub(r"[,#]?\s*[\w.,'&-]{1,40},\s*[a-z]{2},?\s*\d{5}\s*$", "", t, flags=re.I)
     t = re.sub(r"[,.]?\s*[a-z .]+\s+\d{5}\s*$", "", t, flags=re.I)
     t = re.sub(r"\s*#\s*\w+\s*$", "", t)
+    t = re.sub(
+        r"\s*[-–—|:]\s*\d{1,2}(?::\d{2})?\s*(?:a\.?m\.?|p\.?m\.?)?\s*"
+        r"(?:to|until|-|–|—)\s*(?:\d{1,2}(?::\d{2})?\s*(?:a\.?m\.?|p\.?m\.?)?|noon|midnight)\s*$",
+        "", t, flags=re.I)
+    t = re.sub(
+        r"\s*[-–—|:]\s*\d{1,2}(?::\d{2})?\s*(?:a\.?m\.?|p\.?m\.?)\s*$",
+        "", t, flags=re.I)
     t = re.sub(r"\s*\((?:tm|r|c)\)\s*", " ", t, flags=re.I)
     t = re.sub(r"\bsalisbuury\b", "Salisbury", t, flags=re.I)
     t = re.sub(r"'s\s+presents\b", " presents:", t)
@@ -364,7 +383,7 @@ def detect_city(event_or_text):
     if desc:
         # Only trust a description when it explicitly says "in <Town>".
         for alias, canonical in TOWN_ALIASES.items():
-            if re.search(r"\bin\s+" + re.escape(alias) + r"(?![a-z0-9])", norm(desc)):
+            if re.search(r"\b(?:in|at|to)\s+" + re.escape(alias) + r"(?![a-z0-9])", norm(desc)):
                 return canonical
     return ""
 
@@ -380,6 +399,12 @@ def extract_ages(text):
     if m:
         return f"{int(m.group(1))}-{int(m.group(2))}"
     m = re.search(r"\bages?\s*(\d{1,2})\s*\+", t)
+    if m:
+        return f"{int(m.group(1))}+"
+    m = re.search(r"\b(\d{1,2})\s*\+\s*(?:years?|yrs?|age|ages)\b", t)
+    if m:
+        return f"{int(m.group(1))}+"
+    m = re.fullmatch(r"(\d{1,2})\s*\+", t.strip())
     if m:
         return f"{int(m.group(1))}+"
     m = re.search(r"\b(?:recommended for|for)\s+(?:ages?\s*)?(\d{1,2})\s*\+", t)
@@ -487,7 +512,11 @@ def parse_ical(text):
     for raw in (text or "").splitlines():
         line = raw.rstrip("\r")
         if line.startswith((" ", "\t")) and current is not None and last_key:
-            current[last_key] += line.strip()
+            prev = current[last_key]
+            cont = line[1:]
+            if prev and not prev.endswith((" ", "\t")) and cont and not cont.startswith((" ", "\t")):
+                prev += " "
+            current[last_key] = prev + cont
             continue
         if line == "BEGIN:VEVENT":
             current = {}
