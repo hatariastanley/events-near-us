@@ -160,25 +160,74 @@ function groupKeyOf(e) {
   return `${normalizeTitle(e.title)}|${shortVenue(e).toLowerCase()}`;
 }
 
-function slotsFor(e) {
-  if (e._showtimes && e._showtimes.length > 1) return e._showtimes;
+/* Effective showtime slots for an event: each keeps its own end; the event's
+ * overall end closes the last slot. */
+function timeSlots(e) {
+  let raw;
   if (Array.isArray(e.showtimes) && e.showtimes.length) {
-    return e.showtimes.filter(Boolean).map((s) => ({ start: s, end: "", url: e.url }));
+    raw = e.showtimes.filter(Boolean).map((s) => (typeof s === "string" ? { start: s, end: "" } : { start: s.start || "", end: s.end || "" }));
+  } else if (Array.isArray(e._showtimes) && e._showtimes.length) {
+    raw = e._showtimes.map((s) => ({ start: s.start || "", end: s.end || "" }));
+  } else if (e.start) {
+    raw = [{ start: e.start, end: e.end || "" }];
+  } else {
+    return [];
   }
-  if (e._showtimes && e._showtimes.length === 1) return e._showtimes;
-  return null;
+  const overallEnd = e.end && e.end !== e.start ? e.end : "";
+  return raw.map((slot, i) => ({
+    start: slot.start || "",
+    end: slot.end || (i === raw.length - 1 ? overallEnd : ""),
+    url: slot.url || e.url || "",
+  }));
+}
+
+const slotsFor = timeSlots;
+
+function minutesOf(t) {
+  const p = parseTime(t || "");
+  return p ? p.h * 60 + p.min : null;
+}
+
+function minutesLabel(mins) {
+  const m = ((mins % 1440) + 1440) % 1440;
+  let h = Math.floor(m / 60);
+  const mi = m % 60;
+  const ap = h >= 12 ? "PM" : "AM";
+  h = h % 12 || 12;
+  return `${h}:${String(mi).padStart(2, "0")} ${ap}`;
+}
+
+/* End of one slot in minutes from the event date's midnight. Known slot ends
+ * win (an end earlier than the start is past midnight); an unknown end is
+ * estimated at 3 hours; the event's overall end caps every slot. */
+function slotBounds(e, slot) {
+  const st = minutesOf(slot.start);
+  if (st === null) return null;
+  let en = minutesOf(slot.end || "");
+  if (en === null) en = st + 180;
+  else if (en < st) en += 1440;
+  const overall = e.end && e.end !== e.start ? minutesOf(e.end) : null;
+  if (overall !== null) {
+    let oe = overall;
+    if (oe <= st) oe += 1440;
+    en = Math.min(en, oe);
+  }
+  return { start: st, end: en };
 }
 
 function timeLabel(e, compact = false) {
-  const slots = slotsFor(e);
-  if (slots && slots.length > 1) {
-    const first = slots[0].start || "Time TBA";
+  const slots = timeSlots(e);
+  if (!slots.length) return "Time TBA";
+  if (slots.length > 1) {
+    const first = String(slots[0].start || "").trim();
+    const last = slots[slots.length - 1];
+    const lastEnd = String(last.end || "").trim();
+    if (!compact && lastEnd && lastEnd !== first) return `${first}–${lastEnd}`;
     const more = slots.length - 1;
     return compact ? `${first} +${more}` : `${first} + ${more} more`;
   }
-  const slot = slots && slots.length === 1 ? slots[0] : null;
-  const s = String((slot && slot.start) || e.start || "").trim();
-  const en = String((slot && slot.end) || e.end || "").trim();
+  const s = String(slots[0].start || "").trim();
+  const en = String(slots[0].end || "").trim();
   if (!s || /^time tba$/i.test(s)) return "Time TBA";
   if (/^all\s*day$/i.test(s)) return "All day";
   return en && en !== s ? `${s}–${en}` : s;
@@ -233,24 +282,8 @@ function isStubLink(e) {
   return !e.date && noTime && !e.venue && !e.city && !e.cost;
 }
 
-function timeSlots(e) {
-  if (Array.isArray(e.showtimes) && e.showtimes.length) {
-    return e.showtimes.map((s) => (typeof s === "string" ? { start: s, end: "" } : s));
-  }
-  if (Array.isArray(e._showtimes) && e._showtimes.length) return e._showtimes;
-  if (e.start) return [{ start: e.start, end: e.end || "" }];
-  return [];
-}
-
-function minutesOf(t) {
-  const p = parseTime(t || "");
-  return p ? p.h * 60 + p.min : null;
-}
-
-/* An event is over when the last open showtime has ended. A known end wins;
- * an end earlier than the start belongs to the next day; an unknown end keeps
- * the event listed for three hours after its start. All-day and timeless
- * events last the whole day, and past dates are always over. */
+/* An event is over when every slot has ended by slotBounds(); all-day or
+ * timeless events last the whole day; past dates are always over. */
 function isOver(e) {
   const t0 = todayISO();
   if (e.date && e.date < t0) return true;
@@ -260,14 +293,9 @@ function isOver(e) {
   if (!slots.length) return false;
   let anyOpen = false;
   for (const slot of slots) {
-    const st = minutesOf(slot.start);
-    if (st === null) { anyOpen = true; continue; } // all-day / no start yet
-    const en = minutesOf(slot.end || "");
-    let overAt;
-    if (en !== null && en > st) overAt = en;
-    else if (en !== null && en < st) overAt = en + 1440; // ends after midnight
-    else overAt = st + 180;
-    if (now < overAt) anyOpen = true;
+    const b = slotBounds(e, slot);
+    if (!b) { anyOpen = true; continue; }
+    if (now < b.end) anyOpen = true;
   }
   return !anyOpen;
 }
@@ -830,12 +858,12 @@ function openDialog(e, opts = {}) {
   const inner = $("dialog-inner");
   const icon = CAT_ICONS[e.category] || DEFAULT_ICON;
   const url = usableImage(e);
-  const slots = slotsFor(e);
+  const slots = timeSlots(e);
   const when = e.date ? `${escapeHtml(fmtFullDate(e.date))}, ${escapeHtml(timeLabel(e))}` : escapeHtml(timeLabel(e));
   const mapUrl = mapLink(e);
   const cond = e.cost_condition || e.condition || e.admission_note || e.charge_conditions || "";
   const desc = e.description || e.why || "";
-  const showtimes = slots && slots.length > 1 ? slots : null;
+  const showtimes = slots.length > 1 ? slots : null;
   const key = eventKey(e, e.date || "");
   state.place = null;
   EVT_BY_KEY[key] = e;
@@ -1078,14 +1106,21 @@ function downloadIcs(event, dateStr) {
   URL.revokeObjectURL(url);
 }
 
+function slotCalendarEvent(event, slot) {
+  const b = slotBounds(event, slot);
+  return Object.assign({}, event, {
+    start: slot.start,
+    end: b ? minutesLabel(b.end) : "",
+  });
+}
+
 function calendarButtons(event, dateStr, key, variant = "") {
-  const slots = slotsFor(event);
-  const times = slots && slots.length > 1 ? slots : null;
+  const slots = timeSlots(event);
+  const times = slots.length > 1 ? slots : null;
   if (times) {
     const rows = times.map((t, i) => {
       const label = t.start || "Time TBA";
-      const slotEvent = Object.assign({}, event, { start: t.start, end: t.end || "" });
-      const g = buildGoogleCalUrl(slotEvent, dateStr);
+      const g = buildGoogleCalUrl(slotCalendarEvent(event, t), dateStr);
       return `<p class="showtime-row"><span class="showtime-label">${escapeHtml(label)}</span>
         ${g ? `<a href="${escapeAttr(g)}" target="_blank" rel="noopener" class="mini-btn" aria-label="Add the ${escapeAttr(label)} showing to Google Calendar">Google</a>` : ""}
         <button type="button" class="mini-btn" data-ics="${escapeAttr(key)}" data-date="${escapeAttr(dateStr)}" data-slot="${i}" aria-label="Download .ics for the ${escapeAttr(label)} showing">.ics</button></p>`;
@@ -1339,8 +1374,8 @@ document.addEventListener("click", (ev) => {
     const e = EVT_BY_KEY[icsBtn.dataset.ics];
     if (e) {
       const slot = icsBtn.dataset.slot;
-      const slots = slotsFor(e);
-      const target = slot != null && slots && slots[slot] ? Object.assign({}, e, { start: slots[slot].start, end: slots[slot].end || "" }) : e;
+      const slots = timeSlots(e);
+      const target = slot != null && slots[slot] ? slotCalendarEvent(e, slots[slot]) : e;
       downloadIcs(target, icsBtn.dataset.date);
     }
     return;
