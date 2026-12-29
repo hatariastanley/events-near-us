@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-29T01:27:45-05:00",
+  "generated_at": "2026-12-29T13:57:47-05:00",
   "weekend": {
     "fri": "2027-01-01",
     "sat": "2027-01-02",
     "sun": "2027-01-03"
   },
   "range": {
-    "start": "2026-12-28",
-    "end": "2027-03-28",
+    "start": "2026-12-29",
+    "end": "2027-03-29",
     "mode": "90days"
   },
   "events": [
@@ -122,6 +122,41 @@
       "popularity_score": 50,
       "rank_score": 66,
       "rank_reasons": [
+        "Hands-on"
+      ],
+      "recurring": false,
+      "editor_pick": false
+    },
+    {
+      "id": "craft-club",
+      "title": "Craft Club",
+      "days": [],
+      "date": "2026-12-29",
+      "start": "1:00 PM",
+      "end": "3:00 PM",
+      "venue": "Chapel of Bones",
+      "city": "Raleigh",
+      "cost": "Free; please RSVP",
+      "cost_condition": "",
+      "url": "https://raleighparent.com/event/craft-club-on-dec-29-2026/",
+      "source": "raleighparent",
+      "indoor": null,
+      "family_score": 79,
+      "why": "Craft Club is a recurring social meetup held every other Tuesday designed for individuals to work on personal creative projects in a communal setting.",
+      "tags": [
+        "arts",
+        "arts & crafts",
+        "family",
+        "free"
+      ],
+      "description": "Craft Club is a recurring social meetup held every other Tuesday designed for individuals to work on personal creative projects in a communal setting. This event provides a dedicated space for people to practice their hobbies while enjoying a collaborative environment. Participants are encouraged to bring their own craft supplies to the venue. Whether you are knitting, sketching, or using coloring pages, all forms of individual creativity are welcome here. You can order coffee from the menu while you work and enjoy the company of others.",
+      "image": "https://raleighparent.com/assets/images/events/14087_gallery_6b33a0d888ce0-medium.webp",
+      "category": "arts",
+      "ages": "",
+      "popularity_score": 24,
+      "rank_score": 64,
+      "rank_reasons": [
+        "Free",
         "Hands-on"
       ],
       "recurring": false,
@@ -296,39 +331,6 @@
         "Hands-on"
       ],
       "recurring": false,
-      "editor_pick": false
-    },
-    {
-      "id": "school-s-out-camp",
-      "title": "School’s Out Camp",
-      "days": [],
-      "date": "2026-12-29",
-      "start": "9:00 AM",
-      "end": "5:00 PM",
-      "venue": "Marbles Kids Museum",
-      "city": "Raleigh",
-      "cost": "",
-      "cost_condition": "",
-      "url": "https://marbleskidsmuseum.org/event/47359/",
-      "source": "marbles",
-      "indoor": true,
-      "family_score": 66,
-      "why": "Discover fun and learning in Downtown Raleigh with Camp Marbles.",
-      "tags": [
-        "camps",
-        "class",
-        "indoor"
-      ],
-      "description": "Discover fun and learning in Downtown Raleigh with Camp Marbles. Spring Break Camp for kids ages 3-10. Fill your child's week with hands-on, play-based learning.",
-      "image": "https://marbleskidsmuseum.org/app/uploads/2023/06/Schools-out-camp-photo.png",
-      "category": "community",
-      "ages": "3-10",
-      "popularity_score": 50,
-      "rank_score": 56,
-      "rank_reasons": [
-        "Hands-on"
-      ],
-      "recurring": true,
       "editor_pick": false
     },
     {
@@ -528,107 +530,6 @@
       "rank_score": 46,
       "rank_reasons": [],
       "recurring": false,
-      "editor_pick": false
-    },
-    {
-      "id": "secrets-of-great-salt-lake",
-      "title": "Secrets of Great Salt Lake",
-      "days": [],
-      "date": "2026-12-29",
-      "start": "1:00 PM",
-      "end": "1:45 PM",
-      "venue": "Marbles Kids Museum",
-      "city": "Raleigh",
-      "cost": "",
-      "cost_condition": "",
-      "url": "https://marbleskidsmuseum.org/event/49196/",
-      "source": "marbles",
-      "indoor": true,
-      "family_score": 60,
-      "why": "Journey back to the ancient shores of Lake Bonneville and witness its transformation into Great Salt Lake!",
-      "tags": [
-        "3d",
-        "imax",
-        "imax documentary",
-        "indoor",
-        "movies"
-      ],
-      "description": "Journey back to the ancient shores of Lake Bonneville and witness its transformation into Great Salt Lake! See this 3D documentary in downtown Raleigh.",
-      "image": "https://marbleskidsmuseum.org/app/uploads/2026/08/720x508_SGSL_Web.png",
-      "category": "nature",
-      "ages": "",
-      "popularity_score": 50,
-      "rank_score": 41,
-      "rank_reasons": [],
-      "recurring": true,
-      "editor_pick": false
-    },
-    {
-      "id": "wild-rescue-3d",
-      "title": "Wild Rescue 3D",
-      "days": [],
-      "date": "2026-12-29",
-      "start": "11:00 AM",
-      "end": "11:45 AM",
-      "venue": "Marbles Kids Museum",
-      "city": "Raleigh",
-      "cost": "",
-      "cost_condition": "",
-      "url": "https://marbleskidsmuseum.org/event/49194/",
-      "source": "marbles",
-      "indoor": true,
-      "family_score": 58,
-      "why": "Wild Rescue 3D follows the inspiring journey of animals given a second chance at a wild life.",
-      "tags": [
-        "3d",
-        "imax",
-        "imax documentary",
-        "indoor",
-        "movies"
-      ],
-      "description": "Wild Rescue 3D follows the inspiring journey of animals given a second chance at a wild life. View documentary showtimes and buy IMAX tickets.",
-      "image": "https://marbleskidsmuseum.org/app/uploads/2025/09/Wild_Rescue_720x508.png",
-      "category": "shows",
-      "ages": "",
-      "popularity_score": 50,
-      "rank_score": 40,
-      "rank_reasons": [
-        "Animals"
-      ],
-      "recurring": true,
-      "editor_pick": false
-    },
-    {
-      "id": "cities-of-the-future-3d",
-      "title": "Cities of the Future 3D",
-      "days": [],
-      "date": "2026-12-29",
-      "start": "12:00 PM",
-      "end": "12:45 PM",
-      "venue": "Marbles Kids Museum",
-      "city": "Raleigh",
-      "cost": "",
-      "cost_condition": "",
-      "url": "https://marbleskidsmuseum.org/event/49195/",
-      "source": "marbles",
-      "indoor": true,
-      "family_score": 58,
-      "why": "Cities of the Future 3D invites you to discover the exciting innovations and engineering of the future.",
-      "tags": [
-        "3d",
-        "imax",
-        "imax documentary",
-        "indoor",
-        "movies"
-      ],
-      "description": "Cities of the Future 3D invites you to discover the exciting innovations and engineering of the future. View documentary showtimes and buy IMAX tickets.",
-      "image": "https://marbleskidsmuseum.org/app/uploads/2025/02/COTF_720x508.png",
-      "category": "shows",
-      "ages": "",
-      "popularity_score": 50,
-      "rank_score": 40,
-      "rank_reasons": [],
-      "recurring": true,
       "editor_pick": false
     },
     {
@@ -1251,41 +1152,6 @@
       "editor_pick": false
     },
     {
-      "id": "wild-rescue-3d",
-      "title": "Wild Rescue 3D",
-      "days": [],
-      "date": "2026-12-30",
-      "start": "1:00 PM",
-      "end": "1:45 PM",
-      "venue": "Marbles Kids Museum",
-      "city": "Raleigh",
-      "cost": "",
-      "cost_condition": "",
-      "url": "https://marbleskidsmuseum.org/event/49183/",
-      "source": "marbles",
-      "indoor": true,
-      "family_score": 58,
-      "why": "Wild Rescue 3D follows the inspiring journey of animals given a second chance at a wild life.",
-      "tags": [
-        "3d",
-        "imax",
-        "imax documentary",
-        "indoor",
-        "movies"
-      ],
-      "description": "Wild Rescue 3D follows the inspiring journey of animals given a second chance at a wild life. View documentary showtimes and buy IMAX tickets.",
-      "image": "https://marbleskidsmuseum.org/app/uploads/2025/09/Wild_Rescue_720x508.png",
-      "category": "shows",
-      "ages": "",
-      "popularity_score": 50,
-      "rank_score": 40,
-      "rank_reasons": [
-        "Animals"
-      ],
-      "recurring": true,
-      "editor_pick": false
-    },
-    {
       "id": "superhuman-body-3d",
       "title": "Superhuman Body 3D",
       "days": [],
@@ -1316,6 +1182,41 @@
       "rank_score": 40,
       "rank_reasons": [
         "Hands-on"
+      ],
+      "recurring": true,
+      "editor_pick": false
+    },
+    {
+      "id": "wild-rescue-3d",
+      "title": "Wild Rescue 3D",
+      "days": [],
+      "date": "2026-12-30",
+      "start": "1:00 PM",
+      "end": "1:45 PM",
+      "venue": "Marbles Kids Museum",
+      "city": "Raleigh",
+      "cost": "",
+      "cost_condition": "",
+      "url": "https://marbleskidsmuseum.org/event/49183/",
+      "source": "marbles",
+      "indoor": true,
+      "family_score": 58,
+      "why": "Wild Rescue 3D follows the inspiring journey of animals given a second chance at a wild life.",
+      "tags": [
+        "3d",
+        "imax",
+        "imax documentary",
+        "indoor",
+        "movies"
+      ],
+      "description": "Wild Rescue 3D follows the inspiring journey of animals given a second chance at a wild life. View documentary showtimes and buy IMAX tickets.",
+      "image": "https://marbleskidsmuseum.org/app/uploads/2025/09/Wild_Rescue_720x508.png",
+      "category": "shows",
+      "ages": "",
+      "popularity_score": 50,
+      "rank_score": 40,
+      "rank_reasons": [
+        "Animals"
       ],
       "recurring": true,
       "editor_pick": false
@@ -1765,6 +1666,37 @@
         "One weekend only",
         "Hands-on"
       ],
+      "recurring": false,
+      "editor_pick": false
+    },
+    {
+      "id": "soft-opening-at-madeleine",
+      "title": "Soft Opening at Madeleine",
+      "days": [],
+      "date": "2026-12-31",
+      "start": "10:00 AM",
+      "end": "2:00 PM",
+      "venue": "Madeleine",
+      "city": "Raleigh",
+      "cost": "",
+      "cost_condition": "",
+      "url": "https://raleighparent.com/event/soft-opening-at-madeleine-on-dec-31-2026/",
+      "source": "raleighparent",
+      "indoor": null,
+      "family_score": 74,
+      "why": "This event offers a first look at a concept crafted to meet the specific desires of the Raleigh community, blending expert craftsmanship with a welcoming atmosphere.",
+      "tags": [
+        "family",
+        "holiday",
+        "new year"
+      ],
+      "description": "Madeleine is hosting a soft opening event in Raleigh on the final day of the year from 10am to 2pm. This gathering serves as the official introduction of our new space designed to provide an elevated coffee and bakery experience for the local community. Attendees can expect high quality coffee and traditional Nordic breads served in a venue built with personal care and meticulous attention to detail. This event offers a first look at a concept crafted to meet the specific desires of the Raleigh community, blending expert craftsmanship with a welcoming atmosphere.",
+      "image": "https://raleighparent.com/assets/images/events/14088_gallery_6b33a0dba46a4-medium.webp",
+      "category": "festivals",
+      "ages": "",
+      "popularity_score": 20,
+      "rank_score": 63,
+      "rank_reasons": [],
       "recurring": false,
       "editor_pick": false
     },
@@ -2252,6 +2184,55 @@
       "editor_pick": true
     },
     {
+      "id": "north-carolina-chinese-lantern-festival-at-koka-booth-amphit",
+      "title": "NC Chinese Lantern Festival",
+      "days": [
+        "fri"
+      ],
+      "date": "2027-01-01",
+      "start": "4:30 PM",
+      "end": "",
+      "venue": "Koka Booth Amphitheatre",
+      "city": "Cary",
+      "cost": "Varies by ticket type",
+      "cost_condition": "Children 2 and under free; prices increase on the day of visit",
+      "url": "https://raleighparent.com/event/north-carolina-chinese-lantern-festival-on-jan-1-2027/",
+      "source": "raleighparent",
+      "indoor": false,
+      "family_score": 76,
+      "why": "A spectacular walk-through light display close to Holly Springs; it is outdoors after dark, ticket prices vary by night, and holiday weekends draw crowds.",
+      "tags": [
+        "festival",
+        "holiday",
+        "lights",
+        "culture",
+        "outdoor"
+      ],
+      "description": "Wander through larger-than-life illuminated lantern displays created by Chinese artisans, each built from hundreds of pieces and thousands of LED lights. Nightly cultural arts performances run on the main stage, and the festival's eleventh year continues through January 10, 2027.",
+      "image": "https://www.boothamphitheatre.com/wp-content/uploads/2026/11/600x600-CLF-Dragon-.png",
+      "category": "festivals",
+      "ages": "",
+      "popularity_score": 72,
+      "rank_score": 84,
+      "rank_reasons": [
+        "Close to Holly Springs"
+      ],
+      "recurring": false,
+      "editor_pick": true,
+      "showtimes": [
+        {
+          "start": "4:30 PM",
+          "end": "",
+          "url": "https://raleighparent.com/event/north-carolina-chinese-lantern-festival-on-jan-1-2027/"
+        },
+        {
+          "start": "6:00 PM",
+          "end": "10:00 PM",
+          "url": "https://raleighparent.com/event/north-carolina-chinese-lantern-festival-on-jan-1-2027-Z7r9jZ/"
+        }
+      ]
+    },
+    {
       "id": "first-day-hike-eno-river-2027-01-01",
       "title": "First Day Hike at Eno River State Park",
       "days": [
@@ -2731,7 +2712,7 @@
       "cost": "",
       "cost_condition": "",
       "url": "https://www.nhl.com/hurricanes/tickets/",
-      "source": "curated",
+      "source": "raleighparent",
       "indoor": true,
       "family_score": 54,
       "why": "Big-league hockey close to home; tickets are sold through the team and resale market, and a 7 p.m. puck drop plus arena crowds make it a late, pricey night for younger kids.",
@@ -2745,8 +2726,8 @@
       "image": "https://media.d3.nhle.com/image/private/t_ratio16_9-size50/prd/aw74q2ybwibwjejqjiaw.jpg",
       "category": "sports",
       "ages": "",
-      "popularity_score": 62,
-      "rank_score": 70,
+      "popularity_score": 74,
+      "rank_score": 72,
       "rank_reasons": [],
       "recurring": false,
       "editor_pick": true
@@ -3129,6 +3110,41 @@
       "editor_pick": false
     },
     {
+      "id": "holly-springs-farmers-market-start-the-year-active-with-holl",
+      "title": "Holly Springs Farmers Market",
+      "days": [
+        "sat"
+      ],
+      "date": "2027-01-02",
+      "start": "9:00 AM",
+      "end": "12:00 PM",
+      "venue": "Holly Springs Cultural Center",
+      "city": "Holly Springs",
+      "cost": "",
+      "cost_condition": "",
+      "url": "https://www.hollyspringsnc.us/Calendar.aspx?EID=16541&month=1&year=2027&day=2&calType=0",
+      "source": "hollysprings",
+      "indoor": false,
+      "family_score": 64,
+      "why": "Stop by the Holly Springs Farmers Market to meet members of the Holly Springs Parks & Recreation team at Hunt Recreation Center!",
+      "tags": [
+        "farmers market",
+        "holiday",
+        "outdoor"
+      ],
+      "description": "It's a New Year! Welcome, 2027! Looking to kick off the new year with a little more activity? Stop by the Holly Springs Farmers Market to meet members of the Holly Springs Parks & Recreation team at Hunt Recreation Center! Have questions about fitness opportunities, Fitness Center Passes or youth sports programs? Our staff will be on hand to share information, answer questions and help you find the right opportunities for you and your family. Planning to get the kids involved in sports? Registration for resident Baseball/Softball and Soccer begins January 4! We hope to see you there!",
+      "image": "https://www.hollyspringsnc.gov/ImageRepository/Document?documentID=44135",
+      "category": "food",
+      "ages": "",
+      "popularity_score": 39,
+      "rank_score": 49,
+      "rank_reasons": [
+        "Close to Holly Springs"
+      ],
+      "recurring": true,
+      "editor_pick": false
+    },
+    {
       "id": "ready-set-school-community-playdates",
       "title": "Ready, Set, School Community Playdates",
       "days": [
@@ -3206,41 +3222,6 @@
           "url": "https://www.dpacnc.com/events/detail/mamma-mia-2026"
         }
       ]
-    },
-    {
-      "id": "holly-springs-farmers-market-welcome-in-the-new-year-with-fi",
-      "title": "Holly Springs Farmers Market",
-      "days": [
-        "sat"
-      ],
-      "date": "2027-01-02",
-      "start": "9:00 AM",
-      "end": "12:00 PM",
-      "venue": "Holly Springs Cultural Center",
-      "city": "Holly Springs",
-      "cost": "",
-      "cost_condition": "",
-      "url": "https://www.hollyspringsnc.us/Calendar.aspx?EID=16541&month=1&year=2027&day=2&calType=0",
-      "source": "hollysprings",
-      "indoor": false,
-      "family_score": 59,
-      "why": "Plan your visit by checking out what's coming to market below including vendors, produce, and events.",
-      "tags": [
-        "farmers market",
-        "holiday",
-        "outdoor"
-      ],
-      "description": "The Holly Springs Farmers Market is one of the area's few year-round markets! Farmers markets are essential to the livelihood of farmers and food producers. They offer an efficient way for residents to obtain a diversity of healthy foods while directly supporting the local economy. Plan your visit by checking out what's coming to market below including vendors, produce, and events.",
-      "image": "https://www.hollyspringsnc.gov/ImageRepository/Document?documentID=44135",
-      "category": "food",
-      "ages": "",
-      "popularity_score": 39,
-      "rank_score": 45,
-      "rank_reasons": [
-        "Close to Holly Springs"
-      ],
-      "recurring": true,
-      "editor_pick": false
     },
     {
       "id": "family-fables-storytime",
@@ -3412,41 +3393,6 @@
       "editor_pick": false
     },
     {
-      "id": "public-tour",
-      "title": "Public Tour",
-      "days": [
-        "sat"
-      ],
-      "date": "2027-01-02",
-      "start": "1:00 PM",
-      "end": "2:00 PM",
-      "venue": "West Building",
-      "city": "Raleigh",
-      "cost": "Free",
-      "cost_condition": "",
-      "url": "https://ncartmuseum.org/event/public-tour-2/2027-01-02/",
-      "source": "ncartmuseum",
-      "indoor": true,
-      "family_score": 74,
-      "why": "These tours are great during a first-time visit, after lunch at NCMA Café, or if you’re curious about the 5,000+ years of art and culture exhibited at the Museum.",
-      "tags": [
-        "free",
-        "indoor",
-        "tours"
-      ],
-      "description": "Join us on a 50-minute tour of the People’s Collection. These tours are great during a first-time visit, after lunch at NCMA Café, or if you’re curious about the 5,000+ years of art and culture exhibited at the Museum. Tours vary and are subject to docent availability. NCMA docents may explore several galleries, focus on specific artists, or delve into the fundamentals and elements of art. All ages are welcome! To participate, meet your docent in West Building at the public tour sign.",
-      "image": "https://ncartmuseum.org/wp-content/uploads/2026/05/DI25424-29-2048x1353-1.jpg",
-      "category": "museums",
-      "ages": "All ages",
-      "popularity_score": 30,
-      "rank_score": 34,
-      "rank_reasons": [
-        "Free"
-      ],
-      "recurring": true,
-      "editor_pick": false
-    },
-    {
       "id": "winter-wonder-weeks",
       "title": "Winter Wonder Weeks",
       "days": [
@@ -3557,6 +3503,39 @@
       "editor_pick": false
     },
     {
+      "id": "carolina-one-triangle-girls-basketball-winter-skills-competi",
+      "title": "Carolina ONE Triangle Girls Basketball – Winter Skills & Competition Clinic",
+      "days": [
+        "sun"
+      ],
+      "date": "2027-01-03",
+      "start": "2:00 PM",
+      "end": "4:00 PM",
+      "venue": "",
+      "city": "",
+      "cost": "$40",
+      "cost_condition": "",
+      "url": "https://raleighparent.com/event/carolina-one-triangle-girls-basketball-winter-skills-competition-clinic-on-jan-3-2027/",
+      "source": "raleighparent",
+      "indoor": null,
+      "family_score": 67,
+      "why": "Join Carolina ONE Basketball Club for a high-energy, competitive girls basketball clinic designed for experienced players looking to take their game to the next level.",
+      "tags": [
+        "family",
+        "holiday",
+        "sports"
+      ],
+      "description": "Carolina ONE Triangle Girls Basketball – Winter Skills & Competition Clinic Start the New Year. Elevate Your Game. Join Carolina ONE Basketball Club for a high-energy, competitive girls basketball clinic designed for experienced players looking to take their game to the next level. Players will develop their skills through high-volume shooting repetitions, shooting and finishing under defensive pressure, small-sided games, and competitive play that emphasizes decision-making.",
+      "image": "https://raleighparent.com/assets/images/events/13517_gallery_6b0cd95c77d81-medium.webp",
+      "category": "sports",
+      "ages": "",
+      "popularity_score": 20,
+      "rank_score": 57,
+      "rank_reasons": [],
+      "recurring": false,
+      "editor_pick": false
+    },
+    {
       "id": "wake-forest-guild-of-artists-exhibit",
       "title": "Wake Forest Guild of Artists Exhibit",
       "days": [
@@ -3635,6 +3614,38 @@
           "url": "https://www.dpacnc.com/events/detail/mamma-mia-2026"
         }
       ]
+    },
+    {
+      "id": "sensory-friendly-hour",
+      "title": "Sensory Friendly Hour",
+      "days": [
+        "sun"
+      ],
+      "date": "2027-01-03",
+      "start": "1:00 PM",
+      "end": "2:00 PM",
+      "venue": "Athens Drive Community Library",
+      "city": "",
+      "cost": "",
+      "cost_condition": "",
+      "url": "https://www.wake.gov/events/sensory-friendly-hour",
+      "source": "wakegov",
+      "indoor": true,
+      "family_score": 61,
+      "why": "During this time, we will have muted lighting, brown noise playing, and sensory friendly resourses available to use.",
+      "tags": [
+        "community",
+        "indoor"
+      ],
+      "description": "Every Sunday, we will have quiet browsing hours at Athens. During this time, we will have muted lighting, brown noise playing, and sensory friendly resourses available to use.",
+      "image": "https://www.wake.gov/themes/custom/paladin/images/WCLogoFullColor.svg",
+      "category": "community",
+      "ages": "All ages",
+      "popularity_score": 20,
+      "rank_score": 45,
+      "rank_reasons": [],
+      "recurring": true,
+      "editor_pick": false
     },
     {
       "id": "the-longest-night-a-winter-s-tale",
@@ -3736,38 +3747,36 @@
       "editor_pick": false
     },
     {
-      "id": "public-tour",
-      "title": "Public Tour",
-      "days": [
-        "sun"
-      ],
-      "date": "2027-01-03",
-      "start": "1:00 PM",
-      "end": "2:00 PM",
-      "venue": "West Building",
+      "id": "cities-of-the-future-3d",
+      "title": "Cities of the Future 3D",
+      "days": [],
+      "date": "2027-01-08",
+      "start": "2:15 PM",
+      "end": "3:00 PM",
+      "venue": "Marbles Kids Museum",
       "city": "Raleigh",
-      "cost": "Free",
+      "cost": "",
       "cost_condition": "",
-      "url": "https://ncartmuseum.org/event/public-tour-2/2027-01-03/",
-      "source": "ncartmuseum",
+      "url": "https://marbleskidsmuseum.org/event/49325/",
+      "source": "marbles",
       "indoor": true,
-      "family_score": 74,
-      "why": "These tours are great during a first-time visit, after lunch at NCMA Café, or if you’re curious about the 5,000+ years of art and culture exhibited at the Museum.",
+      "family_score": 60,
+      "why": "Cities of the Future 3D invites you to discover the exciting innovations and engineering of the future.",
       "tags": [
-        "free",
+        "3d",
+        "imax",
+        "imax documentary",
         "indoor",
-        "tours"
+        "movies"
       ],
-      "description": "Join us on a 50-minute tour of the People’s Collection. These tours are great during a first-time visit, after lunch at NCMA Café, or if you’re curious about the 5,000+ years of art and culture exhibited at the Museum. Tours vary and are subject to docent availability. NCMA docents may explore several galleries, focus on specific artists, or delve into the fundamentals and elements of art. All ages are welcome! To participate, meet your docent in West Building at the public tour sign.",
-      "image": "https://ncartmuseum.org/wp-content/uploads/2026/05/DI25424-29-2048x1353-1.jpg",
-      "category": "museums",
-      "ages": "All ages",
-      "popularity_score": 30,
-      "rank_score": 34,
-      "rank_reasons": [
-        "Free"
-      ],
-      "recurring": true,
+      "description": "Cities of the Future 3D invites you to discover the exciting innovations and engineering of the future. View documentary showtimes and buy IMAX tickets.",
+      "image": "https://marbleskidsmuseum.org/app/uploads/2025/02/COTF_720x508.png",
+      "category": "shows",
+      "ages": "",
+      "popularity_score": 50,
+      "rank_score": 46,
+      "rank_reasons": [],
+      "recurring": false,
       "editor_pick": false
     },
     {
@@ -3804,74 +3813,6 @@
       "editor_pick": false
     },
     {
-      "id": "wild-rescue-3d",
-      "title": "Wild Rescue 3D",
-      "days": [],
-      "date": "2027-01-08",
-      "start": "10:15 AM",
-      "end": "11:00 AM",
-      "venue": "Marbles Kids Museum",
-      "city": "Raleigh",
-      "cost": "",
-      "cost_condition": "",
-      "url": "https://marbleskidsmuseum.org/event/49326/",
-      "source": "marbles",
-      "indoor": true,
-      "family_score": 60,
-      "why": "Wild Rescue 3D follows the inspiring journey of animals given a second chance at a wild life.",
-      "tags": [
-        "3d",
-        "imax",
-        "imax documentary",
-        "indoor",
-        "movies"
-      ],
-      "description": "Wild Rescue 3D follows the inspiring journey of animals given a second chance at a wild life. View documentary showtimes and buy IMAX tickets.",
-      "image": "https://marbleskidsmuseum.org/app/uploads/2025/09/Wild_Rescue_720x508.png",
-      "category": "shows",
-      "ages": "",
-      "popularity_score": 50,
-      "rank_score": 40,
-      "rank_reasons": [
-        "Animals"
-      ],
-      "recurring": true,
-      "editor_pick": false
-    },
-    {
-      "id": "cities-of-the-future-3d",
-      "title": "Cities of the Future 3D",
-      "days": [],
-      "date": "2027-01-08",
-      "start": "2:15 PM",
-      "end": "3:00 PM",
-      "venue": "Marbles Kids Museum",
-      "city": "Raleigh",
-      "cost": "",
-      "cost_condition": "",
-      "url": "https://marbleskidsmuseum.org/event/49325/",
-      "source": "marbles",
-      "indoor": true,
-      "family_score": 60,
-      "why": "Cities of the Future 3D invites you to discover the exciting innovations and engineering of the future.",
-      "tags": [
-        "3d",
-        "imax",
-        "imax documentary",
-        "indoor",
-        "movies"
-      ],
-      "description": "Cities of the Future 3D invites you to discover the exciting innovations and engineering of the future. View documentary showtimes and buy IMAX tickets.",
-      "image": "https://marbleskidsmuseum.org/app/uploads/2025/02/COTF_720x508.png",
-      "category": "shows",
-      "ages": "",
-      "popularity_score": 50,
-      "rank_score": 40,
-      "rank_reasons": [],
-      "recurring": true,
-      "editor_pick": false
-    },
-    {
       "id": "superhuman-body-3d",
       "title": "Superhuman Body 3D",
       "days": [],
@@ -3902,6 +3843,41 @@
       "rank_score": 40,
       "rank_reasons": [
         "Hands-on"
+      ],
+      "recurring": true,
+      "editor_pick": false
+    },
+    {
+      "id": "wild-rescue-3d",
+      "title": "Wild Rescue 3D",
+      "days": [],
+      "date": "2027-01-08",
+      "start": "10:15 AM",
+      "end": "11:00 AM",
+      "venue": "Marbles Kids Museum",
+      "city": "Raleigh",
+      "cost": "",
+      "cost_condition": "",
+      "url": "https://marbleskidsmuseum.org/event/49326/",
+      "source": "marbles",
+      "indoor": true,
+      "family_score": 60,
+      "why": "Wild Rescue 3D follows the inspiring journey of animals given a second chance at a wild life.",
+      "tags": [
+        "3d",
+        "imax",
+        "imax documentary",
+        "indoor",
+        "movies"
+      ],
+      "description": "Wild Rescue 3D follows the inspiring journey of animals given a second chance at a wild life. View documentary showtimes and buy IMAX tickets.",
+      "image": "https://marbleskidsmuseum.org/app/uploads/2025/09/Wild_Rescue_720x508.png",
+      "category": "shows",
+      "ages": "",
+      "popularity_score": 50,
+      "rank_score": 40,
+      "rank_reasons": [
+        "Animals"
       ],
       "recurring": true,
       "editor_pick": false
@@ -4311,6 +4287,69 @@
       "editor_pick": false
     },
     {
+      "id": "north-carolina-state-wolfpack-mens-basketball-vs-north-carol",
+      "title": "North Carolina State Wolfpack Mens Basketball vs. North Carolina Tar Heels Mens Basketball",
+      "days": [],
+      "date": "2027-01-09",
+      "start": "12:00 PM",
+      "end": "",
+      "venue": "Dean E Smith Center",
+      "city": "Chapel Hill",
+      "cost": "",
+      "cost_condition": "",
+      "url": "https://raleighparent.com/event/north-carolina-tar-heels-mens-basketball-vs-north-carolina-state-wolfpack-mens-basketball-on-jan-9-2027/",
+      "source": "raleighparent",
+      "indoor": null,
+      "family_score": 61,
+      "why": "North Carolina Tar Heels Mens Basketball vs.",
+      "tags": [
+        "family",
+        "sports"
+      ],
+      "description": "North Carolina Tar Heels Mens Basketball vs.",
+      "image": "https://raleighparent.com/assets/images/events/13392_gallery_6b042ad6d3caf-medium.webp",
+      "category": "sports",
+      "ages": "",
+      "popularity_score": 20,
+      "rank_score": 53,
+      "rank_reasons": [],
+      "recurring": false,
+      "editor_pick": false
+    },
+    {
+      "id": "holly-springs-farmers-market",
+      "title": "Holly Springs Farmers Market",
+      "days": [],
+      "date": "2027-01-09",
+      "start": "9:00 AM",
+      "end": "12:00 PM",
+      "venue": "Holly Springs Cultural Center",
+      "city": "Holly Springs",
+      "cost": "",
+      "cost_condition": "",
+      "url": "https://www.hollyspringsnc.us/Calendar.aspx?EID=16542&month=1&year=2027&day=9&calType=0",
+      "source": "hollysprings",
+      "indoor": false,
+      "family_score": 64,
+      "why": "Stop by the Holly Springs Farmers Market to meet members of the Holly Springs Parks & Recreation team at Hunt Recreation Center!",
+      "tags": [
+        "farmers market",
+        "holiday",
+        "outdoor"
+      ],
+      "description": "It's a New Year! Welcome, 2027! Looking to kick off the new year with a little more activity? Stop by the Holly Springs Farmers Market to meet members of the Holly Springs Parks & Recreation team at Hunt Recreation Center! Have questions about fitness opportunities, Fitness Center Passes or youth sports programs? Our staff will be on hand to share information, answer questions and help you find the right opportunities for you and your family. Planning to get the kids involved in sports? Registration for resident Baseball/Softball and Soccer begins January 4! We hope to see you there!",
+      "image": "https://www.hollyspringsnc.gov/ImageRepository/Document?documentID=44135",
+      "category": "food",
+      "ages": "",
+      "popularity_score": 39,
+      "rank_score": 49,
+      "rank_reasons": [
+        "Close to Holly Springs"
+      ],
+      "recurring": true,
+      "editor_pick": false
+    },
+    {
       "id": "the-blue-angels-3d",
       "title": "The Blue Angels 3D",
       "days": [],
@@ -4341,38 +4380,6 @@
       "rank_score": 46,
       "rank_reasons": [],
       "recurring": false,
-      "editor_pick": false
-    },
-    {
-      "id": "holly-springs-farmers-market",
-      "title": "Holly Springs Farmers Market",
-      "days": [],
-      "date": "2027-01-09",
-      "start": "9:00 AM",
-      "end": "12:00 PM",
-      "venue": "Holly Springs Cultural Center",
-      "city": "Holly Springs",
-      "cost": "",
-      "cost_condition": "",
-      "url": "https://www.hollyspringsnc.us/Calendar.aspx?EID=16542&month=1&year=2027&day=9&calType=0",
-      "source": "hollysprings",
-      "indoor": false,
-      "family_score": 56,
-      "why": "Plan your visit by checking out what's coming to market below including vendors, produce, and events.",
-      "tags": [
-        "farmers market",
-        "outdoor"
-      ],
-      "description": "The Holly Springs Farmers Market is one of the area's few year-round markets! Farmers markets are essential to the livelihood of farmers and food producers. They offer an efficient way for residents to obtain a diversity of healthy foods while directly supporting the local economy. Plan your visit by checking out what's coming to market below including vendors, produce, and events.",
-      "image": "https://www.hollyspringsnc.gov/ImageRepository/Document?documentID=44135",
-      "category": "food",
-      "ages": "",
-      "popularity_score": 39,
-      "rank_score": 42,
-      "rank_reasons": [
-        "Close to Holly Springs"
-      ],
-      "recurring": true,
       "editor_pick": false
     },
     {
@@ -4719,7 +4726,7 @@
       "city": "Raleigh",
       "cost": "Free",
       "cost_condition": "",
-      "url": "https://ncartmuseum.org/event/public-tour-2/2027-01-09/",
+      "url": "https://ncartmuseum.org/event/public-tour-3/2027-01-09/",
       "source": "ncartmuseum",
       "indoor": true,
       "family_score": 74,
@@ -5051,7 +5058,7 @@
       "city": "Raleigh",
       "cost": "Free",
       "cost_condition": "",
-      "url": "https://ncartmuseum.org/event/public-tour-2/2027-01-10/",
+      "url": "https://ncartmuseum.org/event/public-tour-3/2027-01-10/",
       "source": "ncartmuseum",
       "indoor": true,
       "family_score": 74,
@@ -5109,6 +5116,39 @@
       ],
       "recurring": false,
       "editor_pick": true
+    },
+    {
+      "id": "cities-of-the-future-3d",
+      "title": "Cities of the Future 3D",
+      "days": [],
+      "date": "2027-01-15",
+      "start": "12:15 PM",
+      "end": "1:00 PM",
+      "venue": "Marbles Kids Museum",
+      "city": "Raleigh",
+      "cost": "",
+      "cost_condition": "",
+      "url": "https://marbleskidsmuseum.org/event/49375/",
+      "source": "marbles",
+      "indoor": true,
+      "family_score": 60,
+      "why": "Cities of the Future 3D invites you to discover the exciting innovations and engineering of the future.",
+      "tags": [
+        "3d",
+        "imax",
+        "imax documentary",
+        "indoor",
+        "movies"
+      ],
+      "description": "Cities of the Future 3D invites you to discover the exciting innovations and engineering of the future. View documentary showtimes and buy IMAX tickets.",
+      "image": "https://marbleskidsmuseum.org/app/uploads/2025/02/COTF_720x508.png",
+      "category": "shows",
+      "ages": "",
+      "popularity_score": 50,
+      "rank_score": 46,
+      "rank_reasons": [],
+      "recurring": false,
+      "editor_pick": false
     },
     {
       "id": "secrets-of-great-salt-lake",
@@ -5175,39 +5215,6 @@
       "rank_reasons": [
         "Animals"
       ],
-      "recurring": true,
-      "editor_pick": false
-    },
-    {
-      "id": "cities-of-the-future-3d",
-      "title": "Cities of the Future 3D",
-      "days": [],
-      "date": "2027-01-15",
-      "start": "12:15 PM",
-      "end": "1:00 PM",
-      "venue": "Marbles Kids Museum",
-      "city": "Raleigh",
-      "cost": "",
-      "cost_condition": "",
-      "url": "https://marbleskidsmuseum.org/event/49375/",
-      "source": "marbles",
-      "indoor": true,
-      "family_score": 60,
-      "why": "Cities of the Future 3D invites you to discover the exciting innovations and engineering of the future.",
-      "tags": [
-        "3d",
-        "imax",
-        "imax documentary",
-        "indoor",
-        "movies"
-      ],
-      "description": "Cities of the Future 3D invites you to discover the exciting innovations and engineering of the future. View documentary showtimes and buy IMAX tickets.",
-      "image": "https://marbleskidsmuseum.org/app/uploads/2025/02/COTF_720x508.png",
-      "category": "shows",
-      "ages": "",
-      "popularity_score": 50,
-      "rank_score": 40,
-      "rank_reasons": [],
       "recurring": true,
       "editor_pick": false
     },
@@ -5525,6 +5532,39 @@
       "editor_pick": true
     },
     {
+      "id": "holly-springs-farmers-market",
+      "title": "Holly Springs Farmers Market",
+      "days": [],
+      "date": "2027-01-16",
+      "start": "9:00 AM",
+      "end": "12:00 PM",
+      "venue": "Holly Springs Cultural Center",
+      "city": "Holly Springs",
+      "cost": "",
+      "cost_condition": "",
+      "url": "https://www.hollyspringsnc.us/Calendar.aspx?EID=16543&month=1&year=2027&day=16&calType=0",
+      "source": "hollysprings",
+      "indoor": false,
+      "family_score": 64,
+      "why": "Stop by the Holly Springs Farmers Market to meet members of the Holly Springs Parks & Recreation team at Hunt Recreation Center!",
+      "tags": [
+        "farmers market",
+        "holiday",
+        "outdoor"
+      ],
+      "description": "It's a New Year! Welcome, 2027! Looking to kick off the new year with a little more activity? Stop by the Holly Springs Farmers Market to meet members of the Holly Springs Parks & Recreation team at Hunt Recreation Center! Have questions about fitness opportunities, Fitness Center Passes or youth sports programs? Our staff will be on hand to share information, answer questions and help you find the right opportunities for you and your family. Planning to get the kids involved in sports? Registration for resident Baseball/Softball and Soccer begins January 4! We hope to see you there!",
+      "image": "https://www.hollyspringsnc.gov/ImageRepository/Document?documentID=44135",
+      "category": "food",
+      "ages": "",
+      "popularity_score": 39,
+      "rank_score": 49,
+      "rank_reasons": [
+        "Close to Holly Springs"
+      ],
+      "recurring": true,
+      "editor_pick": false
+    },
+    {
       "id": "the-blue-angels-3d",
       "title": "The Blue Angels 3D",
       "days": [],
@@ -5555,38 +5595,6 @@
       "rank_score": 46,
       "rank_reasons": [],
       "recurring": false,
-      "editor_pick": false
-    },
-    {
-      "id": "holly-springs-farmers-market",
-      "title": "Holly Springs Farmers Market",
-      "days": [],
-      "date": "2027-01-16",
-      "start": "9:00 AM",
-      "end": "12:00 PM",
-      "venue": "Holly Springs Cultural Center",
-      "city": "Holly Springs",
-      "cost": "",
-      "cost_condition": "",
-      "url": "https://www.hollyspringsnc.us/Calendar.aspx?EID=16543&month=1&year=2027&day=16&calType=0",
-      "source": "hollysprings",
-      "indoor": false,
-      "family_score": 56,
-      "why": "Plan your visit by checking out what's coming to market below including vendors, produce, and events.",
-      "tags": [
-        "farmers market",
-        "outdoor"
-      ],
-      "description": "The Holly Springs Farmers Market is one of the area's few year-round markets! Farmers markets are essential to the livelihood of farmers and food producers. They offer an efficient way for residents to obtain a diversity of healthy foods while directly supporting the local economy. Plan your visit by checking out what's coming to market below including vendors, produce, and events.",
-      "image": "https://www.hollyspringsnc.gov/ImageRepository/Document?documentID=44135",
-      "category": "food",
-      "ages": "",
-      "popularity_score": 39,
-      "rank_score": 42,
-      "rank_reasons": [
-        "Close to Holly Springs"
-      ],
-      "recurring": true,
       "editor_pick": false
     },
     {
@@ -5793,7 +5801,7 @@
       "city": "Raleigh",
       "cost": "Free",
       "cost_condition": "",
-      "url": "https://ncartmuseum.org/event/public-tour-2/2027-01-16/",
+      "url": "https://ncartmuseum.org/event/public-tour-3/2027-01-16/",
       "source": "ncartmuseum",
       "indoor": true,
       "family_score": 74,
@@ -5827,7 +5835,7 @@
       "cost": "$15 online; $20 at door",
       "cost_condition": "Free for children under 7 and seniors 70+",
       "url": "http://vietraleigh.org/tet.html",
-      "source": "raleighparent",
+      "source": "curated",
       "indoor": true,
       "family_score": 83,
       "why": "A lively, indoor Tet celebration with lion dances and food; admission is $15 online or $20 at the door, and children under 7 get in free.",
@@ -5842,8 +5850,8 @@
       "image": "https://assets.simpleviewinc.com/sv-raleigh/image/fetch/c_limit,h_1200,q_75,w_1200/https://assets.simpleviewinc.com/simpleview/image/upload/crm/raleigh/Tet_F853DA38-B816-4C9A-94C674C6A8652150_f8543a4f-920a-ed67-065a4b9258ea7b56.png",
       "category": "festivals",
       "ages": "",
-      "popularity_score": 70,
-      "rank_score": 87,
+      "popularity_score": 58,
+      "rank_score": 86,
       "rank_reasons": [
         "One weekend only"
       ],
@@ -6192,7 +6200,7 @@
       "city": "Raleigh",
       "cost": "Free",
       "cost_condition": "",
-      "url": "https://ncartmuseum.org/event/public-tour-2/2027-01-17/",
+      "url": "https://ncartmuseum.org/event/public-tour-3/2027-01-17/",
       "source": "ncartmuseum",
       "indoor": true,
       "family_score": 74,
@@ -6608,6 +6616,39 @@
       "editor_pick": true
     },
     {
+      "id": "holly-springs-farmers-market",
+      "title": "Holly Springs Farmers Market",
+      "days": [],
+      "date": "2027-01-23",
+      "start": "9:00 AM",
+      "end": "12:00 PM",
+      "venue": "Holly Springs Cultural Center",
+      "city": "Holly Springs",
+      "cost": "",
+      "cost_condition": "",
+      "url": "https://www.hollyspringsnc.us/Calendar.aspx?EID=16544&month=1&year=2027&day=23&calType=0",
+      "source": "hollysprings",
+      "indoor": false,
+      "family_score": 64,
+      "why": "Stop by the Holly Springs Farmers Market to meet members of the Holly Springs Parks & Recreation team at Hunt Recreation Center!",
+      "tags": [
+        "farmers market",
+        "holiday",
+        "outdoor"
+      ],
+      "description": "It's a New Year! Welcome, 2027! Looking to kick off the new year with a little more activity? Stop by the Holly Springs Farmers Market to meet members of the Holly Springs Parks & Recreation team at Hunt Recreation Center! Have questions about fitness opportunities, Fitness Center Passes or youth sports programs? Our staff will be on hand to share information, answer questions and help you find the right opportunities for you and your family. Planning to get the kids involved in sports? Registration for resident Baseball/Softball and Soccer begins January 4! We hope to see you there!",
+      "image": "https://www.hollyspringsnc.gov/ImageRepository/Document?documentID=44135",
+      "category": "food",
+      "ages": "",
+      "popularity_score": 39,
+      "rank_score": 49,
+      "rank_reasons": [
+        "Close to Holly Springs"
+      ],
+      "recurring": true,
+      "editor_pick": false
+    },
+    {
       "id": "chamber-pops-2027",
       "title": "Chamber Pops 2027",
       "days": [],
@@ -6636,38 +6677,6 @@
       "rank_score": 44,
       "rank_reasons": [],
       "recurring": false,
-      "editor_pick": false
-    },
-    {
-      "id": "holly-springs-farmers-market",
-      "title": "Holly Springs Farmers Market",
-      "days": [],
-      "date": "2027-01-23",
-      "start": "9:00 AM",
-      "end": "12:00 PM",
-      "venue": "Holly Springs Cultural Center",
-      "city": "Holly Springs",
-      "cost": "",
-      "cost_condition": "",
-      "url": "https://www.hollyspringsnc.us/Calendar.aspx?EID=16544&month=1&year=2027&day=23&calType=0",
-      "source": "hollysprings",
-      "indoor": false,
-      "family_score": 56,
-      "why": "Plan your visit by checking out what's coming to market below including vendors, produce, and events.",
-      "tags": [
-        "farmers market",
-        "outdoor"
-      ],
-      "description": "The Holly Springs Farmers Market is one of the area's few year-round markets! Farmers markets are essential to the livelihood of farmers and food producers. They offer an efficient way for residents to obtain a diversity of healthy foods while directly supporting the local economy. Plan your visit by checking out what's coming to market below including vendors, produce, and events.",
-      "image": "https://www.hollyspringsnc.gov/ImageRepository/Document?documentID=44135",
-      "category": "food",
-      "ages": "",
-      "popularity_score": 39,
-      "rank_score": 42,
-      "rank_reasons": [
-        "Close to Holly Springs"
-      ],
-      "recurring": true,
       "editor_pick": false
     },
     {
@@ -6839,7 +6848,7 @@
       "city": "Raleigh",
       "cost": "Free",
       "cost_condition": "",
-      "url": "https://ncartmuseum.org/event/public-tour-2/2027-01-23/",
+      "url": "https://ncartmuseum.org/event/public-tour-3/2027-01-23/",
       "source": "ncartmuseum",
       "indoor": true,
       "family_score": 74,
@@ -7068,7 +7077,7 @@
       "city": "Raleigh",
       "cost": "Free",
       "cost_condition": "",
-      "url": "https://ncartmuseum.org/event/public-tour-2/2027-01-24/",
+      "url": "https://ncartmuseum.org/event/public-tour-3/2027-01-24/",
       "source": "ncartmuseum",
       "indoor": true,
       "family_score": 74,
@@ -7358,6 +7367,39 @@
       "editor_pick": true
     },
     {
+      "id": "holly-springs-farmers-market",
+      "title": "Holly Springs Farmers Market",
+      "days": [],
+      "date": "2027-01-30",
+      "start": "9:00 AM",
+      "end": "12:00 PM",
+      "venue": "Holly Springs Cultural Center",
+      "city": "Holly Springs",
+      "cost": "",
+      "cost_condition": "",
+      "url": "https://www.hollyspringsnc.us/Calendar.aspx?EID=16545&month=1&year=2027&day=30&calType=0",
+      "source": "hollysprings",
+      "indoor": false,
+      "family_score": 64,
+      "why": "Stop by the Holly Springs Farmers Market to meet members of the Holly Springs Parks & Recreation team at Hunt Recreation Center!",
+      "tags": [
+        "farmers market",
+        "holiday",
+        "outdoor"
+      ],
+      "description": "It's a New Year! Welcome, 2027! Looking to kick off the new year with a little more activity? Stop by the Holly Springs Farmers Market to meet members of the Holly Springs Parks & Recreation team at Hunt Recreation Center! Have questions about fitness opportunities, Fitness Center Passes or youth sports programs? Our staff will be on hand to share information, answer questions and help you find the right opportunities for you and your family. Planning to get the kids involved in sports? Registration for resident Baseball/Softball and Soccer begins January 4! We hope to see you there!",
+      "image": "https://www.hollyspringsnc.gov/ImageRepository/Document?documentID=44135",
+      "category": "food",
+      "ages": "",
+      "popularity_score": 39,
+      "rank_score": 49,
+      "rank_reasons": [
+        "Close to Holly Springs"
+      ],
+      "recurring": true,
+      "editor_pick": false
+    },
+    {
       "id": "living-in-color-opening-reception",
       "title": "Living In Color Opening Reception",
       "days": [],
@@ -7420,38 +7462,6 @@
         "One weekend only"
       ],
       "recurring": false,
-      "editor_pick": false
-    },
-    {
-      "id": "holly-springs-farmers-market",
-      "title": "Holly Springs Farmers Market",
-      "days": [],
-      "date": "2027-01-30",
-      "start": "9:00 AM",
-      "end": "12:00 PM",
-      "venue": "Holly Springs Cultural Center",
-      "city": "Holly Springs",
-      "cost": "",
-      "cost_condition": "",
-      "url": "https://www.hollyspringsnc.us/Calendar.aspx?EID=16545&month=1&year=2027&day=30&calType=0",
-      "source": "hollysprings",
-      "indoor": false,
-      "family_score": 56,
-      "why": "Plan your visit by checking out what's coming to market below including vendors, produce, and events.",
-      "tags": [
-        "farmers market",
-        "outdoor"
-      ],
-      "description": "The Holly Springs Farmers Market is one of the area's few year-round markets! Farmers markets are essential to the livelihood of farmers and food producers. They offer an efficient way for residents to obtain a diversity of healthy foods while directly supporting the local economy. Plan your visit by checking out what's coming to market below including vendors, produce, and events.",
-      "image": "https://www.hollyspringsnc.gov/ImageRepository/Document?documentID=44135",
-      "category": "food",
-      "ages": "",
-      "popularity_score": 39,
-      "rank_score": 42,
-      "rank_reasons": [
-        "Close to Holly Springs"
-      ],
-      "recurring": true,
       "editor_pick": false
     },
     {
@@ -7623,7 +7633,7 @@
       "city": "Raleigh",
       "cost": "Free",
       "cost_condition": "",
-      "url": "https://ncartmuseum.org/event/public-tour-2/2027-01-30/",
+      "url": "https://ncartmuseum.org/event/public-tour-3/2027-01-30/",
       "source": "ncartmuseum",
       "indoor": true,
       "family_score": 74,
@@ -7817,7 +7827,7 @@
       "city": "Raleigh",
       "cost": "Free",
       "cost_condition": "",
-      "url": "https://ncartmuseum.org/event/public-tour-2/2027-01-31/",
+      "url": "https://ncartmuseum.org/event/public-tour-3/2027-01-31/",
       "source": "ncartmuseum",
       "indoor": true,
       "family_score": 74,
@@ -8078,6 +8088,42 @@
       "editor_pick": true
     },
     {
+      "id": "krispy-kreme-challenge",
+      "title": "Krispy Kreme Challenge",
+      "days": [],
+      "date": "2027-02-06",
+      "start": "6:30 AM",
+      "end": "11:30 AM",
+      "venue": "NCSU Memorial Belltower",
+      "city": "Raleigh",
+      "cost": "Free to spectators. Register using the Krispy Kreme Website",
+      "cost_condition": "",
+      "url": "https://raleighparent.com/event/krispy-kreme-challenge-on-feb-6-2027/",
+      "source": "raleighparent",
+      "indoor": false,
+      "family_score": 83,
+      "why": "The Krispy Kreme Challenge is a unique athletic event requiring participants to run five miles and consume one dozen doughnuts in under one hour.",
+      "tags": [
+        "annual events",
+        "family",
+        "free",
+        "nature & outdoor",
+        "outdoor",
+        "sports"
+      ],
+      "description": "The Krispy Kreme Challenge is a unique athletic event requiring participants to run five miles and consume one dozen doughnuts in under one hour. This tradition serves as a significant fundraiser for the North Carolina Childrens Hospital, supporting essential patient care and medical facilities at the hospital. Started as a student challenge, it is now a celebrated campus staple. Runners start at the North Carolina State University Memorial Belltower in Raleigh. The course covers 2.5 miles of historic city streets leading to the local Krispy Kreme shop.",
+      "image": "https://raleighparent.com/assets/images/events/14109_gallery_6b33a1298d024-medium.webp",
+      "category": "sports",
+      "ages": "Kids",
+      "popularity_score": 24,
+      "rank_score": 65,
+      "rank_reasons": [
+        "Free"
+      ],
+      "recurring": false,
+      "editor_pick": false
+    },
+    {
       "id": "magic-tree-house-space-mission",
       "title": "Magic Tree House Space Mission at Morehead Planetarium",
       "days": [],
@@ -8168,18 +8214,19 @@
       "url": "https://www.hollyspringsnc.us/Calendar.aspx?EID=16546&month=2&year=2027&day=6&calType=0",
       "source": "hollysprings",
       "indoor": false,
-      "family_score": 56,
-      "why": "Plan your visit by checking out what's coming to market below including vendors, produce, and events.",
+      "family_score": 64,
+      "why": "Stop by the Holly Springs Farmers Market to meet members of the Holly Springs Parks & Recreation team at Hunt Recreation Center!",
       "tags": [
         "farmers market",
+        "holiday",
         "outdoor"
       ],
-      "description": "The Holly Springs Farmers Market is one of the area's few year-round markets! Farmers markets are essential to the livelihood of farmers and food producers. They offer an efficient way for residents to obtain a diversity of healthy foods while directly supporting the local economy. Plan your visit by checking out what's coming to market below including vendors, produce, and events.",
+      "description": "It's a New Year! Welcome, 2027! Looking to kick off the new year with a little more activity? Stop by the Holly Springs Farmers Market to meet members of the Holly Springs Parks & Recreation team at Hunt Recreation Center! Have questions about fitness opportunities, Fitness Center Passes or youth sports programs? Our staff will be on hand to share information, answer questions and help you find the right opportunities for you and your family. Planning to get the kids involved in sports? Registration for resident Baseball/Softball and Soccer begins January 4! We hope to see you there!",
       "image": "https://www.hollyspringsnc.gov/ImageRepository/Document?documentID=44135",
       "category": "food",
       "ages": "",
       "popularity_score": 39,
-      "rank_score": 42,
+      "rank_score": 49,
       "rank_reasons": [
         "Close to Holly Springs"
       ],
@@ -8355,7 +8402,7 @@
       "city": "Raleigh",
       "cost": "Free",
       "cost_condition": "",
-      "url": "https://ncartmuseum.org/event/public-tour-2/2027-02-06/",
+      "url": "https://ncartmuseum.org/event/public-tour-3/2027-02-06/",
       "source": "ncartmuseum",
       "indoor": true,
       "family_score": 74,
@@ -8583,7 +8630,7 @@
       "city": "Raleigh",
       "cost": "Free",
       "cost_condition": "",
-      "url": "https://ncartmuseum.org/event/public-tour-2/2027-02-07/",
+      "url": "https://ncartmuseum.org/event/public-tour-3/2027-02-07/",
       "source": "ncartmuseum",
       "indoor": true,
       "family_score": 74,
@@ -8916,6 +8963,39 @@
       "editor_pick": true
     },
     {
+      "id": "holly-springs-farmers-market",
+      "title": "Holly Springs Farmers Market",
+      "days": [],
+      "date": "2027-02-13",
+      "start": "9:00 AM",
+      "end": "12:00 PM",
+      "venue": "Holly Springs Cultural Center",
+      "city": "Holly Springs",
+      "cost": "",
+      "cost_condition": "",
+      "url": "https://www.hollyspringsnc.us/Calendar.aspx?EID=16547&month=2&year=2027&day=13&calType=0",
+      "source": "hollysprings",
+      "indoor": false,
+      "family_score": 64,
+      "why": "Stop by the Holly Springs Farmers Market to meet members of the Holly Springs Parks & Recreation team at Hunt Recreation Center!",
+      "tags": [
+        "farmers market",
+        "holiday",
+        "outdoor"
+      ],
+      "description": "It's a New Year! Welcome, 2027! Looking to kick off the new year with a little more activity? Stop by the Holly Springs Farmers Market to meet members of the Holly Springs Parks & Recreation team at Hunt Recreation Center! Have questions about fitness opportunities, Fitness Center Passes or youth sports programs? Our staff will be on hand to share information, answer questions and help you find the right opportunities for you and your family. Planning to get the kids involved in sports? Registration for resident Baseball/Softball and Soccer begins January 4! We hope to see you there!",
+      "image": "https://www.hollyspringsnc.gov/ImageRepository/Document?documentID=44135",
+      "category": "food",
+      "ages": "",
+      "popularity_score": 39,
+      "rank_score": 49,
+      "rank_reasons": [
+        "Close to Holly Springs"
+      ],
+      "recurring": true,
+      "editor_pick": false
+    },
+    {
       "id": "north-carolina-symphony-dancing-in-the-street-the-music-of-m",
       "title": "North Carolina Symphony - Dancing in the Street: The Music Of Motown",
       "days": [],
@@ -8960,38 +9040,6 @@
       ]
     },
     {
-      "id": "holly-springs-farmers-market",
-      "title": "Holly Springs Farmers Market",
-      "days": [],
-      "date": "2027-02-13",
-      "start": "9:00 AM",
-      "end": "12:00 PM",
-      "venue": "Holly Springs Cultural Center",
-      "city": "Holly Springs",
-      "cost": "",
-      "cost_condition": "",
-      "url": "https://www.hollyspringsnc.us/Calendar.aspx?EID=16547&month=2&year=2027&day=13&calType=0",
-      "source": "hollysprings",
-      "indoor": false,
-      "family_score": 56,
-      "why": "Plan your visit by checking out what's coming to market below including vendors, produce, and events.",
-      "tags": [
-        "farmers market",
-        "outdoor"
-      ],
-      "description": "The Holly Springs Farmers Market is one of the area's few year-round markets! Farmers markets are essential to the livelihood of farmers and food producers. They offer an efficient way for residents to obtain a diversity of healthy foods while directly supporting the local economy. Plan your visit by checking out what's coming to market below including vendors, produce, and events.",
-      "image": "https://www.hollyspringsnc.gov/ImageRepository/Document?documentID=44135",
-      "category": "food",
-      "ages": "",
-      "popularity_score": 39,
-      "rank_score": 42,
-      "rank_reasons": [
-        "Close to Holly Springs"
-      ],
-      "recurring": true,
-      "editor_pick": false
-    },
-    {
       "id": "birding-with-wake-audubon-society",
       "title": "Birding with Wake Audubon Society",
       "days": [],
@@ -9021,6 +9069,49 @@
       ],
       "recurring": true,
       "editor_pick": false
+    },
+    {
+      "id": "notes-on-view-gail-ann-schroeder",
+      "title": "Notes on View: Gail Ann Schroeder",
+      "days": [],
+      "date": "2027-02-13",
+      "start": "11:00 AM",
+      "end": "12:00 PM",
+      "venue": "West Building",
+      "city": "Raleigh",
+      "cost": "",
+      "cost_condition": "",
+      "url": "https://ncartmuseum.org/event/notes-on-view-gail-ann-schroeder/",
+      "source": "ncartmuseum",
+      "indoor": true,
+      "family_score": 70,
+      "why": "Featuring musician Gail Ann Schroeder, this program invites visitors to experience live music alongside works from the Museum’s collection.",
+      "tags": [
+        "indoor",
+        "music",
+        "performances & concerts"
+      ],
+      "description": "Featuring musician Gail Ann Schroeder, this program invites visitors to experience live music alongside works from the Museum’s collection. Through an intimate gallery performance, audiences can consider the connections between musical interpretation, artistic inspiration, and the visual world. This is a free event in the gallery. Seating is available but limited to first come, first served. About the performer Gail Ann Schroeder is an accomplished viola da gamba performer and educator specializing in Renaissance and early music.",
+      "image": "https://ncartmuseum.org/wp-content/uploads/2026/11/Notes-on-View-Gail-Ann-Schroeder.png",
+      "category": "shows",
+      "ages": "",
+      "popularity_score": 28,
+      "rank_score": 41,
+      "rank_reasons": [],
+      "recurring": false,
+      "editor_pick": false,
+      "showtimes": [
+        {
+          "start": "11:00 AM",
+          "end": "12:00 PM",
+          "url": "https://ncartmuseum.org/event/notes-on-view-gail-ann-schroeder/"
+        },
+        {
+          "start": "2:00 PM",
+          "end": "3:00 PM",
+          "url": "https://ncartmuseum.org/event/notes-on-view-gail-ann-schroeder-2/"
+        }
+      ]
     },
     {
       "id": "art-on-the-dot",
@@ -9055,49 +9146,6 @@
       ],
       "recurring": true,
       "editor_pick": false
-    },
-    {
-      "id": "notes-on-view-gail-ann-schroeder",
-      "title": "Notes on View: Gail Ann Schroeder",
-      "days": [],
-      "date": "2027-02-13",
-      "start": "11:00 AM",
-      "end": "12:00 PM",
-      "venue": "West Building",
-      "city": "Raleigh",
-      "cost": "",
-      "cost_condition": "",
-      "url": "https://ncartmuseum.org/event/notes-on-view-gail-ann-schroeder/",
-      "source": "ncartmuseum",
-      "indoor": true,
-      "family_score": 69,
-      "why": "Join violinist Katie Glumac for a captivating performance as she brings soulful melodies, heartfelt expression, and emotional depth to the galleries through her powerful and authentic artistry.",
-      "tags": [
-        "indoor",
-        "music",
-        "performances & concerts"
-      ],
-      "description": "Join violinist Katie Glumac for a captivating performance as she brings soulful melodies, heartfelt expression, and emotional depth to the galleries through her powerful and authentic artistry. This is a free event in the gallery. Seating is available but limited to first come, first served. About the performer Violinist Katie Glumac is renowned for her soulful sound. She captivates audiences with her ability to infuse deep emotion and authenticity into her music. Her playing is transformative, taking the audience on a journey to experience the story behind the music’s lines.",
-      "image": "https://ncartmuseum.org/wp-content/uploads/2026/11/Notes-on-View-Gail-Ann-Schroeder.png",
-      "category": "shows",
-      "ages": "",
-      "popularity_score": 28,
-      "rank_score": 39,
-      "rank_reasons": [],
-      "recurring": false,
-      "editor_pick": false,
-      "showtimes": [
-        {
-          "start": "11:00 AM",
-          "end": "12:00 PM",
-          "url": "https://ncartmuseum.org/event/notes-on-view-gail-ann-schroeder/"
-        },
-        {
-          "start": "2:00 PM",
-          "end": "3:00 PM",
-          "url": "https://ncartmuseum.org/event/notes-on-view-gail-ann-schroeder-2/"
-        }
-      ]
     },
     {
       "id": "carolina-skies-valentine-edition",
@@ -9278,7 +9326,7 @@
       "city": "Raleigh",
       "cost": "Free",
       "cost_condition": "",
-      "url": "https://ncartmuseum.org/event/public-tour-2/2027-02-13/",
+      "url": "https://ncartmuseum.org/event/public-tour-3/2027-02-13/",
       "source": "ncartmuseum",
       "indoor": true,
       "family_score": 74,
@@ -9473,7 +9521,7 @@
       "city": "Raleigh",
       "cost": "Free",
       "cost_condition": "",
-      "url": "https://ncartmuseum.org/event/public-tour-2/2027-02-14/",
+      "url": "https://ncartmuseum.org/event/public-tour-3/2027-02-14/",
       "source": "ncartmuseum",
       "indoor": true,
       "family_score": 74,
@@ -9857,18 +9905,19 @@
       "url": "https://www.hollyspringsnc.us/Calendar.aspx?EID=16548&month=2&year=2027&day=20&calType=0",
       "source": "hollysprings",
       "indoor": false,
-      "family_score": 56,
-      "why": "Plan your visit by checking out what's coming to market below including vendors, produce, and events.",
+      "family_score": 64,
+      "why": "Stop by the Holly Springs Farmers Market to meet members of the Holly Springs Parks & Recreation team at Hunt Recreation Center!",
       "tags": [
         "farmers market",
+        "holiday",
         "outdoor"
       ],
-      "description": "The Holly Springs Farmers Market is one of the area's few year-round markets! Farmers markets are essential to the livelihood of farmers and food producers. They offer an efficient way for residents to obtain a diversity of healthy foods while directly supporting the local economy. Plan your visit by checking out what's coming to market below including vendors, produce, and events.",
+      "description": "It's a New Year! Welcome, 2027! Looking to kick off the new year with a little more activity? Stop by the Holly Springs Farmers Market to meet members of the Holly Springs Parks & Recreation team at Hunt Recreation Center! Have questions about fitness opportunities, Fitness Center Passes or youth sports programs? Our staff will be on hand to share information, answer questions and help you find the right opportunities for you and your family. Planning to get the kids involved in sports? Registration for resident Baseball/Softball and Soccer begins January 4! We hope to see you there!",
       "image": "https://www.hollyspringsnc.gov/ImageRepository/Document?documentID=44135",
       "category": "food",
       "ages": "",
       "popularity_score": 39,
-      "rank_score": 42,
+      "rank_score": 49,
       "rank_reasons": [
         "Close to Holly Springs"
       ],
@@ -9920,7 +9969,7 @@
       "city": "Raleigh",
       "cost": "Free",
       "cost_condition": "",
-      "url": "https://ncartmuseum.org/event/public-tour-2/2027-02-20/",
+      "url": "https://ncartmuseum.org/event/public-tour-3/2027-02-20/",
       "source": "ncartmuseum",
       "indoor": true,
       "family_score": 74,
@@ -10105,7 +10154,7 @@
       "city": "Raleigh",
       "cost": "Free",
       "cost_condition": "",
-      "url": "https://ncartmuseum.org/event/public-tour-2/2027-02-21/",
+      "url": "https://ncartmuseum.org/event/public-tour-3/2027-02-21/",
       "source": "ncartmuseum",
       "indoor": true,
       "family_score": 74,
@@ -10373,18 +10422,19 @@
       "url": "https://www.hollyspringsnc.us/Calendar.aspx?EID=16549&month=2&year=2027&day=27&calType=0",
       "source": "hollysprings",
       "indoor": false,
-      "family_score": 56,
-      "why": "Plan your visit by checking out what's coming to market below including vendors, produce, and events.",
+      "family_score": 64,
+      "why": "Stop by the Holly Springs Farmers Market to meet members of the Holly Springs Parks & Recreation team at Hunt Recreation Center!",
       "tags": [
         "farmers market",
+        "holiday",
         "outdoor"
       ],
-      "description": "The Holly Springs Farmers Market is one of the area's few year-round markets! Farmers markets are essential to the livelihood of farmers and food producers. They offer an efficient way for residents to obtain a diversity of healthy foods while directly supporting the local economy. Plan your visit by checking out what's coming to market below including vendors, produce, and events.",
+      "description": "It's a New Year! Welcome, 2027! Looking to kick off the new year with a little more activity? Stop by the Holly Springs Farmers Market to meet members of the Holly Springs Parks & Recreation team at Hunt Recreation Center! Have questions about fitness opportunities, Fitness Center Passes or youth sports programs? Our staff will be on hand to share information, answer questions and help you find the right opportunities for you and your family. Planning to get the kids involved in sports? Registration for resident Baseball/Softball and Soccer begins January 4! We hope to see you there!",
       "image": "https://www.hollyspringsnc.gov/ImageRepository/Document?documentID=44135",
       "category": "food",
       "ages": "",
       "popularity_score": 39,
-      "rank_score": 42,
+      "rank_score": 49,
       "rank_reasons": [
         "Close to Holly Springs"
       ],
@@ -10560,7 +10610,7 @@
       "city": "Raleigh",
       "cost": "Free",
       "cost_condition": "",
-      "url": "https://ncartmuseum.org/event/public-tour-2/2027-02-27/",
+      "url": "https://ncartmuseum.org/event/public-tour-3/2027-02-27/",
       "source": "ncartmuseum",
       "indoor": true,
       "family_score": 74,
@@ -10596,18 +10646,18 @@
       "url": "https://ncartmuseum.org/event/museum-member-meetup-and-tour-3/",
       "source": "ncartmuseum",
       "indoor": true,
-      "family_score": 68,
-      "why": "Sunday, Feb 28, 2027 1:00 PM – 3:00 PM West Building Members Free Mix and mingle with your membership team and fellow Museum members on a tour of the People’s Collection.",
+      "family_score": 64,
+      "why": "",
       "tags": [
         "indoor",
         "museum"
       ],
-      "description": "Sunday, Feb 28, 2027 1:00 PM – 3:00 PM West Building Members Free Mix and mingle with your membership team and fellow Museum members on a tour of the People’s Collection. After the program enjoy a social hour at NCMA Café using your member discount. This event is for members only. Join today or login to your account to access tickets. If you need assistance, please contact the Membership team at membership@ncartmuseum.org or call (919) 664-6754. Tickets",
+      "description": "",
       "image": "https://ncartmuseum.org/wp-content/uploads/2026/04/Bougereau_loan_gallery.jpg",
       "category": "museums",
       "ages": "",
       "popularity_score": 26,
-      "rank_score": 48,
+      "rank_score": 44,
       "rank_reasons": [],
       "recurring": false,
       "editor_pick": false
@@ -10750,7 +10800,7 @@
       "city": "Raleigh",
       "cost": "Free",
       "cost_condition": "",
-      "url": "https://ncartmuseum.org/event/public-tour-2/2027-02-28/",
+      "url": "https://ncartmuseum.org/event/public-tour-3/2027-02-28/",
       "source": "ncartmuseum",
       "indoor": true,
       "family_score": 74,
@@ -10786,18 +10836,19 @@
       "url": "https://www.hollyspringsnc.us/Calendar.aspx?EID=16550&month=3&year=2027&day=6&calType=0",
       "source": "hollysprings",
       "indoor": false,
-      "family_score": 56,
-      "why": "Plan your visit by checking out what's coming to market below including vendors, produce, and events.",
+      "family_score": 64,
+      "why": "Stop by the Holly Springs Farmers Market to meet members of the Holly Springs Parks & Recreation team at Hunt Recreation Center!",
       "tags": [
         "farmers market",
+        "holiday",
         "outdoor"
       ],
-      "description": "The Holly Springs Farmers Market is one of the area's few year-round markets! Farmers markets are essential to the livelihood of farmers and food producers. They offer an efficient way for residents to obtain a diversity of healthy foods while directly supporting the local economy. Plan your visit by checking out what's coming to market below including vendors, produce, and events.",
+      "description": "It's a New Year! Welcome, 2027! Looking to kick off the new year with a little more activity? Stop by the Holly Springs Farmers Market to meet members of the Holly Springs Parks & Recreation team at Hunt Recreation Center! Have questions about fitness opportunities, Fitness Center Passes or youth sports programs? Our staff will be on hand to share information, answer questions and help you find the right opportunities for you and your family. Planning to get the kids involved in sports? Registration for resident Baseball/Softball and Soccer begins January 4! We hope to see you there!",
       "image": "https://www.hollyspringsnc.gov/ImageRepository/Document?documentID=44135",
       "category": "food",
       "ages": "",
       "popularity_score": 39,
-      "rank_score": 42,
+      "rank_score": 49,
       "rank_reasons": [
         "Close to Holly Springs"
       ],
@@ -10849,7 +10900,7 @@
       "city": "Raleigh",
       "cost": "Free",
       "cost_condition": "",
-      "url": "https://ncartmuseum.org/event/public-tour-2/2027-03-06/",
+      "url": "https://ncartmuseum.org/event/public-tour-3/2027-03-06/",
       "source": "ncartmuseum",
       "indoor": true,
       "family_score": 74,
@@ -10948,7 +10999,7 @@
       "city": "Raleigh",
       "cost": "Free",
       "cost_condition": "",
-      "url": "https://ncartmuseum.org/event/public-tour-2/2027-03-07/",
+      "url": "https://ncartmuseum.org/event/public-tour-3/2027-03-07/",
       "source": "ncartmuseum",
       "indoor": true,
       "family_score": 74,
@@ -11078,6 +11129,41 @@
       "editor_pick": true
     },
     {
+      "id": "tedx-raleigh-play-at-marbles-museum-free-admission-spend-an-",
+      "title": "TEDX Raleigh PLAY at Marbles Museum! Free Admission.Spend an afternoon discovering, creating, and making memories! Marbles Museum - Venture Hall",
+      "days": [],
+      "date": "2027-03-13",
+      "start": "1:00 PM",
+      "end": "4:00 PM",
+      "venue": "Marbles IMAX 201 E Hargett St., Raleigh, NC 27601",
+      "city": "Raleigh",
+      "cost": "FREE ADMISSION TO VENTURE HALL ONLY. REGULAR MARBLES MUSUEM TICKETS NEED TO BE PURCHASED AT MARBLES MUSEUM",
+      "cost_condition": "",
+      "url": "https://raleighparent.com/event/tedx-raleigh-play-at-marbles-museum-free-admissionspend-an-afternoon-discovering-creating-and-making-memories-on-mar-13-2027/",
+      "source": "raleighparent",
+      "indoor": true,
+      "family_score": 88,
+      "why": "Join us for TEDx Raleigh PLAY, in collaboration with Marbles Kids Museum, for an afternoon of hands-on discovery.",
+      "tags": [
+        "family",
+        "free",
+        "indoor",
+        "museum"
+      ],
+      "description": "TEDX Raleigh PLAY at Marbles Museum! Free Admission to Venture Hall! Spend an afternoon discovering, creating, and making memories! ONLY EVENT LIKE THIS YOU WILL FIND IN RALEIGH! Spend an afternoon discovering, creating, and making memories with your child. When was the last time you and your child tried something new together? Join us for TEDx Raleigh PLAY, in collaboration with Marbles Kids Museum, for an afternoon of hands-on discovery. Build something, test an idea, and see what happens when you let your child lead the way. From 1–1:30 p.m., the kids take the stage for Kid TEDx Raleigh!",
+      "image": "https://raleighparent.com/assets/images/events/14114_gallery_6b33b08c9a4a2-medium.webp",
+      "category": "museums",
+      "ages": "",
+      "popularity_score": 30,
+      "rank_score": 68,
+      "rank_reasons": [
+        "Free",
+        "Hands-on"
+      ],
+      "recurring": false,
+      "editor_pick": false
+    },
+    {
       "id": "holly-springs-farmers-market",
       "title": "Holly Springs Farmers Market",
       "days": [],
@@ -11091,18 +11177,19 @@
       "url": "https://www.hollyspringsnc.us/Calendar.aspx?EID=16551&month=3&year=2027&day=13&calType=0",
       "source": "hollysprings",
       "indoor": false,
-      "family_score": 56,
-      "why": "Plan your visit by checking out what's coming to market below including vendors, produce, and events.",
+      "family_score": 64,
+      "why": "Stop by the Holly Springs Farmers Market to meet members of the Holly Springs Parks & Recreation team at Hunt Recreation Center!",
       "tags": [
         "farmers market",
+        "holiday",
         "outdoor"
       ],
-      "description": "The Holly Springs Farmers Market is one of the area's few year-round markets! Farmers markets are essential to the livelihood of farmers and food producers. They offer an efficient way for residents to obtain a diversity of healthy foods while directly supporting the local economy. Plan your visit by checking out what's coming to market below including vendors, produce, and events.",
+      "description": "It's a New Year! Welcome, 2027! Looking to kick off the new year with a little more activity? Stop by the Holly Springs Farmers Market to meet members of the Holly Springs Parks & Recreation team at Hunt Recreation Center! Have questions about fitness opportunities, Fitness Center Passes or youth sports programs? Our staff will be on hand to share information, answer questions and help you find the right opportunities for you and your family. Planning to get the kids involved in sports? Registration for resident Baseball/Softball and Soccer begins January 4! We hope to see you there!",
       "image": "https://www.hollyspringsnc.gov/ImageRepository/Document?documentID=44135",
       "category": "food",
       "ages": "",
       "popularity_score": 39,
-      "rank_score": 42,
+      "rank_score": 49,
       "rank_reasons": [
         "Close to Holly Springs"
       ],
@@ -11185,7 +11272,7 @@
       "city": "Raleigh",
       "cost": "Free",
       "cost_condition": "",
-      "url": "https://ncartmuseum.org/event/public-tour-2/2027-03-13/",
+      "url": "https://ncartmuseum.org/event/public-tour-3/2027-03-13/",
       "source": "ncartmuseum",
       "indoor": true,
       "family_score": 74,
@@ -11252,7 +11339,7 @@
       "city": "Raleigh",
       "cost": "Free",
       "cost_condition": "",
-      "url": "https://ncartmuseum.org/event/public-tour-2/2027-03-14/",
+      "url": "https://ncartmuseum.org/event/public-tour-3/2027-03-14/",
       "source": "ncartmuseum",
       "indoor": true,
       "family_score": 74,
@@ -11436,86 +11523,21 @@
       "url": "https://www.hollyspringsnc.us/Calendar.aspx?EID=16552&month=3&year=2027&day=20&calType=0",
       "source": "hollysprings",
       "indoor": false,
-      "family_score": 56,
-      "why": "Plan your visit by checking out what's coming to market below including vendors, produce, and events.",
+      "family_score": 64,
+      "why": "Stop by the Holly Springs Farmers Market to meet members of the Holly Springs Parks & Recreation team at Hunt Recreation Center!",
       "tags": [
         "farmers market",
+        "holiday",
         "outdoor"
       ],
-      "description": "The Holly Springs Farmers Market is one of the area's few year-round markets! Farmers markets are essential to the livelihood of farmers and food producers. They offer an efficient way for residents to obtain a diversity of healthy foods while directly supporting the local economy. Plan your visit by checking out what's coming to market below including vendors, produce, and events.",
+      "description": "It's a New Year! Welcome, 2027! Looking to kick off the new year with a little more activity? Stop by the Holly Springs Farmers Market to meet members of the Holly Springs Parks & Recreation team at Hunt Recreation Center! Have questions about fitness opportunities, Fitness Center Passes or youth sports programs? Our staff will be on hand to share information, answer questions and help you find the right opportunities for you and your family. Planning to get the kids involved in sports? Registration for resident Baseball/Softball and Soccer begins January 4! We hope to see you there!",
       "image": "https://www.hollyspringsnc.gov/ImageRepository/Document?documentID=44135",
       "category": "food",
       "ages": "",
       "popularity_score": 39,
-      "rank_score": 42,
+      "rank_score": 49,
       "rank_reasons": [
         "Close to Holly Springs"
-      ],
-      "recurring": true,
-      "editor_pick": false
-    },
-    {
-      "id": "public-tour",
-      "title": "Public Tour",
-      "days": [],
-      "date": "2027-03-20",
-      "start": "1:00 PM",
-      "end": "2:00 PM",
-      "venue": "West Building",
-      "city": "Raleigh",
-      "cost": "Free",
-      "cost_condition": "",
-      "url": "https://ncartmuseum.org/event/public-tour-2/2027-03-20/",
-      "source": "ncartmuseum",
-      "indoor": true,
-      "family_score": 74,
-      "why": "These tours are great during a first-time visit, after lunch at NCMA Café, or if you’re curious about the 5,000+ years of art and culture exhibited at the Museum.",
-      "tags": [
-        "free",
-        "indoor",
-        "tours"
-      ],
-      "description": "Join us on a 50-minute tour of the People’s Collection. These tours are great during a first-time visit, after lunch at NCMA Café, or if you’re curious about the 5,000+ years of art and culture exhibited at the Museum. Tours vary and are subject to docent availability. NCMA docents may explore several galleries, focus on specific artists, or delve into the fundamentals and elements of art. All ages are welcome! To participate, meet your docent in West Building at the public tour sign.",
-      "image": "https://ncartmuseum.org/wp-content/uploads/2026/05/DI25424-29-2048x1353-1.jpg",
-      "category": "museums",
-      "ages": "All ages",
-      "popularity_score": 30,
-      "rank_score": 34,
-      "rank_reasons": [
-        "Free"
-      ],
-      "recurring": true,
-      "editor_pick": false
-    },
-    {
-      "id": "public-tour",
-      "title": "Public Tour",
-      "days": [],
-      "date": "2027-03-21",
-      "start": "1:00 PM",
-      "end": "2:00 PM",
-      "venue": "West Building",
-      "city": "Raleigh",
-      "cost": "Free",
-      "cost_condition": "",
-      "url": "https://ncartmuseum.org/event/public-tour-2/2027-03-21/",
-      "source": "ncartmuseum",
-      "indoor": true,
-      "family_score": 74,
-      "why": "These tours are great during a first-time visit, after lunch at NCMA Café, or if you’re curious about the 5,000+ years of art and culture exhibited at the Museum.",
-      "tags": [
-        "free",
-        "indoor",
-        "tours"
-      ],
-      "description": "Join us on a 50-minute tour of the People’s Collection. These tours are great during a first-time visit, after lunch at NCMA Café, or if you’re curious about the 5,000+ years of art and culture exhibited at the Museum. Tours vary and are subject to docent availability. NCMA docents may explore several galleries, focus on specific artists, or delve into the fundamentals and elements of art. All ages are welcome! To participate, meet your docent in West Building at the public tour sign.",
-      "image": "https://ncartmuseum.org/wp-content/uploads/2026/05/DI25424-29-2048x1353-1.jpg",
-      "category": "museums",
-      "ages": "All ages",
-      "popularity_score": 30,
-      "rank_score": 34,
-      "rank_reasons": [
-        "Free"
       ],
       "recurring": true,
       "editor_pick": false
@@ -11711,18 +11733,19 @@
       "url": "https://www.hollyspringsnc.us/Calendar.aspx?EID=16553&month=3&year=2027&day=27&calType=0",
       "source": "hollysprings",
       "indoor": false,
-      "family_score": 56,
-      "why": "Plan your visit by checking out what's coming to market below including vendors, produce, and events.",
+      "family_score": 64,
+      "why": "Stop by the Holly Springs Farmers Market to meet members of the Holly Springs Parks & Recreation team at Hunt Recreation Center!",
       "tags": [
         "farmers market",
+        "holiday",
         "outdoor"
       ],
-      "description": "The Holly Springs Farmers Market is one of the area's few year-round markets! Farmers markets are essential to the livelihood of farmers and food producers. They offer an efficient way for residents to obtain a diversity of healthy foods while directly supporting the local economy. Plan your visit by checking out what's coming to market below including vendors, produce, and events.",
+      "description": "It's a New Year! Welcome, 2027! Looking to kick off the new year with a little more activity? Stop by the Holly Springs Farmers Market to meet members of the Holly Springs Parks & Recreation team at Hunt Recreation Center! Have questions about fitness opportunities, Fitness Center Passes or youth sports programs? Our staff will be on hand to share information, answer questions and help you find the right opportunities for you and your family. Planning to get the kids involved in sports? Registration for resident Baseball/Softball and Soccer begins January 4! We hope to see you there!",
       "image": "https://www.hollyspringsnc.gov/ImageRepository/Document?documentID=44135",
       "category": "food",
       "ages": "",
       "popularity_score": 39,
-      "rank_score": 42,
+      "rank_score": 49,
       "rank_reasons": [
         "Close to Holly Springs"
       ],
@@ -11774,40 +11797,7 @@
       "city": "Raleigh",
       "cost": "Free",
       "cost_condition": "",
-      "url": "https://ncartmuseum.org/event/public-tour-2/2027-03-27/",
-      "source": "ncartmuseum",
-      "indoor": true,
-      "family_score": 74,
-      "why": "These tours are great during a first-time visit, after lunch at NCMA Café, or if you’re curious about the 5,000+ years of art and culture exhibited at the Museum.",
-      "tags": [
-        "free",
-        "indoor",
-        "tours"
-      ],
-      "description": "Join us on a 50-minute tour of the People’s Collection. These tours are great during a first-time visit, after lunch at NCMA Café, or if you’re curious about the 5,000+ years of art and culture exhibited at the Museum. Tours vary and are subject to docent availability. NCMA docents may explore several galleries, focus on specific artists, or delve into the fundamentals and elements of art. All ages are welcome! To participate, meet your docent in West Building at the public tour sign.",
-      "image": "https://ncartmuseum.org/wp-content/uploads/2026/05/DI25424-29-2048x1353-1.jpg",
-      "category": "museums",
-      "ages": "All ages",
-      "popularity_score": 30,
-      "rank_score": 34,
-      "rank_reasons": [
-        "Free"
-      ],
-      "recurring": true,
-      "editor_pick": false
-    },
-    {
-      "id": "public-tour",
-      "title": "Public Tour",
-      "days": [],
-      "date": "2027-03-28",
-      "start": "1:00 PM",
-      "end": "2:00 PM",
-      "venue": "West Building",
-      "city": "Raleigh",
-      "cost": "Free",
-      "cost_condition": "",
-      "url": "https://ncartmuseum.org/event/public-tour-2/2027-03-28/",
+      "url": "https://ncartmuseum.org/event/public-tour-3/2027-03-27/",
       "source": "ncartmuseum",
       "indoor": true,
       "family_score": 74,
