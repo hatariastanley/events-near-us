@@ -191,6 +191,13 @@ function minutesOf(t) {
   return p ? p.h * 60 + p.min : null;
 }
 
+/* "timed", "all-day" ("All day"), or "unknown" (empty / "Time TBA"). */
+function startKind(s) {
+  const t = String(s || "").trim();
+  if (/^all\s*day$/i.test(t)) return "all-day";
+  return minutesOf(t) !== null ? "timed" : "unknown";
+}
+
 function minutesLabel(mins) {
   const m = ((mins % 1440) + 1440) % 1440;
   let h = Math.floor(m / 60);
@@ -223,7 +230,8 @@ function slotBounds(e, slot) {
 
 /* Calendar export: the session's own end; unknown -> 1 hour + note. */
 function calendarSlotBounds(slots, index) {
-  const slot = slots[index];
+  const slot = slots && slots[index];
+  if (!slot) return null;
   const st = minutesOf(slot.start);
   if (st === null) return null;
   const en = slotEndMinutes(slot);
@@ -1019,7 +1027,7 @@ function addHours(ics, hours) {
 
 function calSpan(event, dateStr) {
   const start = event.start, end = event.end;
-  const isAllDay = !start || /all\s*day/i.test(start);
+  const isAllDay = startKind(start) !== "timed";
   if (isAllDay) {
     const d = new Date(dateStr + "T12:00:00");
     const nxt = new Date(d.getTime() + 86400000);
@@ -1038,6 +1046,7 @@ function calSpan(event, dateStr) {
 
 function calendarDescription(event) {
   const parts = [event.description || event.why || "", event.url ? `Details: ${event.url}` : ""].filter(Boolean);
+  if (event._startMissing) parts.push("Start time not listed");
   if (event._endMissing) parts.push("End time not listed");
   return parts.join("\n\n");
 }
@@ -1134,14 +1143,14 @@ function slotCalendarEvent(event, slot, index) {
     start: slot.start,
     end: b ? minutesLabel(b.end) : "",
     url: slot.url || event.url || "",
+    _startMissing: startKind(slot.start) === "unknown",
     _endMissing: Boolean(b && b.missing),
   });
 }
 
 function singleCalendarEvent(event) {
   const slots = timeSlots(event);
-  if (!slots.length) return event;
-  return slotCalendarEvent(event, slots[0], 0);
+  return slotCalendarEvent(event, slots[0] || { start: "", end: "", url: event.url || "" }, 0);
 }
 
 function calendarButtons(event, dateStr, key, variant = "") {
@@ -1150,20 +1159,26 @@ function calendarButtons(event, dateStr, key, variant = "") {
   if (times) {
     const rows = times.map((t, i) => {
       const label = t.start || "Time TBA";
-      const g = buildGoogleCalUrl(slotCalendarEvent(event, t, i), dateStr);
+      const evCal = slotCalendarEvent(event, t, i);
+      const g = buildGoogleCalUrl(evCal, dateStr);
+      const icsOk = buildIcsContent(evCal, dateStr) !== null;
       const slotUrl = safeUrl(t.url);
+      const allDayConvert = evCal._startMissing;
       return `<p class="showtime-row"><span class="showtime-label">${escapeHtml(label)}</span>
         ${slotUrl ? `<a href="${escapeAttr(slotUrl)}" target="_blank" rel="noopener" class="mini-btn" aria-label="Details for the ${escapeAttr(label)} session">Details</a>` : ""}
-        ${g ? `<a href="${escapeAttr(g)}" target="_blank" rel="noopener" class="mini-btn" aria-label="Add the ${escapeAttr(label)} session to Google Calendar">Google</a>` : ""}
-        <button type="button" class="mini-btn" data-ics="${escapeAttr(key)}" data-date="${escapeAttr(dateStr)}" data-slot="${i}" aria-label="Download .ics for the ${escapeAttr(label)} session">.ics</button></p>`;
+        ${g ? `<a href="${escapeAttr(g)}" target="_blank" rel="noopener" class="mini-btn" aria-label="${allDayConvert ? "Add the session as an all-day event to Google Calendar" : `Add the ${escapeAttr(label)} session to Google Calendar`}">${allDayConvert ? "Add as all-day" : "Google"}</a>` : ""}
+        ${icsOk ? `<button type="button" class="mini-btn" data-ics="${escapeAttr(key)}" data-date="${escapeAttr(dateStr)}" data-slot="${i}" aria-label="${allDayConvert ? "Add the session as an all-day .ics file" : `Download .ics for the ${escapeAttr(label)} session`}">${allDayConvert ? "All-day .ics" : ".ics"}</button>` : ""}</p>`;
     }).join("");
-    return `<div class="cal-links merged"><p class="opt-label">Add a showtime</p>${rows}</div>`;
+    return rows ? `<div class="cal-links merged"><p class="opt-label">Add a showtime</p>${rows}</div>` : "";
   }
   const single = singleCalendarEvent(event);
   const singleUrl = buildGoogleCalUrl(single, dateStr);
+  const icsOk = buildIcsContent(single, dateStr) !== null;
+  if (!singleUrl && !icsOk) return "";
+  const allDayConvert = !!single._startMissing;
   return `<span class="cal-links ${variant}">
-    ${singleUrl ? `<a href="${escapeAttr(singleUrl)}" target="_blank" rel="noopener" class="mini-btn" title="Add to Google Calendar">Google Calendar</a>` : ""}
-    <button type="button" class="mini-btn" data-ics="${escapeAttr(key)}" data-date="${escapeAttr(dateStr)}" title="Download .ics for Apple or Outlook">.ics file</button>
+    ${singleUrl ? `<a href="${escapeAttr(singleUrl)}" target="_blank" rel="noopener" class="mini-btn" title="${allDayConvert ? "Add as an all-day event (start time not listed)" : "Add to Google Calendar"}">${allDayConvert ? "Add as all-day" : "Google Calendar"}</a>` : ""}
+    ${icsOk ? `<button type="button" class="mini-btn" data-ics="${escapeAttr(key)}" data-date="${escapeAttr(dateStr)}" title="${allDayConvert ? "Download an all-day .ics (start time not listed)" : "Download .ics for Apple or Outlook"}">${allDayConvert ? "All-day .ics" : ".ics file"}</button>` : ""}
   </span>`;
 }
 
