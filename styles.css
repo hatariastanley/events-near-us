@@ -456,7 +456,7 @@ a { color: var(--sky-deep); }
 }
 .mini-btn:hover { border-color: var(--ink); background: var(--surface-2); }
 .mini-btn.solid { background: var(--ink); border-color: var(--ink); color: var(--bg); }
-.mini-btn.solid:hover { background: var(--sky-deep); border-color: var(--sky-deep); color: #fff; }
+.mini-btn.solid:hover { background: var(--ink-soft); border-color: var(--ink-soft); color: var(--bg); }
 .mini-btn.ghost { background: transparent; }
 
 /* ---------- Main ---------- */
