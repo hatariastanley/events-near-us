@@ -12,7 +12,7 @@ data/places.json         → "Good any weekend" evergreen destinations
 ```
 
 - **Frontend:** vanilla HTML/CSS/JS, no build step. Reads `data/events.json`, `data/places.json`, and `data/woodcreek_events.json`.
-- **Pipeline:** Python scraper collects raw listings; a scheduled run dedupes, scores, and writes `data/events.json` per `REFRESH.md`. The workflow refreshes Monday 7am, Thursday 6pm, and Friday 1pm ET (`.github/workflows/refresh.yml`).
+- **Pipeline:** Python scraper collects raw listings; a scheduled run dedupes, scores, and writes `data/events.json` per `REFRESH.md`. The workflow refreshes every Monday, Thursday and Friday (`.github/workflows/refresh.yml`) — the schedule is in UTC, so local clock times shift with daylight saving.
 - **Hosting:** GitHub Pages, repo root on `main`.
 
 ## What the page shows
@@ -111,8 +111,8 @@ Serve over HTTP rather than opening `index.html` directly — the page fetches J
 - Gabarito for headings, Figtree for text (loaded from Google Fonts).
 - 44px touch targets, visible focus rings, `prefers-reduced-motion` respected, all data HTML-escaped, only `http(s)` URLs rendered as links/images.
 - Category illustrations are inline SVG, never emoji; agency logos and SVGs are skipped in favour of the illustration.
-- Event photos load with `referrerpolicy="no-referrer"`. Hosts that refuse cross-origin embedding (`raleighparent.com`, `marbleskidsmuseum.org`, `media.d3.nhle.com`) are skipped (`BLOCKED_IMAGE_HOSTS` in `app.js`) and the category illustration is shown instead. Any other host that fails, or returns a tiny/square logo-like image (under 400px wide or 250px tall, or portrait/square under 700px, or a URL containing logo/icon/badge/ticket), also falls back to the illustration.
-- The footer credits the sources actually present in `data/events.json` (`source` values) and states the workflow's real refresh schedule.
+- Event photos load with `referrerpolicy="no-referrer"`. Hosts that refuse cross-origin embedding (`raleighparent.com`, `marbleskidsmuseum.org`, `media.d3.nhle.com`) are skipped (`BLOCKED_IMAGE_HOSTS` in `app.js`) and the category illustration is shown instead. Any other host that fails, or returns an image whose URL contains logo/icon/badge/ticket (or `.svg`), or whose natural size has either side under 200px, also falls back to the illustration. Two agency wordmarks without a hint in their file names (the Holly Springs town document images and the First Day Hike state-parks logo) are listed as URL hints; a review of every current image is in the contact sheet kept in the worker scratch folder.
+- The footer credits the sources actually present in `data/events.json` (`source` values) and states the workflow's refresh schedule (every Monday, Thursday and Friday — no fixed local clock time, since cron runs in UTC).
 
 ## Docs
 

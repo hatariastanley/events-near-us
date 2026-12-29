@@ -23,7 +23,7 @@ Park-map theme for Triangle Family Weekend: cool white paper, deep pine ink, Car
 - `.day-section` headings with 3px ink rule; `.also-wrap` / `.also-heading` / `.also-list` sit above `.day-list` (full-width compact rows, outside the 2-col grid); `.day-list` is 2 cols at ≥1024px.
 - `.places-grid` 1/2/3 cols; `.place-btn` is a flat card button with a 52px `.place-thumb` (illustration or image) and a 2-line `.place-why`.
 - `.woodcreek-section { margin-bottom: 0 }` and `main` bottom padding 18px keep the footer close under the Woodcreek disclosure; `.week-strip.is-scrollable` padding only applies ≥1024px (arrows hidden ≤1023px).
-- `.evt-dialog` native dialog max 640px / 92vh; media 16:9 (16:6 on mobile).
+- `.evt-dialog` native dialog max 640px / 92vh; `.dlg-media.has-img` is 16:9 (16:6 mobile); `.dlg-media.no-img` is a slim 96px band with a 52px icon.
 - Images: `.evt-img { opacity: 0 }` → `.img-loaded` shows it over the illustration; `.img-failed` removes it.
 - `.dlg-passed` is a brick-tinted inline notice at the top of the dialog for ended occurrences.
 

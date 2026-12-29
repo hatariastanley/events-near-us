@@ -345,7 +345,7 @@ a { color: var(--sky-deep); }
 .chip {
   flex: 0 0 auto;
   min-height: 44px;
-  padding: 6px 11px;
+  padding: 6px 10px;
   border: 2px solid var(--line-strong);
   border-radius: 999px;
   background: var(--surface);
@@ -987,6 +987,8 @@ main {
   overflow: hidden;
 }
 .dlg-media .banner-ico { width: 84px; height: 84px; color: var(--ink); }
+.dlg-media.no-img { aspect-ratio: auto; height: 96px; }
+.dlg-media.no-img .banner-ico { width: 52px; height: 52px; }
 
 .dlg-body {
   padding: 16px 18px 20px;
@@ -1173,8 +1175,10 @@ main {
   .bets-list .evt-thumb { flex-basis: 64px; width: 64px; height: 64px; }
   .dlg-body { padding: 14px 14px 18px; }
   .dlg-body h2 { font-size: 1.25rem; }
-  .dlg-media { aspect-ratio: 16 / 6; }
-  .dlg-media .banner-ico { width: 56px; height: 56px; }
+  .dlg-media.has-img { aspect-ratio: 16 / 6; }
+  .dlg-media.has-img .banner-ico { width: 56px; height: 56px; }
+  .dlg-media.no-img { height: 84px; }
+  .dlg-media.no-img .banner-ico { width: 46px; height: 46px; }
   .evt-dialog { max-height: 92vh; }
   .compact-when { font-size: 0.76rem; }
   .day-heading { font-size: 1.18rem; }

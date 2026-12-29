@@ -176,11 +176,12 @@ function timeLabel(e, compact = false) {
     const more = slots.length - 1;
     return compact ? `${first} +${more}` : `${first} + ${more} more`;
   }
-  const s = String(e.start || "").trim();
-  if (slots && slots.length === 1 && slots[0].start) return slots[0].start;
+  const slot = slots && slots.length === 1 ? slots[0] : null;
+  const s = String((slot && slot.start) || e.start || "").trim();
+  const en = String((slot && slot.end) || e.end || "").trim();
   if (!s || /^time tba$/i.test(s)) return "Time TBA";
   if (/^all\s*day$/i.test(s)) return "All day";
-  return e.end ? `${s}–${e.end}` : s;
+  return en && en !== s ? `${s}–${en}` : s;
 }
 
 function rangeLabel(dates) {
@@ -421,7 +422,11 @@ function usableImage(e) {
     const u = new URL(url);
     const host = u.hostname.replace(/^www\./i, "").toLowerCase();
     if ([...BLOCKED_IMAGE_HOSTS].some((b) => host === b || host.endsWith(`.${b}`))) return "";
-    if (/(logo|favicon)[^/]*$/i.test(u.pathname) || /\.svg$/i.test(u.pathname)) return "";
+    const path = decodeURIComponent(u.pathname) + u.search;
+    if (/(logo|favicon|icon|badge|ticket)/i.test(path) || /\.svg$/i.test(u.pathname)) return "";
+    // Agency wordmarks that have no hint in their file name.
+    if (/documentid=(44135|52710)\b/i.test(u.search)) return "";
+    if (/localist-images\.azureedge\.net\/photos\/(54746808976707|54734994890384)\//i.test(url)) return "";
   } catch { return ""; }
   return url;
 }
@@ -743,7 +748,7 @@ function openPlaceDialog(p) {
   const mapUrl = p.city ? `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent([p.name, p.city].join(", "))}` : "";
   const shareUrl = `${location.origin}${location.pathname}${serializeState()}`;
   $("dialog-inner").innerHTML = `
-    <div class="dlg-media${url ? " has-img" : ""}">${url ? `<img src="${escapeAttr(url)}" alt="" width="640" height="360" loading="lazy" decoding="async" referrerpolicy="no-referrer" class="evt-img"><svg class="cat-ico banner-ico" viewBox="0 0 24 24" aria-hidden="true">${icon}</svg>` : `<svg class="cat-ico banner-ico" viewBox="0 0 24 24" aria-hidden="true">${icon}</svg>`}</div>
+    <div class="dlg-media${url ? " has-img" : " no-img"}">${url ? `<img src="${escapeAttr(url)}" alt="" width="640" height="360" loading="lazy" decoding="async" referrerpolicy="no-referrer" class="evt-img"><svg class="cat-ico banner-ico" viewBox="0 0 24 24" aria-hidden="true">${icon}</svg>` : `<svg class="cat-ico banner-ico" viewBox="0 0 24 24" aria-hidden="true">${icon}</svg>`}</div>
     <div class="dlg-body">
       <p class="evt-cat">Good any weekend</p>
       <h2 id="dialog-title">${escapeHtml(p.name)}</h2>
@@ -849,7 +854,7 @@ function openDialog(e, opts = {}) {
   const caution = /21\+|adults only|scary|not suitable/i.test(cond);
 
   inner.innerHTML = `
-    <div class="dlg-media${url ? " has-img" : ""}">${url ? `<img src="${escapeAttr(url)}" alt="" width="640" height="360" loading="lazy" decoding="async" referrerpolicy="no-referrer" class="evt-img"><svg class="cat-ico banner-ico" viewBox="0 0 24 24" aria-hidden="true">${icon}</svg>` : `<svg class="cat-ico banner-ico" viewBox="0 0 24 24" aria-hidden="true">${icon}</svg>`}</div>
+    <div class="dlg-media${url ? " has-img" : " no-img"}">${url ? `<img src="${escapeAttr(url)}" alt="" width="640" height="360" loading="lazy" decoding="async" referrerpolicy="no-referrer" class="evt-img"><svg class="cat-ico banner-ico" viewBox="0 0 24 24" aria-hidden="true">${icon}</svg>` : `<svg class="cat-ico banner-ico" viewBox="0 0 24 24" aria-hidden="true">${icon}</svg>`}</div>
     <div class="dlg-body">
       <p class="evt-cat">${escapeHtml(CATEGORY_LABELS[e.category] || "Event")}</p>
       <h2 id="dialog-title">${escapeHtml(e.title)}</h2>
@@ -1388,10 +1393,7 @@ document.addEventListener("load", (ev) => {
   const img = ev.target;
   if (!(img instanceof HTMLImageElement) || !img.classList.contains("evt-img")) return;
   const w = img.naturalWidth || 0, h = img.naturalHeight || 0;
-  const ratio = h ? w / h : 0;
-  const logoLike = !w || !h || w < 400 || h < 250
-    || (w < 700 && ratio < 1.15)
-    || /logo|icon|badge|ticket/i.test(img.currentSrc || img.src);
+  const logoLike = !w || !h || w < 200 || h < 200;
   const wrap = img.closest(".evt-thumb, .dlg-media");
   if (logoLike) { img.remove(); wrap?.classList.add("img-failed"); return; }
   wrap?.classList.add("img-loaded");
@@ -1447,7 +1449,7 @@ function renderFooter() {
   const credit = unique.length
     ? `Events gathered from ${unique.slice(0, -1).join(", ")}${unique.length > 1 ? `, and ${unique[unique.length - 1]}` : unique[0]}. `
     : "Events gathered from local listings. ";
-  el.innerHTML = `${escapeHtml(credit)}Listings refresh Monday 7am, Thursday 6pm, and Friday 1pm ET. ` +
+  el.innerHTML = `${escapeHtml(credit)}Listings refresh every Monday, Thursday and Friday. ` +
     `Always verify times and prices with the venue before heading out. Place details come from each venue's own site.`;
 }
 
