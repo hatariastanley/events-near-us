@@ -617,6 +617,35 @@
       ]
     },
     {
+      "id": "unc-vs-nc-state-basketball-2027-01-09",
+      "title": "UNC vs. NC State Men's Basketball",
+      "date": "2027-01-09",
+      "start": "12:00 PM",
+      "end": "",
+      "venue": "Dean E. Smith Center",
+      "city": "Chapel Hill",
+      "cost": "",
+      "cost_condition": "",
+      "url": "https://goheels.com/sports/mens-basketball/schedule",
+      "indoor": true,
+      "tags": [
+        "college-basketball",
+        "sports",
+        "acc",
+        "indoor"
+      ],
+      "description": "The Tar Heels host ACC rival NC State in a Saturday-noon basketball game at the Dean E. Smith Center. It is a full college basketball atmosphere with bands, cheerleaders, and a packed arena.",
+      "image": "",
+      "category": "sports",
+      "ages": "",
+      "why": "A marquee ACC rivalry game with big-time college atmosphere; tickets are hard to get and expensive, and the crowd noise and noon tip-off make it a big outing for younger kids.",
+      "verified_at": "2026-12-28",
+      "source_urls": [
+        "https://goheels.com/sports/mens-basketball/schedule",
+        "https://gopack.com/sports/mens-basketball/schedule"
+      ]
+    },
+    {
       "id": "morrisville-mlk-kids-of-hope-2027-01-11",
       "title": "MLK Kids of Hope",
       "date": "2027-01-11",
@@ -1283,6 +1312,694 @@
         "indoor"
       ],
       "description": "The Hurricanes host the Los Angeles Kings in a Saturday-night home game at Lenovo Center. It is a full NHL game with promotions, mascot appearances, and loud arena energy.",
+      "image": "https://media.d3.nhle.com/image/private/t_ratio16_9-size50/prd/aw74q2ybwibwjejqjiaw.jpg",
+      "category": "sports",
+      "ages": "",
+      "why": "A Saturday-night hockey option close to home; tickets are sold through the team and resale market, and the 7 p.m. start is late for younger kids.",
+      "verified_at": "2026-12-28",
+      "source_urls": [
+        "https://www.nhl.com/hurricanes/tickets/"
+      ]
+    },
+    {
+      "id": "mardi-gras-party-oberlin-library-2027-02-01",
+      "title": "K-5th Adventures: Mardi Gras Party!",
+      "date": "2027-02-01",
+      "start": "4:30 PM",
+      "end": "5:15 PM",
+      "venue": "Oberlin Regional Library",
+      "city": "Raleigh",
+      "cost": "Free",
+      "cost_condition": "",
+      "url": "https://www.wake.gov/events/k-5th-adventures-mardi-gras-party",
+      "indoor": true,
+      "tags": [
+        "free",
+        "mardi-gras",
+        "crafts",
+        "library",
+        "kids"
+      ],
+      "description": "Kids in grades K-5 can celebrate Mardi Gras with crafts, paper-chain necklaces, and their own decorated paper king cake. The free library program runs 4:30-5:15 p.m. and is aimed at school-age children.",
+      "image": "",
+      "category": "arts",
+      "ages": "Grades K-5",
+      "why": "A free, low-key Mardi Gras craft session for school-age kids; it is a weekday afternoon at a Raleigh library, so it is best for families already nearby.",
+      "verified_at": "2026-12-28",
+      "source_urls": [
+        "https://www.wake.gov/events/k-5th-adventures-mardi-gras-party"
+      ]
+    },
+    {
+      "id": "garner-groundhog-day-2027-02-02",
+      "title": "Groundhog Day at White Deer Park",
+      "date": "2027-02-02",
+      "start": "10:00 AM",
+      "end": "12:15 PM",
+      "venue": "White Deer Park Nature Center",
+      "city": "Garner",
+      "cost": "Free",
+      "cost_condition": "",
+      "url": "https://garner.recdesk.com/Community/Program/Detail?programId=3965",
+      "indoor": false,
+      "tags": [
+        "free",
+        "groundhog-day",
+        "nature",
+        "kids",
+        "animals"
+      ],
+      "description": "Hear the groundhog's official prediction for an early spring or six more weeks of winter, see live animals, visit educational booths, and meet the groundhog mascot. Story time runs on the stage, and the groundhog delivers its prediction to Garner's mayor at noon sharp.",
+      "image": "",
+      "category": "nature",
+      "ages": "",
+      "why": "A free, quirky nature morning for kids; it is outdoors at White Deer Park, so dress for February weather and arrive before noon for the prediction.",
+      "verified_at": "2026-12-28",
+      "source_urls": [
+        "https://garner.recdesk.com/Community/Program/Detail?programId=3965"
+      ]
+    },
+    {
+      "id": "engage-apex-expo-2027-02-04",
+      "title": "Engage Apex Expo",
+      "date": "2027-02-04",
+      "start": "3:00 PM",
+      "end": "7:00 PM",
+      "venue": "Apex Senior Center",
+      "city": "Apex",
+      "cost": "Free",
+      "cost_condition": "",
+      "url": "https://www.apexnc.org/2204/Engage-Apex-Expo",
+      "indoor": true,
+      "tags": [
+        "free",
+        "community",
+        "kids",
+        "giveaways"
+      ],
+      "description": "The Town of Apex's inaugural family-friendly expo lets families connect with neighbors and town staff through interactive activities, a crossword puzzle, giveaways, and light refreshments. Short talks run through the afternoon on topics from stormwater to street projects.",
+      "image": "",
+      "category": "community",
+      "ages": "",
+      "why": "Free and close to home in Apex, with giveaways and activities for all ages; it is a community-info expo rather than a big kids' festival, so it suits curious families.",
+      "verified_at": "2026-12-28",
+      "source_urls": [
+        "https://www.apexnc.org/2204/Engage-Apex-Expo"
+      ]
+    },
+    {
+      "id": "astronomy-days-2027-02-06",
+      "title": "Astronomy Days 2027",
+      "date": "2027-02-06",
+      "start": "10:00 AM",
+      "end": "5:00 PM",
+      "venue": "North Carolina Museum of Natural Sciences",
+      "city": "Raleigh",
+      "cost": "Free",
+      "cost_condition": "",
+      "url": "https://www.naturalsciences.org/calendar/event/astronomy-days-2027",
+      "indoor": true,
+      "tags": [
+        "free",
+        "science",
+        "space",
+        "museum",
+        "kids",
+        "hands-on"
+      ],
+      "description": "Build and launch your own rocket, peer through telescopes, and meet scientists, astronomers, and engineers during the museum's two-day space celebration. Hands-on crafts, games, and demonstrations explore the Moon, planets, and beyond for space fans of all ages.",
+      "image": "",
+      "category": "museums",
+      "ages": "",
+      "why": "A free, high-energy science weekend with rocket building and telescopes; it is a popular museum event, so come early and expect crowds.",
+      "verified_at": "2026-12-28",
+      "source_urls": [
+        "https://www.naturalsciences.org/calendar/event/astronomy-days-2027"
+      ]
+    },
+    {
+      "id": "ncma-family-friendly-tours-2027-02-06",
+      "title": "Family-Friendly Tours at the NC Museum of Art",
+      "date": "2027-02-06",
+      "start": "10:30 AM",
+      "end": "11:00 AM",
+      "venue": "North Carolina Museum of Art, West Building",
+      "city": "Raleigh",
+      "cost": "Free",
+      "cost_condition": "",
+      "url": "https://ncartmuseum.org/event/family-friendly-tours-9/",
+      "indoor": true,
+      "tags": [
+        "free",
+        "art",
+        "museum",
+        "tour",
+        "kids"
+      ],
+      "description": "A 30-minute playful gallery tour designed for kids ages 5-11 and their adult companions. Families look closely at a few works and find new favorites alongside old friends.",
+      "image": "https://ncartmuseum.org/wp-content/uploads/2026/04/Family-Tour-image-2048x1536-1.jpg",
+      "category": "arts",
+      "ages": "5-11",
+      "why": "Free and short enough for young attention spans; the tour is best for ages 5-11 and space can be limited, so check in early.",
+      "verified_at": "2026-12-28",
+      "source_urls": [
+        "https://ncartmuseum.org/event/family-friendly-tours-9/"
+      ]
+    },
+    {
+      "id": "morehead-magic-tree-house-2027-02-06",
+      "title": "Magic Tree House Space Mission at Morehead Planetarium",
+      "date": "2027-02-06",
+      "start": "10:30 AM",
+      "end": "11:30 AM",
+      "venue": "Morehead Planetarium and Science Center",
+      "city": "Chapel Hill",
+      "cost": "$14.95 children; $16.95 adults",
+      "cost_condition": "Includes general admission and planetarium show; under 3 free",
+      "url": "https://moreheadplanetarium.org/show/magic-tree-house-space-mission/",
+      "indoor": true,
+      "tags": [
+        "planetarium",
+        "museum",
+        "science",
+        "kids",
+        "shows"
+      ],
+      "description": "Jack and Annie from the Magic Tree House book series travel through the planetarium dome to solve a mysterious riddle, with narration from series author Mary Pope Osborne. The fulldome show is recommended for ages 5 and up.",
+      "image": "",
+      "category": "museums",
+      "ages": "5+",
+      "why": "A book-based planetarium show that works well for early elementary kids; tickets include museum admission, and the show is recommended for ages 5 and up.",
+      "verified_at": "2026-12-28",
+      "source_urls": [
+        "https://moreheadplanetarium.org/show/magic-tree-house-space-mission/",
+        "https://moreheadplanetarium.org/calendar/2027-02-06/",
+        "https://moreheadplanetarium.org/visit/"
+      ]
+    },
+    {
+      "id": "apex-black-history-every-song-has-a-story-2027-02-07",
+      "title": "Every Song Has a Story: Black Music's Impact on America",
+      "date": "2027-02-07",
+      "start": "2:00 PM",
+      "end": "",
+      "venue": "Halle Cultural Arts Center",
+      "city": "Apex",
+      "cost": "$10 per ticket",
+      "cost_condition": "",
+      "url": "https://www.apexnc.org/1403/Black-History-Month",
+      "indoor": true,
+      "tags": [
+        "black-history",
+        "music",
+        "storytelling",
+        "arts",
+        "kids"
+      ],
+      "description": "Storyteller Linda Gorham takes the audience on a musical journey through the past 100 years, telling the stories behind influential songs by Black artists that shaped American music and attitudes. The program blends music, history, and storytelling for all ages.",
+      "image": "",
+      "category": "shows",
+      "ages": "",
+      "why": "A $10 storytelling-and-music program close to home in Apex; it is a seated performance, so it works best for kids who can listen for an hour.",
+      "verified_at": "2026-12-28",
+      "source_urls": [
+        "https://www.apexnc.org/1403/Black-History-Month"
+      ]
+    },
+    {
+      "id": "garner-sweetheart-dance-2027-02-12",
+      "title": "Daddy-Daughter Sweetheart Dance",
+      "date": "2027-02-12",
+      "start": "6:00 PM",
+      "end": "8:00 PM",
+      "venue": "Garner Optimist Club",
+      "city": "Garner",
+      "cost": "$35 per pair",
+      "cost_condition": "Additional daughter $15",
+      "url": "https://www.garneroptimistclub.org/daddydaughterdance",
+      "indoor": true,
+      "tags": [
+        "dance",
+        "family",
+        "valentines",
+        "community"
+      ],
+      "description": "The Optimist Club of Garner hosts an evening of dancing with a live DJ, complimentary drinks and snacks, and a photo to remember the night. Daughters receive a wrist corsage to wear and keep, and extra daughters can be added for $15.",
+      "image": "",
+      "category": "community",
+      "ages": "",
+      "why": "A sweet Valentine's-season outing for dads and daughters; tickets are $35 per pair and it is a ticketed event, so register ahead.",
+      "verified_at": "2026-12-28",
+      "source_urls": [
+        "https://www.garneroptimistclub.org/daddydaughterdance"
+      ]
+    },
+    {
+      "id": "ncma-family-studio-guerilla-mural-2027-02-13",
+      "title": "Family Studio: Guerilla Mural Making",
+      "date": "2027-02-13",
+      "start": "10:00 AM",
+      "end": "12:00 PM",
+      "venue": "North Carolina Museum of Art, East Building Studios",
+      "city": "Raleigh",
+      "cost": "$15 general; $12 members",
+      "cost_condition": "",
+      "url": "https://ncartmuseum.org/event/family-studio-guerilla-mural-making/",
+      "indoor": true,
+      "tags": [
+        "art",
+        "crafts",
+        "museum",
+        "kids",
+        "workshop"
+      ],
+      "description": "Inspired by the museum's Banksy x Basquiat exhibition, families make a street-art-style mural using textures from the museum campus, collage, and painting. The two-hour workshop is best for families with children ages 5-11 and ends with a large collaborative artwork to take home.",
+      "image": "https://ncartmuseum.org/wp-content/uploads/2026/05/GC.0928.jpg",
+      "category": "arts",
+      "ages": "5-11",
+      "why": "A hands-on studio workshop led by artists; it costs $15 per person ($12 for members) and is best for ages 5-11, so reserve spots early.",
+      "verified_at": "2026-12-28",
+      "source_urls": [
+        "https://ncartmuseum.org/event/family-studio-guerilla-mural-making/"
+      ]
+    },
+    {
+      "id": "hurricanes-vs-sabres-2027-02-13",
+      "title": "Carolina Hurricanes vs. Buffalo Sabres",
+      "date": "2027-02-13",
+      "start": "7:00 PM",
+      "end": "",
+      "venue": "Lenovo Center",
+      "city": "Raleigh",
+      "cost": "",
+      "cost_condition": "",
+      "url": "https://www.nhl.com/hurricanes/tickets/",
+      "indoor": true,
+      "tags": [
+        "hockey",
+        "sports",
+        "nhl",
+        "indoor"
+      ],
+      "description": "The Hurricanes host the Buffalo Sabres in a Saturday-night home game at Lenovo Center. It is a full NHL game with promotions, mascot appearances, and loud arena energy.",
+      "image": "https://media.d3.nhle.com/image/private/t_ratio16_9-size50/prd/aw74q2ybwibwjejqjiaw.jpg",
+      "category": "sports",
+      "ages": "",
+      "why": "A Saturday-night hockey option close to home; tickets are sold through the team and resale market, and the 7 p.m. start is late for younger kids.",
+      "verified_at": "2026-12-28",
+      "source_urls": [
+        "https://www.nhl.com/hurricanes/tickets/"
+      ]
+    },
+    {
+      "id": "apex-black-history-united-strings-2027-02-13",
+      "title": "United Strings of Color: Stories and Song",
+      "date": "2027-02-13",
+      "start": "7:00 PM",
+      "end": "8:30 PM",
+      "venue": "Halle Cultural Arts Center",
+      "city": "Apex",
+      "cost": "$5 plus tax per ticket",
+      "cost_condition": "",
+      "url": "https://www.apexnc.org/1403/Black-History-Month",
+      "indoor": true,
+      "tags": [
+        "black-history",
+        "music",
+        "storytelling",
+        "arts"
+      ],
+      "description": "United Strings of Color presents a Black History program that travels from Yoruba traditions of West Africa to an imagined American family story inspired by Lift Every Voice and Sing. The program opens with a trio by composer Undine Smith Moore and closes with Sing a Song by local author Kelly Starling Lyons.",
+      "image": "",
+      "category": "shows",
+      "ages": "",
+      "why": "A low-cost ($5) evening of strings and storytelling in Apex; the 7 p.m. start and seated program suit older kids more than wiggly preschoolers.",
+      "verified_at": "2026-12-28",
+      "source_urls": [
+        "https://www.apexnc.org/1403/Black-History-Month"
+      ]
+    },
+    {
+      "id": "ncma-mindful-story-time-2027-02-17",
+      "title": "Mindful Story Time at the NC Museum of Art",
+      "date": "2027-02-17",
+      "start": "10:30 AM",
+      "end": "11:00 AM",
+      "venue": "North Carolina Museum of Art, West Building",
+      "city": "Raleigh",
+      "cost": "Free",
+      "cost_condition": "Free with registration",
+      "url": "https://ncartmuseum.org/event/mindful-story-time-2/",
+      "indoor": true,
+      "tags": [
+        "free",
+        "storytime",
+        "art",
+        "mindfulness",
+        "kids"
+      ],
+      "description": "A story time with an artful twist that connects original works of art with children's books, movement, and simple yoga poses. This session explores emotions and mindfulness and is best for children ages 18 months to 4 years; bring a yoga mat and comfortable clothes.",
+      "image": "https://ncartmuseum.org/wp-content/uploads/2026/04/July-23-Mindful-Story-Time.jpg",
+      "category": "storytime",
+      "ages": "18 months-4 years",
+      "why": "A free, calm story-and-movement session for toddlers and preschoolers; registration is required and it is best for ages 18 months to 4.",
+      "verified_at": "2026-12-28",
+      "source_urls": [
+        "https://ncartmuseum.org/event/mindful-story-time-2/"
+      ]
+    },
+    {
+      "id": "holly-springs-black-expressions-2027-02-19",
+      "title": "Black Expressions at the Holly Springs Cultural Center",
+      "date": "2027-02-19",
+      "start": "6:00 PM",
+      "end": "",
+      "venue": "Holly Springs Cultural Center",
+      "city": "Holly Springs",
+      "cost": "Free",
+      "cost_condition": "",
+      "url": "https://www.hollyspringsnc.gov/Calendar.aspx?EID=16783",
+      "indoor": true,
+      "tags": [
+        "free",
+        "black-history",
+        "arts",
+        "music",
+        "community"
+      ],
+      "description": "Throughout February, the Cultural Center hosts an art exhibition celebrating Black cultural expression. On February 19, a multi-disciplinary 150th-themed performance highlights the many ways Black leaders have shaped Holly Springs.",
+      "image": "https://www.hollyspringsnc.gov/ImageRepository/Document?documentID=52710",
+      "category": "arts",
+      "ages": "",
+      "why": "Free and right in Holly Springs; it is a cultural performance and exhibit, so it suits families looking for a meaningful Black History Month outing close to home.",
+      "verified_at": "2026-12-28",
+      "source_urls": [
+        "https://www.hollyspringsnc.gov/Calendar.aspx?EID=16783"
+      ]
+    },
+    {
+      "id": "dpac-wild-kratts-2027-02-20",
+      "title": "Wild Kratts Live!",
+      "date": "2027-02-20",
+      "start": "1:00 PM",
+      "end": "",
+      "venue": "DPAC (Durham Performing Arts Center)",
+      "city": "Durham",
+      "cost": "",
+      "cost_condition": "",
+      "url": "https://www.dpacnc.com/events/detail/wild_kratts2027/",
+      "indoor": true,
+      "tags": [
+        "shows",
+        "kids",
+        "animals",
+        "family"
+      ],
+      "description": "Martin and Chris Kratt of the PBS KIDS series Wild Kratts step out live on stage to activate Creature Power Suits and go off to the Creature Rescue. The theatrical show includes audience participation and a comic villain, with performances at 1 p.m. and 5 p.m.",
+      "image": "https://www.dpacnc.com/assets/img/WildKratts780x400-5bb359304d.jpg",
+      "category": "shows",
+      "ages": "",
+      "why": "A live stage version of a favorite PBS KIDS show; tickets are sold through DPAC/Ticketmaster, and the 1 p.m. show is the easier one for younger kids.",
+      "verified_at": "2026-12-28",
+      "source_urls": [
+        "https://www.dpacnc.com/events/detail/wild_kratts2027/"
+      ]
+    },
+    {
+      "id": "rlt-finding-nemo-2027-02-20",
+      "title": "Finding Nemo at Raleigh Little Theatre",
+      "date": "2027-02-20",
+      "start": "2:00 PM",
+      "end": "",
+      "venue": "Cantey V. Sutton Theatre, Raleigh Little Theatre",
+      "city": "Raleigh",
+      "cost": "$23-26 adults; $20-23 children 12 & under",
+      "cost_condition": "",
+      "url": "https://raleighlittletheatre.org/shows/finding-nemo/",
+      "indoor": true,
+      "tags": [
+        "theatre",
+        "kids",
+        "musical",
+        "shows"
+      ],
+      "description": "Disney and Pixar's Finding Nemo becomes a 60-minute family musical designed for young audiences, following Marlin and Dory across the ocean to find Nemo. The score is by the songwriting team behind Frozen and Coco, and the show runs February 19 through March 7.",
+      "image": "",
+      "category": "shows",
+      "ages": "",
+      "why": "A polished, kid-length musical based on a familiar movie; tickets are $23-26 for adults and $20-23 for kids 12 and under, so book ahead for weekend shows.",
+      "verified_at": "2026-12-28",
+      "source_urls": [
+        "https://raleighlittletheatre.org/shows/finding-nemo/"
+      ]
+    },
+    {
+      "id": "nc-state-baseball-vs-northern-kentucky-2027-02-20",
+      "title": "NC State Baseball vs. Northern Kentucky",
+      "date": "2027-02-20",
+      "start": "2:00 PM",
+      "end": "",
+      "venue": "Doak Field at Dail Park",
+      "city": "Raleigh",
+      "cost": "",
+      "cost_condition": "",
+      "url": "https://gopack.com/sports/baseball/schedule",
+      "indoor": false,
+      "tags": [
+        "baseball",
+        "sports",
+        "college",
+        "outdoor"
+      ],
+      "description": "The Wolfpack open their home baseball schedule with a weekend series against Northern Kentucky at Doak Field. Saturday's game starts at 2 p.m., with games also scheduled for Friday at 3 p.m. and Sunday at 1 p.m.",
+      "image": "",
+      "category": "sports",
+      "ages": "",
+      "why": "A relaxed outdoor college-baseball outing; single-game tickets are required and February weather can be cold or rainy, so check the forecast before heading out.",
+      "verified_at": "2026-12-28",
+      "source_urls": [
+        "https://gopack.com/sports/baseball/schedule"
+      ]
+    },
+    {
+      "id": "future-of-black-history-2027-02-20",
+      "title": "The Future of Black History: Champions of Culture & Community Impact",
+      "date": "2027-02-20",
+      "start": "2:00 PM",
+      "end": "4:00 PM",
+      "venue": "DCP Academy Pavilion, Downtown Cary Park",
+      "city": "Cary",
+      "cost": "Free",
+      "cost_condition": "",
+      "url": "https://www.visitraleigh.com/event/the-future-of-black-history%3A-champions-of-culture-%26-community-impact/112849/",
+      "indoor": true,
+      "tags": [
+        "free",
+        "black-history",
+        "community",
+        "panel"
+      ],
+      "description": "Downtown Cary Park's Black History Month program opens with a keynote by Tru Pettigrew, founder of Tru Access, followed by recognition of four local Champions of Culture & Community Impact and a panel discussion about their work. It is a free afternoon celebration of local leaders shaping the Triangle.",
+      "image": "",
+      "category": "community",
+      "ages": "",
+      "why": "Free and close to home in Cary; it is a keynote and panel discussion rather than a kids' activity, so it suits older kids and teens.",
+      "verified_at": "2026-12-28",
+      "source_urls": [
+        "https://www.visitraleigh.com/event/the-future-of-black-history%3A-champions-of-culture-%26-community-impact/112849/",
+        "https://www.carync.gov/recreation-enjoyment/events/special-events/black-history-month-programs"
+      ]
+    },
+    {
+      "id": "marbles-fairytale-tea-2027-02-20",
+      "title": "FairyTale Tea at Marbles Kids Museum",
+      "date": "2027-02-20",
+      "start": "9:30 AM",
+      "end": "",
+      "venue": "Venture Hall, Marbles IMAX building",
+      "city": "Raleigh",
+      "cost": "$30 general; $27 members",
+      "cost_condition": "All attendees need a ticket; museum admission not included",
+      "url": "https://marbleskidsmuseum.org/production/fairytale-tea/",
+      "indoor": true,
+      "tags": [
+        "play",
+        "kids",
+        "tea-party",
+        "characters",
+        "family"
+      ],
+      "description": "Dress in storybook best for a 90-minute tea party with story time led by Rapunzel, play experiences with Princess Anna, and a sing-along with Tiana and Prince Charming. Sessions run at 9:30 a.m., 12:30 p.m., and 3:30 p.m. on February 20 and 21, with light bites and character photos.",
+      "image": "https://marbleskidsmuseum.org/app/uploads/2024/01/FTT_1480x832_4.png",
+      "category": "play",
+      "ages": "",
+      "why": "A dress-up tea party with princess characters; tickets are $30 ($27 for members), museum admission is extra, and sessions sell out, so book early.",
+      "verified_at": "2026-12-28",
+      "source_urls": [
+        "https://marbleskidsmuseum.org/production/fairytale-tea/"
+      ]
+    },
+    {
+      "id": "ncma-pop-up-art-dots-and-spots-2027-02-21",
+      "title": "Pop-Up Art: Dots and Spots at the NC Museum of Art",
+      "date": "2027-02-21",
+      "start": "12:00 PM",
+      "end": "3:00 PM",
+      "venue": "North Carolina Museum of Art, East Building",
+      "city": "Raleigh",
+      "cost": "Free",
+      "cost_condition": "",
+      "url": "https://ncartmuseum.org/event/pop-up-art-dots-and-spots/",
+      "indoor": true,
+      "tags": [
+        "free",
+        "art",
+        "crafts",
+        "museum",
+        "kids"
+      ],
+      "description": "Drop in for free art-making for all ages and create a polka-dotted work of art inspired by Yayoi Kusama. The activity runs noon to 3 p.m. and is designed for families to make together.",
+      "image": "https://ncartmuseum.org/wp-content/uploads/2026/11/Pop-Up-Art-2.21.27-Photo-by-Courtney-Klemens-scaled.jpeg",
+      "category": "arts",
+      "ages": "",
+      "why": "Free, drop-in art-making with no registration; it is a come-and-go craft table, so it pairs well with a short gallery walk.",
+      "verified_at": "2026-12-28",
+      "source_urls": [
+        "https://ncartmuseum.org/event/pop-up-art-dots-and-spots/"
+      ]
+    },
+    {
+      "id": "hurricanes-vs-rangers-2027-02-21",
+      "title": "Carolina Hurricanes vs. New York Rangers",
+      "date": "2027-02-21",
+      "start": "1:00 PM",
+      "end": "",
+      "venue": "Lenovo Center",
+      "city": "Raleigh",
+      "cost": "",
+      "cost_condition": "",
+      "url": "https://www.nhl.com/hurricanes/tickets/",
+      "indoor": true,
+      "tags": [
+        "hockey",
+        "sports",
+        "nhl",
+        "indoor"
+      ],
+      "description": "The Hurricanes host the New York Rangers in a Sunday-afternoon home game at Lenovo Center. It is a full NHL game with promotions, mascot appearances, and loud arena energy.",
+      "image": "https://media.d3.nhle.com/image/private/t_ratio16_9-size50/prd/aw74q2ybwibwjejqjiaw.jpg",
+      "category": "sports",
+      "ages": "",
+      "why": "A rare 1 p.m. Sunday puck drop that is easier for kids than a late game; tickets are sold through the team and resale market and the arena will be loud.",
+      "verified_at": "2026-12-28",
+      "source_urls": [
+        "https://www.nhl.com/hurricanes/tickets/"
+      ]
+    },
+    {
+      "id": "holly-springs-healthy-springs-2027-02-27",
+      "title": "Healthy Springs",
+      "date": "2027-02-27",
+      "start": "10:00 AM",
+      "end": "2:00 PM",
+      "venue": "Hunt Recreation Center",
+      "city": "Holly Springs",
+      "cost": "Free",
+      "cost_condition": "",
+      "url": "https://www.hollyspringsnc.gov/Calendar.aspx?EID=16560",
+      "indoor": true,
+      "tags": [
+        "free",
+        "health",
+        "community",
+        "kids",
+        "hands-on"
+      ],
+      "description": "A community-wide health and wellness event with resources, live demonstrations, and hands-on activities for all ages. Families can explore ways to stay active and healthy while connecting with local services.",
+      "image": "",
+      "category": "community",
+      "ages": "",
+      "why": "Free and right in Holly Springs; it is a resource fair with demos rather than a drop-off play event, so it works best for families who want to browse together.",
+      "verified_at": "2026-12-28",
+      "source_urls": [
+        "https://www.hollyspringsnc.gov/Calendar.aspx?EID=16560"
+      ]
+    },
+    {
+      "id": "blueys-big-play-2027-02-27",
+      "title": "Bluey's Big Play",
+      "date": "2027-02-27",
+      "start": "11:00 AM",
+      "end": "",
+      "venue": "DPAC (Durham Performing Arts Center)",
+      "city": "Durham",
+      "cost": "Tickets start at $45 (+ tax)",
+      "cost_condition": "",
+      "url": "https://www.dpacnc.com/events/detail/blueysbigplay2027",
+      "indoor": true,
+      "tags": [
+        "shows",
+        "kids",
+        "puppets",
+        "family"
+      ],
+      "description": "Bluey and Bingo pull out all their games and cleverness to get Dad off the bean bag in this theatrical adaptation of the Emmy-winning series. The show features puppets, an original story by creator Joe Brumm, and new music by composer Joff Bush, with five performances February 26-28.",
+      "image": "https://www.dpacnc.com/assets/img/Bluey780x400-eefd841c84.jpg",
+      "category": "shows",
+      "ages": "",
+      "why": "A live puppet show built for Bluey fans; tickets start at $45 plus tax, and weekend shows sell quickly, so book ahead.",
+      "verified_at": "2026-12-28",
+      "source_urls": [
+        "https://www.dpacnc.com/events/detail/blueysbigplay2027",
+        "https://www.dpacnc.com/events/all"
+      ]
+    },
+    {
+      "id": "cary-daddy-daughter-dance-2027-02-27",
+      "title": "The Snowball Daddy-Daughter Dance",
+      "date": "2027-02-27",
+      "start": "5:30 PM",
+      "end": "8:00 PM",
+      "venue": "Herb Young Community Center",
+      "city": "Cary",
+      "cost": "$37 residents; $48 non-residents",
+      "cost_condition": "Registration per person; adult must accompany child",
+      "url": "https://www.carync.gov/recreation-enjoyment/events/special-events/daddy-daughter-dance",
+      "indoor": true,
+      "tags": [
+        "dance",
+        "family",
+        "community"
+      ],
+      "description": "Cary's winter-wonderland dance features twinkling lights, cozy igloos, frosty decor, and visits from playful penguins and polar bears. Families enjoy dancing, food, and cold treats, with a parent required to accompany each child.",
+      "image": "",
+      "category": "community",
+      "ages": "",
+      "why": "A festive winter dance for dads and daughters; registration is per person at $37 for Cary residents ($48 non-residents), and it sells out, so register early.",
+      "verified_at": "2026-12-28",
+      "source_urls": [
+        "https://www.carync.gov/recreation-enjoyment/events/special-events/daddy-daughter-dance"
+      ]
+    },
+    {
+      "id": "hurricanes-vs-lightning-2027-02-27",
+      "title": "Carolina Hurricanes vs. Tampa Bay Lightning",
+      "date": "2027-02-27",
+      "start": "7:00 PM",
+      "end": "",
+      "venue": "Lenovo Center",
+      "city": "Raleigh",
+      "cost": "",
+      "cost_condition": "",
+      "url": "https://www.nhl.com/hurricanes/tickets/",
+      "indoor": true,
+      "tags": [
+        "hockey",
+        "sports",
+        "nhl",
+        "indoor"
+      ],
+      "description": "The Hurricanes host the Tampa Bay Lightning in a Saturday-night home game at Lenovo Center. It is a full NHL game with promotions, mascot appearances, and loud arena energy.",
       "image": "https://media.d3.nhle.com/image/private/t_ratio16_9-size50/prd/aw74q2ybwibwjejqjiaw.jpg",
       "category": "sports",
       "ages": "",
