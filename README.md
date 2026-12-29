@@ -26,9 +26,9 @@ data/places.json         → "Good any weekend" evergreen destinations
 
 Every event card opens a native `<dialog>` with the full description, ages, price conditions, showtimes, a map link, the official listing, Google Calendar / `.ics` actions, and a share link. Place cards open the same dialog with their full description and official site (`?p=<place id>`). Cards, filters, weekend, search, and the open dialog all live in the URL, so views are deep-linkable and Back works.
 
-All "today" and end-time logic uses **America/New_York**, regardless of the device timezone: an event that has not ended yet stays listed, and the current weekend stays current through Sunday night. An event is over when its last open showtime has ended. Hiding uses a 3-hour estimate for showtimes with no known end (capped at the event's overall `end`), and an end earlier than its start belongs to the next day; all-day or timeless events last the whole day. That 3-hour estimate is only for hiding — it is never displayed or exported.
+All "today" and end-time logic uses **America/New_York**, regardless of the device timezone: an event that has not ended yet stays listed, and the current weekend stays current through Sunday night. Each showtime is its own session: an end at or before its start is overnight only when it ends by 3 AM, otherwise the end is treated as unknown. An event is over when every session has ended; for hiding only, a session with no known end is estimated at 3 hours (never displayed or exported); all-day or timeless events last the whole day.
 
-When an event has several start times, cards, compact rows and the dialog list the starts ("9:30 AM, 12:30 PM, 3:30 PM"; compact "9:30 AM +2"), never a range. A single-session event with a known end still shows "6:00 PM–7:00 PM". Calendar exports use each slot's own end; when only the last slot has a known end (the overall end), that slot's length applies to the other slots of the same event (a 9:30 / 12:30 / 3:30 tea ending at 5 PM exports as 9:30–11:00, 12:30–2:00, 3:30–5:00); with no end known the entry is one hour and its description says "End time not listed".
+When an event has several sessions, cards, compact rows and the dialog list the starts ("9:30 AM, 12:30 PM, 3:30 PM"; compact "9:30 AM +2") and each session row links to its own `url`. A single-session event with a known end shows "6:00 PM–7:00 PM". Calendar exports use each session's own end; with no known end the entry is one hour and its description says "End time not listed".
 
 Event links and share links carry the exact occurrence (`?e=<id>|<date>|<start>`), so a link from one day reopens on that day and calendar buttons use that date. Old id-only links open the next upcoming occurrence; when the occurrence has already passed the dialog says so and hides the calendar actions. Place links use `?p=<place id>`.
 
@@ -54,6 +54,7 @@ Every new field is optional; the page falls back gracefully when one is absent (
 | `popularity_score`, `rank_score` | 0–100; `rank_score` is the sort key |
 | `rank_reasons` | up to 3 parent-readable phrases (at most two shown on a card) |
 | `recurring`, `editor_pick` | booleans |
+| `showtimes` | array of `{start, end, url}`, one per session, sorted by start, present only when there are 2+ sessions; each `end` and `url` is that session's own (`""` when unknown). Top-level `start`/`end`/`url` mirror the first session. Old string entries are tolerated as `{start, end: "", url: event url}`. |
 
 Mon–Thu events are allowed when notable; `days` stays `[]` for them.
 
