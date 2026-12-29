@@ -62,6 +62,8 @@ SKIPPED_SOURCES = {
 }
 
 FETCH_DAYS = 90
+CARRY_FORWARD_MAX_DAYS = 14
+ZERO_RESULT_PREVIOUS_MIN = 3
 DEFAULT_DELAY = 0.35
 DOMAIN_DELAYS = {
     "events.dncr.nc.gov": 1.0,
@@ -82,9 +84,9 @@ DETAIL_CAPS = {
 _detail_used = {}
 
 
-def get_date_range():
+def get_date_range(today=None):
     """Return (start_date, end_date) based on FETCH_DAYS."""
-    today = today_et()
+    today = today or today_et()
     fri, sun = upcoming_weekend(today)
     if FETCH_DAYS <= 3:
         return fri, sun
@@ -1528,23 +1530,112 @@ SOURCES = {
 }
 
 
-def main():
-    global FETCH_DAYS
-    parser = argparse.ArgumentParser(description="Fetch Triangle area events")
-    parser.add_argument("--days", type=int, default=90,
-                        help="Number of days to fetch (default: 90)")
-    args = parser.parse_args()
-    FETCH_DAYS = args.days
+def load_previous_raw(path=None):
+    """Load the previous raw feed, tolerating a missing or corrupt file."""
+    path = path or OUT
+    if not path.exists():
+        return {}
+    try:
+        data = json.loads(path.read_text(encoding="utf-8"))
+        return data if isinstance(data, dict) else {}
+    except Exception:
+        return {}
 
-    today = today_et()
+
+def _source_counts(events):
+    counts = {}
+    for e in events or []:
+        src = e.get("source") or ""
+        if src:
+            counts[src] = counts.get(src, 0) + 1
+    return counts
+
+
+def _previous_last_success(previous):
+    last = dict(previous.get("source_last_success") or {})
+    prev_fetched = previous.get("fetched_at") or ""
+    try:
+        prev_date = datetime.fromisoformat(prev_fetched).date().isoformat()
+    except Exception:
+        prev_date = ""
+    if prev_date:
+        for src in _source_counts(previous.get("raw_events", [])):
+            last.setdefault(src, prev_date)
+    return last
+
+
+def carry_forward_previous(current_events, previous, failed, partial, skipped, today, all_sources=None):
+    """Keep unexpired previous listings for sources that failed, were partial,
+    or suddenly returned zero where they previously had many listings."""
+    previous = previous if isinstance(previous, dict) else {}
+    prev_events = previous.get("raw_events", []) or []
+    prev_counts = _source_counts(prev_events)
+    current_counts = _source_counts(current_events)
+    last_success = _previous_last_success(previous)
+    failed_set = set(failed or [])
+    partial_set = set(partial or [])
+    skipped_set = set(skipped or {})
+    all_sources = set(all_sources or (set(prev_counts) | set(current_counts)))
+
+    carry_sources = set()
+    for src in set(prev_counts) | set(current_counts):
+        if src in skipped_set:
+            continue
+        if src in failed_set or src in partial_set:
+            carry_sources.add(src)
+        elif current_counts.get(src, 0) == 0 and prev_counts.get(src, 0) >= ZERO_RESULT_PREVIOUS_MIN:
+            carry_sources.add(src)
+
+    carried = []
+    carried_sources = set()
+    for e in prev_events:
+        src = e.get("source") or ""
+        if src not in carry_sources:
+            continue
+        ed = str(e.get("event_date") or "")[:10]
+        if not ed:
+            continue
+        try:
+            if date.fromisoformat(ed) < today:
+                continue
+        except ValueError:
+            continue
+        ls = last_success.get(src)
+        if not ls:
+            continue
+        try:
+            if (today - date.fromisoformat(str(ls)[:10])).days > CARRY_FORWARD_MAX_DAYS:
+                continue
+        except ValueError:
+            continue
+        carried.append(e)
+        carried_sources.add(src)
+
+    for src in all_sources:
+        if src in skipped_set or src in failed_set or src in partial_set:
+            continue
+        if current_counts.get(src, 0) == 0 and prev_counts.get(src, 0) >= ZERO_RESULT_PREVIOUS_MIN:
+            continue
+        last_success[src] = today.isoformat()
+
+    merged = _dedupe_raw(list(clean_listings(list(current_events) + carried)))
+    return merged, sorted(carried_sources), {k: last_success[k] for k in sorted(last_success)}
+
+
+def run_fetch(sources, previous=None, today=None, days=None):
+    """Run all source scrapers and return the raw feed dict without writing."""
+    global FETCH_DAYS
+    today = today or today_et()
+    if days is not None:
+        FETCH_DAYS = days
     fri, sun = upcoming_weekend(today)
-    start_date, end_date = get_date_range()
+    start_date, end_date = get_date_range(today)
     range_mode = "weekend" if FETCH_DAYS <= 3 else f"{FETCH_DAYS}days"
 
     PARTIAL_SOURCES.clear()
     _detail_used.clear()
     collected, failed = [], []
-    for name, fn in SOURCES.items():
+    for name, fn in sources.items():
         try:
             found = fn()
             print(f"{name}: {len(found)} listings")
@@ -1553,25 +1644,50 @@ def main():
             print(f"{name}: FAILED ({exc})", file=sys.stderr)
             failed.append(name)
 
+    collected = [e for e in collected if e.get("source") not in SKIPPED_SOURCES]
     collected = _dedupe_raw(list(clean_listings(collected)))
     partial = sorted(PARTIAL_SOURCES)
     if partial:
         print(f"partial sources: {', '.join(partial)}", file=sys.stderr)
 
-    OUT.parent.mkdir(parents=True, exist_ok=True)
+    collected, carried_sources, last_success = carry_forward_previous(
+        collected, previous or {}, failed, partial, SKIPPED_SOURCES, today, sources.keys())
+    if not collected:
+        raise RuntimeError("refusing to write empty raw feed")
+
     sat = fri + timedelta(days=1)
-    OUT.write_text(json.dumps({
+    return {
         "fetched_at": datetime.now(ET).isoformat(timespec="seconds"),
         "weekend": {"fri": fri.isoformat(), "sat": sat.isoformat(), "sun": sun.isoformat()},
         "range": {"start": start_date.isoformat(), "end": end_date.isoformat(), "mode": range_mode},
         "failed_sources": failed,
         "partial_sources": partial,
         "skipped_sources": SKIPPED_SOURCES,
+        "carried_forward_sources": carried_sources,
+        "source_last_success": last_success,
         "raw_events": collected,
-    }, indent=2, ensure_ascii=False), encoding="utf-8")
+    }
+
+
+def main():
+    parser = argparse.ArgumentParser(description="Fetch Triangle area events")
+    parser.add_argument("--days", type=int, default=90,
+                        help="Number of days to fetch (default: 90)")
+    args = parser.parse_args()
+
+    today = today_et()
+    previous = load_previous_raw()
+    try:
+        feed = run_fetch(SOURCES, previous=previous, today=today, days=args.days)
+    except RuntimeError as exc:
+        raise SystemExit(str(exc))
+
+    OUT.parent.mkdir(parents=True, exist_ok=True)
+    OUT.write_text(json.dumps(feed, indent=2, ensure_ascii=False), encoding="utf-8")
 
     from collections import Counter
     date_counts = Counter()
+    collected = feed["raw_events"]
     for e in collected:
         ed = e.get("event_date", "")
         if ed:
@@ -1588,7 +1704,9 @@ def main():
             except Exception:
                 pass
 
-    print(f"\nwrote {OUT} ({len(collected)} raw listings, {len(failed)} failed sources)")
+    print(f"\nwrote {OUT} ({len(collected)} raw listings, {len(feed['failed_sources'])} failed sources)")
+    if feed["carried_forward_sources"]:
+        print(f"carried forward: {', '.join(feed['carried_forward_sources'])}")
     print(f"Date distribution: {dict(date_counts)}")
 
 

@@ -14,7 +14,7 @@ Two refresh tiers:
    python scripts/fetch_events.py --days 90
    python scripts/curate.py
    ```
-   Check `data/raw_events.json`. If `failed_sources` is non-empty, note which sources broke — the curation step compensates by reading them directly. If `partial_sources` is non-empty, treat that source's coverage as incomplete and fill gaps directly. `skipped_sources` lists sources intentionally skipped for robots.txt reasons (currently `fun4raleighkids`, whose robots.txt disallows `/calendar/`).
+   Check `data/raw_events.json`. If `failed_sources` is non-empty, note which sources broke — the curation step compensates by reading them directly. If `partial_sources` is non-empty, treat that source's coverage as incomplete and fill gaps directly. `skipped_sources` lists sources intentionally skipped for robots.txt reasons (currently `fun4raleighkids`, whose robots.txt disallows `/calendar/`). `fetch_events.py` carries forward unexpired listings from the previous raw feed for failed, partial, or suddenly-zero sources (recorded in `carried_forward_sources`, capped at 14 days since `source_last_success`, never for robots-skipped sources), and refuses to write an empty feed. The workflow also refuses to commit an `events.json` that is empty or under 40% of the previous committed count.
 
 2. **Read non-scraped sources directly** (these publish late-week or resist scraping):
    - Axios Raleigh "what to do this weekend" — search `site:axios.com/local/raleigh what to do this weekend`
@@ -44,6 +44,7 @@ Two refresh tiers:
    - `recurring` — true when the event runs most weeks or appears on 3+ distinct weekends (not a one-off multi-day run)
    - `editor_pick` — true when it came from or matched `data/curated_events.json`
    - `why` — one specific sentence (or short sentence group) derived from the real description (or curated `why`); venue-only/location-label text and orphan-pronoun sentences are rejected; `""` rather than filler
+   - `end` — run end times propagate from a curated occurrence across the run only when the occurrence's start time matches; otherwise the source's own end (or `""`) stays
    - `showtimes` — optional additive array of start times when the same show/venue has multiple showtimes on one date
    - `tags` — include `scary` for haunts/spooky events, `free` where unconditional, `indoor`/`outdoor` where evidenced
    - Scary events stay in the list but score low. Non-events and clearly adult listings are dropped: program/programming breaks, museum admission, NCMA to Go/art kits, holiday/school breaks and closures, library closing notices, bare holiday names (New Year's Day, MLK Birthday, Good Friday), solid-waste schedule notices, adult fitness, senior 50+ clubs, business hours, wedding shows, parent workshops, bar/music venues, adult music/recitals, PG-13/R films, IMAX features, late-night 9pm+ events without a kid signal, meetings/workdays, adult/teen crafts and classes with a stated minimum age above 10 or an adult audience (genuine kids' versions stay), and dining promos such as New Year's Eve dinner. Routine daily IMAX/3D films, Art on the Dot, public tours, and planetarium shows are heavily demoted so special events fill the top of each week.

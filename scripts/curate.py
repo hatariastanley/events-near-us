@@ -1777,6 +1777,10 @@ def propagate_run_fields(events):
 
         canonical_title = canonical.get("title", "")
         canonical_venue = canonical.get("venue", "")
+        canonical_start_key = time_key(canonical.get("start", ""))
+        curated_end = ""
+        if "end" in (canonical.get("_curated_fields") or set()):
+            curated_end = canonical.get("end", "") or ""
         for e in cluster:
             if canonical_title:
                 e["title"] = canonical_title
@@ -1796,6 +1800,10 @@ def propagate_run_fields(events):
                     if canonical.get(field) not in ("", None, []):
                         e[field] = canonical[field]
                         fields.add(field)
+                if (curated_end and not e.get("end") and canonical_start_key
+                        and time_key(e.get("start", "")) == canonical_start_key):
+                    e["end"] = curated_end
+                    fields.add("end")
                 e["_curated_fields"] = fields
                 if canonical.get("_curated_why") is not None:
                     e["_curated_why"] = canonical["_curated_why"]

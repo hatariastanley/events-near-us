@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T00:22:40-05:00",
+  "generated_at": "2026-12-29T00:28:54-05:00",
   "weekend": {
     "fri": "2027-01-01",
     "sat": "2027-01-02",
@@ -17,7 +17,7 @@
       "days": [],
       "date": "2026-12-29",
       "start": "5:30 PM",
-      "end": "",
+      "end": "9:00 PM",
       "venue": "Durham Bulls Athletic Park",
       "city": "Durham",
       "cost": "From $12",
@@ -39,7 +39,7 @@
       "category": "festivals",
       "ages": "All ages",
       "popularity_score": 72,
-      "rank_score": 88,
+      "rank_score": 89,
       "rank_reasons": [
         "Hands-on"
       ],
@@ -629,7 +629,7 @@
       "days": [],
       "date": "2026-12-30",
       "start": "5:30 PM",
-      "end": "",
+      "end": "9:00 PM",
       "venue": "Durham Bulls Athletic Park",
       "city": "Durham",
       "cost": "From $12",
@@ -651,7 +651,7 @@
       "category": "festivals",
       "ages": "All ages",
       "popularity_score": 72,
-      "rank_score": 88,
+      "rank_score": 89,
       "rank_reasons": [
         "Hands-on"
       ],
@@ -1341,6 +1341,41 @@
       "editor_pick": true
     },
     {
+      "id": "festibull-of-lights",
+      "title": "FestiBull of Lights",
+      "days": [],
+      "date": "2026-12-31",
+      "start": "5:30 PM",
+      "end": "9:00 PM",
+      "venue": "Durham Bulls Athletic Park",
+      "city": "Durham",
+      "cost": "From $12",
+      "cost_condition": "Train ride add-on $5 per person",
+      "url": "https://raleighparent.com/event/festibull-of-lights-on-dec-31-2026/",
+      "source": "raleighparent",
+      "indoor": false,
+      "family_score": 84,
+      "why": "A ballpark light walk with a train ride and s'mores; January 2 is the last night, so expect a crowd and dress warmly for the outdoor stroll.",
+      "tags": [
+        "holiday",
+        "lights",
+        "festival",
+        "outdoor",
+        "train"
+      ],
+      "description": "The Durham Bulls' ballpark transforms into a walk-through holiday light show with thousands of twinkling lights synchronized to festive music. Kids can meet Santa, ride the NC By Train Holiday Express, make seasonal crafts, and roast s'mores; January 2 is the final night of the season.",
+      "image": "https://img.mlbstatic.com/milb-images/image/upload/t_2x1/t_w1536/milb/aoofaftraqixcoa7gm5x.jpg",
+      "category": "festivals",
+      "ages": "All ages",
+      "popularity_score": 72,
+      "rank_score": 89,
+      "rank_reasons": [
+        "Hands-on"
+      ],
+      "recurring": false,
+      "editor_pick": true
+    },
+    {
       "id": "marbles-noon-years-eve-2026-12-31",
       "title": "Noon Year's Eve at Marbles Kids Museum",
       "days": [],
@@ -1371,41 +1406,6 @@
       "rank_score": 89,
       "rank_reasons": [
         "One weekend only",
-        "Hands-on"
-      ],
-      "recurring": false,
-      "editor_pick": true
-    },
-    {
-      "id": "festibull-of-lights",
-      "title": "FestiBull of Lights",
-      "days": [],
-      "date": "2026-12-31",
-      "start": "5:30 PM",
-      "end": "",
-      "venue": "Durham Bulls Athletic Park",
-      "city": "Durham",
-      "cost": "From $12",
-      "cost_condition": "Train ride add-on $5 per person",
-      "url": "https://raleighparent.com/event/festibull-of-lights-on-dec-31-2026/",
-      "source": "raleighparent",
-      "indoor": false,
-      "family_score": 84,
-      "why": "A ballpark light walk with a train ride and s'mores; January 2 is the last night, so expect a crowd and dress warmly for the outdoor stroll.",
-      "tags": [
-        "holiday",
-        "lights",
-        "festival",
-        "outdoor",
-        "train"
-      ],
-      "description": "The Durham Bulls' ballpark transforms into a walk-through holiday light show with thousands of twinkling lights synchronized to festive music. Kids can meet Santa, ride the NC By Train Holiday Express, make seasonal crafts, and roast s'mores; January 2 is the final night of the season.",
-      "image": "https://img.mlbstatic.com/milb-images/image/upload/t_2x1/t_w1536/milb/aoofaftraqixcoa7gm5x.jpg",
-      "category": "festivals",
-      "ages": "All ages",
-      "popularity_score": 72,
-      "rank_score": 88,
-      "rank_reasons": [
         "Hands-on"
       ],
       "recurring": false,
@@ -2125,7 +2125,7 @@
       ],
       "date": "2027-01-01",
       "start": "5:30 PM",
-      "end": "",
+      "end": "9:00 PM",
       "venue": "Durham Bulls Athletic Park",
       "city": "Durham",
       "cost": "From $12",
@@ -2147,7 +2147,7 @@
       "category": "festivals",
       "ages": "All ages",
       "popularity_score": 72,
-      "rank_score": 89,
+      "rank_score": 90,
       "rank_reasons": [
         "Hands-on"
       ],

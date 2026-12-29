@@ -406,6 +406,42 @@ class RegressionTests(unittest.TestCase):
         out, _ = curate.finalize_events([e], set(), date(2026, 12, 28))
         self.assertEqual(out[0]["city"], "Greensboro")
 
+    def test_run_end_propagates_only_when_start_matches(self):
+        scraped = [
+            ev(title="FestiBull of Lights", date="2027-01-01", start="5:30 PM", end="",
+               editor_pick=False),
+            ev(title="FestiBull of Lights", date="2027-01-02", start="5:30 PM", end="",
+               editor_pick=False),
+            ev(title="FestiBull of Lights", date="2027-01-03", start="7:00 PM", end="",
+               editor_pick=False),
+            ev(title="FestiBull of Lights", date="2027-01-04", start="5:30 PM", end="8:00 PM",
+               editor_pick=False),
+        ]
+        curated = ev(
+            title="FestiBull of Lights", date="2027-01-02", start="5:30 PM", end="9:00 PM",
+            editor_pick=True, _curated_fields={"title", "venue", "start", "end"},
+        )
+        out = curate.propagate_run_fields(scraped + [curated])
+        by_date = {e["date"]: e for e in out}
+        self.assertEqual(by_date["2027-01-01"]["end"], "9:00 PM")
+        self.assertEqual(by_date["2027-01-02"]["end"], "9:00 PM")
+        self.assertEqual(by_date["2027-01-03"]["end"], "")
+        self.assertEqual(by_date["2027-01-04"]["end"], "8:00 PM")
+
+        scraped2 = [
+            ev(title="FestiBull of Lights", date="2027-01-01", start="5:30 PM", end="",
+               editor_pick=False),
+            ev(title="FestiBull of Lights", date="2027-01-02", start="5:30 PM", end="",
+               editor_pick=False),
+        ]
+        uncurated_end = ev(
+            title="FestiBull of Lights", date="2027-01-02", start="5:30 PM", end="9:00 PM",
+            editor_pick=True, _curated_fields={"title", "venue", "start"},
+        )
+        out = curate.propagate_run_fields(scraped2 + [uncurated_end])
+        by_date = {e["date"]: e for e in out}
+        self.assertEqual(by_date["2027-01-01"]["end"], "")
+
 
 if __name__ == "__main__":
     unittest.main()

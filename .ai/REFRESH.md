@@ -18,5 +18,7 @@ Run unit tests → scrape → read non-scraped sources (Axios, town calendars) �
 - `rank_reasons` is limited to actionable phrases (`Free`, `Close to Holly Springs`, `One weekend only`, `Last chance`, `Hands-on`, `Animals`, `No signup needed`); `One weekend only` is only for single-weekend marquee/seasonal specials, and `Last chance` requires a verified explicit final date.
 - Adult/teen crafts and classes with a stated minimum age above 10 or an adult audience are excluded; genuine kids' versions stay. Cost prose/age gates split into `cost_condition`; trailing times are stripped from titles; missing cities are filled from known venues; iCal folded lines unfold with spaces preserved.
 - `data/curated_events.json` is optional; missing file is tolerated, curated values win, empty curated fields fall back to scraped non-empty fields (except curated `why`), past dates expire, and unexpired curated events always survive quotas/score floors/limits.
-- `fun4raleighkids` is skipped because robots.txt disallows `/calendar/`.
+- `fun4raleighkids` is skipped because robots.txt disallows `/calendar/` and is never carried forward.
+- Source outages: failed, partial, or suddenly-zero sources carry forward unexpired previous listings for up to 14 days since last successful fetch (`carried_forward_sources`, `source_last_success`); an empty raw feed is refused. The workflow refuses to commit an empty `events.json` or one under 40% of the previous committed count.
+- Run end times propagate from curated data only when the occurrence's start time matches; otherwise the source's own end (or `""`) stays.
 - Never touch `data/woodcreek_events.json`.
