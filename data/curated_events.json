@@ -2008,6 +2008,279 @@
       "source_urls": [
         "https://www.nhl.com/hurricanes/tickets/"
       ]
+    },
+    {
+      "id": "hurricanes-vs-mammoth-2027-03-07",
+      "title": "Carolina Hurricanes vs. Utah Mammoth",
+      "date": "2027-03-07",
+      "start": "1:00 PM",
+      "end": "",
+      "venue": "Lenovo Center",
+      "city": "Raleigh",
+      "cost": "",
+      "cost_condition": "",
+      "url": "https://www.nhl.com/hurricanes/tickets/",
+      "indoor": true,
+      "tags": [
+        "hockey",
+        "sports",
+        "nhl",
+        "indoor"
+      ],
+      "description": "The Hurricanes host the Utah Mammoth in a Sunday-afternoon home game at Lenovo Center. It is a full NHL game with promotions, mascot appearances, and loud arena energy.",
+      "image": "https://media.d3.nhle.com/image/private/t_ratio16_9-size50/prd/aw74q2ybwibwjejqjiaw.jpg",
+      "category": "sports",
+      "ages": "",
+      "why": "A 1 p.m. Sunday puck drop that is easier for kids than a late game; tickets are sold through the team and resale market and the arena will be loud.",
+      "verified_at": "2026-12-28",
+      "source_urls": [
+        "https://www.nhl.com/hurricanes/tickets/"
+      ]
+    },
+    {
+      "id": "raleigh-st-patricks-parade-2027-03-13",
+      "title": "Raleigh St. Patrick's Day Parade",
+      "date": "2027-03-13",
+      "start": "10:00 AM",
+      "end": "",
+      "venue": "Downtown Raleigh (Hillsborough Street to Glenwood Avenue)",
+      "city": "Raleigh",
+      "cost": "Free",
+      "cost_condition": "",
+      "url": "https://raleighstpats.org/",
+      "indoor": false,
+      "tags": [
+        "free",
+        "parade",
+        "st-patricks-day",
+        "outdoor",
+        "family"
+      ],
+      "description": "The volunteer-run Raleigh St. Patrick's Day Parade steps off at 10 a.m. with marching bands, Irish music, pipe and drum bands, dancers, and decorated non-motorized floats. The route runs west along Hillsborough Street to Glenwood Avenue and ends near Lane Street.",
+      "why": "A free, festive downtown parade that kids can watch from the curb; streets close at 8 a.m., so arrive early for a spot and expect crowds and loud bands.",
+      "verified_at": "2026-12-28",
+      "source_urls": [
+        "https://raleighstpats.org/",
+        "https://raleighstpats.org/faq"
+      ]
+    },
+    {
+      "id": "holly-springs-spring-fling-2027-03-13",
+      "title": "Spring Fling at North Main Athletic Complex",
+      "date": "2027-03-13",
+      "start": "10:00 AM",
+      "end": "12:00 PM",
+      "venue": "North Main Athletic Complex (NMAC)",
+      "city": "Holly Springs",
+      "cost": "Free",
+      "cost_condition": "Some activities may have a fee",
+      "url": "https://www.hollyspringsnc.gov/360/Spring-Fling",
+      "indoor": false,
+      "tags": [
+        "free",
+        "easter",
+        "egg-hunt",
+        "festival",
+        "kids",
+        "outdoor"
+      ],
+      "description": "Holly Springs' morning spring festival features games, activities, a bunny meet-and-greet, and huge egg hunts at NMAC. Vendors and nonprofits run games geared toward children ages 8 and younger, and some activities may have a small fee.",
+      "why": "Free, close to home, and built for kids 8 and younger; egg hunts draw a crowd, so arrive at 10 a.m. and bring a basket.",
+      "verified_at": "2026-12-28",
+      "source_urls": [
+        "https://www.hollyspringsnc.gov/360/Spring-Fling"
+      ]
+    },
+    {
+      "id": "hurricanes-vs-devils-2027-03-13",
+      "title": "Carolina Hurricanes vs. New Jersey Devils",
+      "date": "2027-03-13",
+      "start": "7:00 PM",
+      "end": "",
+      "venue": "Lenovo Center",
+      "city": "Raleigh",
+      "cost": "",
+      "cost_condition": "",
+      "url": "https://www.nhl.com/hurricanes/tickets/",
+      "indoor": true,
+      "tags": [
+        "hockey",
+        "sports",
+        "nhl",
+        "indoor"
+      ],
+      "description": "The Hurricanes host the New Jersey Devils in a Saturday-night home game at Lenovo Center. It is a full NHL game with promotions, mascot appearances, and loud arena energy.",
+      "image": "https://media.d3.nhle.com/image/private/t_ratio16_9-size50/prd/aw74q2ybwibwjejqjiaw.jpg",
+      "category": "sports",
+      "ages": "",
+      "why": "A Saturday-night hockey option close to home; tickets are sold through the team and resale market, and the 7 p.m. start is late for younger kids.",
+      "verified_at": "2026-12-28",
+      "source_urls": [
+        "https://www.nhl.com/hurricanes/tickets/"
+      ]
+    },
+    {
+      "id": "nc-museum-natural-sciences-movie-night-2027-03-19",
+      "title": "Museum Movie Night: Back to the Future",
+      "date": "2027-03-19",
+      "start": "5:30 PM",
+      "end": "11:00 PM",
+      "venue": "North Carolina Museum of Natural Sciences, WRAL 3D Theater",
+      "city": "Raleigh",
+      "cost": "$5; $3 members",
+      "cost_condition": "",
+      "url": "https://www.naturalsciences.org/calendar/event/museum-movie-night-back-future",
+      "indoor": true,
+      "tags": [
+        "movie",
+        "museum",
+        "science",
+        "family",
+        "indoor"
+      ],
+      "description": "Before the PG-rated Back to the Future screens in the WRAL 3D Theater, families can enjoy live music, hands-on science stations, and food and drinks for sale from 5:30 to 7 p.m. The movie starts at 7 p.m. and is followed by commentary and movie trivia hosted by A/V Geeks.",
+      "why": "A cheap ($5) museum movie night with science stations and trivia; the film is rated PG and the evening runs until 11 p.m., so it suits older kids.",
+      "verified_at": "2026-12-28",
+      "source_urls": [
+        "https://www.naturalsciences.org/calendar/event/museum-movie-night-back-future"
+      ]
+    },
+    {
+      "id": "garner-bunny-hop-2027-03-19",
+      "title": "Bunny Hop",
+      "date": "2027-03-19",
+      "start": "6:00 PM",
+      "end": "7:00 PM",
+      "venue": "Garner Recreation Center Multipurpose Room",
+      "city": "Garner",
+      "cost": "$10 residents; $14 non-residents",
+      "cost_condition": "Ages 2-10; registration required",
+      "url": "https://garner.recdesk.com/Community/Program/Detail?programId=4099",
+      "indoor": true,
+      "tags": [
+        "easter",
+        "egg-hunt",
+        "crafts",
+        "kids",
+        "family"
+      ],
+      "description": "Peter Cottontail comes to Garner for a pancake dinner, crafts, an egg hunt, and pictures with the Bunny. The one-hour family event is for ages 2-10 and requires registration.",
+      "why": "A compact, indoor Easter event with dinner and an egg hunt; it costs $10 for Garner residents ($14 non-residents) and requires advance registration.",
+      "verified_at": "2026-12-28",
+      "source_urls": [
+        "https://garner.recdesk.com/Community/Program/Detail?programId=4099"
+      ]
+    },
+    {
+      "id": "garner-spring-eggstravaganza-2027-03-20",
+      "title": "Spring Eggstravaganza",
+      "date": "2027-03-20",
+      "start": "10:00 AM",
+      "end": "12:30 PM",
+      "venue": "Lake Benson Park",
+      "city": "Garner",
+      "cost": "Free",
+      "cost_condition": "",
+      "url": "https://garner.recdesk.com/Community/Program/Detail?programId=3966",
+      "indoor": false,
+      "tags": [
+        "free",
+        "easter",
+        "egg-hunt",
+        "festival",
+        "kids",
+        "outdoor"
+      ],
+      "description": "Garner's free family event includes games, kids' crafts, music, food trucks, and a chance to take a picture with the Bunny. Egg hunts are for ages 0-12 and start promptly at designated times, so arrive early to get a spot.",
+      "why": "Free and packed with egg hunts for ages 0-12; it is outdoors at Lake Benson Park and egg hunts start on time, so arrive early and bring a camera.",
+      "verified_at": "2026-12-28",
+      "source_urls": [
+        "https://garner.recdesk.com/Community/Program/Detail?programId=3966"
+      ]
+    },
+    {
+      "id": "nuv-yug-india-fest-2027-03-27",
+      "title": "Nuv Yug India Fest",
+      "date": "2027-03-27",
+      "start": "10:30 AM",
+      "end": "8:00 PM",
+      "venue": "Jim Graham Building, NC State Fairgrounds",
+      "city": "Raleigh",
+      "cost": "Free",
+      "cost_condition": "Free parking",
+      "url": "https://www.nuvyug.org/",
+      "indoor": true,
+      "tags": [
+        "free",
+        "festival",
+        "culture",
+        "dance",
+        "food",
+        "kids"
+      ],
+      "description": "Nuv Yug India Fest brings more than 120 dance and music performances to the Jim Graham Building, from Bollywood to classical Indian dance, along with crafts vendors and Indian cuisine all day. Doors open at 10:30 a.m., and high-energy dance groups perform from 4 to 8 p.m.",
+      "why": "Free admission and free parking with nonstop performances and food; it is a big, busy indoor festival, so plan for crowds and bring cash for food and crafts.",
+      "verified_at": "2026-12-28",
+      "source_urls": [
+        "https://www.nuvyug.org/",
+        "https://www.nuvyug.org/schedule.php",
+        "https://www.nuvyug.org/events.php"
+      ]
+    },
+    {
+      "id": "marbles-science-solvers-2027-03-27",
+      "title": "Marbles Science Solvers at West Regional Library",
+      "date": "2027-03-27",
+      "start": "2:30 PM",
+      "end": "4:30 PM",
+      "venue": "West Regional Library",
+      "city": "Cary",
+      "cost": "Free",
+      "cost_condition": "No registration required",
+      "url": "https://www.wake.gov/events/marbles-science-solvers-17",
+      "indoor": true,
+      "tags": [
+        "free",
+        "science",
+        "library",
+        "kids",
+        "hands-on"
+      ],
+      "description": "Marbles Kids Museum brings hands-on STEM play to West Regional Library, encouraging kids to experiment, build, and create. The drop-in session is for children ages 2-8 and their families, with no registration required.",
+      "why": "Free, close to home in Cary, and built for ages 2-8; it is a drop-in library program rather than a full museum visit, so it is a low-key afternoon option.",
+      "verified_at": "2026-12-28",
+      "source_urls": [
+        "https://www.wake.gov/events/marbles-science-solvers-17",
+        "https://marbleskidsmuseum.org/marbles-in-the-community/"
+      ]
+    },
+    {
+      "id": "koreafest-2027-03-27",
+      "title": "10th Annual KoreaFest",
+      "date": "2027-03-27",
+      "start": "9:00 AM",
+      "end": "",
+      "venue": "Agri Supply Exposition Center, NC State Fairgrounds",
+      "city": "Raleigh",
+      "cost": "$45 general; $20 children 6-11 (early bird)",
+      "cost_condition": "Prices increase at the door",
+      "url": "https://www.inwavemovement.com/koreafest",
+      "indoor": true,
+      "tags": [
+        "festival",
+        "culture",
+        "k-pop",
+        "dance",
+        "food",
+        "kids"
+      ],
+      "description": "InWave's 10th anniversary KoreaFest celebrates Korean culture with performances, a national K-pop dance competition, cultural experiences, vendors, and meet-and-greets. Doors open at 9 a.m. at the Agri Supply Exposition Center, and the event draws thousands of attendees.",
+      "why": "A high-energy Korean culture and K-pop festival; early-bird tickets are $45 for adults and $20 for children 6-11, and prices rise at the door.",
+      "verified_at": "2026-12-28",
+      "source_urls": [
+        "https://www.inwavemovement.com/koreafest",
+        "https://asiacarolinas.org/whats-on/march-27-10th-annual-koreafest"
+      ]
     }
   ]
 }
