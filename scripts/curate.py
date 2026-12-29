@@ -1,25 +1,19 @@
 #!/usr/bin/env python3
 """Deterministic curator: data/raw_events.json -> data/events.json.
 
-FAMILY-FRIENDLY FILTERING:
-This script filters events to show only those appropriate for families with
-young children (ages 4-8). It excludes:
-- Adult-only events (21+, bars, breweries, nightlife, wine tastings)
-- Academic/campus events (lectures, seminars, thesis defenses, department events)
-- Business events (networking, board meetings, professional development)
-- Scary/horror events (haunted houses, terror-themed)
-
-The filter works in two passes:
-1. Hard exclusion: Events matching adult/academic keywords are removed entirely
-2. Scoring: Remaining events are scored based on kid-friendliness signals
-
-NOTE: This script ONLY writes to data/events.json. It does NOT touch
-data/woodcreek_events.json, which is hand-edited for HOA community events.
+Pipeline:
+1. Normalize + filter raw listings (drop non-events, adult-only, senior
+   programming, adult fitness, business hours, parent workshops, etc.).
+2. Dedupe cross-source and differently titled copies of the same show.
+3. Merge hand-verified data/curated_events.json when present (curated values
+   win; past dates expire; missing file is tolerated).
+4. Score family fit (rubric in docs/brainstorms), specialness, popularity,
+   listing quality, and editor picks into rank_score (0-100, THE sort key).
+5. Write data/events.json with the shared contract fields.
 
 Usage:  python scripts/curate.py
 """
 
-import html
 import json
 import re
 from collections import defaultdict
@@ -28,257 +22,506 @@ from pathlib import Path
 
 if __package__:
     from .clean_listings import clean_listings
+    from .event_utils import (
+        ET, TOWN_ALIASES, base_title, clean_description, clean_text, clean_title,
+        detect_city, extract_ages, is_unconditional_free, norm, normalize_ages,
+        parse_cost_min, resolve_dates, title_key, titles_similar, today_et,
+    )
 else:
     from clean_listings import clean_listings
+    from event_utils import (
+        ET, TOWN_ALIASES, base_title, clean_description, clean_text, clean_title,
+        detect_city, extract_ages, is_unconditional_free, norm, normalize_ages,
+        parse_cost_min, resolve_dates, title_key, titles_similar, today_et,
+    )
 
 ROOT = Path(__file__).resolve().parent.parent
 RAW = ROOT / "data" / "raw_events.json"
 OUT = ROOT / "data" / "events.json"
+CURATED = ROOT / "data" / "curated_events.json"
 
-NEAR_TOWNS = {"holly springs", "apex", "cary", "fuquay-varina", "morrisville",
-              "new hill", "raleigh", "durham", "knightdale", "wake forest", "garner"}
-CORE_TOWNS = {"holly springs", "apex", "cary", "fuquay-varina", "morrisville",
-              "new hill", "wake forest", "knightdale", "garner"}
-FAR_TOWNS = {"sanford", "clayton", "youngsville", "wendell", "pittsboro", "hillsborough",
-             "chapel hill", "carrboro", "rolesville"}
+CORE_TOWNS = {"Holly Springs", "Apex", "Cary", "Fuquay-Varina", "Morrisville", "New Hill"}
+NEAR_TOWNS = {"Raleigh", "Durham", "Wake Forest", "Knightdale", "Garner"}
+FAR_TOWNS = {"Chapel Hill", "Carrboro", "Hillsborough", "Pittsboro", "Clayton",
+             "Sanford", "Wendell", "Rolesville", "Youngsville", "Southern Pines",
+             "Lillington", "Burlington", "Spring Lake", "Smithfield", "Angier"}
 
 # ============================================================================
-# FAMILY-FRIENDLY FILTERING
-# Events matching these patterns are EXCLUDED entirely (not just scored down)
+# Ranking constants — readable, named, and easy to tune.
 # ============================================================================
 
-EXCLUDE_ADULT = {
-    # Alcohol/nightlife
-    "21+", "21 and over", "ages 21", "must be 21", "bar", "brewery", "brewpub",
-    "wine tasting", "beer tasting", "cocktail", "happy hour", "nightclub",
-    "nightlife", "pub crawl", "wine pairing", "spirits", "sommelier",
-    # Dating/singles
-    "speed dating", "singles", "singles night", "date night adults only",
-    # Adult entertainment
-    "burlesque", "cabaret", "adult comedy", "r-rated", "mature audiences",
+# Family-fit rubric from docs/brainstorms (sums to 100).
+FAMILY_KID_WEIGHT = 35
+FAMILY_WHOLE_WEIGHT = 20
+FAMILY_COST_WEIGHT = 15
+FAMILY_EASE_WEIGHT = 15
+FAMILY_PROXIMITY_WEIGHT = 15
+
+# rank_score = weighted blend + editor bonus - penalties (clamped 0-100).
+RANK_FAMILY_WEIGHT = 0.45
+RANK_SPECIAL_WEIGHT = 0.20
+RANK_POPULARITY_WEIGHT = 0.15
+RANK_QUALITY_WEIGHT = 0.10
+RANK_EDITOR_BONUS = 10
+
+PENALTY_ENROLLMENT = 8
+PENALTY_ADULT_LEAN = 12
+PENALTY_SCARY = 10
+PENALTY_NO_DATE = 8
+PENALTY_WEEKDAY = 4
+PENALTY_THIN_COMMUNITY = 3
+PENALTY_DINING_PROMO = 15
+PENALTY_ADULT_TOUR = 10
+PENALTY_CLASSICAL = 8
+PENALTY_ADULT_WORKSHOP = 8
+PENALTY_ADULT_MUSIC = 16
+PENALTY_ARENA_CONCERT = 12
+LARGE_CONCERT_VENUES = (
+    "lenovo center", "pnc arena", "red hat amphitheater", "koka booth amphitheatre",
+    "walnut creek amphitheatre", "coastal credit union music park",
+)
+
+MIN_RANK_SCORE = 30
+MAX_EVENTS = 360
+
+CATEGORY_KID_BASE = {
+    "storytime": 22, "play": 20, "museums": 18, "festivals": 18,
+    "nature": 16, "shows": 14, "arts": 14, "sports": 12,
+    "food": 10, "community": 8,
+}
+CATEGORY_WHOLE_BASE = {
+    "festivals": 8, "museums": 7, "nature": 7, "shows": 7,
+    "arts": 6, "sports": 6, "food": 6, "play": 5,
+    "storytime": 4, "community": 4,
 }
 
-EXCLUDE_ACADEMIC = {
-    # Lectures and academic
-    "lecture", "seminar", "symposium", "colloquium", "dissertation", "thesis defense",
-    "faculty meeting", "department meeting", "academic", "research presentation",
-    "scholarly", "peer review", "journal club", "graduate seminar",
-    # University-specific
-    "alumni event", "alumni networking", "homecoming (adults)", "fraternity",
-    "sorority", "student government", "faculty senate", "provost", "dean's",
-    "commencement committee", "curriculum committee", "tenure",
-}
+# ============================================================================
+# Exclusion rules — drop non-events and clearly adult listings.
+# ============================================================================
 
-EXCLUDE_BUSINESS = {
-    # Professional/business
-    "board meeting", "council meeting", "commission meeting", "committee meeting",
-    "business networking", "chamber of commerce", "rotary club", "professional development",
-    "career fair", "job fair", "recruitment event", "investor", "shareholders",
-    "quarterly meeting", "annual meeting", "strategic planning", "budget hearing",
-    "public hearing", "zoning", "planning commission", "city council",
-    "arts commission", "parks commission", "advisory board", "town council",
-}
+ADULT_AGE_RE = re.compile(
+    r"(?<![\w$.])(?:18|21)\s*\+|\bages?\s*(?:18|21)\b|"
+    r"\b(?:18|21)\s*(?:and|or)\s*(?:over|up|older)\b|"
+    r"\badults?\s+only\b|\bfor\s+adults\b|\bmature\s+audiences?\b|\br-rated\b|"
+    r",\s*r\b(?=\s+[a-z])")
+SENIOR_RE = re.compile(
+    r"\bsenior(?:s|\s+programming)?\b|\b55\s*\+|\b65\s*\+|\baarp\b|"
+    r"\bolder\s+adults?\b|\bmah\s*jongg?\b|\bmahjong\b|\bchair[- ](?:yoga|based)\b|"
+    r"\bmilestone\s+moves\b|\baging\s+in\s+place\b")
+FITNESS_RE = re.compile(
+    r"\b(?:bootcamp|power\s+circuit|circuit\s+training|hiit|zumba|"
+    r"yoga\s+with\s+weights|yoga|tai\s+chi|stretch\s+and\s+refresh|dancefit|"
+    r"sculpt|sound\s+bath|breathwork|meditation|forest\s+bathing|"
+    r"women\+?\s+disc\s+golf|disc\s+golf\s+(?:clinic|meetup)|"
+    r"fido\s+foundations|dog\s+obedience|learn\s+to\s+fix\s+your\s+bike|wellness)\b")
+ALCOHOL_RE = re.compile(
+    r"\b(?:bar|brewery|brewing|brewpub|winery|wine\s+tasting|beer\s+tasting|"
+    r"cocktail|happy\s+hour|nightclub|nightlife|pub\s+crawl|wine\s+pairing|"
+    r"spirits|sommelier|wine\s*&\s*design|sip\s*n['’]?\s*stroll|pints|"
+    r"glass\s+jug|tap\s+room|mocktail|tipsy|craft\s+(?:beverages?|beer|cocktails?)|"
+    r"neptunes\s+parlour|killjoy|martini)\b")
+ADULT_SHOW_RE = re.compile(
+    r"\b(?:drag\s+(?:brunch|show)|burlesque|cabaret|adult\s+comedy|"
+    r"comedy\s+club|raleigh\s+improv|improv|stand[- ]?up|emo\s+night|"
+    r"gun\s*&\s*knife|gun\s+show|comedian|emo\s+nite|"
+    r"jonathan\s+van\s+ness|tig\s+notaro|deon\s+cole|jay\s+leno|red\s+grant|"
+    r"drag\s+queen)\b")
+ADULT_LEAN_RE = re.compile(
+    r"\b(?:comedy|trivia|bingo|open\s+mic|\bdj\b|lindy|disco|poker|"
+    r"book\s+club|book\s+discussion|date\s+night|girls\s+night|ladies\s+night|"
+    r"men['’]?s\s+night|adult\s+night|adult\s+program|adult\s+class|"
+    r"adult\s+workshop|adult\s+book|adult\s+movie|wine|beer|brew|tasting|"
+    r"cocktail|late\s+night|dance\s+party)\b")
+ADULT_MUSIC_RE = re.compile(
+    r"\b(?:roots\s+rock|bluegrass|singer[- ]songwriter|listening\s+room|"
+    r"acoustic\s+(?:duo|trio|band|performance|concert)|americana|"
+    r"folk\s+(?:music|band|concert)|blues\s+(?:band|music|concert)|"
+    r"jazz\s+(?:band|music|concert|quartet|trio)|indie\s+rock|"
+    r"rock\s+band|tribute\s+band|country\s+music|hip[- ]hop|rap\s+artist|"
+    r"punk\s+band|metal\s+band|dj\s+set|songwriter|piedmont\s+blues|"
+    r"chamber\s+music|string\s+quartet|piano\s+trio|recital)\b")
+NOT_EVENT_RE = re.compile(
+    r"\bis\s+open\b|\bnow\s+open\b|\bopen\s+(?:christmas|new\s+year|holiday|today|tomorrow|late|early)\b|"
+    r"\bholiday\s+hours\b|\bstore\s+hours\b|\boffice\s+closed\b|\bclosed\b|\bclosure\b|"
+    r"\bcanceled\b|\bcancelled\b|\bno\s+classes\b|\bno\s+school\b|"
+    r"\bbirthday\s+party\b|\bprivate\s+event\b|\brentals?\b|\bhost\s+your\s+event\b|"
+    r"\bevents\s+next\s+weekend\b|\bsee\s+listing\b|\bview\s+all\s+events\b|"
+    r"\bmember\s+exclusive\b|\bmembers\s+only\b|\bsummer\s+camp\b|"
+    r"\bschool\s+open\s+house\b|\breal\s+estate\s+open\s+house\b|"
+    r"\bholiday\s*\(observed\)|\bholiday\s+observed\b|\bchristmas\s+holiday\b|"
+    r"\bnew\s+year'?s?\s+day\s+holiday\b|\bgarbage\b|\brecycling\b|"
+    r"\byard\s+waste\b|\btrash\b|\btown\s+holiday\b")
+HARD_EXCLUDE_RE = re.compile(
+    r"\b(?:wedding\s+show|bridal\s+show|wedding\s+expo|bridal\s+expo|"
+    r"home\s+show|women['’]?s\s+expo|health\s+expo|vaping|puberty|guy\s+talk|"
+    r"parenting|parent\s+workshop|caregiver|dementia|alzheimer|grief|"
+    r"support\s+group|blood\s+drive|vaccine|flu\s+shot|health\s+screening|"
+    r"medicare|social\s+security|\btax(?:es)?\b|job\s+fair|career\s+fair|"
+    r"networking|chamber\s+of\s+commerce|rotary\s+club|board\s+meeting|"
+    r"council\s+meeting|commission\s+meeting|committee\s+meeting|"
+    r"public\s+hearing|zoning|town\s+council|planning\s+commission|"
+    r"advisory\s+board|advisory\s+committee|land\s+use|quorum|"
+    r"annual\s+meeting|budget\s+hearing|"
+    r"lecture|seminar|symposium|colloquium|dissertation|thesis\s+defense|"
+    r"faculty\s+meeting|department\s+meeting|research\s+presentation|"
+    r"journal\s+club|graduate\s+seminar|alumni|fraternity|sorority|"
+    r"student\s+government|provost|dean['’]?s|tenure|"
+    r"commencement\s+committee|curriculum\s+committee|"
+    r"science\s+cafe|campus\s+collaborations|partnerships|educator|"
+    r"adult\s+programming|workday|"
+    r"knitted\s+knockers|donation\s+drive|fundraiser|"
+    r"benefit\s+dinner|gala|auction|worship|church\s+service|sunday\s+service|"
+    r"bible\s+study|prayer|\bmass\b|virtual|online|zoom|webinar|livestream|"
+    r"english\s+conversation|advanced\s+english|conversation\s+and\s+culture|"
+    r"blood\s+on\s+the\s+clock\s+tower|perfume\s+blending|ikebana|"
+    r"christmas\s+day\s+dinner|holiday\s+dinner|easter\s+brunch|"
+    r"thanksgiving\s+dinner|new\s+year'?s?\s+eve\s+dinner|"
+    r"genealogical|historical\s+society|\bmeeting\b|valentine['’]?s?\s+dinner|"
+    r"(?:tree\s+pruning|pruning|gardening|landscaping|composting|beekeeping)\s+workshop)\b")
+KID_SIGNAL_RE = re.compile(
+    r"\b(?:family|kids?|child|children|youth|toddler|preschool|all\s+ages|"
+    r"young\s+children|school[- ]age)\b")
 
-EXCLUDE_PATTERNS = [
-    r"\b21\+\b", r"\bages?\s*21\s*(?:and\s*)?(?:over|up)\b",
-    r"\bgraduate\s+(?:student|seminar|lecture)\b",
-    r"\bphd\s+(?:defense|dissertation)\b",
-    r"\bfaculty\s+(?:meeting|senate|lunch)\b",
-    r"\bdepartment(?:al)?\s+(?:meeting|seminar|colloquium)\b",
-    r"\bboard\s+(?:of\s+)?(?:directors|trustees|commissioners)\b",
-    r"\bpublic\s+hearing\b", r"\bzoning\s+(?:board|hearing)\b",
-    r"\bclosed\b", r"\bclosure\b",
-    r"\bsolid waste\b", r"\bwaste (?:collection|schedule|pickup)\b",
-    r"\btrash (?:collection|schedule|pickup)\b", r"\brecycling (?:collection|schedule|pickup)\b",
-    r"\bschedule delayed\b", r"\bholiday observed\b", r"\bno (?:trash|garbage|collection)\b",
-]
 
-# Keywords that boost family-friendliness score
+BOILERPLATE_DESC_RE = re.compile(
+    r"^(?:all guests|tickets?\b|no re-entry|doors open|all sales final|"
+    r"must be \d+|age \d+ and older|everyone (?:must|needs)|children under \d+|"
+    r"all attendees|please note:? tickets?\b)")
+LEADING_PRICE_RE = re.compile(
+    r"^(?:\s*\$\s*\d+(?:\.\d+)?(?:\s*(?:members?|students?|seniors?|children?|child|"
+    r"adult|military|non-?members?|general admission|fellow-level members and above))?)+",
+    re.I)
+
+
+def clean_event_description(value):
+    d = clean_description(value)
+    if not d:
+        return ""
+    d = LEADING_PRICE_RE.sub("", d).strip()
+    d = re.sub(r"\s*(?:Share:|Add to Google Calendar)\s*$", "", d, flags=re.I).strip()
+    d = re.sub(r"\s*Photo:\s*[^.]{1,80}$", "", d, flags=re.I).strip()
+    d = re.sub(r"\s*Want to be part of .*?Sign up to volunteer!.*$", "", d, flags=re.I).strip()
+    if len(d) < 20:
+        return ""
+    if len(d) < 180 and BOILERPLATE_DESC_RE.search(norm(d)):
+        return ""
+    return d
+
+
+def exclusion_reason(e):
+    """Return a short reason when a listing is not a family outing, else None."""
+    title = norm(e.get("title"))
+    venue = norm(e.get("venue"))
+    tags = " ".join(norm(t) for t in e.get("tags", []))
+    cost = norm(e.get("cost"))
+    desc = norm(e.get("description"))
+    title_tags = " ".join([title, tags])
+    all_text = " ".join([title, venue, tags, cost, desc])
+    # Aggregators tag every listing "family"; only the title is reliable
+    # evidence that a listing is actually aimed at kids.
+    kid_signal = bool(KID_SIGNAL_RE.search(title))
+
+    if len(title) < 5:
+        return "too short"
+    if ADULT_AGE_RE.search(all_text):
+        return "adult age gate"
+    if SENIOR_RE.search(title_tags) or "senior programming" in tags:
+        return "senior programming"
+    if "fitness calendar" in tags:
+        return "adult fitness calendar"
+    if FITNESS_RE.search(title_tags) and not kid_signal:
+        return "adult fitness"
+    if ALCOHOL_RE.search(title_tags + " " + venue) and not kid_signal:
+        return "alcohol/nightlife"
+    if re.search(r"\bdance\s+party\b", title) and not kid_signal:
+        return "adult nightlife"
+    start_key = time_key(e.get("start", ""))
+    end_key = time_key(e.get("end", ""))
+    start_is_time = bool(re.fullmatch(r"\d{2}:\d{2}", start_key))
+    end_is_time = bool(re.fullmatch(r"\d{2}:\d{2}", end_key))
+    all_day = is_all_day_span(e.get("start", ""), e.get("end", ""))
+    if not kid_signal and not all_day and start_is_time and start_key >= "21:00":
+        return "late-night adult event"
+    if not kid_signal and not all_day and start_is_time and end_is_time and end_key < start_key:
+        return "late-night adult event"
+    if ADULT_SHOW_RE.search(title_tags + " " + desc) and not kid_signal:
+        return "adult show"
+    if NOT_EVENT_RE.search(title):
+        return "not an event"
+    if HARD_EXCLUDE_RE.search(title_tags):
+        return "adult/business listing"
+    if re.search(r"\bvolunteer\b", title_tags) and not kid_signal:
+        return "volunteer listing"
+    if re.search(r"\b(?:summit|expo)\b", title_tags) and not kid_signal:
+        return "professional expo/summit"
+    if "adult programs" in tags and not kid_signal:
+        return "adult program"
+    if "adults" in tags and not kid_signal:
+        return "adults-only audience"
+    if re.search(r"\badults?\b", title) and not kid_signal and not re.search(r"\badult\s+supervision\b", title):
+        return "adult audience"
+    if re.search(r"\b(?:teens?|teenagers?)\b", title_tags) and not kid_signal:
+        return "teen-only audience"
+    if re.search(r"\b(?:book\s+club|book\s+discussion|trivia|bingo|open\s+mic)\b", title_tags) and not kid_signal:
+        return "adult-leaning program"
+    if re.search(r"\b(?:comedy|wine|beer|brew|tasting|cocktail)\b", title_tags) and not kid_signal:
+        return "adult-leaning"
+    if re.search(r"\b(?:christmas\s+day\s+dinner|holiday\s+dinner|easter\s+brunch)\b", title) and not re.search(r"\bfree\b|\bcommunity\b|\bkids?\b|\bfamily\b", all_text):
+        return "restaurant/hotel dining promo"
+    return None
+
+
+# ============================================================================
+# Keyword maps
+# ============================================================================
+
 KID_KEYWORDS = {
-    "family": 4, "kid": 10, "kidz": 10, "children": 10, "storytime": 18, "story time": 18,
+    "family": 4, "kid": 10, "kids": 10, "kidz": 10, "children": 10, "children's": 10,
+    "storytime": 18, "story time": 18, "storywalk": 14, "story walk": 14,
     "pumpkin": 8, "halloween": 6, "trick-or-treat": 14, "trunk-or-treat": 14,
-    "train": 8, "farm": 8, "animal": 7, "corn maze": 10, "festival": 3,
-    "museum": 6, "movie": 4, "dance": 4, "craft": 6, "scarecrow": 8,
-    "toddler": 12, "preschool": 12, "baby": 10, "sensory": 12, "lego": 10,
-    "puppet": 10, "young children": 15, "all ages": 10, "family-friendly": 8,
-    "market": 1, "farmers market": 4, "fair": 3, "maze": 4, "skate": 3, "playground": 10,
+    "train": 8, "farm": 8, "animal": 7, "animals": 7, "corn maze": 10,
+    "festival": 3, "museum": 6, "movie": 4, "dance": 4, "craft": 6, "crafts": 6,
+    "scarecrow": 8, "toddler": 12, "toddlers": 12, "preschool": 12, "baby": 10,
+    "sensory": 12, "lego": 10, "puppet": 10, "young children": 15,
+    "all ages": 10, "family-friendly": 8, "market": 1, "farmers market": 8,
+    "fair": 3, "maze": 4, "skate": 3, "skating": 3, "playground": 10,
     "santa": 10, "easter": 7, "egg hunt": 15, "holiday": 4, "christmas": 5,
-    "tree lighting": 8, "parade": 8, "fireworks": 8, "picnic": 5, "nature": 2, "hike": 1,
-    "zoo": 14, "aquarium": 14, "planetarium": 14, "science": 7, "dinosaur": 10,
+    "tree lighting": 8, "parade": 8, "fireworks": 8, "picnic": 5, "nature": 2,
+    "hike": 1, "zoo": 14, "aquarium": 14, "planetarium": 14, "science": 7,
+    "dinosaur": 10, "play": 6, "open gym": 10, "gymnastics": 8, "story": 4,
+    "reading": 4, "book": 2, "art": 4, "music": 4, "concert": 3, "theater": 4,
+    "theatre": 4, "magic": 6, "robot": 8, "robotics": 8, "dungeons": 6,
+    "puzzle": 6, "scavenger hunt": 8, "bird": 4, "butterfly": 8, "reptile": 8,
+    "lobster": 6, "ocean": 4, "space": 6, "stars": 4, "astronomy": 6,
+    "new year": 6, "kwanzaa": 6, "hanukkah": 6, "diwali": 6, "valentine": 4,
 }
-
-PRACTICAL_KEYWORDS = {
-    "stroller-friendly": 8, "stroller": 6, "rainy day": 5,
-    "quiet": 4, "family restrooms": 6,
+FAMILY_KEYWORDS = {
+    "family": 5, "all ages": 5, "kids": 4, "children": 4, "parents": 3,
+    "grandparents": 3, "stroller": 3, "picnic": 2, "outdoor": 2, "indoor": 2,
+    "free": 3, "hands-on": 4, "interactive": 3, "live music": 2, "story": 2,
+    "craft": 2, "play": 2, "explore": 2, "discover": 2, "learn": 1,
+    "create": 2, "build": 2, "celebrate": 2, "tradition": 2, "community": 2,
 }
-
-# Keywords that reduce score (but don't exclude)
-ADULT_SCORE_PENALTY = {
-    "wine", "beer", "brew", "tasting", "open mic", "dj", "nightlife",
-    "lindy", "improv", "stand-up", "standup", "metal", "disco", "yoga",
-    "trivia", "comedy",  # comedy can be family or adult
+MARQUEE_KEYWORDS = {
+    "festival": 10, "parade": 10, "fireworks": 10, "nutcracker": 8,
+    "holiday": 5, "christmas": 5, "new year": 8, "lantern": 8, "fair": 6,
+    "carnival": 6, "symphony": 6, "ballet": 6, "musical": 6,
+    "championship": 8, "tournament": 6, "art walk": 6, "tree lighting": 8,
+    "winterfest": 8, "spring fest": 8, "cherry blossom": 8, "dragon boat": 8,
+    "expo": 4, "concert": 4, "show": 3, "movie": 3, "storytime": 2,
+    "farmers market": 2, "state fair": 10, "college cup": 10, "ncaa": 8,
+    "hurricanes": 8, "durham bulls": 8, "astronomy days": 8,
+    "first day hike": 8, "polar express": 8, "holiday express": 8,
+    "winterfaire": 8, "candlelight": 6, "light show": 6, "block party": 6,
+}
+POPULAR_KEYWORDS = {
+    "chinese lantern": 16, "lantern festival": 16, "lantern walk": 10,
+    "hurricanes": 16, "durham bulls": 14, "college cup": 14, "ncaa": 12,
+    "championship": 12, "parade": 14, "winterfaire": 14, "holiday express": 14,
+    "nutcracker": 14, "fireworks": 14, "festival": 12, "tree lighting": 12,
+    "holiday pops": 12, "symphony": 10, "ballet": 10, "light show": 10,
+    "candlelight tour": 10, "art walk": 10, "holiday market": 10,
+    "block party": 10, "winterfest": 10, "expo": 10, "concert": 8,
+    "musical": 8, "cinderella": 8, "farmers market": 8, "craft market": 8,
+    "caroling": 8, "fair": 8, "christmas": 6, "santa": 6, "lights": 6,
+    "trolley": 6, "market": 5, "zoo": 8, "planetarium": 6, "museum": 6,
+    "astronomy days": 10, "first day hike": 8, "mamma mia": 10,
+    "finding nemo": 8, "charlotte's web": 8, "come from away": 8,
+}
+NICHE_RECURRING = {
+    "storytime", "story time", "book club", "mahjong", "knitting",
+    "playgroup", "baby time", "toddler time", "homework help",
+    "english conversation", "open studio",
+}
+MAJOR_VENUES = {
+    "lenovo center", "pnc arena", "dpac", "durham performing arts",
+    "martin marietta", "meymandi", "fletcher opera", "raleigh memorial auditorium",
+    "koka booth", "state fairgrounds", "dorton arena", "red hat amphitheater",
+    "coastal credit union music park", "durham bulls athletic park", "dbap",
+    "wakemed soccer park", "kenan memorial stadium", "carter-finley",
+    "museum of art", "museum of natural sciences", "marbles kids museum",
+    "pullen park", "dix park", "moore square", "downtown cary park",
+    "morehead planetarium", "duke gardens", "museum of life and science", "nc zoo",
+    "raleigh little theatre", "cary arts center", "the cary theater",
+    "theatre raleigh", "fenton", "city plaza", "raleigh iron works",
+    "durham central park", "mordecai historic park", "bond metro park",
+    "halle cultural arts", "fuquay-varina arts center", "garner performing arts",
+    "artspace", "historic oakwood", "hill ridge farms", "boyette family farms",
+    "downtown raleigh", "downtown cary", "downtown durham", "downtown apex",
+    "downtown holly springs", "carrboro town hall", "duke university chapel",
+}
+NOTABLE_VENUES = {
+    "chapel hill public library", "durham county library", "nc state parks",
+    "william b. umstead", "falls lake", "jordan lake", "raven rock",
+    "eno river", "occneeechee", "harris lake", "haw river", "carvers creek",
+    "weymouth woods", "singletary lake", "north regional library",
+    "south regional library", "east regional library", "west regional library",
+    "cary regional library", "morrisville community library",
+    "wake forest community library", "fuquay-varina community library",
+    "holly springs community library", "apex community library",
 }
 
 SCARY_KEYWORDS = {"haunt", "haunted", "fear", "panic", "terror", "scream", "horror"}
+HOLIDAY_RE = re.compile(
+    r"\b(?:christmas|holiday|santa|new\s+year|hanukkah|kwanzaa|diwali|"
+    r"valentine|easter|halloween|thanksgiving|tree\s+lighting|lantern)\b")
 
-DAY_NAMES = {
-    "fri": ("fri", "friday"), "sat": ("sat", "saturday"), "sun": ("sun", "sunday"),
+# ============================================================================
+# Copy / classification helpers
+# ============================================================================
+
+SOURCE_VENUE_INFO = {
+    "marbles": {"venue": "Marbles Kids Museum", "city": "Raleigh", "indoor": True},
+    "morehead": {"venue": "Morehead Planetarium & Science Center", "city": "Chapel Hill", "indoor": True},
+    "dukegardens": {"venue": "Sarah P. Duke Gardens", "city": "Durham", "indoor": False},
+    "ncartmuseum": {"venue": "North Carolina Museum of Art", "city": "Raleigh", "indoor": True},
+    "naturalsciences": {"venue": "NC Museum of Natural Sciences", "city": "Raleigh", "indoor": True},
+    "chapelhilllib": {"venue": "Chapel Hill Public Library", "city": "Chapel Hill", "indoor": True},
+    "durhamlib": {"venue": "Durham County Library", "city": "Durham", "indoor": True},
+    "dpac": {"venue": "DPAC", "city": "Durham", "indoor": True},
+    "raleighlittletheatre": {"venue": "Raleigh Little Theatre", "city": "Raleigh", "indoor": True},
+    "carypark": {"venue": "Downtown Cary Park", "city": "Cary", "indoor": False},
+    "dixpark": {"venue": "Dix Park", "city": "Raleigh", "indoor": False},
 }
 
-
-def norm(s):
-    return re.sub(r"\s+", " ", (s or "").lower())
-
-
-def is_family_appropriate(e):
-    """Return True if event passes family-friendly filter, False to exclude."""
-    text = norm(" ".join([
-        e.get("title", ""),
-        e.get("venue", ""),
-        " ".join(e.get("tags", [])),
-        e.get("description", ""),
-    ]))
-    
-    # Check exclusion keywords
-    for kw in EXCLUDE_ADULT | EXCLUDE_ACADEMIC | EXCLUDE_BUSINESS:
-        if kw in text:
-            return False
-    
-    # Check exclusion patterns
-    for pattern in EXCLUDE_PATTERNS:
-        if re.search(pattern, text, re.I):
-            return False
-    
-    return True
-
-
-def fix_mojibake(t):
-    t = re.sub(r"(?<=\w)�(?=\w)", "'", t)
-    t = re.sub(r"\s�\s", " – ", t)
-    return t.replace("�", " ").strip()
-
-
-def clean_title(t):
-    t = html.unescape(fix_mojibake(t))
-    t = t.replace("Tornament", "Tournament")
-    t = re.sub(r"\s*>+\s*$", "", t)  # "Events next weekend >>" nav-link tail
-    t = re.sub(r"^(Mon|Tue|Wed|Thu|Fri|Sat|Sun),\s+[A-Z][a-z]{2}\s+\d{1,2}(-\d{1,2})?,\s*", "", t)
-    t = re.sub(r"^[A-Z][a-z]{2}\s+\d{1,2}(-\d{1,2})?,\s*", "", t)
-    t = re.sub(r"^\d{1,2}:\d{2}\s*[AP]M(\s*-\s*\d{1,2}:\d{2}\s*[AP]M)?\s*", "", t, flags=re.I)
-    t = re.sub(r"\s*\d+(\.\d+)?\s*mi away.*$", "", t, flags=re.I)
-    t = re.split(r"\s[•�]\s", t)[0]
-    # Strip address-stuffed tails: "…St #109, Raleigh, NC 27607", "…St. Raleigh 27601"
-    t = ADDRESS_RE.sub(" ", t)
-    t = re.sub(r"[,#]?\s*[\w.,'&-]{1,40},\s*[a-z]{2},?\s*\d{5}\s*$", "", t, flags=re.I)
-    t = re.sub(r"[,.]?\s*[a-z .]+\s+\d{5}\s*$", "", t, flags=re.I)
-    t = re.sub(r"\s*#\s*\w+\s*$", "", t)
-    # Source typos / grammar fixes
-    t = re.sub(r"\bsalisbuury\b", "Salisbury", t, flags=re.I)
-    t = re.sub(r"'s\s+presents\b", " presents:", t)
-    t = re.sub(r"\s+", " ", t).strip(" -–•,")
-    # Canonicalize "A vs. B" so reversed-source titles merge as one event.
-    m = re.match(r"^(.+?)\s+vs\.?\s+(.+)$", t, flags=re.I)
-    if m and m.group(2).lower() < m.group(1).lower():
-        t = f"{m.group(2).strip()} vs. {m.group(1).strip()}"
-    return t
-
-
-MONTHS = {m: i + 1 for i, m in enumerate(
-    "jan feb mar apr may jun jul aug sep oct nov dec".split())}
-
-
-def weekend_day_map(raw):
-    wk = raw.get("weekend", {})
-    try:
-        fri, sun = date.fromisoformat(wk["fri"]), date.fromisoformat(wk["sun"])
-    except Exception:
-        return {}
-    out = {}
-    for key, off in (("fri", 0), ("sat", 1), ("sun", 2)):
-        d = fri + timedelta(days=off)
-        if d <= sun:
-            out[(d.month, d.day)] = key
-    return out
-
-
-def parse_date_hint(hint):
-    m = re.match(r"([A-Za-z]{3})\s+(\d{1,2})(?:\s*-\s*(\d{1,2}))?", hint or "")
-    if not m:
-        return []
-    month = MONTHS.get(m.group(1).lower())
-    if not month:
-        return []
-    d1, d2 = int(m.group(2)), int(m.group(3) or m.group(2))
-    return [(month, d) for d in range(d1, d2 + 1)]
-
-
-def resolve_dates(hint, start, end):
-    """Resolve 'Nov 14' / 'Nov 14-15' to ISO dates inside [start, end]."""
-    out = []
-    for month, day in parse_date_hint(hint):
-        for year in range(start.year - 1, end.year + 2):
-            try:
-                d = date(year, month, day)
-            except ValueError:
-                continue
-            if start <= d <= end and d not in out:
-                out.append(d)
-    return sorted(out)
-
-
-def detect_days(text):
-    days = [d for d, names in DAY_NAMES.items() if any(n in text for n in names)]
-    return days or ["sat"]
-
-
-def detect_city(text):
-    # Strip street-address spans first — "3209 Hillsborough St" is not
-    # the town of Hillsborough.
-    hay = ADDRESS_RE.sub(" ", norm(text))
-    best = None
-    for t in NEAR_TOWNS | FAR_TOWNS | {"carrboro", "pittsboro"}:
-        idx = hay.find(t)
-        if idx == -1:
-            continue
-        if best is None or idx < best[0] or (idx == best[0] and len(t) > len(best[1])):
-            best = (idx, t)
-    return best[1].title() if best else ""
-
-
-def title_key(title):
-    return re.sub(r"\s+", " ", re.sub(r"[^a-z0-9]+", " ", norm(title))).strip()
-
-
-TITLE_MATCH_IGNORE = set(
-    "jan january feb february mar march apr april may jun june jul july "
-    "aug august sep sept september oct october nov november dec december annual".split()
+INDOOR_HINTS = (
+    "museum", "planetarium", "library", "theatre", "theater", "cinema",
+    "auditorium", "bowling", "science center", "community center",
+    "recreation center", "senior center", "cultural arts", "hunt center",
+    "convention center", "exposition center", "open gym", "gymnastics",
+    "united skates", "books", "home depot", "lowe", "collectibles",
+    "dpac", "artspace", "in-store", "lounge", "arena",
+    "lenovo center", "pnc arena", "tin roof", "music hall",
+    "record shop", "comedy club", "cultural center", "craft habit",
+    "bear hands", "peak of the vine", "sewing",
+)
+CHURCH_RE = re.compile(r"\bchurch\b(?!\s*(rd|road|ave|st|blvd|dr|drive|lane|area)\b)")
+ADDRESS_RE = re.compile(
+    r"\b\d{1,6}\s+[\w.,#/'&-]+(?:\s+[\w.,#/'&-]+){0,5}\s+"
+    r"(?:rd|road|ave|avenue|st|street|blvd|boulevard|dr|drive|ln|lane|"
+    r"pkwy|parkway|ct|court|cir|circle|hwy|highway|way|ter|terrace|pl|place)\b\.?",
+    re.I)
+OUTDOOR_HINTS = (
+    " park", "hike", "trail", "lake", " farm", "parade", "garden",
+    "arboretum", "amphitheatre", "amphitheater", "outdoor",
+    "storywalk", "farmers market", "trolley", "playground",
+)
+STRONG_OUTDOOR = (
+    "farmers market", "parade", "hike", "storywalk", " trail",
+    "amphitheatre", "amphitheater", "first walk", "state park",
 )
 
+EXTRA_TAG_RULES = [
+    (r"story\s?time|storywalk|story walk|storytelling|tellebration", "storytime"),
+    (r"planetarium|carolina skies|\bspace\b|\bstars\b|\bmars\b|black holes", "planetarium"),
+    (r"\b3d\b|movie|film|cinema|in concert", "movies"),
+    (r"music|concert|symphony|band|songwriters|orchestra|choir|\bjam\b", "music"),
+    (r"nutcracker|ballet|musical|(?<!amphi)theatre|(?<!amphi)theater|mamma mia|giselle|dpac|performing arts", "theater"),
+    (r"hurricanes|penguins|hockey|basketball|football|canes", "sports"),
+    (r"hike|first walk|trail|storywalk|garden|arboretum|parade|market\b|farm\b", "outdoor"),
+    (r"craft|crafts|paint|painting|pottery|sew|sewing|knit|knitting|diy|birdhouse|nail polish|\bart\b|arts center|exhibit|studio|gallery", "arts & crafts"),
+    (r"animal|feeding|zoo|reptile|butterfly", "animals"),
+    (r"\bmuseum\b", "museum"),
+    (r"skate|skating", "skating"),
+    (r"gym|gymnastics|workshop|camp\b|class\b", "class"),
+]
 
-def titles_match(a, b):
-    if not a or not b or min(len(a), len(b)) < 8:
+CATEGORY_RULES = [
+    ("storytime", r"story\s?time|storywalk|story walk|storytelling|tellebration|toddler time|preschool story|book babies|baby time"),
+    ("festivals", r"\b(?:festivals?|fairs?|parades?|celebrations?|holiday markets?|tree lighting|lanterns?|fireworks|carnivals?|fests?|block part(?:y|ies)|winterfest|spring fest|fall fest|harvest|new year'?s? eve|new year|kwanzaa|diwali|hanukkah|christmas market)\b"),
+    ("shows", r"\b(?:theat(?:er|re)s?|musicals?|concerts?|symphon(?:y|ies)|orchestras?|ballets?|dances?|movies?|films?|cinemas?|imax|magic shows?|puppets?|pops|live music|music|performances?|stages?|broadway|operas?|shows?)\b"),
+    ("sports", r"\b(?:hockey|basketball|football|soccer|baseball|sports?|games?|skates?|skating|roller|gymnastics|clinics?|tournaments?|championships?|hurricanes|bulls|canes|play4kay|open gym)\b"),
+    ("food", r"\b(?:food|farmers market|market|tasting|cooking|dinner|brunch|breakfast|lunch|pizza|ice cream|cupcake|chocolate|tea|coffee|bakery|bbq|barbecue|food truck|muffin)\b"),
+    ("nature", r"\b(?:hike|hiking|trail|nature|farm|farms|garden|arboretum|animal|animals|wildlife|bird|birds|state park|lake|river|forest|outdoor|scavenger hunt|first day hike|first walk|earth)\b"),
+    ("museums", r"\b(?:museum|planetarium|science center|observatory|exhibit|gallery|aquarium|zoo|science|astronomy|tours?)\b"),
+    ("arts", r"\b(?:art|arts|artists?|craft|crafts|paint|painting|clay|pottery|sew|sewing|knit|knitting|diy|drawing|watercolor|studio|workshop|make|build|robotics)\b"),
+    ("play", r"\b(?:play|playground|playdates?|open gym|lego|arcade|bounce|trampoline|kids|children|toddler|preschool|family fun|game|dungeons|d&d|puzzl(?:e|ing)|parents'? night out)\b"),
+    ("community", r"\b(?:library|community|cultural|heritage|history|volunteer|civic|town|neighborhood|church|school|story|reading|book|celebration)\b"),
+]
+TAG_CATEGORY_ORDER = ["storytime", "shows", "sports", "museums", "festivals",
+                      "arts", "play", "food", "nature", "community"]
+CATEGORY_PATTERNS = dict(CATEGORY_RULES)
+TITLE_CATEGORY_RULES = [
+    ("storytime", r"story\s?time|storywalk|story walk|storytelling|tellebration|toddler time|preschool story|book babies|baby time"),
+    ("festivals", r"\b(?:festivals?|fairs?|parades?|celebrations?|holiday markets?|tree lighting|lanterns?|fireworks|carnivals?|fests?|block part(?:y|ies)|winterfest|spring fest|fall fest|harvest|new year'?s? eve|new year|kwanzaa|diwali|hanukkah|christmas market)\b"),
+    ("shows", r"\b(?:theat(?:er|re)s?|musicals?|concerts?|symphon(?:y|ies)|orchestras?|ballets?|dances?|movies?|films?|cinemas?|imax|magic shows?|puppets?|pops|live music|music|performances?|stages?|broadway|operas?|shows?)\b"),
+    ("sports", r"\b(?:hockey|basketball|football|soccer|baseball|sports?|games?|skates?|skating|roller|gymnastics|clinics?|tournaments?|championships?|hurricanes|bulls|canes|play4kay|open gym)\b"),
+    ("food", r"\b(?:food|farmers market|market|tasting|cooking|dinner|brunch|breakfast|lunch|pizza|ice cream|cupcake|chocolate|tea|coffee|bakery|bbq|barbecue|food truck|muffin)\b"),
+    ("nature", r"\b(?:hike|hiking|trail|nature|farm|farms|garden|arboretum|animal|animals|wildlife|bird|birds|state park|lake|river|forest|outdoor|scavenger hunt|first day hike|first walk|earth)\b"),
+    ("museums", r"\b(?:museum|planetarium|science center|observatory|exhibit|gallery|aquarium|zoo|science|astronomy|tours?)\b"),
+    ("arts", r"\b(?:art|arts|artists?|craft|crafts|paint|painting|pottery|sew|sewing|knit|knitting|diy|drawing|watercolor|studio|workshop|robotics|reception)\b"),
+    ("play", r"\b(?:playground|playdates?|open gym|lego|arcade|bounce|trampoline|toddler|preschool|family fun|dungeons|d&d|puzzl(?:e|ing)|kids?|children|parents'? night out)\b"),
+    ("community", r"\b(?:library|community|cultural|heritage|history|volunteer|civic|town|neighborhood|church|school|reading|book)\b"),
+]
+TITLE_CATEGORY_PATTERNS = dict(TITLE_CATEGORY_RULES)
+
+
+def _match_category(hay, order=None):
+    if not hay:
+        return ""
+    order = order or [c for c, _ in CATEGORY_RULES]
+    for cat in order:
+        if re.search(CATEGORY_PATTERNS[cat], hay):
+            return cat
+    return ""
+
+
+def classify_category(e):
+    title = norm(e.get("title", ""))
+    tags = norm(" ".join(e.get("tags", [])))
+    venue = norm(e.get("venue", ""))
+    desc = norm(e.get("description", ""))
+    if title:
+        for cat, pattern in TITLE_CATEGORY_RULES:
+            if re.search(pattern, title):
+                return cat
+    for hay, order in ((tags, TAG_CATEGORY_ORDER), (venue, None), (desc, None)):
+        cat = _match_category(hay, order)
+        if cat:
+            return cat
+    if re.search(r"\bpark\b", title):
+        return "nature"
+    return "community"
+
+
+def detect_indoor(e, source_info):
+    if source_info.get("indoor") is not None:
+        return source_info["indoor"]
+    venue = ADDRESS_RE.sub(" ", norm(e.get("venue", "")))
+    text = norm(" ".join([e.get("title", ""), venue, " ".join(e.get("tags", []))]))
+    strong_out = any(h in text for h in STRONG_OUTDOOR)
+    if strong_out and "indoor" not in text:
         return False
-    ta, tb = a.split(), b.split()
-
-    def contains(longer, shorter):
-        n = len(shorter)
-        return any(longer[i:i + n] == shorter for i in range(len(longer) - n + 1))
-
-    if contains(tb, ta):
-        shorter, longer = ta, tb
-    elif contains(ta, tb):
-        shorter, longer = tb, ta
-    else:
+    text = re.sub(r"amphitheat(?:er|re)\b", " ", text)
+    has_in = ("indoor" in text or any(h in text for h in INDOOR_HINTS)
+              or bool(CHURCH_RE.search(text)))
+    has_out = "outdoor" in text or any(h in text for h in OUTDOOR_HINTS)
+    if has_in and not has_out:
+        return True
+    if has_out and not has_in:
         return False
+    return None
 
-    n = len(shorter)
-    for i in range(len(longer) - n + 1):
-        if longer[i:i + n] == shorter:
-            extra = longer[:i] + longer[i + n:]
-            break
-    else:
-        extra = []
-    return all(t in TITLE_MATCH_IGNORE for t in extra)
+
+def extra_tags(e):
+    text = norm(" ".join([e.get("title", ""), " ".join(e.get("tags", []))]))
+    return {tag for pattern, tag in EXTRA_TAG_RULES if re.search(pattern, text)}
+
+
+def fmt_time(value):
+    m = re.match(r"^\s*(\d{1,2})(?::(\d{2}))?\s*([AaPp])\.?[Mm]\.?\s*$", value or "")
+    if m:
+        return f"{int(m.group(1))}:{m.group(2) or '00'} {m.group(3).upper()}M"
+    return value
+
+
+def is_all_day_span(start, end):
+    s, en = time_key(start), time_key(end)
+    if not s or not en:
+        return False
+    sm = int(s[:2]) * 60 + int(s[3:])
+    em = int(en[:2]) * 60 + int(en[3:])
+    return em <= sm and sm <= 6 * 60
 
 
 def listing_value(value):
@@ -297,379 +540,12 @@ def time_key(value):
     return f"{hour:02d}:{m.group(2) or '00'}"
 
 
-def merge_duplicate_events(events):
-    """Merge cross-source duplicates without reordering the curated feed."""
-    def show_key(title):
-        title = re.sub(r"^.+?\s+presents\s+", "", norm(title))
-        title = re.sub(r"\s+\(touring\)$", "", title)
-        # Municipal calendars sometimes append a time range and room.
-        title = re.sub(r",\s*\d{1,2}(?::\d\d)?[ap]?\s*[-–]\s*\d{1,2}(?::\d\d)?[ap]m?\b.*", "", title)
-        return title_key(title)
-
-    def title_similar(a, b):
-        ta, tb = title_key(a), title_key(b)
-        if not ta or not tb:
-            return False
-        if ta == tb:
-            return True
-        short, long = (ta, tb) if len(ta) <= len(tb) else (tb, ta)
-        return len(short) >= 12 and short in long
-
-    edition_re = re.compile(r"^\d+(?:st|nd|rd|th)?$")
-
-    def clean_tokens(key):
-        return {t for t in key.split() if t not in TITLE_MATCH_IGNORE and not edition_re.match(t)}
-
-    def meaningful_extra(short_key, long_key):
-        return clean_tokens(long_key) - clean_tokens(short_key)
-
-    def venue_key(e):
-        """Drop a trailing venue segment that just restates the city —
-        'Lenovo Center, West Raleigh' and 'Lenovo Center, Raleigh' are the
-        same room."""
-        v = norm(e.get("venue")).strip()
-        city = norm(e.get("city")).strip()
-        if city:
-            parts = [p.strip() for p in v.split(",")]
-            if len(parts) > 1 and (city in parts[-1] or parts[-1] in city):
-                v = ",".join(parts[:-1]).strip()
-        return v
-
-    def city_key(e):
-        return norm(e.get("city")).strip()
-
-    def presenter_matches(a, b):
-        # One feed supplies a street address and names the venue in the
-        # title. Require the other feed to name that venue in the same city.
-        if not city_key(a) or city_key(a) != city_key(b):
-            return False
-        if not re.match(r"^\d+\s", venue_key(a)):
-            return False
-        presenter, sep, _ = norm(a["title"]).partition(" presents ")
-        return bool(sep and title_key(re.sub(r"['’]s$", "", presenter)) == title_key(venue_key(b)))
-
-    def location_ok(indices, idx):
-        a = events[idx]
-        city, venue = city_key(a), venue_key(a)
-        for j in indices:
-            b = events[j]
-            if city and city_key(b) not in ("", city):
-                return False
-            if (venue and venue_key(b) not in ("", venue)
-                    and not (presenter_matches(a, b) or presenter_matches(b, a))):
-                return False
-        return True
-
-    def same_show(a, b):
-        if title_similar(a["title"], b["title"]):
-            return True
-        if a.get("source") == b.get("source") or not (venue_key(a) and venue_key(b)):
-            return False
-        x, y = show_key(a["title"]), show_key(b["title"])
-        # Preserve edition subtitles when only one feed supplies one.
-        return bool(x and y and (x == y
-                    or (":" in a["title"] and show_key(a["title"].split(":", 1)[0]) == y)
-                    or (":" in b["title"] and show_key(b["title"].split(":", 1)[0]) == x)))
-
-    groups = defaultdict(list)
-    for idx, e in enumerate(events):
-        if e.get("date"):
-            groups[(e["date"], time_key(e.get("start", "")))].append(idx)
-
-    merged_by_index = {}
-    drop_indices = set()
-    for members in groups.values():
-        clusters = []
-        for idx in sorted(members, key=lambda i: (-events[i]["family_score"], len(events[i]["title"]))):
-            for cluster in clusters:
-                if location_ok(cluster, idx) and same_show(events[cluster[0]], events[idx]):
-                    cluster.append(idx)
-                    break
-            else:
-                clusters.append([idx])
-        for cluster in clusters:
-            if len(cluster) == 1:
-                continue
-            ordered = sorted(cluster, key=lambda i: (
-                not events[i].get("cost"), not events[i].get("venue"),
-                -events[i]["family_score"], len(events[i]["title"]), not events[i].get("end")))
-            primary_idx = ordered[0]
-            primary = dict(events[primary_idx])
-            for donor_idx in ordered[1:]:
-                donor = events[donor_idx]
-                if not primary.get("end") and donor.get("end"):
-                    primary["end"] = donor["end"]
-                if donor.get("venue") and (not primary.get("venue") or presenter_matches(primary, donor)):
-                    primary["venue"] = donor["venue"]
-                if not primary.get("city") and donor.get("city"):
-                    primary["city"] = donor["city"]
-                tags = set(primary.get("tags", [])) | set(donor.get("tags", []))
-                if tags:
-                    primary["tags"] = sorted(tags)
-            primary_key = show_key(primary["title"])
-            detail_candidates = []
-            for idx in ordered:
-                raw_title = events[idx]["title"]
-                if "," in raw_title or re.search(r"\b\d{5}\b", raw_title):
-                    continue
-                member_key = show_key(raw_title)
-                if len(member_key) > len(primary_key) and meaningful_extra(primary_key, member_key):
-                    detail_candidates.append(idx)
-            if detail_candidates:
-                detail_idx = max(detail_candidates, key=lambda i: (events[i]["family_score"], len(title_key(events[i]["title"]))))
-                detail = events[detail_idx]
-                primary["title"] = detail["title"]
-                primary["url"] = detail.get("url", primary.get("url", ""))
-                primary["source"] = detail.get("source", primary.get("source", ""))
-            primary["id"] = re.sub(r"[^a-z0-9]+", "-", norm(primary["title"])).strip("-")[:60]
-            merged_by_index[primary_idx] = primary
-            drop_indices.update(ordered[1:])
-
-    if not merged_by_index:
-        return events
-    out = []
-    for idx, e in enumerate(events):
-        if idx in drop_indices:
-            continue
-        out.append(merged_by_index.get(idx, e))
-    return out
-
-
-def keyword_hits(text, mapping):
-    total = 0
-    for k, v in mapping.items():
-        if re.search(r"(?<![a-z0-9])" + re.escape(k) + r"s?(?![a-z0-9])", text):
-            total += v
-    return total
-
-
-def has_free_admission(e):
-    """Require affirmative admission terms before awarding the free bonus."""
-    cost = norm(e.get("cost")).strip()
-    if not cost:
-        return ("free" in {norm(tag) for tag in e.get("tags", [])}
-                or bool(re.match(r"^free (?:admission|entry|(?:children['’]s |kids )?movies?)\b",
-                                 norm(e.get("title")))))
-    # A price or a carve-out overrides promotional text and source tags.
-    if re.search(r"\$\s*(?!0+(?:\.0+)?\b)\d|\b(?:fee|paid|charge|price|members?|membership|under|paying)\b", cost):
-        return False
-    return bool(re.match(
-        r"^(?:admission (?:is )?free|free(?: admission| entry)?)"
-        r"(?:$|[.,;!]|\s*\(| (?:with (?:registration|rsvp)|for (?:all|everyone))\b)", cost))
-
-
-def adult_score_limit(e, tag_set):
-    title = norm(e.get("title"))
-    # Aggregators label entire calendars 'family', including age-gated shows.
-    cost = re.sub(r"\$\s*\d+(?:\.\d+)?\+?", "", norm(e.get("cost")))
-    audience = " ".join([title, cost, *sorted(tag_set)])
-    if (re.search(r"(?<![\w$.])(?:18|21|55|65)\s*\+|\b(?:18|21) (?:and|or) (?:up|older|over)\b"
-                  r"|\badults?[- ]only\b", audience)
-            or re.search(r"\bfor (?:adults|seniors)\b", title)):
-        return 20
-    if re.search(r"\b(?:family|kids?|children|youth|all ages)\b", title):
-        return 100
-    if ("fitness calendar" in tag_set
-            or re.search(r"\b(?:sound bath|self-care|mocktails?|wellness|fit advantage)\b", title)):
-        return 35
-    return 100
-
-
-def score(e):
-    """Score event for family-friendliness (0-100)."""
-    text = norm(" ".join([e.get("title", ""), e.get("venue", ""), " ".join(e.get("tags", []))]))
-    text = text.replace("’", "").replace("'", "")
-    s = 45.0
-    tags = set()
-    tag_set = {norm(t) for t in e.get("tags", [])}
-
-    if has_free_admission(e):
-        s += 12
-        tags.add("free")
-    if "family-friendly" in tag_set or "family" in tag_set:
-        s += 12
-
-    kid_hits = keyword_hits(text, KID_KEYWORDS)
-    s += min(kid_hits, 36)
-    practical_hits = keyword_hits(text, PRACTICAL_KEYWORDS)
-    s += min(practical_hits, 12)
-    if "indoor" in text:
-        s += 4
-    elif "outdoor" in text:
-        s += 2
-    
-    if re.search(r"\bhalloween\b|pumpkin|scarecrow|trunk-or-treat|trick-or-treat", text):
-        tags.add("halloween")
-    if re.search(r"\bchristmas\b|santa|holiday\s+market|tree\s+lighting", text):
-        tags.add("holiday")
-
-    venue_text = e.get("venue", "") or ""
-    city = norm(e.get("city", "")) or norm(detect_city(venue_text)) or norm(detect_city(text))
-    if city in CORE_TOWNS:
-        s += 12
-    elif city in NEAR_TOWNS:
-        s += 8
-    elif city in FAR_TOWNS:
-        s -= 4
-
-    if any(k in text for k in SCARY_KEYWORDS):
-        s -= 22
-        tags.add("scary")
-    adult_hits = sum(1 for k in ADULT_SCORE_PENALTY if k in text)
-    s -= min(adult_hits * 6, 18)
-    s = min(s, adult_score_limit(e, tag_set))
-
-    for tag in ("outdoor", "indoor"):
-        if tag in text:
-            tags.add(tag)
-    return max(0, min(100, round(s))), tags, city.title()
-
-
-# ============================================================================
-# COPY ENRICHMENT — venue/city fallbacks, indoor classification, descriptive
-# tags, and the one-sentence "why" shown on each card. Wording only: nothing
-# here feeds back into exclusion or scoring.
-# ============================================================================
-
-# Single-venue sources whose listings never name the venue.
-SOURCE_VENUE_INFO = {
-    "marbles": {"venue": "Marbles Kids Museum", "city": "Raleigh", "indoor": True},
-    "morehead": {"venue": "Morehead Planetarium & Science Center", "city": "Chapel Hill", "indoor": True},
-}
-
-INDOOR_HINTS = (
-    "museum", "planetarium", "library", "theatre", "theater", "cinema",
-    "auditorium", "bowling", "science center", "community center",
-    "recreation center", "senior center", "cultural arts", "hunt center",
-    "convention center", "exposition center", "open gym", "gymnastics",
-    "united skates", "books", "home depot", "lowe", "collectibles",
-    "dpac", "artspace", "in-store", "lounge", "arena",
-    "lenovo center", "pnc arena", "tin roof", "music hall",
-    "record shop", "comedy club", "cultural center", "craft habit",
-    "bear hands", "peak of the vine", "sewing",
-)
-# "church" alone also matches street addresses ("Good Hope Church Rd") —
-# require it not be followed by an address suffix.
-CHURCH_RE = re.compile(r"\bchurch\b(?!\s*(rd|road|ave|st|blvd|dr|drive|lane|area)\b)")
-# Street addresses carry words that look like outdoor/indoor evidence
-# ("4200 Lake Ridge Drive", "2110 Blue Ridge Road") — strip
-# number+name+suffix spans before hint matching.
-ADDRESS_RE = re.compile(
-    r"\b\d{1,6}\s+[\w.,#/'&-]+(?:\s+[\w.,#/'&-]+){0,5}\s+"
-    r"(?:rd|road|ave|avenue|st|street|blvd|boulevard|dr|drive|ln|lane|"
-    r"pkwy|parkway|ct|court|cir|circle|hwy|highway|way|ter|terrace|pl|place)\b\.?",
-    re.I)
-OUTDOOR_HINTS = (
-    " park", "hike", "trail", "lake", " farm", "parade", "garden",
-    "arboretum", "amphitheatre", "amphitheater", "outdoor",
-    "storywalk", "farmers market", "trolley", "playground",
-)
-# Activity types that are outdoors wherever they're hosted — these win
-# over a venue-name indoor hint ("Farmers Market at Cultural Center").
-STRONG_OUTDOOR = (
-    "farmers market", "parade", "hike", "storywalk", " trail",
-    "amphitheatre", "amphitheater", "first walk",
-)
-
-
-def detect_indoor(e, source_info):
-    """True when clearly indoors, False when clearly outdoors, None when
-    unknown — the Outdoors/Indoors filters only claim evidence either way."""
-    if source_info.get("indoor"):
-        return True
-    venue = ADDRESS_RE.sub(" ", norm(e.get("venue", "")))
-    text = norm(" ".join([e.get("title", ""), venue, " ".join(e.get("tags", []))]))
-    # Activities that are outdoors wherever they're hosted beat a
-    # venue-name indoor hint (a farmers market at a cultural center).
-    strong_out = any(h in text for h in STRONG_OUTDOOR)
-    if strong_out and "indoor" not in text:
-        return False
-    # "amphitheatre" is outdoor evidence — remove it before matching so its
-    # "theatre" substring doesn't count as an indoor hint.
-    text = re.sub(r"amphitheat(?:er|re)\b", " ", text)
-    has_in = ("indoor" in text or any(h in text for h in INDOOR_HINTS)
-              or bool(CHURCH_RE.search(text)))
-    has_out = "outdoor" in text or any(h in text for h in OUTDOOR_HINTS)
-    if has_in and not has_out:
-        return True
-    if has_out and not has_in:
-        return False
-    return None
-
-
-# Title-keyed venue backfills for events whose source leaves venue empty
-# (pattern -> (venue, city-or-empty)). Only named, known organizers.
-TITLE_VENUE_INFO = {
-    r"storywalk": ("Wake County Parks", ""),
-}
-
-
-# Descriptive tags added on top of the score-derived ones (display + future filters).
-EXTRA_TAG_RULES = [
-    (r"story\s?time|storywalk|story walk|storytelling|tellebration", "storytime"),
-    (r"planetarium|carolina skies|\bspace\b|\bstars\b|\bmars\b|black holes", "planetarium"),
-    (r"\b3d\b|movie|film|cinema|in concert", "movies"),
-    (r"music|concert|symphony|band|songwriters|orchestra|choir|\bjam\b", "music"),
-    (r"nutcracker|ballet|musical|(?<!amphi)theatre|(?<!amphi)theater|mamma mia|giselle|dpac|performing arts", "theater"),
-    (r"hurricanes|penguins|hockey|basketball|football|canes", "sports"),
-    (r"hike|first walk|trail|storywalk|garden|arboretum|parade|market\b|farm\b", "outdoor"),
-    (r"craft|paint|sew|knit|clay|diy|birdhouse|nail polish|\bart\b|arts center|exhibit|studio|gallery", "arts & crafts"),
-    (r"animal|feeding|zoo|reptile|butterfly", "animals"),
-    (r"\bmuseum\b", "museum"),
-    (r"skate|skating", "skating"),
-    (r"gym|gymnastics|workshop|camp\b|class\b", "class"),
-]
-
-
-def extra_tags(e):
-    text = norm(" ".join([e.get("title", ""), e.get("venue", ""), " ".join(e.get("tags", []))]))
-    return {tag for pattern, tag in EXTRA_TAG_RULES if re.search(pattern, text)}
-
-
-def fmt_time(value):
-    """Normalize '2:00 pm' / '2pm' / '14:00' display strings to 'H:MM AM'."""
-    m = re.match(r"^\s*(\d{1,2})(?::(\d{2}))?\s*([AaPp])\.?[Mm]\.?\s*$", value or "")
-    if m:
-        return f"{int(m.group(1))}:{m.group(2) or '00'} {m.group(3).upper()}M"
-    return value
-
-
-def is_all_day_span(start, end):
-    """Detect 'all day' sentinel times like 4:00 AM -> 3:59 AM (a ~24h window
-    where the end wraps past midnight), which otherwise render as fake
-    4AM-to-4AM sessions."""
-    s, en = time_key(start), time_key(end)
-    if not s or not en:
-        return False
-    sm = int(s[:2]) * 60 + int(s[3:])
-    em = int(en[:2]) * 60 + int(en[3:])
-    return em <= sm and sm <= 6 * 60
-
-
 def clean_cost(s):
-    """Preserve full prices, including unpunctuated online and door rates."""
     raw = listing_value(s).replace("in advanced", "in advance")
     return re.sub(r"\s+", " ", raw)
 
 
-def is_unconditional_free(cost):
-    """True only when every attendee gets in free — "members are free" or
-    "free under 3" next to a real charge is admission, not free."""
-    c = norm(cost)
-    if "free" not in c:
-        return False
-    if re.search(r"\$\s*(?!0+(?:\.0+)?\b)\d|\bfee\b|\bcharge\b|\bprice\b|\bpaid\b", c):
-        return False
-    if re.search(r"(members?|non-members?|infants?|babies|kids?|children|adults?|military|seniors?|lap|paying)\b[^.;:!?]*\bfree\b"
-                 r"|\bfree\b[^.;:!?]*(under|members?|infants?|babies|lap|paying|with membership)", c):
-        return False
-    return True
-
-
 def split_cost_condition(cost):
-    """Separate conditional-admission carve-outs ("members are free",
-    "free under 3") from the display price so the card can show a
-    condition chip. Returns (display_cost, condition)."""
     c = (cost or "").strip()
     if not c or is_unconditional_free(c) or "free" not in norm(c):
         return c, ""
@@ -686,246 +562,993 @@ def split_cost_condition(cost):
     return display, condition
 
 
-def make_why(e):
-    """One-sentence honest family sell for the card — names the real trade-off
-    (cost, crowds, age fit, grown-up skew) rather than empty cheerleading.
+def keyword_hits(text, mapping):
+    total = 0
+    for k, v in mapping.items():
+        if re.search(r"(?<![a-z0-9])" + re.escape(k) + r"s?(?![a-z0-9])", text):
+            total += v
+    return total
 
-    Matches on title + venue only: generated tags would feed patterns back in
-    (e.g. an "arts & crafts" tag contains "craft")."""
-    text = norm(" ".join([e.get("title", ""), e.get("venue", "")]))
-    cost = norm(e.get("cost", ""))
-    tag_set = {norm(t) for t in e.get("tags", [])}
-    free = is_unconditional_free(e.get("cost", "")) or "free" in tag_set
-    src = e.get("source", "")
 
-    def has(*pats):
-        return any(re.search(p, text) for p in pats)
+def clamp(value, lo, hi):
+    return max(lo, min(hi, value))
 
-    # Booking slots and non-event listings
-    if has(r"events next weekend"):
-        return "A roundup link to next weekend's listings — a handy fallback when this list runs thin."
-    if has(r"^(mini )?birthday party"):
-        return "A party-booking slot at the museum, not a drop-in event — keep scrolling unless you're planning one."
-    if has(r"museum admission"):
-        return f"Straight-up admission to {e.get('venue') or 'the museum'} — no special program, just hands-on exhibits all day."
 
-    # Hard age gates in title, cost, or tags
-    if "21+" in tag_set or re.search(r"(18|21)\s*\+|ages?\s*(18|21)", text) or re.search(r"(18|21)\s*\+|ages?\s*(18|21)", cost):
-        return "Adults only per the listing — one for the sitter list."
+# ============================================================================
+# Scoring
+# ============================================================================
+
+def score_family(e):
+    """Family-fit score 0-100 using the brainstorm rubric weights."""
+    title = e.get("title", "")
+    venue = e.get("venue", "")
+    tags = e.get("tags", [])
+    desc = e.get("description", "")
+    text = norm(" ".join([title, venue, " ".join(tags), desc]))
+    title_tags = norm(" ".join([title, " ".join(tags)]))
+    tag_set = {norm(t) for t in tags}
+    category = e.get("category") or "community"
+    ages = e.get("ages", "")
+    cost = e.get("cost", "")
+    free = is_unconditional_free(cost) or ("free" in tag_set and not cost)
+    city = e.get("city") or detect_city(e)
+    adult_lean = bool(ADULT_LEAN_RE.search(title_tags)) and not KID_SIGNAL_RE.search(title_tags)
+    adult_music = bool(ADULT_MUSIC_RE.search(text)) and not KID_SIGNAL_RE.search(norm(title))
+
+    # Kid appeal (0-35)
+    kid = 6.0 + CATEGORY_KID_BASE.get(category, 8)
+    kid += min(keyword_hits(text, KID_KEYWORDS), 16)
+    if ages == "All ages":
+        kid += 4
+    elif ages in ("Kids", "Preschool", "Toddlers"):
+        kid += 5
+    elif ages and re.match(r"\d", ages):
+        kid += 6
+    elif ages == "Teens":
+        kid += 1
+    elif ages == "Adults":
+        kid -= 12
+    if re.search(r"\bfamily[- ]friendly\b", norm(title)):
+        kid += 4
     if "scary" in tag_set:
-        return "Scare-forward by design — check the intensity level before bringing little kids."
-    if has(r"senior|55\+|65\+|milestone moves|aging in place"):
-        return "Programming aimed at older adults — not a kids' outing."
-    if has(r"drag brunch|comedian|comedy|stand-?up|jonathan van ness|red grant"):
-        return "An adults' show — date-night material, not a family outing."
-    if has(r"sound bath|self-care|mocktails|wellness"):
-        return "Grown-up recharge time, not a kids' event."
-    if has(r"hiit|zumba|circuit|bootcamp|fitness|fit advantage|yoga") and not has(r"market"):
-        return "An adult fitness class — a workout for parents, not a kids' outing."
-    if has(r"wedding show|women's day|expo"):
-        return "A grown-up expo — booths and browsing more than a kids' day out."
-    if has(r"puberty|vaping|guy talk"):
-        return "A parent-and-kid health workshop — useful stuff, but it's a talk, not playtime."
-    if has(r"volunteer|knitted knockers"):
-        return "A volunteer crafting circle — for grown-ups who knit, not a kids' class."
-    if has(r"bingo|trivia|mah jongg"):
-        return "Skews grown-up — teens might enjoy it; little kids will be bored."
-    if has(r"pints at the playground"):
-        return "A parents' hangout where kids can play — the drinks are for the grown-ups."
-    if has(r"open house"):
-        return "A school open house — mainly useful if you're shopping for schools."
+        kid -= 8
+    if adult_lean:
+        kid -= 10
+    if adult_music:
+        kid -= 8
+    kid = clamp(kid, 0, FAMILY_KID_WEIGHT)
 
-    # Reading and storytelling
-    if has(r"storywalk|story walk"):
-        return "Pages posted along the path — a walk and a read-aloud rolled into one."
-    if has(r"tellebration|storytelling"):
-        return "A live storytelling show — quiet, captivating, and best for kids who love a good tale."
-    if has(r"story\s?time"):
-        return ("Free storytime built for wiggly little listeners — an easy, low-commitment outing." if free
-                else "Storytime for young readers — calm, short, and made for little listeners.")
+    # Whole-family appeal (0-20)
+    whole = 5.0 + CATEGORY_WHOLE_BASE.get(category, 4)
+    whole += min(keyword_hits(text, FAMILY_KEYWORDS), 6)
+    if any(v in text for v in MAJOR_VENUES):
+        whole += 3
+    elif any(v in text for v in NOTABLE_VENUES):
+        whole += 2
+    if re.search(r"\bfamily\b|\ball ages\b|\bkids\b|\bchildren\b", text):
+        whole += 3
+    if adult_lean:
+        whole -= 8
+    if adult_music:
+        whole -= 6
+    whole = clamp(whole, 0, FAMILY_WHOLE_WEIGHT)
 
-    if has(r"sensory"):
-        return "A sensory-friendly session — quieter, smaller, and built for kids who need that."
-
-    # Screen and dome
-    if has(r"harry potter"):
-        return "The film with its score played live by a full orchestra — a splurge that lands big for fans."
-    if src == "marbles" and has(r"part (two|three)|dune"):
-        return "A full-length feature film — check the rating and runtime before bringing little kids."
-    if has(r"\b3d\b|imax|secrets of") or (src == "marbles" and has(r"documentary|film")):
-        return "A short documentary on the museum's big screen — an easy add-on to a Marbles visit."
-    if has(r"planetarium|carolina skies|space mission|black holes|mars:|we are stars|one sky|longest night|messengers of time|winter.s tale|voyage|earthquakes"):
-        return "A planetarium show under the dome — a wow for space-curious kids; the dark can spook the littlest viewers."
-
-    # The outdoors
-    if has(r"first day hike|first walk"):
-        return "A free New Year's Day walk in the fresh air — bundle up and expect company on the trail."
-    if has(r"\bhike\b|hiking|trail"):
-        return "A group hike — fresh air and movement; check the distance for little legs."
-    if has(r"yeti|in the garden|arboretum"):
-        return "A wander through the gardens — outdoors, unhurried, and kind to strollers."
-    if has(r"lantern") and has(r"festival"):
-        return "A walk-through lantern festival — gorgeous after dark; it's ticketed and it draws crowds."
-    if has(r"lantern|parade"):
-        return "A glowing community walk after dark — free spectacle; bundle up and arrive early."
-    if has(r"illuminate|art walk"):
-        return "A free downtown art walk — light installations and easy stroller strolling after dark."
-    if has(r"farm.*(christmas|wonderland)|(christmas|wonderland).*farm|country christmas"):
-        return "A big-ticket Christmas outing — lights, Santa, and farm fun bundled into one evening."
-    if has(r"kwanzaa"):
-        return ("A free community Kwanzaa celebration — music, tradition, and all ages welcome." if free
-                else "A community Kwanzaa celebration — culture, music, and tradition for all ages.")
-    if has(r"fairytale tea"):
-        return "A fancy tea with storybook characters — sweet for little kids; mind the per-seat price."
-    if has(r"princess"):
-        return "A dress-up princess event — magical for fans, priced like a specialty party."
-    if has(r"santa|christmas|holiday|festibull|tree lighting|lights"):
-        return "A holiday-season outing — festive and family-friendly; check the listing for what's included."
-    if has(r"farmers market"):
-        return "The weekend farmers market — low-key browsing, snacks, and room for strollers."
-    if has(r"really really free market|free market"):
-        return "A community giveaway market — everything's free, and the best finds go early."
-    if has(r"dungeons|d&d"):
-        return "Dice-and-imagination gaming in the park — great for kids who like make-believe."
-    if has(r"wild ones|nature|farm\b"):
-        return "Outdoor nature programming for kids — check the listing for ages and weather plans."
-    if has(r"trolley|tour\b|freedom"):
-        return "A guided local-history tour — best for kids old enough to enjoy the stories."
-
-    # Active play
-    if has(r"skate the square"):
-        return "Outdoor skating on the square — festive but chilly; check whether rentals are included."
-    if has(r"kidz bop"):
-        return "Kid-pop on the rink — loud, fast fun for confident skaters."
-    if has(r"character skate"):
-        return "Skating with costumed characters — the rink plus a photo op."
-    if has(r"united skates|skating|skate|roller"):
-        return "A roller-rink session — loud, fast fun; newer skaters do best at the family sessions."
-    if has(r"open gym|gymnastics|mini mites"):
-        return "Open-gym time on real equipment — a great energy burn; check the age window."
-    if has(r"air hockey|arcade"):
-        return "An air-hockey tournament at a retro arcade — casual competitive fun; check age rules."
-    if has(r"parents?.? night out"):
-        return "Drop-off kids' fun — games and supervision while parents get a night off; register ahead."
-    if has(r"day camp|camp\b"):
-        return "A school-break day camp — drop-off coverage with activities; registration required."
-    if has(r"robot"):
-        return "A hands-on robotics session — great for builders; check the age range and registration."
-    if has(r"feeding|animal|zoo|reptile"):
-        return "Animals up close — short, free, and reliably a hit." if free else "Animals up close — reliably a hit with the 5–10 crowd."
-
-    # Stage, screen, and crowds — music before theater so venue names like
-    # "theatre" don't re-label a concert as a play.
-    if has(r"hip hop nutcracker"):
-        return "The Nutcracker remixed as a hip-hop show — big energy, friendlier to wigglier kids than the ballet."
-    if has(r"circle and square|children.s theatre|children's theater"):
-        return "A kids' stage show — sized for young audiences and shorter attention spans."
-    if has(r"motown|pops"):
-        return "A pops concert — recognizable tunes, more fun for kids than a straight classical night."
-    if has(r"symphony|orchestra|chamber"):
-        return "Live orchestra — a culture outing for kids who can sit through a concert."
-    if has(r"pinecone"):
-        return "A traditional-music concert — calm, seated, and lovely for music kids."
-    if has(r"songwriters|band|concert|\bjam\b|music|strays|buffalo|performance|live\b|evening with"):
-        return "A live-music outing — grown-up-leaning; fine for kids who enjoy shows."
-    if has(r"nutcracker|ballet|giselle|mamma mia|musical|theatre|theater|dpac|performing arts|play\b"):
-        return "A real stage production — plan-ahead tickets and a sit-still runtime; best for theater-age kids."
-    if has(r"hurricanes|penguins"):
-        return "NHL hockey — big crowd energy; mind ticket prices and game length for little fans."
-    if has(r"skills|clinic|competition"):
-        return "A skills clinic for kids who play — instruction more than spectacle."
-    if has(r"basketball|football|play4kay|game\b"):
-        return "A live game — crowd energy on a budget; check the start time for school nights."
-
-    # Make-and-take and indoor browsing
-    if has(r"home depot|lowe.?s"):
-        return "A free kids' building workshop — real tools and a take-home project; spots fill, so register."
-    if has(r"magic"):
-        return "A free morning magic show inside a toy shop — short, silly, and great for under-10s."
-    if has(r"craft|paint|sew|clay|knit|nail polish|birdhouse|art classes|diy"):
-        return "Hands-on make-and-take — kids leave with something they made; check for a supply fee or signup."
-    if has(r"fire museum"):
-        return "A small free museum of firefighting history — a quick, easy visit."
-    if has(r"family friendly tour|family-friendly tour"):
-        return "A guided family tour of the art museum — calm, free, and sized for kids."
-    if has(r"science"):
-        return "Hands-on science — indoor learning that doesn't feel like school."
-    if has(r"\barts?\b|exhibit|gallery|open studio|reception"):
-        return "Art browsing — free and pretty; best for kids who like to look and wander." if free else \
-            "Art browsing — best for kids who like to look and wander; check admission on the listing."
-    if has(r"museum"):
-        return "A museum visit — indoor, hands-on, and easy to stretch or shorten."
-    if has(r"workshop|class"):
-        return "A practical workshop — check whether it's hands-on and which ages it suits."
-    if has(r"benefit bash|fundraiser|party|brunch|dinner|bash"):
-        return "A grown-up gathering — fine for tag-along kids, built for adults."
-    if has(r"market|show\b"):
-        return "Mostly a browsing event — fine for a stroll, thin on kid programming."
-
-    # Source catch-alls — every Marbles/Morehead listing is at the venue even
-    # when the scraper leaves venue blank.
-    if src == "morehead":
-        return "A planetarium show under the dome — a wow for space-curious kids; the dark can spook the littlest viewers."
-    if src == "marbles":
-        return "Indoor, hands-on programming at Marbles — check the listing for what this session covers."
-
-    # Fallbacks — honest about the gaps
-    if e.get("family_score", 0) < 50:
-        return "Details are thin — check the listing before you commit the crew."
+    # Cost (0-15)
     if free:
-        return "Free and family-forward — an easy yes if the timing works."
-    return "Worth a look if it fits your crew — details and pricing are on the listing."
+        cost_score = FAMILY_COST_WEIGHT
+    elif "free" in norm(cost):
+        cost_score = 8
+    else:
+        min_price = parse_cost_min(cost)
+        if min_price is None:
+            cost_score = 5
+        elif min_price <= 10:
+            cost_score = 13
+        elif min_price <= 20:
+            cost_score = 10
+        elif min_price <= 40:
+            cost_score = 6
+        else:
+            cost_score = 3
+    cost_score = clamp(cost_score, 0, FAMILY_COST_WEIGHT)
+
+    # Ease (0-15)
+    ease = 10.0
+    if re.search(r"drop[- ]?in|no registration|walk[- ]?up|come and go|self-guided|open gym|open studio|all day", text):
+        ease += 4
+    if re.search(r"registration required|register (?:in advance|now|online)|pre-?registration|enroll|enrol|sign up|signup|reservation required|advance tickets", text):
+        ease -= 5
+    if re.search(r"\bclass\b|\bcamp\b|\bworkshop\b|\bseries\b|\bsession\b", title_tags):
+        ease -= 3
+    if e.get("start") and e.get("start") != "Time TBA":
+        ease += 1
+    if e.get("_weekday"):
+        ease -= 2
+    if "scary" in tag_set:
+        ease -= 2
+    ease = clamp(ease, 0, FAMILY_EASE_WEIGHT)
+
+    # Proximity (0-15)
+    if city in CORE_TOWNS:
+        prox = FAMILY_PROXIMITY_WEIGHT
+    elif city in NEAR_TOWNS:
+        prox = 11
+    elif city in FAR_TOWNS:
+        prox = 6
+    else:
+        prox = 5
+    prox = clamp(prox, 0, FAMILY_PROXIMITY_WEIGHT)
+
+    return int(round(clamp(kid + whole + cost_score + ease + prox, 0, 100)))
 
 
-def get_week_key(event_date_str, today):
-    """Return week number (0 = this week, 1 = next week, etc.) for quota distribution."""
-    if not event_date_str:
-        return 0
+def compute_specialness(e, date_counts):
+    s = 45.0
+    if e.get("recurring"):
+        s -= 15
+    else:
+        s += 15
+    text = norm(" ".join([e.get("title", ""), e.get("description", ""), " ".join(e.get("tags", []))]))
+    s += min(keyword_hits(text, MARQUEE_KEYWORDS), 20)
+    count = date_counts.get(base_title(e.get("title", "")), 1)
+    if count >= 2:
+        s += 10
+    if count == 1 and not e.get("recurring"):
+        s += 10
+    if e.get("_weekday_notable"):
+        s += 5
+    if e.get("editor_pick"):
+        s += 10
+    return clamp(s, 0, 100)
+
+
+def compute_popularity(e, date_counts):
+    p = 20.0
+    sources = e.get("_sources") or ([e["source"]] if e.get("source") else [])
+    extra = max(0, len(set(sources)) - 1)
+    p += min(extra * 12, 36)
+    text = norm(" ".join([e.get("title", ""), e.get("venue", ""), e.get("city", ""), " ".join(e.get("tags", []))]))
+    if any(v in text for v in MAJOR_VENUES):
+        p += 18
+    elif any(v in text for v in NOTABLE_VENUES):
+        p += 10
+    p += min(keyword_hits(text, POPULAR_KEYWORDS), 20)
+    if "reddit_raleigh" in sources or "reddit" in {norm(t) for t in e.get("tags", [])}:
+        p += 10
+        rank = e.get("_reddit_rank")
+        if isinstance(rank, int):
+            if rank <= 10:
+                p += 10
+            elif rank <= 25:
+                p += 6
+            elif rank <= 45:
+                p += 3
+        if (e.get("_reddit_score") or 0) >= 30:
+            p += 2
+    count = date_counts.get(base_title(e.get("title", "")), 1)
+    if count >= 2:
+        p += 6
+    if "free" in {norm(t) for t in e.get("tags", [])}:
+        p += 4
+    if e.get("editor_pick"):
+        p += 8
+    if any(k in text for k in NICHE_RECURRING):
+        p -= 8
+    return clamp(p, 0, 100)
+
+
+def listing_quality(e):
+    q = 0
+    if e.get("start") and e.get("start") != "Time TBA":
+        q += 15
+    if e.get("end"):
+        q += 5
+    if e.get("venue"):
+        q += 15
+    if e.get("city"):
+        q += 10
+    if len(e.get("description") or "") >= 40:
+        q += 20
+    if e.get("url"):
+        q += 10
+    if e.get("image"):
+        q += 10
+    if e.get("cost"):
+        q += 5
+    if e.get("ages"):
+        q += 5
+    if e.get("date"):
+        q += 5
+    return min(q, 100)
+
+
+def make_rank_reasons(e, date_counts, feed_dates):
+    reasons = []
+
+    def add(reason):
+        if reason not in reasons and len(reasons) < 3:
+            reasons.append(reason)
+
+    tag_set = {norm(t) for t in e.get("tags", [])}
+    text = norm(" ".join([e.get("title", ""), e.get("description", ""), " ".join(e.get("tags", []))]))
+    city = e.get("city", "")
+    count = date_counts.get(base_title(e.get("title", "")), 1)
+    if "free" in tag_set:
+        add("Free")
+    if city in CORE_TOWNS:
+        add("Close to Holly Springs")
+    if e.get("editor_pick"):
+        add("Editor pick")
+    if e.get("date") in feed_dates:
+        add("This weekend")
+    if count == 1 and not e.get("recurring"):
+        add("One weekend only")
+    if e.get("popularity_score", 0) >= 70:
+        add("Popular")
+    if e.get("category") == "storytime":
+        add("Storytime")
+    if e.get("category") == "shows":
+        if re.search(r"\b(?:3d|imax|film|movie|documentary|cinema)\b", text):
+            add("Movie")
+        else:
+            add("Live show")
+    reason_text = norm(" ".join([e.get("title", ""), e.get("description", "")]))
+    if re.search(r"\bhands-on\b|\bcrafts?\b(?!\s+(?:beer|beverage|beverages|cocktail|cocktails|coffee|tea|spirits|wine))|\bbuild\b|\blego\b|\bscience\b|\bdiy\b|\bmake-and-take\b|\bworkshop\b|\binteractive\b", reason_text):
+        add("Hands-on")
+    if re.search(r"\banimal|zoo|reptile|butterfly|bird|farm\b", text):
+        add("Animals")
+    if e.get("indoor") is True:
+        add("Indoor")
+    elif e.get("indoor") is False:
+        add("Outdoor")
+    ages = e.get("ages", "")
+    if ages and ages != "Adults":
+        add(f"Ages {ages}" if ages[0].isdigit() or ages.endswith("+") else ages)
+    if re.search(r"no registration|drop-in|walk-up|self-guided", text):
+        add("Drop-in")
+    if HOLIDAY_RE.search(text):
+        add("Holiday fun")
+    if count >= 2:
+        add("Multi-day run")
+    return reasons[:3]
+
+
+def make_why(e):
+    if e.get("_curated_why") is not None:
+        return e["_curated_why"]
+    desc = clean_text(e.get("description", ""))
+    if len(desc) < 20:
+        return ""
+    desc = re.sub(r"^[\s\"'“”‘’…\.\-–—:]+", "", desc)
+    protected = re.sub(
+        r"\b(Jan|Feb|Mar|Apr|Jun|Jul|Aug|Sep|Sept|Oct|Nov|Dec|Dr|Mr|Mrs|Ms|St|Mt|vs|etc)\.",
+        r"\1<DOT>", desc)
+    sentences = re.split(r"(?<=[.!?])\s+", protected)
+    sentences = [x.replace("<DOT>", ".") for x in sentences]
+    out = sentences[0] if sentences else desc
+    idx = 1
+    while len(out) < 30 and idx < len(sentences) and idx < 3:
+        out = out + " " + sentences[idx]
+        idx += 1
+    if len(out) > 220:
+        out = out[:219].rsplit(" ", 1)[0].rstrip(" ,;:-") + "…"
+    return out
+
+
+def compute_rank(e, date_counts, feed_dates):
+    family = e["family_score"]
+    special = compute_specialness(e, date_counts)
+    pop = compute_popularity(e, date_counts)
+    quality = listing_quality(e)
+    raw = (RANK_FAMILY_WEIGHT * family
+           + RANK_SPECIAL_WEIGHT * special
+           + RANK_POPULARITY_WEIGHT * pop
+           + RANK_QUALITY_WEIGHT * quality)
+    if e.get("editor_pick"):
+        raw += RANK_EDITOR_BONUS
+    text = norm(" ".join([e.get("title", ""), e.get("description", ""), " ".join(e.get("tags", []))]))
+    title_desc = norm(" ".join([e.get("title", ""), e.get("description", "")]))
+    kid_title = bool(KID_SIGNAL_RE.search(norm(e.get("title", ""))))
+    if re.search(r"registration required|register|enroll|sign[- ]?up(?!\s+to\s+volunteer)|signup|reservation", text):
+        raw -= PENALTY_ENROLLMENT
+    if ADULT_LEAN_RE.search(title_desc) and not KID_SIGNAL_RE.search(title_desc):
+        raw -= PENALTY_ADULT_LEAN
+    if ADULT_MUSIC_RE.search(title_desc) and not KID_SIGNAL_RE.search(title_desc):
+        raw -= PENALTY_ADULT_MUSIC
+    if (e.get("category") == "shows" and not kid_title
+            and any(v in norm(e.get("venue", "")) for v in LARGE_CONCERT_VENUES)):
+        raw -= PENALTY_ARENA_CONCERT
+    if "scary" in {norm(t) for t in e.get("tags", [])}:
+        raw -= PENALTY_SCARY
+    if not e.get("date"):
+        raw -= PENALTY_NO_DATE
+    if e.get("_weekday") and not e.get("_weekday_notable"):
+        raw -= PENALTY_WEEKDAY
+    if e.get("category") == "community" and not e.get("description"):
+        raw -= PENALTY_THIN_COMMUNITY
+    kid_any = bool(KID_SIGNAL_RE.search(title_desc))
+    if (re.search(r"\b(?:brunch|dinner|dining\s+event|restaurant|supper)\b", title_desc)
+            and not kid_title):
+        raw -= PENALTY_DINING_PROMO
+    if re.search(r"\btours?\b", norm(e.get("title", ""))) and not kid_title:
+        raw -= PENALTY_ADULT_TOUR
+    if re.search(r"\b(?:chamber\s+music|piano\s+trio|string\s+quartet|recital|classical)\b", title_desc) and not kid_any:
+        raw -= PENALTY_CLASSICAL
+    if (re.search(r"\b(?:workshop|class|painting|watercolor|beaded|adornments)\b", title_desc)
+            and not kid_any and (parse_cost_min(e.get("cost", "")) or 0) >= 40):
+        raw -= PENALTY_ADULT_WORKSHOP
+    e["popularity_score"] = int(round(clamp(pop, 0, 100)))
+    e["rank_score"] = int(round(clamp(raw, 0, 100)))
+    e["rank_reasons"] = make_rank_reasons(e, date_counts, feed_dates)
+
+
+# ============================================================================
+# Date helpers
+# ============================================================================
+
+def weekend_day_map(raw):
+    wk = raw.get("weekend", {})
     try:
-        d = date.fromisoformat(event_date_str)
-        days_diff = (d - today).days
-        return max(0, days_diff // 7)
-    except:
-        return 0
+        fri, sun = date.fromisoformat(wk["fri"]), date.fromisoformat(wk["sun"])
+    except Exception:
+        return {}
+    out = {}
+    for key, off in (("fri", 0), ("sat", 1), ("sun", 2)):
+        d = fri + timedelta(days=off)
+        if d <= sun:
+            out[(d.month, d.day)] = key
+    return out
 
 
-def distribute_by_week(events, today, max_total=400):
-    """Select events with per-week quotas to spread across the 90-day window.
-    
-    Strategy:
-    - Week 0-1 (this week + next): up to 60 events each (most relevant)
-    - Week 2-3: up to 40 events each
-    - Week 4-7: up to 25 events each
-    - Week 8-12: up to 15 events each
-    
-    Within each week, take highest-scored events first.
-    """
-    WEEK_QUOTAS = {
-        0: 50, 1: 50,  # This week and next
-        2: 35, 3: 35,  # 2-3 weeks out
-        4: 30, 5: 30, 6: 30, 7: 30,  # Month 2
-        8: 25, 9: 25, 10: 25, 11: 25, 12: 25,  # Month 3
+def notable_weekday_dates(year):
+    dates = set()
+    for y in (year - 1, year, year + 1):
+        for day in range(28, 32):
+            try:
+                dates.add(date(y, 12, day))
+            except ValueError:
+                pass
+        dates.add(date(y, 1, 1))
+        jan1 = date(y, 1, 1)
+        first_mon = jan1 + timedelta(days=(0 - jan1.weekday()) % 7)
+        dates.add(first_mon + timedelta(days=14))  # MLK Day
+        feb1 = date(y, 2, 1)
+        first_mon_feb = feb1 + timedelta(days=(0 - feb1.weekday()) % 7)
+        dates.add(first_mon_feb + timedelta(days=14))  # Presidents Day
+    return dates
+
+
+NOTABLE_WEEKDAY_RE = re.compile(
+    r"\b(?:new\s+year'?s?\s+eve|new\s+year'?s?\s+day|mlk|martin\s+luther\s+king|"
+    r"presidents?\s+day|school\s+holiday|winter\s+break|spring\s+break|"
+    r"teacher\s+workday|holiday\s+break|no\s+school|first\s+day\s+hike)\b")
+
+
+def is_notable_weekday(d, e, notable_dates):
+    if d.weekday() in (4, 5, 6):
+        return True
+    if d in notable_dates:
+        return True
+    text = norm(" ".join([e.get("title", ""), e.get("description", "")]))
+    return bool(NOTABLE_WEEKDAY_RE.search(text))
+
+
+# ============================================================================
+# Dedupe
+# ============================================================================
+
+def _venue_key(e):
+    v = norm(e.get("venue")).strip()
+    v = re.sub(r"\bn\.?\s*c\.?\b", "north carolina", v)
+    v = re.sub(r"\s+", " ", v)
+    city = norm(e.get("city")).strip()
+    if city:
+        parts = [p.strip() for p in v.split(",")]
+        kept = []
+        for part in parts:
+            if city in part or part in city:
+                continue
+            if re.fullmatch(r"(?:north carolina|nc)?\s*\d{5}", part):
+                continue
+            kept.append(part)
+        if kept:
+            v = ",".join(kept).strip()
+    return v
+
+
+def _presenter_matches(a, b):
+    if not a.get("city") or not b.get("city") or norm(a["city"]) != norm(b["city"]):
+        return False
+    va = _venue_key(a)
+    if not re.match(r"^\d+\s", va):
+        return False
+    parts = re.split(r"\s+presents\s*:?\s*", norm(a.get("title", "")), maxsplit=1)
+    if len(parts) < 2:
+        return False
+    presenter = re.sub(r"['’]s$", "", parts[0])
+    return bool(title_key(presenter) == title_key(_venue_key(b)))
+
+
+def _venue_compatible(a, b):
+    va, vb = _venue_key(a), _venue_key(b)
+    if not va or not vb:
+        return True
+    if va == vb:
+        return True
+    if va in vb or vb in va:
+        return True
+    if _presenter_matches(a, b) or _presenter_matches(b, a):
+        return True
+    # Shared significant venue token (e.g. "Morehead Planetarium" variants).
+    generic = {
+        "the", "and", "center", "museum", "library", "regional", "community",
+        "park", "theatre", "theater", "school", "church", "arts", "recreation",
+        "north", "carolina", "south", "east", "west", "downtown", "public",
+        "state", "trail", "river", "lake", "area", "nature", "preserve", "branch",
+        "building", "gallery", "auditorium", "room", "hall", "campus", "street",
+        "road", "drive", "county", "city", "town", "main", "upper", "lower",
+        "level", "floor", "studio", "studios", "lobby", "entrance", "visitor",
+        "welcome", "garden", "gardens", "farm", "market", "square", "commons",
+        "playground", "shelter", "pavilion", "amphitheater", "science", "history",
+        "children", "kids", "family", "college", "university", "station", "depot",
+        "house", "home", "club", "association", "society", "foundation", "trust",
+        "friends", "group", "team", "program", "event", "events", "series",
+        "festival", "fest", "show", "concert", "tour", "class", "workshop", "camp",
+        "access", "central", "midtown", "uptown", "village", "district",
     }
-    DEFAULT_QUOTA = 20  # For weeks beyond 12
-    
+    ta = {t for t in va.split() if len(t) > 4 and t not in generic}
+    tb = {t for t in vb.split() if len(t) > 4 and t not in generic}
+    return bool(ta & tb)
+
+
+def _location_compatible(a, b):
+    ca, cb = norm(a.get("city")), norm(b.get("city"))
+    if ca and cb and ca != cb:
+        return False
+    return _venue_compatible(a, b)
+
+
+def _time_compatible(a, b):
+    ta, tb = time_key(a.get("start", "")), time_key(b.get("start", ""))
+    if not ta or not tb:
+        return True
+    return ta == tb
+
+
+def _show_title(title):
+    t = clean_title(title)
+    t = re.sub(r"^.+?\s+presents\s*:?\s*", "", t, flags=re.I)
+    return title_key(t)
+
+
+def _same_event(a, b):
+    if not _location_compatible(a, b):
+        return False
+    if a.get("url") and b.get("url") and a["url"] == b["url"]:
+        return True
+    if _show_title(a.get("title", "")) == _show_title(b.get("title", "")):
+        return True
+    if titles_similar(a.get("title", ""), b.get("title", "")):
+        return _time_compatible(a, b)
+    return False
+
+
+def _title_quality(title):
+    t = title or ""
+    score = 0.0
+    if "presents" in norm(t):
+        score -= 10
+    if re.search(r"\b\d{5}\b|,.*,", t):
+        score -= 10
+    if ":" in t:
+        score += 3
+    if len(t) > 80:
+        score -= 5
+    score -= len(t) * 0.02
+    return score
+
+
+def _completeness(e):
+    score = 0
+    for field in ("start", "end", "venue", "city", "cost", "url", "description", "image", "ages"):
+        if e.get(field):
+            score += 1
+    if e.get("description"):
+        score += min(len(e["description"]) // 80, 3)
+    return score
+
+
+def _merge_cluster(cluster):
+    ordered = sorted(cluster, key=lambda e: (
+        -_completeness(e), -e.get("family_score", 0), -_title_quality(e.get("title", ""))))
+    primary = dict(ordered[0])
+    sources = set(primary.get("_sources") or ([primary["source"]] if primary.get("source") else []))
+    reddit_rank = primary.get("_reddit_rank")
+    reddit_score = primary.get("_reddit_score", 0)
+    best_title = primary.get("title", "")
+    for donor in ordered[1:]:
+        if donor.get("source"):
+            sources.add(donor["source"])
+        sources.update(donor.get("_sources") or [])
+        if donor.get("_reddit_rank") is not None:
+            if reddit_rank is None or donor["_reddit_rank"] < reddit_rank:
+                reddit_rank = donor["_reddit_rank"]
+        reddit_score = max(reddit_score, donor.get("_reddit_score", 0))
+        if _title_quality(donor.get("title", "")) > _title_quality(best_title):
+            best_title = donor.get("title", "")
+        for field in ("start", "end", "venue", "city", "cost", "url", "image", "ages", "category"):
+            if not primary.get(field) and donor.get(field):
+                primary[field] = donor[field]
+        if donor.get("description") and len(donor["description"]) > len(primary.get("description") or ""):
+            primary["description"] = donor["description"]
+        tags = set(primary.get("tags", [])) | set(donor.get("tags", []))
+        if tags:
+            primary["tags"] = sorted(tags)
+        if donor.get("indoor") is not None and primary.get("indoor") is None:
+            primary["indoor"] = donor["indoor"]
+    primary["title"] = best_title
+    starts = sorted({m.get("start", "") for m in ordered if m.get("start") and m.get("start") != "Time TBA"},
+                    key=time_key)
+    if len(starts) > 1:
+        primary["showtimes"] = starts
+        primary["start"] = starts[0]
+        ends = [m.get("end", "") for m in ordered if m.get("end")]
+        primary["end"] = max(ends, key=time_key) if len(ends) == len(ordered) else ""
+    primary["_sources"] = sorted(s for s in sources if s)
+    if reddit_rank is not None:
+        primary["_reddit_rank"] = reddit_rank
+    if reddit_score:
+        primary["_reddit_score"] = reddit_score
+    primary["id"] = re.sub(r"[^a-z0-9]+", "-", norm(primary["title"])).strip("-")[:60]
+    return primary
+
+
+def merge_duplicate_events(events):
+    """Merge cross-source and differently titled copies of the same event."""
+    groups = defaultdict(list)
+    for e in events:
+        if e.get("date"):
+            groups[("date", e["date"])].append(e)
+        else:
+            groups[("days", tuple(e.get("days") or []))].append(e)
+
+    out = []
+    for members in groups.values():
+        clusters = []
+        for e in sorted(members, key=lambda x: (-_completeness(x), -x.get("family_score", 0))):
+            for cluster in clusters:
+                if any(_same_event(e, rep) for rep in cluster):
+                    cluster.append(e)
+                    break
+            else:
+                clusters.append([e])
+        for cluster in clusters:
+            out.append(cluster[0] if len(cluster) == 1 else _merge_cluster(cluster))
+    return out
+
+
+# ============================================================================
+# Curated merge
+# ============================================================================
+
+CURATED_FIELDS = (
+    "id", "title", "date", "start", "end", "venue", "city", "cost",
+    "cost_condition", "url", "indoor", "tags", "description", "image",
+    "category", "ages", "why",
+)
+
+
+def load_curated_events(path, today):
+    if not path.exists():
+        return []
+    try:
+        data = json.loads(path.read_text(encoding="utf-8"))
+    except Exception:
+        return []
+    items = data.get("events", []) if isinstance(data, dict) else data if isinstance(data, list) else []
+    out = []
+    for item in items:
+        if not isinstance(item, dict):
+            continue
+        try:
+            d = date.fromisoformat(str(item.get("date", ""))[:10])
+        except Exception:
+            continue
+        if d < today:
+            continue
+        out.append(item)
+    return out
+
+
+def _curated_match_score(curated, e):
+    score = 0
+    if curated.get("url") and e.get("url") and curated["url"] == e["url"]:
+        score += 10
+    if titles_similar(curated.get("title", ""), e.get("title", "")):
+        score += 6
+    elif title_key(curated.get("title", "")) == title_key(e.get("title", "")):
+        score += 6
+    if curated.get("venue") and e.get("venue"):
+        cv, ev = norm(curated["venue"]), norm(e["venue"])
+        if cv == ev or cv in ev or ev in cv:
+            score += 3
+    if curated.get("start") and e.get("start") and time_key(curated["start"]) == time_key(e["start"]):
+        score += 2
+    return score
+
+
+def merge_curated(events, curated, wkmap, today):
+    """Apply curated overrides; curated values win and past dates expire."""
+    by_date = defaultdict(list)
+    for idx, e in enumerate(events):
+        if e.get("date"):
+            by_date[e["date"]].append(idx)
+    used = set()
+    added = []
+    for item in curated:
+        date_str = str(item.get("date", ""))[:10]
+        try:
+            d = date.fromisoformat(date_str)
+        except Exception:
+            continue
+        if d < today:
+            continue
+        best_idx, best_score = None, 0
+        for idx in by_date.get(date_str, []):
+            if idx in used:
+                continue
+            score = _curated_match_score(item, events[idx])
+            if score > best_score:
+                best_idx, best_score = idx, score
+        if best_idx is not None and best_score >= 6:
+            merged = dict(events[best_idx])
+            curated_fields = set(merged.get("_curated_fields") or [])
+            for field in CURATED_FIELDS:
+                if field in item:
+                    merged[field] = item[field]
+                    curated_fields.add(field)
+            merged["editor_pick"] = True
+            merged["_curated_fields"] = curated_fields
+            if "why" in item:
+                merged["_curated_why"] = item["why"]
+            merged["_sources"] = sorted(set(merged.get("_sources") or []) | {"curated"})
+            events[best_idx] = merged
+            used.add(best_idx)
+        else:
+            ev = {
+                "id": item.get("id") or re.sub(r"[^a-z0-9]+", "-", norm(item.get("title", ""))).strip("-")[:60],
+                "title": item.get("title", ""),
+                "days": [wkmap[(d.month, d.day)]] if (d.month, d.day) in wkmap else [],
+                "date": date_str,
+                "start": item.get("start", "") or "Time TBA",
+                "end": item.get("end", ""),
+                "venue": item.get("venue", ""),
+                "city": item.get("city", ""),
+                "cost": item.get("cost", ""),
+                "cost_condition": item.get("cost_condition", ""),
+                "url": item.get("url", ""),
+                "source": "curated",
+                "indoor": item.get("indoor", None),
+                "family_score": 0,
+                "why": item.get("why", ""),
+                "tags": list(item.get("tags", []) or []),
+                "description": item.get("description", ""),
+                "image": item.get("image", ""),
+                "category": item.get("category", ""),
+                "ages": item.get("ages", ""),
+                "popularity_score": 0,
+                "rank_score": 0,
+                "rank_reasons": [],
+                "recurring": False,
+                "editor_pick": True,
+                "_sources": ["curated"],
+                "_curated_fields": {f for f in CURATED_FIELDS if f in item},
+            }
+            if "why" in item:
+                ev["_curated_why"] = item["why"]
+            added.append(ev)
+    return events + added
+
+
+# ============================================================================
+# Normalization + main
+# ============================================================================
+
+def normalize_event(e, wkmap, feed_dates, today, notable_dates, range_start, range_end):
+    """Normalize one raw/curated event; returns a list of event dicts."""
+    raw_title = e.get("title", "")
+    title = clean_title(raw_title)
+    if len(title) < 5:
+        return []
+
+    event_date = str(e.get("event_date") or "")[:10]
+    date_hint = e.get("date_hint")
+    day_hint = e.get("day_hint")
+    candidates = []
+    if event_date:
+        try:
+            d0 = date.fromisoformat(event_date)
+        except ValueError:
+            d0 = None
+        if d0 and range_start <= d0 <= range_end:
+            if is_notable_weekday(d0, e, notable_dates):
+                md = (d0.month, d0.day)
+                candidates.append((d0, [wkmap[md]] if md in wkmap else [], d0.isoformat()))
+    elif date_hint:
+        for d0 in resolve_dates(date_hint, range_start, range_end):
+            if is_notable_weekday(d0, e, notable_dates):
+                md = (d0.month, d0.day)
+                candidates.append((d0, [wkmap[md]] if md in wkmap else [], d0.isoformat()))
+    elif day_hint in ("fri", "sat", "sun"):
+        candidates.append((None, [day_hint], ""))
+    if not candidates:
+        return []
+
+    source = e.get("source", "")
+    info = SOURCE_VENUE_INFO.get(source, {})
+    venue = e.get("venue") or info.get("venue", "")
+    city = e.get("city") or ""
+    if not city:
+        city = detect_city({"city": "", "venue": venue, "title": title, "description": e.get("description", "")}) or info.get("city", "")
+    else:
+        city = TOWN_ALIASES.get(norm(city), city)
+    if not city:
+        city = info.get("city", "")
+    if city and venue:
+        venue = re.sub(
+            r",\s*(?:(?:downtown|west|east|north|south|midtown|uptown)\s+)?"
+            + re.escape(city) + r"\s*$", "", venue, flags=re.I).strip() or venue
+
+    desc = clean_event_description(e.get("description", ""))
+    image = e.get("image", "") or ""
+    if not image.startswith("https://"):
+        image = ""
+    ages = normalize_ages(e.get("ages", "")) or extract_ages(" ".join([title, desc, " ".join(e.get("tags", []))]))
+    cost = clean_cost(e.get("cost", ""))
+    if not cost and "free" in {norm(t) for t in e.get("tags", [])}:
+        cost = "Free"
+    cost, cost_condition = split_cost_condition(cost)
+    start = fmt_time(e.get("time_hint", ""))
+    end = fmt_time(e.get("time_end", ""))
+    if is_all_day_span(start, end):
+        start, end = "All day", ""
+    if not start:
+        start = "Time TBA"
+
+    base_tags = [norm(t) for t in (e.get("tags") or []) if isinstance(t, str) and t.strip()]
+    evt = {
+        "id": e.get("id") or re.sub(r"[^a-z0-9]+", "-", norm(title)).strip("-")[:60],
+        "title": title,
+        "days": [],
+        "date": "",
+        "start": start,
+        "end": end,
+        "venue": venue,
+        "city": city,
+        "cost": cost,
+        "cost_condition": cost_condition,
+        "url": e.get("url", ""),
+        "source": source,
+        "indoor": None,
+        "family_score": 0,
+        "why": "",
+        "tags": sorted(set(base_tags)),
+        "description": desc,
+        "image": image,
+        "category": "",
+        "ages": ages,
+        "popularity_score": 0,
+        "rank_score": 0,
+        "rank_reasons": [],
+        "recurring": False,
+        "editor_pick": bool(e.get("editor_pick")),
+        "_sources": [source] if source else [],
+        "_reddit_rank": e.get("reddit_rank"),
+        "_reddit_score": e.get("reddit_score", 0),
+        "_curated_fields": set(e.get("_curated_fields") or []),
+    }
+    if "why" in e:
+        evt["_curated_why"] = e.get("why")
+
+    # Derived fields (curated values win when present).
+    if "category" not in evt["_curated_fields"]:
+        evt["category"] = classify_category(evt)
+    else:
+        evt["category"] = e.get("category", "") or classify_category(evt)
+    if "indoor" not in evt["_curated_fields"]:
+        evt["indoor"] = detect_indoor(evt, info)
+    else:
+        evt["indoor"] = e.get("indoor", None)
+    if "ages" not in evt["_curated_fields"]:
+        evt["ages"] = ages
+    if "description" not in evt["_curated_fields"]:
+        evt["description"] = desc
+    if "image" not in evt["_curated_fields"]:
+        evt["image"] = image
+    if "tags" not in evt["_curated_fields"]:
+        tag_set = set(evt["tags"])
+        if is_unconditional_free(evt["cost"]):
+            tag_set.add("free")
+        elif evt["cost"]:
+            tag_set = {t for t in tag_set if norm(t) != "free"}
+        if any(k in norm(" ".join([evt["title"], evt["venue"], evt["description"]])) for k in SCARY_KEYWORDS):
+            tag_set.add("scary")
+        if HOLIDAY_RE.search(norm(" ".join([evt["title"], evt["description"], " ".join(evt["tags"])]))):
+            tag_set.add("holiday")
+        if evt["indoor"] is True:
+            tag_set.add("indoor")
+        elif evt["indoor"] is False:
+            tag_set.add("outdoor")
+        tag_set |= extra_tags(evt)
+        if evt["source"] == "reddit_raleigh":
+            tag_set.add("reddit")
+        evt["tags"] = sorted(tag_set)
+    if "why" not in evt["_curated_fields"]:
+        evt["why"] = ""
+
+    out = []
+    for d0, days, date_iso in candidates:
+        item = dict(evt)
+        item["days"] = days
+        item["date"] = date_iso
+        item["_weekday"] = bool(d0 and d0.weekday() < 4)
+        item["_weekday_notable"] = bool(d0 and d0.weekday() < 4 and is_notable_weekday(d0, e, notable_dates))
+        if d0 and d0.weekday() < 4:
+            item["days"] = []
+        out.append(item)
+    return out
+
+
+def finalize_events(events, feed_dates, today):
+    """Recompute derived fields, recurring, scores, reasons, and why."""
+    # Expire past dates.
+    kept = []
+    for e in events:
+        if e.get("date"):
+            try:
+                if date.fromisoformat(e["date"]) < today:
+                    continue
+            except ValueError:
+                pass
+        kept.append(e)
+    events = kept
+
+    # Repair city / indoor / category / ages / tags / cost / times.
+    for e in events:
+        curated = e.get("_curated_fields") or set()
+        info = SOURCE_VENUE_INFO.get(e.get("source", ""), {})
+        if "title" not in curated:
+            e["title"] = clean_title(e.get("title", ""))
+        if "city" not in curated:
+            city = e.get("city") or ""
+            city = TOWN_ALIASES.get(norm(city), city)
+            if not city:
+                city = detect_city(e)
+            e["city"] = city or info.get("city", "")
+        if "venue" not in curated and not e.get("venue"):
+            e["venue"] = info.get("venue", "")
+        if "description" not in curated:
+            e["description"] = clean_description(e.get("description", ""))
+        if "image" not in curated:
+            img = e.get("image", "") or ""
+            e["image"] = img if img.startswith("https://") else ""
+        if "cost" not in curated:
+            cost = clean_cost(e.get("cost", ""))
+            cost, cond = split_cost_condition(cost)
+            e["cost"] = cost
+            e["cost_condition"] = cond
+        if "start" not in curated:
+            start = fmt_time(e.get("start", ""))
+            end = fmt_time(e.get("end", ""))
+            if is_all_day_span(start, end):
+                start, end = "All day", ""
+            e["start"] = start or "Time TBA"
+            e["end"] = end
+        if "ages" not in curated:
+            e["ages"] = normalize_ages(e.get("ages", "")) or extract_ages(
+                " ".join([e.get("title", ""), e.get("description", ""), " ".join(e.get("tags", []))]))
+        if "category" not in curated:
+            e["category"] = classify_category(e)
+        if "indoor" not in curated:
+            e["indoor"] = detect_indoor(e, info)
+        if "tags" not in curated:
+            tag_set = {norm(t) for t in e.get("tags", []) if isinstance(t, str) and t.strip()}
+            if is_unconditional_free(e.get("cost", "")):
+                tag_set.add("free")
+            elif e.get("cost"):
+                tag_set = {t for t in tag_set if t != "free"}
+            if any(k in norm(" ".join([e.get("title", ""), e.get("venue", ""), e.get("description", "")])) for k in SCARY_KEYWORDS):
+                tag_set.add("scary")
+            if HOLIDAY_RE.search(norm(" ".join([e.get("title", ""), e.get("description", ""), " ".join(e.get("tags", []))]))):
+                tag_set.add("holiday")
+            if e.get("indoor") is True:
+                tag_set.add("indoor")
+            elif e.get("indoor") is False:
+                tag_set.add("outdoor")
+            tag_set |= extra_tags(e)
+            if e.get("source") == "reddit_raleigh":
+                tag_set.add("reddit")
+            e["tags"] = sorted(tag_set)
+        if not e.get("id"):
+            e["id"] = re.sub(r"[^a-z0-9]+", "-", norm(e.get("title", ""))).strip("-")[:60]
+
+    # Date counts/spans per base title for recurring + multi-day detection.
+    dates_by_title = defaultdict(set)
+    for e in events:
+        if e.get("date"):
+            dates_by_title[base_title(e.get("title", ""))].add(e["date"])
+    date_counts = {k: len(v) for k, v in dates_by_title.items()}
+    date_spans = {}
+    for k, v in dates_by_title.items():
+        ds = sorted(date.fromisoformat(x) for x in v)
+        date_spans[k] = (ds[-1] - ds[0]).days if len(ds) >= 2 else 0
+
+    recurring_title_re = re.compile(
+        r"story\s?time|story\s+time|toddler\s+time|preschool\s+story|"
+        r"open\s+studio|open\s+gym|farmers\s+market|storywalk")
+    recurring_desc_re = re.compile(
+        r"\bweekly\b|\bevery\s+(?:monday|tuesday|wednesday|thursday|friday|saturday|sunday)\b|"
+        r"\bongoing\b|runs\s+through|select\s+saturdays|first\s+saturday|third\s+thursday")
+    for e in events:
+        key = base_title(e.get("title", ""))
+        count = date_counts.get(key, 1)
+        span = date_spans.get(key, 0)
+        title_text = norm(e.get("title", ""))
+        desc_text = norm(e.get("description", ""))
+        e["recurring"] = bool(
+            (count >= 2 and span >= 14)
+            or (count >= 3 and span >= 7)
+            or recurring_title_re.search(title_text)
+            or recurring_desc_re.search(desc_text)
+        )
+        e["family_score"] = score_family(e)
+        compute_rank(e, date_counts, feed_dates)
+        if "why" not in (e.get("_curated_fields") or set()):
+            e["why"] = make_why(e)
+
+    # Clean internal fields before serialization.
+    for e in events:
+        for k in list(e.keys()):
+            if k.startswith("_"):
+                e.pop(k, None)
+    return events, date_counts
+
+
+def distribute_by_week(events, today, max_total=MAX_EVENTS):
+    """Select events with per-week quotas, highest rank_score first."""
+    WEEK_QUOTAS = {
+        0: 90, 1: 60, 2: 45, 3: 45,
+        4: 35, 5: 35, 6: 35, 7: 35,
+        8: 25, 9: 25, 10: 25, 11: 25, 12: 25,
+    }
+    DEFAULT_QUOTA = 20
+
+    def week_key(event_date_str):
+        if not event_date_str:
+            return 0
+        try:
+            d = date.fromisoformat(event_date_str)
+            return max(0, (d - today).days // 7)
+        except Exception:
+            return 0
+
     def occurrence_key(e):
         when = e.get("date") or ",".join(e.get("days") or [])
-        return (norm(e.get("title", ""))[:80], when)
+        return (base_title(e.get("title", ""))[:80], when)
 
-    # Group events by week
     by_week = defaultdict(list)
     for e in events:
-        week = get_week_key(e.get("date", ""), today)
-        by_week[week].append(e)
+        if e.get("rank_score", 0) < MIN_RANK_SCORE:
+            continue
+        by_week[week_key(e.get("date", ""))].append(e)
 
-    # Select event occurrences respecting quotas; keep every session in a chosen occurrence.
     selected = []
     for week in sorted(by_week.keys()):
         quota = WEEK_QUOTAS.get(week, DEFAULT_QUOTA)
         groups = defaultdict(list)
         for e in by_week[week]:
             groups[occurrence_key(e)].append(e)
-        ordered = sorted(groups.values(), key=lambda g: -max(x["family_score"] for x in g))
+        ordered = sorted(groups.values(), key=lambda g: -max(x.get("rank_score", 0) for x in g))
         week_groups = 0
         for group in ordered:
             if week_groups >= quota:
@@ -937,8 +1560,7 @@ def distribute_by_week(events, today, max_total=400):
         if len(selected) >= max_total:
             break
 
-    # Sort final list by date, then score
-    selected.sort(key=lambda e: (e.get("date", "9999-99-99"), -e["family_score"]))
+    selected.sort(key=lambda e: (e.get("date", "9999-99-99"), -e.get("rank_score", 0)))
     return selected[:max_total]
 
 
@@ -946,116 +1568,8 @@ def main():
     if not RAW.exists():
         raise SystemExit("run scripts/fetch_events.py first — no raw_events.json")
     raw = json.loads(RAW.read_text(encoding="utf-8"))
-    seen, events = set(), []
+    today = today_et()
     wkmap = weekend_day_map(raw)
-    today = date.today()
-    range_info = raw.get("range", {})
-    try:
-        range_start = date.fromisoformat(range_info["start"]) if range_info.get("start") else today
-        range_end = date.fromisoformat(range_info["end"]) if range_info.get("end") else today + timedelta(days=90)
-    except Exception:
-        range_start, range_end = today, today + timedelta(days=90)
-    
-    excluded_count = 0
-    
-    for e in clean_listings(raw.get("raw_events", [])):
-        # FAMILY FILTER: Skip non-family events
-        if not is_family_appropriate(e):
-            excluded_count += 1
-            continue
-        
-        raw_title = e.get("title", "")
-        event_date = e.get("event_date", "")
-        
-        head = re.search(
-            r"(Mon|Tue|Wed|Thu|Fri|Sat|Sun),\s*([A-Za-z]{3}\s+\d{1,2}(-\d{1,2})?)",
-            raw_title[:70])
-        date_hint = e.get("date_hint")
-        if not date_hint:
-            m2 = head or re.match(
-                r"([A-Za-z]{3}\s+\d{1,2}(-\d{1,2})?)", raw_title)
-            date_hint = m2.group(2) if head else (m2.group(1) if m2 else None)
-        day_hint = e.get("day_hint") or (head.group(1).lower() if head else None)
-
-        title = clean_title(raw_title)
-        if len(title) < 5:
-            continue
-
-        candidates = []  # (date_obj|None, days[]|None, date_iso)
-        event_date = str(event_date or "")[:10]
-        if event_date:
-            try:
-                d0 = date.fromisoformat(event_date)
-            except ValueError:
-                d0 = None
-            if d0 and range_start <= d0 <= range_end and d0.weekday() in (4, 5, 6):
-                md = (d0.month, d0.day)
-                candidates.append((d0, [wkmap[md]] if md in wkmap else [], d0.isoformat()))
-        elif date_hint:
-            for d0 in resolve_dates(date_hint, range_start, range_end):
-                if d0.weekday() not in (4, 5, 6):
-                    continue
-                md = (d0.month, d0.day)
-                candidates.append((d0, [wkmap[md]] if md in wkmap else [], d0.isoformat()))
-            if not candidates:
-                continue  # dated listing outside the fetch range
-        elif day_hint in ("fri", "sat", "sun"):
-            candidates.append((None, [day_hint], ""))
-        else:
-            candidates.append((None, None, ""))
-
-        text = norm(" ".join([title, e.get("venue", "")]))
-        s, tags, city = score(e)
-
-        for _, days, date_iso in candidates:
-            day_list = days if days is not None else detect_days(text)
-            key = (norm(title), date_iso or tuple(day_list), norm(e.get("venue")).strip(),
-                   norm(e.get("city") or city).strip(), time_key(e.get("time_hint")),
-                   e.get("source") if date_iso else None)
-            if key in seen:
-                continue
-            seen.add(key)
-            info = SOURCE_VENUE_INFO.get(e.get("source", ""), {})
-            start = fmt_time(e.get("time_hint", ""))
-            end = fmt_time(e.get("time_end", ""))
-            if is_all_day_span(start, end):
-                start, end = "All day", ""  # sentinel window, not a real 4AM session
-            cost = clean_cost(e.get("cost", "")) or ("Free" if "free" in tags else "")
-            cost, cost_condition = split_cost_condition(cost)
-            evt = {
-                "id": re.sub(r"[^a-z0-9]+", "-", norm(title)).strip("-")[:60],
-                "title": title,
-                "days": day_list,
-                "date": date_iso,
-                "start": start or "Time TBA",
-                "end": end,
-                "venue": e.get("venue", "") or info.get("venue", ""),
-                "city": e.get("city") or city or info.get("city", ""),
-                "cost": cost,
-                "cost_condition": cost_condition,
-                "url": e.get("url", ""),
-                "source": e.get("source", ""),
-                "indoor": False,
-                "family_score": s,
-                "why": "",
-                "tags": sorted(tags),
-            }
-            if not evt["venue"]:
-                for pat, (v, c) in TITLE_VENUE_INFO.items():
-                    if re.search(pat, norm(title)):
-                        evt["venue"], evt["city"] = v, evt["city"] or c
-                        break
-            evt["tags"] = sorted(set(evt["tags"]) | extra_tags(evt))
-            if "free" in evt["tags"] and not is_unconditional_free(evt["cost"]):
-                evt["tags"] = sorted(set(evt["tags"]) - {"free"})
-            evt["indoor"] = detect_indoor(evt, info)
-            if evt["indoor"]:
-                evt["tags"] = sorted(set(evt["tags"]) | {"indoor"})
-            evt["why"] = make_why(evt)
-            events.append(evt)
-
-    events = merge_duplicate_events(events)
-
     feed_dates = set()
     wk = raw.get("weekend", {})
     try:
@@ -1063,34 +1577,67 @@ def main():
         feed_dates = {(feed_fri + timedelta(days=i)).isoformat() for i in range(3)}
     except Exception:
         feed_dates = set()
-    if feed_dates:
-        dated_keys = [title_key(e["title"]) for e in events if e.get("date") in feed_dates]
-        if dated_keys:
-            kept = []
-            for e in events:
-                if not e.get("date") and any(titles_match(title_key(e["title"]), dk) for dk in dated_keys):
-                    continue
-                kept.append(e)
-            events = kept
-
-    # Apply week-based distribution for extended ranges
     range_info = raw.get("range", {})
+    try:
+        range_start = date.fromisoformat(range_info["start"]) if range_info.get("start") else today
+        range_end = date.fromisoformat(range_info["end"]) if range_info.get("end") else today + timedelta(days=90)
+    except Exception:
+        range_start, range_end = today, today + timedelta(days=90)
+    notable_dates = notable_weekday_dates(today.year)
+
+    events = []
+    excluded_count = 0
+    seen = set()
+    for e in clean_listings(raw.get("raw_events", [])):
+        for evt in normalize_event(e, wkmap, feed_dates, today, notable_dates, range_start, range_end):
+            reason = exclusion_reason(evt)
+            if reason:
+                excluded_count += 1
+                continue
+            key = (norm(evt["title"]), evt["date"], norm(evt["venue"]), norm(evt["city"]),
+                   time_key(evt["start"]), evt["source"] if evt["date"] else None)
+            if key in seen:
+                continue
+            seen.add(key)
+            evt["family_score"] = score_family(evt)
+            events.append(evt)
+
+    events = merge_duplicate_events(events)
+
+    curated = load_curated_events(CURATED, today)
+    if curated:
+        events = merge_curated(events, curated, wkmap, today)
+
+    events, _ = finalize_events(events, feed_dates, today)
+
+    # Extend range if curated events reach beyond the scraped window.
+    max_date = max((e["date"] for e in events if e.get("date")), default="")
+    if max_date:
+        try:
+            dmax = date.fromisoformat(max_date)
+            if dmax > range_end:
+                range_end = dmax
+        except ValueError:
+            pass
+
     if "days" in range_info.get("mode", ""):
-        events = distribute_by_week(events, today, max_total=400)
+        events = distribute_by_week(events, today, max_total=MAX_EVENTS)
     else:
-        events.sort(key=lambda e: -e["family_score"])
+        events.sort(key=lambda e: -e.get("rank_score", 0))
         events = events[:100]
-    
+
     OUT.write_text(json.dumps({
-        "generated_at": datetime.now().astimezone().isoformat(timespec="seconds"),
+        "generated_at": datetime.now(ET).isoformat(timespec="seconds"),
         "weekend": raw.get("weekend", {}),
-        "range": raw.get("range", {}),
+        "range": {"start": range_start.isoformat(), "end": range_end.isoformat(),
+                  "mode": range_info.get("mode", "90days")},
         "events": events,
     }, indent=2, ensure_ascii=False), encoding="utf-8")
-    
-    # Print statistics
+
     print(f"wrote {OUT} ({len(events)} family-friendly events)")
-    print(f"Excluded {excluded_count} non-family events (adult/academic/business)")
+    print(f"Excluded {excluded_count} non-family/non-event listings")
+    if curated:
+        print(f"Merged {len(curated)} curated event(s)")
 
 
 if __name__ == "__main__":

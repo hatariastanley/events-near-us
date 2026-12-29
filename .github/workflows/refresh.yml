@@ -6,6 +6,8 @@ on:
     - cron: "0 11 * * 1"
     # Thursday 6:00 PM ET (22:00 UTC) — top-up after weekly roundups publish
     - cron: "0 22 * * 4"
+    # Friday 1:00 PM ET (18:00 UTC) — pick up late-week roundups
+    - cron: "0 18 * * 5"
   workflow_dispatch:
 
 permissions:
@@ -14,6 +16,7 @@ permissions:
 jobs:
   refresh:
     runs-on: ubuntu-latest
+    timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
 
@@ -22,6 +25,9 @@ jobs:
           python-version: "3.12"
 
       - run: pip install -r requirements.txt
+
+      - name: Run pipeline unit tests
+        run: python -m unittest discover -s tests -v
 
       - name: Fetch raw listings
         run: python scripts/fetch_events.py --days 90

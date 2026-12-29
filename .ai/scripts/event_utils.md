@@ -1,0 +1,23 @@
+# scripts/event_utils.py
+
+> Last updated: 2026-12-29 | Protection: STANDARD
+
+## Purpose
+
+Stdlib-only shared helpers for the scraper, curator, and tests.
+
+## What It Does
+
+- `today_et()` / `ET` — America/New_York date handling.
+- `clean_text` / `clean_description` / `clean_title` — HTML/entity cleanup and 600-char description cap.
+- `title_key` / `base_title` / `titles_similar` — presenter-prefix and edition-subtitle aware title matching.
+- `detect_city` — explicit city → venue last segment → known venue map → title → description; strips street addresses.
+- `extract_ages` / `normalize_ages` — explicit-only age labels.
+- `parse_cost_min` / `is_unconditional_free` — cost helpers.
+- `parse_date_hint` / `resolve_dates` / `upcoming_weekend` — date helpers (current weekend on Fri/Sat/Sun).
+- `parse_ical` / `parse_ical_dt` — minimal iCalendar parser with UTC→ET conversion.
+
+## Important Notes / NEVER Change
+
+- Keep stdlib-only so tests and curate can import without requests/bs4.
+- Never infer ages or prices that the source did not state.
