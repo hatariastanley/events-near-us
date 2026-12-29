@@ -1,6 +1,6 @@
 # app.js
 
-> Last updated: 2026-12-29 | Protection: STANDARD
+> Last updated: 2026-12-29 (v2 compact pass) | Protection: STANDARD
 
 ## Purpose
 
@@ -9,17 +9,21 @@ Fetches `data/events.json` (plus optional `data/places.json` and `data/woodcreek
 ## What It Does
 
 - Loads `events.json`; stamps header with the one-line pitch + `generated_at` date; hides past events (ended today included).
-- **Weekend strip**: one option per weekend in the feed; dates derived from `data.weekend` and rolled forward to the current week. `state.weekend` 0 = this weekend.
+- **Weekend strip**: one option per weekend in the feed; dates derived from `data.weekend` and rolled forward to the current week. `state.weekend` 0 = this weekend. Arrow buttons appear only when the strip scrolls (`.is-scrollable` adds side padding); later chips show the range only.
 - **Filters** (combine; live in URL): search `q`, `free=1`, `in=in|out`, `day=fri|sat|sun`, `cat=<category>`, `sort=best|soon|near`, `w=<weekend>`, `e=<event id>`. `Clear all` shows when anything is active. `pushState` on discrete changes; search uses `replaceState` debounce. `popstate` re-reads URL and re-renders (Back works for filters, weekends, dialog).
-- **Best bets**: top 5 for the chosen weekend (or the selected day) by `rank_score`, capped at two per category, unique titles, recurring only as filler. Lead card + four smaller.
-- **Before the weekend**: Mon–Thu events in the week before the chosen weekend (notable school-holiday/New Year's items). Hidden when a day filter is active.
-- **Day lists**: Friday/Saturday/Sunday by `rank_score`, six at a time, "Show N more"; same `id|date|venue` collapses into showtimes.
-- **Event dialog** (`<dialog>`): full description, ages, price conditions, showtimes, "Also on" days, map link, official listing, Google Calendar / `.ics` (per showtime when merged), copy/share link. Deep-linkable via `?e=`, Back/Esc/backdrop close.
-- **Good any weekend**: `places.json` cards; section hidden if the file 404s.
-- **Woodcreek**: quiet section; says plainly when only past events exist and tucks up to 6 into a disclosure.
+- **Controls layout**: desktop (CSS ≥1024px) uses a grid: search + primary chips + Sort & distance on row 1, day + category chips on row 2 (`display: contents` exposes panel children to the grid). Mobile: one sticky row (search + Filters toggle); the toggle adds `.is-open` to `#controls`, showing `#filter-panel`; choosing a day/category closes it. Category labels are short (`Arts`, `Sports`, `Food`). Day chips are `Any day / Fri / Sat / Sun`.
+- **Grouping**: `groupItems()` groups by `normalizeTitle + shortVenue`. Best bets pick from weekend groups (max 2/category, unique title, non-recurring first). Day lists map each event to its group: best-bet groups become compact one-line rows; a multi-day group is a full card on its first day and compact on the others. Before-the-weekend groups span Mon–Thu dates, show at most 4 (`beforeLimit`), "Show N more" adds 4.
+- **Before the weekend**: events with `today < date < chosen Friday`, within 7 days, weekday Mon–Thu. Heading is `Before the weekend, Dec 30–31` (actual dates). Hidden when a day filter is active.
+- **Day lists**: Friday/Saturday/Sunday six at a time, "Show N more" (`visibleCounts`), sorted by `state.sort` (`soon` by time, `near` by distance, else `rank_score`).
+- **Count line**: totals day-list items for the chosen weekend plus the number of Before-the-weekend groups (or the chosen day's count).
+- **Places**: six at a time (`placeLimit`), "Show N more"; section hidden if `places.json` 404s.
+- **Dialog** (`<dialog>`): full description, ages, price conditions (neutral text; only `21+ / adults only / scary` turn brick), showtimes from `slotsFor()` (`showtimes[]` or merged `_showtimes`), "Also on" dates from `_groupDates` or title+venue matches in the weekend, map link, official listing, Google Calendar / `.ics` per showtime, copy/share link. Deep-linkable via `?e=`, Back/Esc/backdrop close. `resolveEvent()` picks the date occurrence with the most showtimes.
+- **Cards**: no category label in rows (illustration carries it; dialog shows it). Why is clamped to 2 lines (3 on lead), venue to 1 line via `shortVenue()` (drops parenthesised address and room names), one meta row: price pill + at most 2 reasons on desktop / 1 on mobile. "Contact for pricing" is hidden. `timeLabel(e, compact)` renders `first + N more` (compact: `first +N`).
+- **Images**: `usableImage()` rejects non-https, agency logos (`logo`, `favicon`, `.svg`), and `BLOCKED_IMAGE_HOSTS` (`raleighparent.com`, `marbleskidsmuseum.org` — they refuse cross-origin embedding: 403 hotlink / CORP). Images use `referrerpolicy="no-referrer"`, start at opacity 0 over the illustration, and get `.img-loaded` on load; errors add `.img-failed` and remove the element.
+- **Woodcreek**: quiet section; says plainly when only past events exist and tucks up to 6 into a disclosure. No past events are counted in the count line.
+- **Header**: short one-liner `Kid-friendly events near Holly Springs, Apex & Cary, updated Dec 29.`
 - **ZIP**: geocoded via api.zippopotam.us (no key), persisted in `localStorage` `home`; with a ZIP, distances are labelled and "Nearest" sorts by distance; "Nearest" without a ZIP measures from Holly Springs.
-- **Images**: lazy, fixed aspect ratio, `error` listener swaps to the category SVG illustration.
-- **Older-data tolerance**: missing new fields (`rank_score` → `family_score`, no `category` → Community icon/label + no category filter match) degrade gracefully.
+- **Older-data tolerance**: missing new fields (`rank_score` → `family_score`, no `category` → community icon, no `image`/`showtimes`/`rank_reasons`) degrade gracefully; old feed without `relevance` works; `places.json` missing just hides the section.
 - Google Calendar URL and `.ics` escaping preserved: `icsEscape` escapes `\\`, `\n`, `,`, `;`; lines folded at 75 octets, CRLF endings; 1-hour default end when no end time; all-day support.
 
 ## Important Notes / NEVER Change
@@ -33,3 +37,4 @@ Fetches `data/events.json` (plus optional `data/places.json` and `data/woodcreek
 
 - 2026-11-13: Near-home sort fix — family_score primary, distance tiebreak.
 - 2026-12-29: Full frontend redesign for the "better UX" pass — replaced tabs+chips+cards with weekend strip, combined filters, Best bets, day lists, dialog, places, quiet Woodcreek; URL state; accessible controls; rank reasons replace the score badge.
+- 2026-12-29 v2 (parent review): collapsed repeated events across days and Mon–Thu dates; compact mobile cards (~150px, page 6257px at 375px); two-row desktop controls and mobile filter panel; redrawn bunting + larger illustrations; logo/blocked-host image skipping; visible weekend-strip scroll buttons; count line includes Before the weekend.

@@ -16,11 +16,14 @@ Park-map theme for Triangle Family Weekend: cool white paper, deep pine ink, Car
 
 - `.site-head` compact sky band: brand mark, `<h1>`, one-line updated note.
 - `.week-strip` horizontal scroll strip of weekend buttons (`.week-opt`, active = ink fill).
-- `.controls` sticky top bar: row 1 search + primary chips (Free/Indoors/Outdoors + Clear all) + `.more-opts` details panel (sort + ZIP); row 2 `.rail` horizontal scroll of day chips and category chips (wraps at ≥1024px).
+- `.week-strip` horizontal scroller with `.strip-btn` arrows (shown only when scrollable); `.week-strip.is-scrollable` adds side padding.
+- `.controls` sticky top bar. Desktop (≥1024px): `.top-row` grid — search + primary chips + Sort & distance on row 1, `.rail` (day + category chips) on row 2; panel wrappers use `display: contents`. Mobile: one row (search + `.filter-toggle`); `.controls.is-open .filter-panel` expands the full panel (chips wrap, sort control static).
 - `.best-bets` sunny yellow panel; `.evt.lead` large horizontal card at ≥640px; `.bets-list` 2 cols.
+- `.evt` cards: 56px tile, clamped 2-line title/why, 1-line venue; `.evt.compact` is a 44px one-line row (`.compact-btn`, `.mini-ico`, `.compact-title`, `.compact-when`).
 - `.day-section` headings with 3px ink rule; `.day-list` 2 cols at ≥1024px.
-- `.places-grid` 1/2/3 cols; `.woodcreek-section` quiet list rows.
+- `.places-grid` 1/2/3 cols; place cards clamped to 2-line description/why; `.woodcreek-section` quiet list rows.
 - `.evt-dialog` native dialog max 640px / 92vh; media 16:9 (16:6 on mobile).
+- Images: `.evt-img { opacity: 0 }` → `.img-loaded` shows it over the illustration; `.img-failed` removes it.
 
 ## What It Does
 
@@ -29,3 +32,4 @@ Park-map theme for Triangle Family Weekend: cool white paper, deep pine ink, Car
 ## Agent Decisions / Thoughts
 
 - **2026-12-29:** Replaced cream/serif/terracotta with park-map direction. Yellow is reserved for Best bets so it reads as "the thing to look at first". Inline SVG category illustrations (10 categories + default) instead of emoji. No score badge — `rank_reasons` explain the rank. Removed old masthead/tabs/card CSS and dead rules.
+- **2026-12-29 v2:** Redrew the festivals bunting and enlarged all illustrations (~64% of tile). Cards are compact flat rows (no category label; 2-line clamps; single meta row) so the mobile page stays under 6,500px. Brick is reserved for real cautions; price pills are neutral sky tint. `.week-opt` no longer repeats "Weekend" for later dates.
