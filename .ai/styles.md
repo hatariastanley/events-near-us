@@ -20,8 +20,9 @@ Park-map theme for Triangle Family Weekend: cool white paper, deep pine ink, Car
 - `.controls` sticky top bar. Desktop (≥1024px): `.top-row` grid — search + primary chips + Sort & distance on row 1, `.rail` (day + category chips) on row 2; panel wrappers use `display: contents`. Mobile: one row (search + `.filter-toggle`); `.controls.is-open .filter-panel` expands the full panel (chips wrap, sort control static).
 - `.best-bets` sunny yellow panel; `.evt.lead` large horizontal card at ≥640px; `.bets-list` 2 cols.
 - `.evt` cards: 56px tile, clamped 2-line title/why, 1-line venue; `.evt.compact` is a 44px one-line row (`.compact-btn`, `.mini-ico`, `.compact-title`, `.compact-when`).
-- `.day-section` headings with 3px ink rule; `.day-list` 2 cols at ≥1024px.
-- `.places-grid` 1/2/3 cols; place cards clamped to 2-line description/why; `.woodcreek-section` quiet list rows.
+- `.day-section` headings with 3px ink rule; `.also-wrap` / `.also-heading` / `.also-list` sit above `.day-list` (full-width compact rows, outside the 2-col grid); `.day-list` is 2 cols at ≥1024px.
+- `.places-grid` 1/2/3 cols; `.place-btn` is a flat card button with a 52px `.place-thumb` (illustration or image) and a 2-line `.place-why`.
+- `.woodcreek-section { margin-bottom: 0 }` and `main` bottom padding 18px keep the footer close under the Woodcreek disclosure; `.week-strip.is-scrollable` padding only applies ≥1024px (arrows hidden ≤1023px).
 - `.evt-dialog` native dialog max 640px / 92vh; media 16:9 (16:6 on mobile).
 - Images: `.evt-img { opacity: 0 }` → `.img-loaded` shows it over the illustration; `.img-failed` removes it.
 
