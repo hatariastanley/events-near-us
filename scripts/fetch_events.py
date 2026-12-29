@@ -399,12 +399,19 @@ def scrape_wakegov(pages=8):
         try:
             soup = get(f"https://www.wake.gov/events?page={pg}")
         except Exception:
+            if pg == 0:
+                raise
+            PARTIAL_SOURCES.add("wakegov")
             break
         grid = soup.select_one(".views-view-responsive-grid")
         if not grid:
+            if pg == 0:
+                raise RuntimeError("wakegov first page parse failed")
             break
         cells = grid.find_all(True, recursive=False)
         if not cells:
+            if pg == 0:
+                raise RuntimeError("wakegov first page parse failed")
             break
         for cell in cells:
             card = cell.select_one(".event--card") or cell
@@ -496,10 +503,9 @@ def scrape_raleigh_api():
     """City of Raleigh JSON API — returns all events, filter by date range."""
     events = []
     start_date, end_date = get_date_range()
-    try:
-        data = get_json("https://raleighnc.gov/api/events")
-    except Exception:
-        return events
+    data = get_json("https://raleighnc.gov/api/events")
+    if not isinstance(data, list):
+        raise RuntimeError("raleighnc API returned non-list payload")
     for e in data:
         title = e.get("title", "")
         if len(title) < 5:
@@ -567,10 +573,12 @@ def scrape_civicplus(source_name, base, city, months_ahead=3):
         seen_keys[key] = len(events)
         events.append(item)
 
+    list_failed = False
     try:
         soup = get(f"{base}/calendar.aspx?view=list")
         items = soup.select(".calendars .calendar ol li")
     except Exception:
+        list_failed = True
         items = []
     for li in items:
         nm = li.select_one('[itemprop="name"]')
@@ -653,10 +661,12 @@ def scrape_civicplus(source_name, base, city, months_ahead=3):
                 ev.strftime("%a").lower()[:3], _date_hint(ev), ev.isoformat(),
             )
 
+    if list_failed:
+        PARTIAL_SOURCES.add(source_name)
     if failed_months and (events or failed_months < len(months_to_fetch)):
         PARTIAL_SOURCES.add(source_name)
-    if not events and months_to_fetch and failed_months == len(months_to_fetch):
-        raise RuntimeError("all calendar months failed")
+    if not events and (list_failed or (months_to_fetch and failed_months == len(months_to_fetch))):
+        raise RuntimeError("calendar list and months failed")
 
     events = _dedupe_raw(events)
     events.sort(key=lambda e: e.get("event_date", "9999"))
@@ -702,7 +712,10 @@ def scrape_tec(source_name, base, per_page=50):
                 params={"start_date": start_date.isoformat(), "end_date": end_date.isoformat(),
                         "per_page": per_page, "status": "publish", "page": page},
             )
-            batch = r.json().get("events", [])
+            payload = r.json()
+            if not isinstance(payload, dict) or "events" not in payload:
+                raise RuntimeError("TEC response missing events")
+            batch = payload.get("events", [])
         except Exception as exc:
             if first_exc is None:
                 first_exc = exc
@@ -957,6 +970,14 @@ def scrape_ncparks():
             data = get_json("https://events.dncr.nc.gov/api/2/events",
                             params={"days": 90, "pp": 100, "page": page})
         except Exception:
+            if page == 1:
+                raise
+            PARTIAL_SOURCES.add("ncparks")
+            break
+        if not isinstance(data, dict) or "events" not in data:
+            if page == 1:
+                raise RuntimeError("ncparks first page parse failed")
+            PARTIAL_SOURCES.add("ncparks")
             break
         for item in data.get("events", []):
             e = item.get("event", {})
@@ -1028,9 +1049,14 @@ def scrape_chapelhilllib(pages=3):
         try:
             soup = get(f"https://www.chapelhillpubliclibrary.org/events/upcoming?page={pg}")
         except Exception:
+            if pg == 0:
+                raise
+            PARTIAL_SOURCES.add("chapelhilllib")
             break
         cards = soup.select(".lc-featured-event-content")
         if not cards:
+            if pg == 0:
+                raise RuntimeError("chapelhilllib first page parse failed")
             break
         for card in cards:
             a = card.select_one('a[href^="/event/"]')
@@ -1586,6 +1612,11 @@ def carry_forward_previous(current_events, previous, failed, partial, skipped, t
         elif current_counts.get(src, 0) == 0 and prev_counts.get(src, 0) >= ZERO_RESULT_PREVIOUS_MIN:
             carry_sources.add(src)
 
+    current_keys = {
+        (e.get("source") or "", str(e.get("event_date") or "")[:10],
+         norm(e.get("title", "")), _time_key(e.get("time_hint", "")), norm(e.get("venue", "")))
+        for e in current_events
+    }
     carried = []
     carried_sources = set()
     for e in prev_events:
@@ -1594,6 +1625,9 @@ def carry_forward_previous(current_events, previous, failed, partial, skipped, t
             continue
         ed = str(e.get("event_date") or "")[:10]
         if not ed:
+            continue
+        key = (src, ed, norm(e.get("title", "")), _time_key(e.get("time_hint", "")), norm(e.get("venue", "")))
+        if key in current_keys:
             continue
         try:
             if date.fromisoformat(ed) < today:

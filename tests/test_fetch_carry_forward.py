@@ -2,6 +2,9 @@ import sys
 import unittest
 from datetime import date
 from pathlib import Path
+from unittest import mock
+
+import requests
 
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT))
@@ -72,6 +75,7 @@ class CarryForwardTests(unittest.TestCase):
         self.assertIn("raleighparent", feed["carried_forward_sources"])
         titles = [e["title"] for e in feed["raw_events"]]
         self.assertEqual(sorted(titles), ["A", "B", "C"])
+        self.assertEqual(feed["source_last_success"]["raleighparent"], "2026-12-28")
 
     def test_zero_result_source_carries_forward_when_previously_many(self):
         prev = previous(
@@ -176,6 +180,50 @@ class CarryForwardTests(unittest.TestCase):
         with self.assertRaises(RuntimeError):
             fetch_events.run_fetch(
                 {"raleighparent": fail}, previous={}, today=TODAY, days=90)
+
+    def test_wakegov_page_0_ok_page_1_503_marks_partial(self):
+        page0 = fetch_events.BeautifulSoup(
+            '<html><div class="views-view-responsive-grid">'
+            '<div><div class="event--card">'
+            '<h2><a href="/events/test">Test Event</a></h2>'
+            '<div class="date-time">Saturday, January 2, 2027 10:00 am - 11:00 am</div>'
+            '<div class="eventbrite-card-location">Cary Regional Library</div>'
+            '</div></div></div></html>',
+            "html.parser",
+        )
+
+        def fake_get(url):
+            if "page=0" in url:
+                return page0
+            if "page=1" in url:
+                raise requests.HTTPError("503 Service Unavailable")
+            raise AssertionError(f"unexpected URL: {url}")
+
+        fetch_events.PARTIAL_SOURCES.clear()
+        try:
+            with mock.patch.object(fetch_events, "get", side_effect=fake_get), \
+                 mock.patch.object(fetch_events, "get_date_range",
+                                   return_value=(date(2026, 12, 29), date(2027, 3, 29))), \
+                 mock.patch.object(fetch_events, "_detail_budget", return_value=False):
+                events = fetch_events.scrape_wakegov()
+            self.assertEqual([e["title"] for e in events], ["Test Event"])
+            self.assertIn("wakegov", fetch_events.PARTIAL_SOURCES)
+        finally:
+            fetch_events.PARTIAL_SOURCES.clear()
+
+    def test_wakegov_first_page_failure_raises(self):
+        def fake_get(url):
+            raise requests.HTTPError("503 Service Unavailable")
+
+        fetch_events.PARTIAL_SOURCES.clear()
+        try:
+            with mock.patch.object(fetch_events, "get", side_effect=fake_get), \
+                 mock.patch.object(fetch_events, "get_date_range",
+                                   return_value=(date(2026, 12, 29), date(2027, 3, 29))):
+                with self.assertRaises(requests.HTTPError):
+                    fetch_events.scrape_wakegov()
+        finally:
+            fetch_events.PARTIAL_SOURCES.clear()
 
 
 if __name__ == "__main__":
