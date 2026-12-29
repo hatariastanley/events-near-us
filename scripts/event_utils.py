@@ -44,6 +44,39 @@ TOWN_ALIASES = {
     "angier": "Angier",
 }
 
+# Approximate road miles from Holly Springs, NC (used to keep the feed local).
+TOWN_DISTANCE_MILES = {
+    "Holly Springs": 0, "Apex": 10, "Cary": 12, "Fuquay-Varina": 8,
+    "Morrisville": 15, "New Hill": 10, "Raleigh": 18, "Garner": 15,
+    "Durham": 28, "Chapel Hill": 28, "Carrboro": 30, "Pittsboro": 30,
+    "Wake Forest": 30, "Wendell": 30, "Rolesville": 32, "Knightdale": 25,
+    "Clayton": 25, "Angier": 20, "Lillington": 35, "Sanford": 35,
+    "Smithfield": 35, "Hillsborough": 38, "Youngsville": 38,
+    "Southern Pines": 55, "Spring Lake": 48, "Burlington": 50,
+    "Pinehurst": 55, "Aberdeen": 55, "Carthage": 45, "Fayetteville": 55,
+    "Goldsboro": 50, "Wilson": 45, "Rocky Mount": 60, "Oxford": 45,
+    "Henderson": 50, "Roxboro": 45, "Mebane": 40, "Graham": 40,
+    "Asheboro": 50, "Seagrove": 50, "Dunn": 40, "Erwin": 40,
+    "Buies Creek": 30, "Coats": 25, "Benson": 25, "Four Oaks": 25,
+    "Selma": 30, "Zebulon": 35, "Louisburg": 35, "Franklinton": 35,
+    "Butner": 35, "Creedmoor": 40, "Stem": 35, "Efland": 35,
+    "Saxapahaw": 35, "Snow Camp": 35, "Liberty": 40, "Ramseur": 45,
+    "Bear Creek": 35, "Moncure": 30, "Broadway": 25, "Cameron": 35,
+    "Vass": 45, "Whispering Pines": 50, "Seven Lakes": 55, "West End": 50,
+    "Pinebluff": 55, "Raeford": 55, "Hope Mills": 60, "Fort Liberty": 55,
+    "Mount Olive": 45, "Warsaw": 50, "Clinton": 50, "Newton Grove": 35,
+    "Mamers": 30,
+}
+
+
+def distance_from_home(city):
+    """Approximate miles from Holly Springs; None when the town is unknown."""
+    if not city:
+        return None
+    canonical = TOWN_ALIASES.get(norm(city), city)
+    return TOWN_DISTANCE_MILES.get(canonical)
+
+
 # Venue names that reliably identify a town even when the listing omits it.
 VENUE_CITY = {
     "marbles kids museum": "Raleigh",
@@ -169,6 +202,21 @@ def clean_description(value):
         t = re.sub(r"^.*?\bShare:\s*", "", t).strip()
         if len(t) < 20:
             return ""
+    t = re.sub(r"\s+([,.;:!?])", r"\1", t)
+    t = re.sub(r"([.!?])([A-Z])", r"\1 \2", t)
+    t = re.sub(r"([,;:])([A-Za-z])", r"\1 \2", t)
+    t = re.sub(r"([a-z])([A-Z])", r"\1 \2", t)
+    t = re.sub(r"(?<=[A-Za-z])\?(?=[a-z])", "’", t)
+    t = re.sub(r"(?<=[A-Za-z])\?(?=\s+[a-z])", "", t)
+    t = re.sub(r"\?([A-Z][A-Za-z]{1,12})\?", r"\1", t)
+    t = t.replace("Contact for pricing", "").strip()
+    t = re.sub(r"^[\s\"'“”‘’…\.\-–—:]+", "", t)
+    t = re.sub(r"[\s\"'“”‘’]+$", "", t)
+    if t.count('"') % 2:
+        t = t.replace('"', "")
+    if t.count("“") != t.count("”"):
+        t = t.replace("“", "").replace("”", "")
+    t = re.sub(r"\s+", " ", t).strip()
     return t
 
 
@@ -184,6 +232,7 @@ def clean_title(t):
     t = re.sub(r"[,#]?\s*[\w.,'&-]{1,40},\s*[a-z]{2},?\s*\d{5}\s*$", "", t, flags=re.I)
     t = re.sub(r"[,.]?\s*[a-z .]+\s+\d{5}\s*$", "", t, flags=re.I)
     t = re.sub(r"\s*#\s*\w+\s*$", "", t)
+    t = re.sub(r"\s*\((?:tm|r|c)\)\s*", " ", t, flags=re.I)
     t = re.sub(r"\bsalisbuury\b", "Salisbury", t, flags=re.I)
     t = re.sub(r"'s\s+presents\b", " presents:", t)
     t = re.sub(r"\s+", " ", t).strip(" -–•,")
@@ -205,12 +254,37 @@ def base_title(title):
     t = re.sub(r"\s+\(touring\)$", "", t, flags=re.I)
     t = re.sub(r",\s*\d{1,2}(?::\d\d)?\s*[ap]?m?\s*[-–]\s*\d{1,2}(?::\d\d)?\s*[ap]?m?\b.*", "", t, flags=re.I)
     t = re.sub(r"\s+at\s+[^,]+$", "", t, flags=re.I)
+    t = re.sub(r"\s+presented\s+by\b.*$", "", t, flags=re.I)
+    t = re.sub(r"\s+hosted\s+by\b.*$", "", t, flags=re.I)
     key = title_key(t)
     if ":" in t:
         head = title_key(t.split(":", 1)[0])
         if len(head) >= 10:
             return head
     return key
+
+
+TITLE_STOPWORDS = set(
+    "the a an of and with in at to for on by presents featuring feat".split())
+TITLE_SERIES_GENERIC = set(
+    "north carolina symphony music concert series band orchestra ensemble choir chorus "
+    "performing arts center theatre theater museum gallery park library school church "
+    "community festival fest fair market parade show live night day weekend annual free "
+    "family kids children storytime story time event events program class workshop camp "
+    "party special edition valentine halloween christmas holiday encore touring anniversary "
+    "raleigh durham cary apex holly springs chapel hill wake forest garner morrisville "
+    "fuquay varina pittsboro hillsborough clayton smithfield angier lillington sanford "
+    "southern pines spring lake burlington youngsville wendell rolesville knightdale new".split())
+
+
+def _title_tokens(title):
+    t = clean_title(title)
+    t = re.sub(r"^.+?\s+presents\s*:?\s*", "", t, flags=re.I)
+    t = t.lower()
+    t = re.sub(r"\bn\.?c\.?\b", "north carolina", t)
+    t = t.replace("&", " and ")
+    t = re.sub(r"[^a-z0-9]+", " ", t)
+    return {tok for tok in t.split() if tok and tok not in TITLE_STOPWORDS and tok not in TITLE_SERIES_GENERIC}
 
 
 def titles_similar(a, b):
@@ -220,10 +294,19 @@ def titles_similar(a, b):
     if ta == tb:
         return True
     short, long = (ta, tb) if len(ta) <= len(tb) else (tb, ta)
-    if len(short) < 8 or short not in long:
+    if len(short) >= 8 and short in long:
+        extra = long.replace(short, " ", 1).split()
+        if all(tok in TITLE_MATCH_IGNORE or re.fullmatch(r"\d{4}", tok) for tok in extra):
+            return True
+    sa, sb = _title_tokens(a), _title_tokens(b)
+    if not sa or not sb:
         return False
-    extra = long.replace(short, " ", 1).split()
-    return all(tok in TITLE_MATCH_IGNORE or re.fullmatch(r"\d{4}", tok) for tok in extra)
+    shared = sa & sb
+    if len(shared) >= 2:
+        jaccard = len(shared) / len(sa | sb)
+        if jaccard >= 0.6:
+            return True
+    return False
 
 
 def _town_pattern(town):

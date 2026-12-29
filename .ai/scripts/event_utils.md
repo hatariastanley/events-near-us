@@ -10,7 +10,8 @@ Stdlib-only shared helpers for the scraper, curator, and tests.
 
 - `today_et()` / `ET` — America/New_York date handling.
 - `clean_text` / `clean_description` / `clean_title` — HTML/entity cleanup and 600-char description cap.
-- `title_key` / `base_title` / `titles_similar` — presenter-prefix and edition-subtitle aware title matching.
+- `title_key` / `base_title` / `titles_similar` — presenter-prefix, edition-subtitle, `(TM)`, `with`/`&`, and distinctive-token aware title matching.
+- `TOWN_DISTANCE_MILES` / `distance_from_home` — approximate road miles from Holly Springs for proximity scoring and the 45-mile cutoff.
 - `detect_city` — explicit city → venue last segment → known venue map → title → description; strips street addresses.
 - `extract_ages` / `normalize_ages` — explicit-only age labels.
 - `parse_cost_min` / `is_unconditional_free` — cost helpers.

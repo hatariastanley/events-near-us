@@ -21,30 +21,30 @@ Two refresh tiers:
    - Town of Cary / Apex / Holly Springs parks & rec event calendars
    - `data/raw_events.json` for everything else
 
-3. **Merge + dedupe.** Same event appearing on multiple sources → keep one entry, prefer the canonical event/venue URL. Never fabricate a URL — when no direct event page exists, link the source's listing page. `curate.py` dedupes cross-source and differently titled copies (presenter prefixes, edition subtitles) on the same date/time/venue.
+3. **Merge + dedupe.** Same event appearing on multiple sources → keep one entry, prefer the canonical event/venue URL. Never fabricate a URL — when no direct event page exists, link the source's listing page. `curate.py` dedupes cross-source and differently titled copies (presenter prefixes, edition subtitles, `(TM)` suffixes, `with`/`&` variants, shared distinctive title tokens) when the date and location are compatible; same-date duplicates collapse and multi-date runs share curated title/venue/description/image/why. Sports opponents and different venues stay separate.
 
 4. **Optional hand-verified overrides: `data/curated_events.json`**
    - Shape: `{"events":[{id,title,date,start,end,venue,city,cost,cost_condition,url,indoor,tags,description,image,category,ages,why,verified_at,source_urls[]}]}` — one entry per date.
-   - `curate.py` merges it when present (missing file is fine), matches entries to scraped events by date/title/venue, lets curated values win, sets `editor_pick: true`, and expires past dates.
+   - `curate.py` merges it when present (missing file is fine), matches entries to scraped events by date and location-compatible title similarity/shared distinctive tokens (absorbing multiple scraped copies), lets curated values win, preserves scraped non-empty fields when a curated field is empty except curated `why`, sets `editor_pick: true`, and expires past dates. Unexpired curated events always survive score floors, per-week quotas, and the max-event limit.
    - Only add facts you verified on the source page. Unknown stays `""`.
 
 5. **Normalize + rank** into the `data/events.json` schema (see `docs/plans/`). Every event carries:
    - `days` — array subset of `["fri","sat","sun"]` for the current weekend; `[]` for dated events outside this weekend and for notable Mon–Thu events (New Year's Eve, school holidays such as MLK Day)
    - `date` — ISO `YYYY-MM-DD` for every event with a known date
    - `family_score` — per the rubric in `docs/brainstorms/` (kid appeal 35, whole-family 20, cost 15, ease 15, proximity 15)
-   - `rank_score` — 0–100, THE sort key: family fit (45%), specialness (20%), popularity (15%), listing quality (10%), editor-pick bonus (+10), minus penalties for enrolment classes, adult-leaning listings, scary content, missing dates, etc.
+   - `rank_score` — 0–100, THE sort key: family fit (45%), specialness (20%), popularity (15%), listing quality (10%), editor-pick bonus (+10), minus penalties for enrolment classes, adult-leaning listings, adult/general music and arena concerts, routine daily films/tours, 30–45 mile towns, scary content, missing dates, etc. Places over 45 miles from Holly Springs are excluded unless curated.
    - `popularity_score` — 0–100 cross-source coverage, major venues, marquee keywords, r/raleigh roundup prominence, multi-day runs
-   - `rank_reasons` — up to 3 short, true parent-readable phrases (`Free`, `Close to Holly Springs`, `One weekend only`, …)
+   - `rank_reasons` — up to 3 actionable, true phrases: `Free`, `Close to Holly Springs`, `One weekend only`, `Last chance`, `Hands-on`, `Animals`, `No signup needed`. `Last chance` requires an explicit verified final date matching the event date; `No signup needed` requires the source to say so.
    - `description` — plain text 0–600 chars from the source, `""` if none
    - `image` — https URL or `""`
    - `category` — one of `shows`, `museums`, `nature`, `festivals`, `arts`, `sports`, `storytime`, `play`, `food`, `community`
    - `ages` — only when the source states it (`All ages`, `5+`, …), else `""`
-   - `recurring` — true when the event runs most weeks (not a one-off multi-day run)
+   - `recurring` — true when the event runs most weeks or appears on 3+ distinct weekends (not a one-off multi-day run)
    - `editor_pick` — true when it came from or matched `data/curated_events.json`
    - `why` — one specific sentence (or short sentence group) derived from the real description (or curated `why`); `""` rather than filler
    - `showtimes` — optional additive array of start times when the same show/venue has multiple showtimes on one date
    - `tags` — include `scary` for haunts/spooky events, `free` where unconditional, `indoor`/`outdoor` where evidenced
-   - Scary events stay in the list but score low. Non-events and clearly adult listings (adult fitness, senior clubs, business hours, wedding shows, parent workshops, alcohol/nightlife, late-night 9pm+ events without a kid signal, R-rated films, meetings/workdays) are dropped.
+   - Scary events stay in the list but score low. Non-events and clearly adult listings are dropped: program/programming breaks, museum admission, NCMA to Go/art kits, holiday/school breaks and closures, library closing notices, bare holiday names (New Year's Day, MLK Birthday), solid-waste schedule notices, adult fitness, senior 50+ clubs, business hours, wedding shows, parent workshops, bar/music venues, adult music/recitals, PG-13/R films, IMAX features, late-night 9pm+ events without a kid signal, meetings/workdays. Routine daily IMAX/3D films, Art on the Dot, public tours, and planetarium shows are heavily demoted so special events fill the top of each week.
 
 6. **Write `data/events.json`** with fresh `generated_at` (America/New_York ISO time), `weekend` dates (current/upcoming Fri–Sun), and `range` covering the next 90 days.
 
