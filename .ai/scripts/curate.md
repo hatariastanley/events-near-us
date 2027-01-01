@@ -1,116 +1,36 @@
 # scripts/curate.py
 
-> Last updated: 2026-10-23 | Protection: STANDARD
+> Last updated: 2026-12-29 | Protection: STANDARD
 
 ## Purpose
 
-Deterministic fallback curator: `data/raw_events.json` → `data/events.json`. Runs in the GitHub Actions cron (Mon+Thu) so the site updates even when no LLM pass happens.
+Deterministic curator: `data/raw_events.json` (+ optional `data/curated_events.json`) → `data/events.json`. Runs in the GitHub Actions cron (Mon/Thu/Fri) after unit tests and the scraper.
 
 ## What It Does
 
-Keyword/tag heuristics approximating the requirements rubric: kid keywords (+, capped 25), free (+12), family-friendly tag (+15), proximity to Holly Springs/Apex/Cary core (+12), scary (-22 + `scary` tag), adult keywords (-8/hit capped 24). Dedupes on normalized title, caps at 40 events. Undated events default to `days:["sat"]`.
+- **Exclusion:** drops non-events and clearly adult listings: program/programming breaks, museum admission, NCMA to Go/art kits, holiday/school breaks and closures, library closing notices, bare holiday names (New Year's Day, MLK Birthday, Good Friday), solid-waste schedule notices, adult age gates, PG-13/R wording, IMAX features, senior 50+ programming, adult fitness calendars/classes, bar/music venues and alcohol/nightlife, adult music (roots/bluegrass/chamber/recital), drag/adult shows, late-night events starting 9pm+ or crossing midnight without a kid signal, business opening hours, wedding/bridal expos, parent health workshops, virtual-only, meetings/lectures, volunteer-only, pruning/gardening workshops, Valentine's/New Year's dinner promos, memory-community programs, adult/teen crafts and classes with a stated minimum age above 10 or an adult audience (genuine kids' versions stay), etc. Aggregator `family` tags do not override title-based evidence. Places over 45 miles from Holly Springs are excluded unless curated.
+- **Normalization:** cleans titles/descriptions (strips trailing time ranges from titles; drops venue-only/location-label boilerplate), repairs cities (explicit city → venue last segment → known venue map → title → description), tri-state `indoor`, category classification (two-pass: title → tags → venue → description), explicit-only `ages`, cost/condition split (prose and age gates moved out of `cost` into `cost_condition`), all-day sentinel handling (requires real `HH:MM` start/end values).
+- **Dates:** America/New_York `today_et()`; current weekend on Fri/Sat/Sun; Mon–Thu events allowed only when notable (Dec 28–31 school holidays, New Year's, MLK Day, Presidents Day, or explicit holiday wording) with `days: []`.
+- **Dedupe:** groups by date, merges cross-source and differently titled copies (presenter prefixes, edition subtitles, `(TM)` suffixes, `with`/`&` variants, shared distinctive title tokens) when location-compatible; distinct titles with conflicting significant words (e.g. Toddler vs Preschool, Lobster vs Ocean Habitat, Opening Reception vs Meet the Artists) stay separate; same-show different showtimes collapse into one entry with `showtimes` as `{start, end, url}` session objects sorted by start (present only for 2+ sessions), each end/url its own, and top-level `start`/`end`/`url` mirroring the first session. Sports opponents and different venues stay separate; venue compatibility ignores generic tokens like `state`, `park`, `river`, `library`, but preserves meaningful venue names containing a city.
+- **Curated merge:** loads `data/curated_events.json` if present (missing/invalid tolerated), expires past dates, matches by date and location-compatible title similarity/shared distinctive tokens (absorbing multiple scraped matches), lets curated values win, preserves scraped non-empty fields when a curated field is empty except curated `why`, sets `editor_pick: true`, adds unmatched curated events. Unexpired curated events always survive quotas, score floors, and max limits.
+- **Run propagation:** groups multi-date runs, merges same-date duplicates, uses curated title/venue/description/image/why across dates, and propagates non-date-specific copy. A curated `end` propagates across the run only where the occurrence's start time matches; otherwise the occurrence's own end (or `""`) stays. Distinct programs with conflicting significant title words are not clustered as one run.
+- **Ranking:** `family_score` uses the brainstorm rubric (kid 35 / whole-family 20 / cost 15 / ease 15 / proximity 15); proximity is distance from Holly Springs (≤15 mi full, <30 mi 11, 30–45 mi 5, >45 mi 0). `rank_score` = 0.45×family + 0.20×specialness + 0.15×popularity + 0.10×listing quality + 10 editor bonus − penalties, clamped 0–100. Named constants at top of file. Penalties cover enrollment, adult-leaning listings, adult music (roots/bluegrass/chamber/string quartet/recital), arena concerts, general concerts, general tours without a kid title, classical, adult workshops, dining promos, routine daily films/tours (IMAX/3D/Art on the Dot/public tours/planetarium shows), 30–45 mile towns, scary content, missing dates, weekdays, thin community listings. `popularity_score` uses cross-source coverage, major venues, marquee keywords, r/raleigh rank, multi-day runs, free admission, editor pick, niche recurring penalty. `recurring` is true for weekly-style runs (≥2 dates spanning ≥14 days, ≥3 dates spanning ≥7 days, 3+ distinct weekends, or recurring title/description wording), not one-off multi-day runs or storytime tags alone.
+- **Copy:** `why` is the most informative sentence(s) of the real description (or curated `why`), with abbreviation-safe sentence splitting, punctuation/quote cleanup, boilerplate/price/volunteer-solicitation/promo/date-restatement removal, venue-only/location-label rejection, and orphan-pronoun sentence rejection; `""` when no real description. `rank_reasons` are up to 3 actionable true phrases: `Free`, `Close to Holly Springs`, `One weekend only`, `Last chance`, `Hands-on`, `Animals`, `No signup needed`. `One weekend only` only for single-weekend marquee/seasonal specials (never ordinary classes, storytimes, exhibits, or games); `Last chance` only when an explicit final date matches the event date; `No signup needed` only when stated.
+- **Distribution:** per-week quotas, `MIN_RANK_SCORE = 30`, `MAX_EVENTS = 360`, highest `rank_score` first; curated events always survive; final sort by date then rank.
 
 ## Agent Decisions / Thoughts
 
-- **2026-10-23:** Exists because no Devin-schedule MCP tool was available — Actions cron is the automatic tier; REFRESH.md agent pass is the quality tier and overwrites this output.
+- 2026-12-29: Rebuilt ranking/sources/dedupe/curated merge for the "better website" pass; added `scripts/event_utils.py` and `tests/` (stdlib unittest, run in workflow before commit).
+- 2026-12-29: `fun4raleighkids` is skipped because its robots.txt disallows `/calendar/`; other sources (raleighparent, wakegov, TEC venues, libraries, NC State Parks, Dix Park, Downtown Cary Park, DPAC, RLT, CivicPlus towns) fill coverage.
+- 2026-12-29: Detail-page fetches are capped per source and cached by `(base_title, venue)` so recurring shows/dates share one fetch.
+- 2026-12-29: Fixed nine pipeline defects: curated merge/run propagation, curated survival, non-event/adult exclusions, distance limits, routine demotion, actionable rank reasons, verified last-chance, and text cleanup; regression tests in `tests/test_regressions.py`.
+- 2026-12-29: Finishing pass: restricted `One weekend only` to single-weekend marquee/seasonal specials; excluded adult/teen crafts/classes with minimum age >10 or adult audience; split cost prose/ages into `cost_condition`; stripped trailing times from titles; filled missing cities from known venues; rejected venue-only/location-label/orphan-pronoun `why` text; fixed iCal folded-line unfolding.
+- 2026-12-29: Final review pass: propagated curated run end times only when start times match; added source-outage carry-forward and workflow collapse guard in fetch/workflow.
+- 2026-12-29: Source audit pass: guarded run matching against over-merging distinct programs (Toddler/Preschool, Lobster/Ocean Habitat, Opening Reception/Meet Artists); made all-day detection reject non-time values; added source-audit regression tests in `tests/test_source_audit.py`.
 
-## Bug fix — 2026-11-13 (out-of-window events + blob cleanup)
+## Important Notes / NEVER Change
 
-**Symptom:** Nov 20/21/24 and Dec 19 events appeared in the Nov 13–15 list;
-day grouping was wrong (everything defaulted sat).
-**Cause:** no date filtering — raw titles carried the date but it was never
-parsed against the weekend window.
-**Fix:** curate extracts `date_hint`/`day_hint` from raw fields OR from the
-title prefix (`Day, Mon dd` / `Mon dd(-dd)` ranges), maps through
-`weekend_day_map()` and SKIPS dated events outside Fri–Sun. Multi-day
-ranges produce multiple `days`. `clean_title()` strips prefix debris +
-`mi away` tails as a safety net for any source.
-
-**Note:** the `�` chars in console output are a Windows-terminal rendering
-artifact — JSON data is correct UTF-8 (S’mores uses U+2019, Axé uses U+00E9).
-`fix_mojibake()` remains as a guard for real U+FFFD cases.
-
-**Source health 2026-11-13:** stufftodoinrdu now blocks GH runner IPs too
-(serves isolation page); triangleonthecheap still 403. Live data currently
-= raleighparent (~309) + kidsoutandabout (~3). Coverage regression — worth
-revisiting sources or adding town-parks calendars.
-
-## 2026-11-13 — dedupe + towns
-
-- Dedupe key now title|days|venue so same recurring program on different
-  days survives (library storytimes).
-- Added rolesville to FAR_TOWNS; added toddler/preschool/baby/sensory/
-  lego/puppet/"young children" kid keywords (wake.gov storytimes).
-
-## 2026-12-23 — copy enrichment layer (wording only, no filter/score changes)
-
-- Added a COPY ENRICHMENT section between `score()` and `get_week_key()`:
-  - `make_why(e)` — one-sentence honest "why" per card (rule table over
-    title+venue; matches on title+venue ONLY so generated tags can't feed
-    patterns back in). Trade-off-first tone: adult-leaning listings get
-    flagged as such (fitness, bingo, 18+ in cost, comedy).
-  - `SOURCE_VENUE_INFO` — fills empty venue/city for single-venue sources
-    (marbles→Marbles Kids Museum/Raleigh, morehead→Morehead Planetarium/
-    Chapel Hill).
-  - `detect_indoor(e)` — venue/keyword classification so museums/rinks/
-    libraries stop appearing under the Outdoors filter.
-  - `extra_tags(e)` — descriptive tag chips (storytime, planetarium,
-    theater, sports, arts & crafts, …) added post-score.
-  - `fmt_time()` — normalizes "2:00 pm" → "2:00 PM".
-- `clean_title()` now `html.unescape()`s entities (`&#039;` → `'`) and
-  fixes the recurring "Tornament"→"Tournament" source typo.
-- Pitfall: keep why/tag rules word-boundaried (`\bart\b` not `art` —
-  "Martin Marietta", "artspace" bite back).
-
-## 2026-12-24 — integration-review fixes to the enrichment layer
-
-- `detect_indoor()` is now tri-state: True (indoor evidence), False
-  (outdoor evidence), None (none or conflicting) — app.js's strict
-  `===` filters keep unknowns out of both Indoors and Outdoors.
-  "church" requires word boundary minus address suffixes (CHURCH_RE) —
-  "Good Hope Church Rd" isn't a church. OUTDOOR_HINTS are explicit
-  evidence only (park/trail/lake/farm/parade/amphitheatre/outdoor…) —
-  location words "downtown"/"plaza"/"the square" are not evidence.
-  ADDRESS_RE strips number+name+suffix street spans from the venue
-  before hint matching ("4200 Lake Ridge Drive" isn't a lake) — apply
-  to the venue field ONLY, not the joined text, or the regex swallows
-  title words ("Page 158 Books" + "415 Brooks St" merges).
-- `detect_city()` strips ADDRESS_RE spans too — "3801 Hillsborough St,
-  Raleigh" must resolve Raleigh, not Hillsborough (town names in
-  address text are not city evidence).
-
-## 2026-12-24 — Grok QA pass on merged main
-
-- `detect_indoor()` ordering matters: STRONG_OUTDOOR activity types
-  (farmers market/parade/hike/storywalk/trail/amphitheatre/first walk)
-  beat venue-name indoor hints; "amphitheatre" is stripped before hint
-  matching so its "theatre" substring isn't indoor evidence. Venue-type
-  INDOOR_HINTS added for honest cases (tin roof, music hall, record
-  shop, comedy club, cultural center, craft habit, bear hands,
-  peak of the vine, sewing).
-- Tag precision: museum tag is `\bmuseum\b` only ("science" tagged
-  every planetarium show as a museum); theater tag uses
-  `(?<!amphi)theat(er|re)` so amphitheatres don't get it.
-- `TITLE_VENUE_INFO` backfills empty venues for known organizers
-  (StoryWalks -> Wake County Parks, city stays empty).
-- Film whys: Marbles `\b3d\b|imax|secrets of` titles get documentary
-  copy, never the generic "museum visit" line.
-- `clean_title()` strips address-stuffed tails (street + city + ZIP +
-  #suite), fixes "'s presents" -> " presents:" and known typos
-  (salisbuury -> salisbury).
-- `is_unconditional_free(cost)` — free only when every attendee is free:
-  any `$>0`, fee/charge/price, or member/infant/under-N carve-out kills
-  the `free` tag and free-claims in `why`. Condition text stays in `cost`.
-- `is_all_day_span()` — detects the ~24h sentinel window (e.g. 4:00 AM →
-  3:59 AM) and emits `start:"All day"`, `end:""` instead of fake times.
-- `clean_title()` canonicalizes "A vs. B" → alphabetical order so
-  reversed-source titles dedupe-merge (Penguins vs. Hurricanes).
-- `clean_cost()` closes the scraper's 60-char mid-word truncations on a
-  clause boundary with " …" (detect on raw length before whitespace
-  collapse); "See listing" → empty cost / "Time TBA" start.
-- `split_cost_condition()` — pulls conditional-admission clauses
-  ("members are free", "free under 3") out of `cost` into the new
-  `cost_condition` field so the frontend renders a condition chip
-  (field name agreed with UX stream; key emitted on every event,
-  empty when unconditional). Clause split must not break `$18.62`
-  decimals — period boundary requires non-digit lookahead.
+- `data/events.json` is the frontend contract; all existing fields stay and new fields are additive.
+- Never touch `data/woodcreek_events.json`.
+- Never invent event facts, dates, prices, quotes, images, or URLs; unknown stays `""`.
+- Scary events stay in the list but score low; clearly adult/non-event listings are dropped.
