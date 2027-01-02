@@ -351,7 +351,7 @@ def scrape_raleighparent():
         wday, date_hint, start, end, rest = m.groups()
         body, _, tail = rest.partition(" mi away")
         body = re.sub(r"\s*See details\s*→?\s*$", "", body).strip()
-        body = re.sub(r"\s*\d+(\.\d+)?$", "", body).strip()
+        body = re.sub(r"[\s,]*\d+(\.\d+)?[\s,]*$", "", body).strip()
         title, sep, venue = body.rpartition(" at ")
         if not sep or len(title) < 4:
             title, venue = body, ""

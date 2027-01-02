@@ -38,6 +38,7 @@ TOWN_ALIASES = {
     "youngsville": "Youngsville",
     "southern pines": "Southern Pines",
     "lillington": "Lillington",
+    "efland": "Efland",
     "burlington": "Burlington",
     "spring lake": "Spring Lake",
     "smithfield": "Smithfield",
@@ -68,8 +69,16 @@ TOWN_DISTANCE_MILES = {
     "Pinebluff": 55, "Raeford": 55, "Hope Mills": 60, "Fort Liberty": 55,
     "Mount Olive": 45, "Warsaw": 50, "Clinton": 50, "Newton Grove": 35,
     "Mamers": 30,
+    "Efland": 35,
     "Kelly": 90,
     "Greensboro": 70,
+}
+
+COUNTY_NAMES = {
+    "orange county", "wake county", "durham county", "chatham county",
+    "johnston county", "harnett county", "lee county", "granville county",
+    "franklin county", "person county", "alamance county", "cumberland county",
+    "moore county",
 }
 
 
@@ -129,6 +138,10 @@ VENUE_CITY = {
     "occneeechee": "Hillsborough",
     "occneeechee speedway": "Hillsborough",
     "raven rock state park": "Lillington",
+    "athens drive community library": "Raleigh",
+    "whitted human services building": "Hillsborough",
+    "southern human services center": "Chapel Hill",
+    "efland cheeks community park": "Efland",
     "chapel hill public library": "Chapel Hill",
     "durham county library": "Durham",
     "north regional library": "Raleigh",
@@ -168,7 +181,7 @@ VENUE_CITY = {
 }
 
 ADDRESS_RE = re.compile(
-    r"\b\d{1,6}\s+[\w.,#/'&-]+(?:\s+[\w.,#/'&-]+){0,5}\s+"
+    r"\b(?!\d{4}\s+\d)\d{1,6}\s+[\w.,#/'&-]+(?:\s+[\w.,#/'&-]+){0,5}\s+"
     r"(?:rd|road|ave|avenue|st|street|blvd|boulevard|dr|drive|ln|lane|"
     r"pkwy|parkway|ct|court|cir|circle|hwy|highway|way|ter|terrace|pl|place)\b\.?",
     re.I)
@@ -234,16 +247,28 @@ def clean_description(value):
 
 def clean_title(t):
     t = html.unescape(t or "")
+    t = re.sub(r"<[^>]+>", " ", t)
     t = re.sub(r"\s*>+\s*$", "", t)
     t = re.sub(r"^(Mon|Tue|Wed|Thu|Fri|Sat|Sun),\s+[A-Z][a-z]{2}\s+\d{1,2}(-\d{1,2})?,\s*", "", t)
     t = re.sub(r"^[A-Z][a-z]{2}\s+\d{1,2}(-\d{1,2})?,\s*", "", t)
     t = re.sub(r"^\d{1,2}:\d{2}\s*[AP]M(\s*-\s*\d{1,2}:\d{2}\s*[AP]M)?\s*", "", t, flags=re.I)
     t = re.sub(r"\s*\d+(\.\d+)?\s*mi away.*$", "", t, flags=re.I)
     t = re.split(r"\s[•�]\s", t)[0]
+    t = re.sub(r",\s*(?:NC|North Carolina),?\s*\d{5}\s+\d\s*,?\s*$", "", t, flags=re.I)
+    t = re.sub(r"\s+\d{4}\s+\d\s*,?\s*$", lambda m: m.group(0).rstrip(", ")[:-2].rstrip(), t)
+    t = re.sub(r"([!,?.])\s+\d\s*,?\s*$", r"\1", t)
+    t = re.sub(r"\s+\d\s*,\s*$", "", t)
     t = ADDRESS_RE.sub(" ", t)
+    t = re.sub(r",\s*[A-Za-z .'-]+,\s*(?:NC|North Carolina),?\s*\d{5}\s*\d?\s*,?\s*$", "", t, flags=re.I)
     t = re.sub(r"[,#]?\s*[\w.,'&-]{1,40},\s*[a-z]{2},?\s*\d{5}\s*$", "", t, flags=re.I)
     t = re.sub(r"[,.]?\s*[a-z .]+\s+\d{5}\s*$", "", t, flags=re.I)
+    towns = sorted(set(TOWN_ALIASES.values()), key=len, reverse=True)
+    t = re.sub(r",\s*(?:" + "|".join(re.escape(x) for x in towns) + r")\s*$", "", t, flags=re.I)
     t = re.sub(r"\s*#\s*\w+\s*$", "", t)
+    t = re.sub(r"\s*\|\s*(?:registration\s+(?:required|needed)|register(?:\s+now)?|drop[- ]?in|free)\s*$", "", t, flags=re.I)
+    t = re.sub(r"\s*[!|]\s*(?:free\s+(?:admission|event)|tickets?\s+(?:on\s+sale|available)|register\s+(?:now|today)|spend\s+an?\b).*$", "", t, flags=re.I)
+    t = re.sub(r",\s*,", ",", t)
+    t = re.sub(r",\s*,", ",", t)
     t = re.sub(
         r"\s*[-–—|:]\s*\d{1,2}(?::\d{2})?\s*(?:a\.?m\.?|p\.?m\.?)?\s*"
         r"(?:to|until|-|–|—)\s*(?:\d{1,2}(?::\d{2})?\s*(?:a\.?m\.?|p\.?m\.?)?|noon|midnight)\s*$",
@@ -258,6 +283,36 @@ def clean_title(t):
     m = re.match(r"^(.+?)\s+vs\.?\s+(.+)$", t, flags=re.I)
     if m and m.group(2).lower() < m.group(1).lower():
         t = f"{m.group(2).strip()} vs. {m.group(1).strip()}"
+    return t
+
+
+def is_good_image_url(url):
+    """True for an https event image URL; rejects site logos/placeholders/icons."""
+    if not url or not url.startswith("https://"):
+        return False
+    low = url.lower()
+    path = low.split("?", 1)[0]
+    if path.endswith((".svg", ".ico")):
+        return False
+    if re.search(r"(?:^|/)(?:logos?|favicon|icons?|sprites?|placeholders?)(?:/|[-_.]|$)", path):
+        return False
+    filename = path.rsplit("/", 1)[-1]
+    if any(word in filename for word in ("logo", "favicon", "placeholder")):
+        return False
+    if re.search(r"(?:^|[-_.])(?:sprite|icon|og-default|default-og|site-icon)(?:[-_.]|$)", filename):
+        return False
+    return True
+
+
+def clean_venue(value):
+    """Normalize venue text: strip HTML, stray listing-count artifacts, and
+    empty comma segments while preserving the venue name."""
+    t = html.unescape(value or "")
+    t = re.sub(r"<[^>]+>", " ", t)
+    t = re.sub(r"\s+\d\s*,?\s*$", "", t)
+    t = re.sub(r"\s*,\s*\d\s*,?\s*$", "", t)
+    t = re.sub(r",\s*,+", ",", t)
+    t = re.sub(r"\s+", " ", t).strip(" ,-–•")
     return t
 
 
@@ -357,6 +412,8 @@ def detect_city(event_or_text):
     if isinstance(event_or_text, dict):
         e = event_or_text
         explicit = norm(e.get("city"))
+        if explicit in COUNTY_NAMES:
+            explicit = ""
         if explicit in TOWN_ALIASES:
             return TOWN_ALIASES[explicit]
         venue = e.get("venue") or ""

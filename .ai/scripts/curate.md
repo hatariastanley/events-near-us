@@ -1,6 +1,6 @@
 # scripts/curate.py
 
-> Last updated: 2026-12-29 | Protection: STANDARD
+> Last updated: 2027-01-02 | Protection: STANDARD
 
 ## Purpose
 
@@ -19,6 +19,8 @@ Deterministic curator: `data/raw_events.json` (+ optional `data/curated_events.j
 - **Distribution:** per-week quotas, `MIN_RANK_SCORE = 30`, `MAX_EVENTS = 360`, highest `rank_score` first; curated events always survive; final sort by date then rank.
 
 ## Agent Decisions / Thoughts
+
+- 2027-01-02: Value-first selection + quality gate: weekend buckets aligned to Fri–Sun; routine programmes (planetarium/museum films, daily tours, open studios, farmers markets, baby classes) collapse to one row per programme per weekend (Saturday first) and sit below specials, capped by `MAX_ROUTINE_PER_WEEKEND`/`MAX_ROUTINE_SHARE_OF_QUOTA`; low-value rows dropped (clinics, consignment sales, member meetups, trading-card listings, registration notices, adult talks, board/planning meetings, schedule notices, bar/tavern music); title/venue/county data faults fixed; same-title/same-city/time duplicates merge; verified curated events drop one-day-off aggregator rows (donating image/copy) while official venue rows stay; merged `data/curated/*.json` with `data/curated_events.json`; enrichment pass fills missing fields for survivors then re-finalizes; `enforce_weekend_ranking` tiers complete specials → complete routine → incomplete so incomplete rows never reach top five; `quality_report.py --check` runs in the workflow before commit. Named constants at top of file.
 
 - 2026-12-29: Rebuilt ranking/sources/dedupe/curated merge for the "better website" pass; added `scripts/event_utils.py` and `tests/` (stdlib unittest, run in workflow before commit).
 - 2026-12-29: `fun4raleighkids` is skipped because its robots.txt disallows `/calendar/`; other sources (raleighparent, wakegov, TEC venues, libraries, NC State Parks, Dix Park, Downtown Cary Park, DPAC, RLT, CivicPlus towns) fill coverage.

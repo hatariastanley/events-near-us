@@ -1,0 +1,858 @@
+{
+ "version": 1,
+ "entries": {
+  "https://gopack.com/sports/baseball/schedule": {
+   "fetched_at": "2027-01-02",
+   "fields": {}
+  },
+  "https://durhamcountylibrary.libcal.com/event/17562366": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "description": "Bring the whole family to enjoy interactive stories, action songs, and finger plays, all while spending time with other little ones within your community! Intended ages: 0-5...",
+    "image": "https://d68g328n4ug0e.cloudfront.net/misc/963/events/14288/2026_09_01_12_44_37.png",
+    "ages": "0-5",
+    "end": "11:45 AM"
+   }
+  },
+  "https://naturalsciences.org/calendar/event/live-animal-feeding-lobster-28": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "description": "Join us for a live feeding of the Maine lobster in the Arthropod Zoo and meet Living Collections staff. This clawed crustacean is formidable and feisty with a tough exoskeleton to help it survive. Many crustaceans incorporate minerals like lime into their exoskeleton, which thickens and strengthens it."
+   }
+  },
+  "https://naturalsciences.org/calendar/event/playdate-nature-2": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "description": "Come learn and play outside in our outdoor spaces! Enjoy a guided interactive activity aimed at getting you outside and connecting with nature. Make sure to dress for the weather!"
+   }
+  },
+  "https://durhamcountylibrary.libcal.com/event/18178038": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "description": "You are who you choose to be - Hogarth Hughes (The Iron Giant, 1999) Start the new year off the right way at Durham County Main Library with a special showing of The Iron Giant!...",
+    "image": "https://d68g328n4ug0e.cloudfront.net/misc/963/events/14288/2026_12_07_16_10_07.jpg",
+    "end": "4:00 PM"
+   }
+  },
+  "https://naturalsciences.org/calendar/event/whiteville-nature-storytime-2": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "description": "Join us for a family-friendly natural science story and fun activities. Note: Each week will feature the same story on Thursday and Saturday.",
+    "ages": "4-7"
+   }
+  },
+  "https://downtowncarypark.com/things-to-do/calendar/r_VISU2056_001": {
+   "fetched_at": "2027-01-02",
+   "fields": {}
+  },
+  "https://downtowncarypark.com/things-to-do/calendar/r_ENVI0061_026": {
+   "fetched_at": "2027-01-02",
+   "fields": {}
+  },
+  "https://downtowncarypark.com/things-to-do/calendar/r_GAME0013_009": {
+   "fetched_at": "2027-01-02",
+   "fields": {}
+  },
+  "https://downtowncarypark.com/things-to-do/calendar/r_ENVI0061_028": {
+   "fetched_at": "2027-01-02",
+   "fields": {}
+  },
+  "https://downtowncarypark.com/things-to-do/calendar/r_EDUC0122_050": {
+   "fetched_at": "2027-01-02",
+   "fields": {}
+  },
+  "https://www.wake.gov/events/circle-and-square-theatre-performance-0": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "description": "Small is All Productions presents: Circle and Square, a play designed for ages 2-5 and their parents/caregivers.",
+    "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198562509%2F2756564652831%2F1%2Foriginal.20261123-210746?auto=format%2Ccompress&q=75&sharp=10&s=94ec8ad010e42d6e485ee2fb96b24dba",
+    "ages": "2-5"
+   }
+  },
+  "https://durhamcountylibrary.libcal.com/event/17189173": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "description": "Join the Maker + STEAM Team in the Innovation Lab during specified open hours to explore cardboard construction with Makedo kits! Engineer new creations with reusable materials and...",
+    "end": "1:00 PM"
+   }
+  },
+  "https://www.wake.gov/events/abc-craft-and-learn-665": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "description": "An interactive kindergarten readiness program for children ages 3-5 and caregivers.",
+    "image": "https://s3.us-west-1.amazonaws.com/wakegov.com.if-us-west-1/s3fs-public/images/2026-04/abc_craft_learnevent_image_ys_2026.png",
+    "ages": "3-5"
+   }
+  },
+  "https://www.wake.gov/events/sensory-friendly-hour": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1200531837%2F3003482254182%2F1%2Foriginal.20261229-162158?auto=format%2Ccompress&q=75&sharp=10&s=595a1ce45001de7a538be3a1b802652f",
+    "ages": "All ages"
+   }
+  },
+  "https://www.wake.gov/events/wake-forest-guild-artists-exhibit": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "description": "Come see the exhibit by local artists, on display through the spring.",
+    "image": "https://s3.us-west-1.amazonaws.com/wakegov.com.if-us-west-1/s3fs-public/images/2025-06/art_exhibit_-_flower_power.png",
+    "ages": "All ages"
+   }
+  },
+  "https://raleighparent.com/event/cary-town-band-presents-around-the-world-on-feb-5-2027/": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "description": "The Cary Town Band presents Around The World, an orchestral celebration exploring how music serves as an international language. This concert showcases diverse cultures through rhythm, melody, and shared emotion, connecting audiences to global traditions through symphonic performance. Program highlights include Sachse’s Concertino in F featuring trombonist Tetsuya Endo. The performance also features works inspired by Spanish folk songs, Cajun traditions, and Viking voyages. The concert concludes with Arturo Marquez’s energetic Danzon, performed alongside pianist Luna Knudsen.",
+    "image": "https://raleighparent.com/assets/images/events/14077_gallery_6b324f8497151-medium.webp",
+    "cost": "Free"
+   }
+  },
+  "https://raleighparent.com/event/duke-blue-devils-mens-basketball-vs-california-golden-bears-mens-basketball-on-jan-2-2027/": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "description": "Duke Blue Devils Mens Basketball vs. California Golden Bears Mens Basketball live at Cameron Indoor Stadium in Durham on Saturday, January 2, 2027 at 2:15 PM.",
+    "image": "https://raleighparent.com/assets/images/events/13338_gallery_6b02d94e0d3af-medium.webp"
+   }
+  },
+  "https://www.nhl.com/hurricanes/tickets/": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "image": "https://media.d3.nhle.com/image/private/t_ratio16_9-size50/prd/aw74q2ybwibwjejqjiaw.jpg"
+   }
+  },
+  "https://raleighparent.com/event/north-carolina-state-wolfpack-mens-basketball-vs-clemson-tigers-mens-basketball-on-jan-2-2027/": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "description": "North Carolina State Wolfpack Mens Basketball vs. Clemson Tigers Mens Basketball live at Lenovo Center in Raleigh on Saturday, January 2, 2027 at 1:00 PM.",
+    "image": "https://raleighparent.com/assets/images/events/13329_gallery_6b0187df3d3ec-medium.webp"
+   }
+  },
+  "https://raleighparent.com/event/mamma-mia-touring-on-jan-2-2027/": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "description": "A mother. A daughter. 3 possible dads. And a trip down the aisle you'll never forget! Set on a Greek island paradise where the sun always shines, a tale of love, friendship, and identity is beautifully told through the timeless hits of ABBA. On the eve of her wedding, a daughter's quest to discover the father she's never known brings three men from her mother's past back to the island they last visited decades ago. For over 25 years, people all around the world have fallen in love with the characters, the story, and the music that make MAMMA MIA! the ultimate feel-good show.",
+    "image": "https://raleighparent.com/assets/images/events/13331_gallery_6b0187e16a6a7-medium.webp"
+   }
+  },
+  "https://raleighparent.com/event/north-carolina-central-eagles-mens-basketball-vs-coppin-state-eagles-mens-basketball-on-jan-9-2027/": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "description": "North Carolina Central Eagles Mens Basketball vs. Coppin State Eagles Mens Basketball live at Mc Dougald-Mc Lendon Arena in Durham on Saturday, January 9, 2027 at 5:00 PM.",
+    "image": "https://raleighparent.com/assets/images/events/13394_gallery_6b042ad94115d-medium.webp"
+   }
+  },
+  "https://raleighparent.com/event/north-carolina-tar-heels-mens-basketball-vs-north-carolina-state-wolfpack-mens-basketball-on-jan-9-2027/": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "description": "North Carolina Tar Heels Mens Basketball vs. North Carolina State Wolfpack Mens Basketball live at Dean E Smith Center in Chapel Hill on Saturday, January 9, 2027 at 12:00 PM.",
+    "image": "https://raleighparent.com/assets/images/events/13392_gallery_6b042ad6d3caf-medium.webp"
+   }
+  },
+  "https://www.hollyspringsnc.gov/Calendar.aspx?EID=17984": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "image": "https://www.hollyspringsnc.gov/ImageRepository/Document?documentID=44135"
+   }
+  },
+  "https://ncartmuseum.org/event/in-motion-in-time-in-the-space-between/": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "image": "https://ncartmuseum.org/wp-content/uploads/2026/05/GC.0928.jpg",
+    "cost": "Free"
+   }
+  },
+  "https://raleighparent.com/event/krispy-kreme-challenge-on-feb-6-2027/": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "description": "The Krispy Kreme Challenge is a unique athletic event requiring participants to run five miles and consume one dozen doughnuts in under one hour. This tradition serves as a significant fundraiser for the North Carolina Childrens Hospital, supporting essential patient care and medical facilities at the hospital. Started as a student challenge, it is now a celebrated campus staple. Runners start at the North Carolina State University Memorial Belltower in Raleigh. The course covers 2.5 miles of historic city streets leading to the local Krispy Kreme shop.",
+    "image": "https://raleighparent.com/assets/images/events/14109_gallery_6b33a1298d024-medium.webp",
+    "cost": "Free",
+    "ages": "18+"
+   }
+  },
+  "https://www.hollyspringsnc.gov/Calendar.aspx?EID=16783": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "image": "https://www.hollyspringsnc.gov/ImageRepository/Document?documentID=52710"
+   }
+  },
+  "https://www.dpacnc.com/events/detail/wild_kratts2027/": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "image": "https://www.dpacnc.com/assets/img/WildKratts780x400-5bb359304d.jpg"
+   }
+  },
+  "https://moreheadplanetarium.org/calendar/science-for-all-youth-summit-2/": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "description": "At the Science for All Youth Summit, give your student the opportunity to explore with undergraduate and graduate students! \\n",
+    "image": "https://moreheadplanetarium.org/wp-content/uploads/2026/11/image-32.png",
+    "cost": "$10",
+    "end": "1:00 PM"
+   }
+  },
+  "https://raleighparent.com/event/tedx-raleigh-play-at-marbles-museum-free-admissionspend-an-afternoon-discovering-creating-and-making-memories-on-mar-13-2027/": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "description": "TEDX Raleigh PLAY at Marbles Museum! Free Admission to Venture Hall! Spend an afternoon discovering, creating, and making memories! ONLY EVENT LIKE THIS YOU WILL FIND IN RALEIGH! Spend an afternoon discovering, creating, and making memories with your child. When was the last time you and your child tried something new together? Join us for TEDx Raleigh PLAY, in collaboration with Marbles Kids Museum, for an afternoon of hands-on discovery. Build something, test an idea, and see what happens when you let your child lead the way. From 1–1:30 p.m., the kids take the stage for Kid TEDx Raleigh!",
+    "image": "https://raleighparent.com/assets/images/events/14114_gallery_6b33b08c9a4a2-medium.webp",
+    "cost": "Free",
+    "ages": "12+"
+   }
+  },
+  "https://www.inwavemovement.com/koreafest": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "description": "Celebrate Korean culture with In Wave, North Carolina’s leading nonprofit dedicated to sharing the vibrancy of the Korean Wave. From K-pop and Korean cuisine to time-honored traditions and contemporary arts, experience the dynamic spirit of Korea while connecting with our diverse and welcoming community. Join us at our annual Korea Fest and be part of the celebration!",
+    "cost": "$45",
+    "ages": "6-11"
+   }
+  },
+  "https://raleighparent.com/event/lit-for-the-culture-the-next-chapter-on-mar-27-2027/": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "description": "Lit for the Culture™ 2027: The Next Chapter returns to Raleigh on March 27, 2027, from 2–7 PM at The Royal Banquet and Conference Center! Celebrate Women's History Month with an exciting literary and cultural festival featuring Black women authors, book signings, inspiring conversations, Black-owned businesses, music, and community connections. Discover Beyond the Pages: An HBCU Experience, our newest initiative connecting young people with literacy, mentorship, and representation. Following a sold-out inaugural festival, we're back and taking the experience to another level!",
+    "image": "https://raleighparent.com/assets/images/events/12533_gallery_6adbc066627f2-medium.webp",
+    "cost": "Free"
+   }
+  },
+  "https://durhamcountylibrary.libcal.com/event/18044301": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "description": "Participate in the Royal Game of Chess! The Downtown Durham Chess Club meets on selected Saturdays from 1:30-5:30 pm; check the calendar for dates. All are welcome to attend...",
+    "end": "5:30 PM"
+   }
+  },
+  "https://www.hollyspringsnc.us/Calendar.aspx?EID=16541&month=1&year=2027&day=2&calType=0": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "image": "https://www.hollyspringsnc.gov/ImageRepository/Document?documentID=44135",
+    "end": "12:00 PM"
+   }
+  },
+  "https://marbleskidsmuseum.org/event/49315/": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "description": "Winter Wonder Weeks Celebrate the holiday season with special PLAY and programming. Take photos with the festive snow globe, get active at the Snowball Sports Zone, create art inspired by global holidays and more! Included with museum admission. Museum Admission Event Info Daily Play What to Expect December 21 – December 28 December 29 – January 4 Curiosity Square Activities: Snow Person Portraits | Place felt shapes on the snow person to make silly faces and colorful creations. Snowflake Shape | Use transparent pieces to build snowflakes."
+   }
+  },
+  "https://marbleskidsmuseum.org/event/49316/": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "description": "Winter Wonder Weeks Celebrate the holiday season with special PLAY and programming. Take photos with the festive snow globe, get active at the Snowball Sports Zone, create art inspired by global holidays and more! Included with museum admission. Museum Admission Event Info Daily Play What to Expect December 21 – December 28 December 29 – January 4 Curiosity Square Activities: Snow Person Portraits | Place felt shapes on the snow person to make silly faces and colorful creations. Snowflake Shape | Use transparent pieces to build snowflakes."
+   }
+  },
+  "https://marbleskidsmuseum.org/production/canes-skills-series/": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "description": "Practice your hockey skills and check out hockey gear with the Canes' community relations team."
+   }
+  },
+  "https://marbleskidsmuseum.org/event/49317/": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "description": "Meet community experts in our Guest Star series, who bring their skills, stories and talents to life. Kids can try new things, learn from real-world professionals and discover new passions through hands-on play experiences."
+   }
+  },
+  "https://ncartmuseum.org/event/notes-on-view-katie-glumac/": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "image": "https://ncartmuseum.org/wp-content/uploads/2026/11/Katie-Glumac.jpg",
+    "cost": "Free"
+   }
+  },
+  "https://ncartmuseum.org/event/winter-native-medicinal-plants-pine/": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "image": "https://ncartmuseum.org/wp-content/uploads/2026/11/Pine-Workshop-1-9-27-by-Brye-Shepard-scaled.jpg",
+    "cost": "$30"
+   }
+  },
+  "https://marbleskidsmuseum.org/event/49375/": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "description": "Cities of the Future 3D invites you to discover the exciting innovations and engineering of the future. View documentary showtimes and buy IMAX tickets."
+   }
+  },
+  "https://marbleskidsmuseum.org/event/49376/": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "description": "Journey back to the ancient shores of Lake Bonneville and witness its transformation into Great Salt Lake! See this 3D documentary in downtown Raleigh."
+   }
+  },
+  "https://www.hollyspringsnc.us/Calendar.aspx?EID=16543&month=1&year=2027&day=16&calType=0": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "image": "https://www.hollyspringsnc.gov/ImageRepository/Document?documentID=44135",
+    "end": "12:00 PM"
+   }
+  },
+  "https://marbleskidsmuseum.org/event/49379/": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "description": "The Blue Angels 3D showcases the extraordinary teamwork of the Navy’s elite Flight Demonstration Squadron. View documentary showtimes and buy IMAX tickets."
+   }
+  },
+  "https://marbleskidsmuseum.org/event/49373/": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "description": "Wild Rescue 3D follows the inspiring journey of animals given a second chance at a wild life. View documentary showtimes and buy IMAX tickets."
+   }
+  },
+  "https://raleighparent.com/event/dream-big-book-drive-2027-on-jan-18-2027/": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "description": "Book Harvest will host its 16th annual Dream Big Book Drive and Community Celebration on Monday, January 18, 2026, from 12:00 to 3:00 PM at Boxyard RTP in Durham. Held each year in honor of Dr. Martin Luther King Jr., Dream Big is a free, family-friendly festival and giant book drive that brings together people from all walks of life to celebrate the joy of reading and the power of community. Throughout December and January, individuals, businesses, and community groups across the Triangle collect new and gently used children’s books for donation.",
+    "image": "https://raleighparent.com/assets/images/events/13706_gallery_6b16dae1e58a7-medium.webp",
+    "ages": "5-11"
+   }
+  },
+  "https://marbleskidsmuseum.org/event/47932/": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "description": "Follow the year-long migration cycle of the monarch butterfly in Flight of the Butterflies 3D. View documentary showtimes and buy IMAX tickets."
+   }
+  },
+  "https://marbleskidsmuseum.org/event/48700/": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "description": "Take a global odyssey to explore the largest, most mysterious habitat on Earth in Oceans: Our Blue Planet 3D. View showtimes and buy IMAX tickets."
+   }
+  },
+  "https://www.carrboronc.gov/Calendar.aspx?EID=9762&month=1&year=2027&day=2&calType=0": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "image": "https://www.carrboronc.gov/Images/SocialMedia/IconModuleCalendar.png",
+    "cost": "$3",
+    "ages": "8+",
+    "end": "5:00 PM"
+   }
+  },
+  "https://www.hollyspringsnc.us/Calendar.aspx?EID=16544&month=1&year=2027&day=23&calType=0": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "image": "https://www.hollyspringsnc.gov/ImageRepository/Document?documentID=44135",
+    "end": "12:00 PM"
+   }
+  },
+  "https://raleighlittletheatre.org/shows/inside-out-and-backwards/": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "ages": "0-5"
+   }
+  },
+  "https://www.carrboronc.gov/Calendar.aspx?EID=9763&month=1&year=2027&day=2&calType=0": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "image": "https://www.carrboronc.gov/ImageRepository/Document?documentID=22151"
+   }
+  },
+  "https://www.carrboronc.gov/Calendar.aspx?EID=9764&month=1&year=2027&day=2&calType=0": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "image": "https://www.carrboronc.gov/ImageRepository/Document?documentID=22151"
+   }
+  },
+  "https://www.carrboronc.gov/Calendar.aspx?EID=9765&month=1&year=2027&day=2&calType=0": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "image": "https://www.carrboronc.gov/ImageRepository/Document?documentID=22151"
+   }
+  },
+  "https://garner.recdesk.com/Community/Program/Detail?programId=3965": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "description": "Hear the groundhog’s official prediction for an early spring or six more weeks of winter. See live animals, visit educational booths, meet Chase from Paw Patrol and our groundhog mascot, enjoy story time on the stage, and much, much more. The groundhog will deliver its prediction to Garner Mayor Buddy Gupton on the stage at 12 p.m. sharp!",
+    "image": "https://garner.recdesk.com/Community/Assets/images/sharing/register-og-lg.jpg"
+   }
+  },
+  "https://www.hollyspringsnc.us/Calendar.aspx?EID=16546&month=2&year=2027&day=6&calType=0": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "image": "https://www.hollyspringsnc.gov/ImageRepository/Document?documentID=44135",
+    "end": "12:00 PM"
+   }
+  },
+  "https://marbleskidsmuseum.org/event/48813/": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "description": "Animal Kingdom 3D is a stunning exploration into just what makes our natural world so spectacular. View documentary showtimes and buy IMAX tickets."
+   }
+  },
+  "https://www.garneroptimistclub.org/daddydaughterdance": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "description": "A special evening for daddies and daughters to dance, laugh and create special memories together.",
+    "image": "https://static1.squarespace.com/static/5b3185619772ae60c98a5faf/t/6b1386940d9a1255fde9c25c/1796441748118/Daddy+Daughter+Facebook+Cover.png?format=1500w"
+   }
+  },
+  "https://ncartmuseum.org/event/birding-with-wake-audubon-society-8/": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "image": "https://ncartmuseum.org/wp-content/uploads/2026/05/Web-Image-2025-2026-Audubon-Birding-by-Brye-Shepard-2048x1536-1.jpg",
+    "cost": "Free"
+   }
+  },
+  "https://www.hollyspringsnc.us/Calendar.aspx?EID=16547&month=2&year=2027&day=13&calType=0": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "image": "https://www.hollyspringsnc.gov/ImageRepository/Document?documentID=44135",
+    "end": "12:00 PM"
+   }
+  },
+  "https://ncartmuseum.org/event/notes-on-view-gail-ann-schroeder/": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "image": "https://ncartmuseum.org/wp-content/uploads/2026/11/Notes-on-View-Gail-Ann-Schroeder.png",
+    "cost": "Free"
+   }
+  },
+  "https://www.apexnc.org/1403/Black-History-Month": {
+   "fetched_at": "2027-01-02",
+   "fields": {}
+  },
+  "https://www.hollyspringsnc.us/Calendar.aspx?EID=16549&month=2&year=2027&day=27&calType=0": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "image": "https://www.hollyspringsnc.gov/ImageRepository/Document?documentID=44135",
+    "end": "12:00 PM"
+   }
+  },
+  "https://www.hollyspringsnc.us/Calendar.aspx?EID=16550&month=3&year=2027&day=6&calType=0": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "image": "https://www.hollyspringsnc.gov/ImageRepository/Document?documentID=44135",
+    "end": "12:00 PM"
+   }
+  },
+  "https://ncartmuseum.org/event/birding-with-wake-audubon-society-9/": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "image": "https://ncartmuseum.org/wp-content/uploads/2026/05/Web-Image-2025-2026-Audubon-Birding-by-Brye-Shepard-2048x1536-1.jpg",
+    "cost": "Free"
+   }
+  },
+  "https://www.hollyspringsnc.us/Calendar.aspx?EID=16551&month=3&year=2027&day=13&calType=0": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "image": "https://www.hollyspringsnc.gov/ImageRepository/Document?documentID=44135",
+    "end": "12:00 PM"
+   }
+  },
+  "https://www.naturalsciences.org/calendar/event/museum-movie-night-back-future": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "description": "Roads? Where we’re going, we don’t need roads.Great Scott! We're travelling back to 1955 as we explore time travel, paradoxes and the laws of physics (they’re more like guidelines, right?). This movie is rated PG.",
+    "cost": "$5"
+   }
+  },
+  "https://www.hollyspringsnc.us/Calendar.aspx?EID=16552&month=3&year=2027&day=20&calType=0": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "image": "https://www.hollyspringsnc.gov/ImageRepository/Document?documentID=44135",
+    "end": "12:00 PM"
+   }
+  },
+  "https://garner.recdesk.com/Community/Program/Detail?programId=3966": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "description": "Enjoy games, kids’ crafts, music, food trucks, and more at this free family event. Bring a camera for a picture with the Bunny! Egg hunts are for ages 0–12 and will begin promptly at designated times, so be sure to arrive early to get a spot. Egg hunt times will be posted prior to the event. Pets are not permitted.",
+    "image": "https://garner.recdesk.com/Community/Assets/images/sharing/register-og-lg.jpg",
+    "ages": "0-12"
+   }
+  },
+  "https://www.hollyspringsnc.us/Calendar.aspx?EID=16553&month=3&year=2027&day=27&calType=0": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "image": "https://www.hollyspringsnc.gov/ImageRepository/Document?documentID=44135",
+    "end": "12:00 PM"
+   }
+  },
+  "https://www.nuvyug.org/": {
+   "fetched_at": "2027-01-02",
+   "fields": {}
+  },
+  "https://www.chapelhillpubliclibrary.org/event/bird-watch-37883": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "description": "Grab your binoculars (or use ours) and join us on the library terrace to contribute to science at Bird Watch. We’re joining New Hope Bird Alliance to participate in Project Feeder Watch, a nationwide effort to observe and count feeder birds from November until April. We'll have interactive bird games, temporary tattoos, binoculars, and guides. If it's chilly, we'll enjoy hot cocoa! What to Expect: The terrace is accessed via stairs or a ramp on the side of the building to the right of the main entrance. It is covered, but open to the elements.",
+    "image": "https://www.chapelhillpubliclibrary.org/sites/default/files/2026-10/Bird%20Watch%20%28LibCal%20graphic%29.png",
+    "end": "4:00 PM"
+   }
+  },
+  "https://moreheadplanetarium.org/calendar/magic-tree-house-space-mission-322/": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "end": "11:30 AM"
+   }
+  },
+  "https://www.apexnc.org/1994/SuperFun-Saturday": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "ages": "4-12"
+   }
+  },
+  "https://moreheadplanetarium.org/calendar/magic-tree-house-space-mission-323/": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "end": "11:30 AM"
+   }
+  },
+  "https://moreheadplanetarium.org/calendar/magic-tree-house-space-mission-324/": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "end": "11:30 AM"
+   }
+  },
+  "https://marbleskidsmuseum.org/event/47361/": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "description": "Discover fun and learning in Downtown Raleigh with Camp Marbles. Spring Break Camp for kids ages 3-10. Fill your child's week with hands-on, play-based learning.",
+    "ages": "5-10"
+   }
+  },
+  "https://moreheadplanetarium.org/show/magic-tree-house-space-mission/": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "description": "Join brother-sister duo, Jack and Annie, for the adventure of a lifetime!"
+   }
+  },
+  "https://www.carrboronc.gov/Calendar.aspx?EID=9770&month=1&year=2027&day=2&calType=0": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "image": "https://www.carrboronc.gov/Images/SocialMedia/IconModuleCalendar.png",
+    "cost": "$3",
+    "end": "3:00 PM"
+   }
+  },
+  "https://www.ncmuseumofhistory.org/news/events/revolutionary-war-adventure": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "description": "Grades 6-8Are you a Patriot or a Loyalist? Step back in time in this FREE program to learn about life in 1770s North Carolina. Make choices to direct your journey through the American Revolution. What path will you take? Along the way you will Play tavern games Write with a quill pen Sample period food Explore the decisions facing North Carolina colonists. This program is presented by the North Carolina Museum of History and Wake County Public Libraries.",
+    "image": "https://www.ncmuseumofhistory.org/media/3366",
+    "end": "3:00 PM"
+   }
+  },
+  "https://moreheadplanetarium.org/calendar/magic-tree-house-space-mission-326/": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "end": "11:30 AM"
+   }
+  },
+  "https://moreheadplanetarium.org/calendar/sensory-friendly-science-night-2/": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "description": "Experience the wonders of science in a sensory-friendly environment! \\n",
+    "image": "https://moreheadplanetarium.org/wp-content/uploads/2024/07/MainAreaTwoExhibits-1.jpg",
+    "end": "8:00 PM"
+   }
+  },
+  "https://www.wake.gov/events/k-5th-adventures-mardi-gras-party": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "description": "Read, create, discover and explore through hands-on activities! This week: Celebrate Mardi Gras with us! Learn about Mardi Gras and join us to make party masks, paper-chain necklaces, and decorate your own paper king cake. Laissez les bons temps rouler, or let the good times roll!",
+    "image": "https://s3.us-west-1.amazonaws.com/wakegov.com.if-us-west-1/s3fs-public/images/2026-04/adventures_programs_event_image.png"
+   }
+  },
+  "https://www.naturalsciences.org/calendar/event/astronomy-days-2027": {
+   "fetched_at": "2027-01-02",
+   "fields": {}
+  },
+  "https://moreheadplanetarium.org/calendar/magic-tree-house-space-mission-327/": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "end": "11:30 AM"
+   }
+  },
+  "https://moreheadplanetarium.org/calendar/magic-tree-house-space-mission-328/": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "end": "11:30 AM"
+   }
+  },
+  "https://www.hollyspringsnc.us/Calendar.aspx?EID=16560&month=2&year=2027&day=27&calType=0": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "image": "https://www.hollyspringsnc.gov/ImageRepository/Document?documentID=44135",
+    "cost": "Free",
+    "end": "2:00 PM"
+   }
+  },
+  "https://moreheadplanetarium.org/calendar/magic-tree-house-space-mission-329/": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "end": "11:30 AM"
+   }
+  },
+  "https://www.hollyspringsnc.gov/360/Spring-Fling": {
+   "fetched_at": "2027-01-02",
+   "fields": {}
+  },
+  "https://www.fuquay-varina.org/DocumentCenter/View/17941/2027-January---April-Brochure-": {
+   "fetched_at": "2027-01-02",
+   "fields": {}
+  },
+  "https://garner.recdesk.com/Community/Program/Detail?programId=4099": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "description": "Peter Cottontail is coming to Garner! Join in the fun with a pancake dinner, crafts, an egg hunt, and pictures with the Bunny!",
+    "image": "https://garner.recdesk.com/Community/Assets/images/sharing/register-og-lg.jpg"
+   }
+  },
+  "https://marbleskidsmuseum.org/event/47365/": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "description": "Discover fun and learning in Downtown Raleigh with Camp Marbles. Spring Break Camp for kids ages 3-10. Fill your child's week with hands-on, play-based learning.",
+    "ages": "5-10"
+   }
+  },
+  "https://www.wake.gov/events/marbles-science-solvers-17": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "description": "Join Marbles Kids Museum at the library for family play that encourages kids to experiment, build, and create with hands-on STEM activities (for children ages 2-8 and their families)",
+    "image": "https://s3.us-west-1.amazonaws.com/wakegov.com.if-us-west-1/s3fs-public/images/2026-04/marbles_science_solvers_event_image_0.jpg",
+    "ages": "2-8"
+   }
+  },
+  "https://www.dpacnc.com/events/detail/mamma-mia-2026": {
+   "fetched_at": "2027-01-02",
+   "fields": {}
+  },
+  "https://raleighparent.com/event/north-carolina-chinese-lantern-festival-on-jan-2-2027/": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "description": "North Carolina Chinese Lantern Festival live at Koka Booth Amphitheatre at Regency Park in Cary on Saturday, January 2, 2027 at 4:30 PM.",
+    "image": "https://raleighparent.com/assets/images/events/13333_gallery_6b0187e3a1ec2-medium.webp",
+    "ages": "21+"
+   }
+  },
+  "https://raleighparent.com/event/north-carolina-chinese-lantern-festival-on-jan-3-2027/": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "description": "North Carolina Chinese Lantern Festival live at Koka Booth Amphitheatre at Regency Park in Cary on Sunday, January 3, 2027 at 4:30 PM.",
+    "image": "https://raleighparent.com/assets/images/events/13344_gallery_6b02d9544774a-medium.webp"
+   }
+  },
+  "https://raleighparent.com/event/mlk-jr-commemoration-weekend-black-authors-exhibit-and-creative-contest-ceremony-on-jan-15-2027/": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "description": "This event honors the legacy of Martin Luther King Jr by celebrating local Black creativity and culture. It serves as a community gathering to showcase literature and recognize the artistic achievements of youth in our region through a formal awards ceremony. Attendees will enjoy an Authors Showcase featuring talented local Black writers and a dedicated artist exhibit highlighting the work of Tracey Page. The program includes spoken word performances by Dasan Ahanu and will conclude with light refreshments for all guests.",
+    "image": "https://raleighparent.com/assets/images/events/14125_gallery_6b34f267da580-medium.webp",
+    "cost": "Free",
+    "ages": "5-11"
+   }
+  },
+  "https://www.apexnc.org/1657/Martin-Luther-King-Jr-Weekend-Events": {
+   "fetched_at": "2027-01-02",
+   "fields": {}
+  },
+  "https://www.martinmariettacenter.com/events/detail/paw-patrol-live-a-mighty-adventure": {
+   "fetched_at": "2027-01-02",
+   "fields": {}
+  },
+  "https://raleighparent.com/event/paw-patrol-live-a-mighty-adventure-on-jan-17-2027-G5eVZ_/": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "description": "Any child who has celebrated their first birthday must have a paid ticket. Prices are subject to demand and can change at any time. Become a VIP? Very Important Pup! The VIP package includes a premium seat and exclusive access to a photo opportunity with PAW Patrol characters after the show. Each adult & child (age 1 & up) in a group must have a VIP ticket. Pick up your VIP Packet at the VIP check-in prior to the show. Note: VIP characters are subject to change.",
+    "image": "https://raleighparent.com/assets/images/events/13455_gallery_6b0ac252903f9-medium.webp"
+   }
+  },
+  "https://raleighparent.com/event/triangle-african-american-theatre-preview-2027-on-jan-17-2027/": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "description": "The Triangle African American Theatre Preview 2027 is a special showcase celebrating the tenth anniversary of local African American theatrical talent. This collaborative event features the Triangle Friends of African American Arts and Raleigh Little Theatre to highlight upcoming productions scheduled for the 2027 season. Its primary purpose is to unite performing arts organizations and preview new plays and musicals coming to area stages. Attendees can expect an evening filled with dramatic readings, live musical performances, and staged scenes from future productions.",
+    "image": "https://raleighparent.com/assets/images/events/13740_gallery_6b1942eedb2cb-medium.webp",
+    "cost": "$28",
+    "ages": "18+"
+   }
+  },
+  "https://raleighparent.com/event/mlk-5k-walk-4-hope-on-jan-18-2027/": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "description": "The MLK 5K Walk 4 Hope is a community event hosted by Mt. Zion Church and the Town of Cary to honor the legacy of Dr. Martin Luther King Jr. during the annual Dreamfest 2027. This gathering focuses on community service, unity, and supporting local neighbors in need. Participants will gather at Mt. Zion Church for an opening program before starting the 5K walk at 10:20 a.m. This year, the event supports Neighbor Up through a donation drive for non-perishable food and pet food items.",
+    "image": "https://raleighparent.com/assets/images/events/14068_gallery_6b324f64e643f-medium.webp",
+    "cost": "Free",
+    "ages": "5-11"
+   }
+  },
+  "https://raleighparent.com/event/chamber-pops-2027-on-jan-23-2027/": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "description": "Chamber Pops 2027 is a live concert featuring talented high school musicians from across Wake County performing contemporary rock and pop arrangements. The event takes place on January 23rd to showcase regional student talent while raising funds for local music education initiatives. Attendees will enjoy a diverse program highlighting iconic hits including Neil Diamond’s Sweet Caroline and other popular favorites. Students representing schools such as Enloe, Leesville, and Athens Drive have dedicated significant time to preparing these unique chamber adaptations of modern classics.",
+    "image": "https://raleighparent.com/assets/images/events/13872_gallery_6b212c1952909-medium.webp",
+    "cost": "$12",
+    "ages": "12+"
+   }
+  },
+  "https://www.martinmariettacenter.com/events/detail/cafas-2027-lunar-new-year-gala": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "image": "https://www.martinmariettacenter.com/assets/img/a-photo-of-four-dancers-they-are-wearing-brightly-colored-dresses-and-holding-bright-color-flags-they-background-is-a-chinese-temple-with-budha-shown-808-eaf2a0e655.jpg"
+   }
+  },
+  "https://raleighlittletheatre.org/shows/finding-nemo/": {
+   "fetched_at": "2027-01-02",
+   "fields": {}
+  },
+  "https://www.dpacnc.com/events/detail/blueysbigplay2027": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "image": "https://www.dpacnc.com/assets/img/Bluey780x400-eefd841c84.jpg"
+   }
+  },
+  "https://raleighparent.com/event/closing-reception-behind-the-studio-community-exhibition-on-jan-9-2027/": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "description": "Join us for the closing reception of Behind the Studio: A Pullen Community Exhibition. This event marks the final opportunity to experience a diverse collection of artwork created by the talented members, instructors, and staff of the Pullen Arts Center. The exhibition highlights the creative spirit and artistic dedication found within our community space. Attendees can view a wide range of works including pottery, painting, drawing, fiber arts, and printmaking.",
+    "image": "https://raleighparent.com/assets/images/events/13569_gallery_6b0eb72f77434-medium.webp",
+    "cost": "Free"
+   }
+  },
+  "https://raleighparent.com/event/emancipation-day-trolley-oberlin-village-tour-on-jan-9-2027/": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "description": "The Emancipation Day Trolley tour invites guests to explore the historic Oberlin Village, a significant African American community established in Raleigh following the Civil War. This event honors Emancipation Day by providing an educational journey through the neighborhood to reflect on its resilience and historical importance. Participants will ride a trolley to experience key landmarks and understand the evolution of this unique community.",
+    "image": "https://raleighparent.com/assets/images/events/13641_gallery_6b13fd1a76baa-medium.webp",
+    "cost": "$6",
+    "ages": "5-11"
+   }
+  },
+  "https://raleighparent.com/event/original-artwork-reveal-at-saint-andrews-presbyterian-church-on-jan-10-2027/": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "description": "Saint Andrews Presbyterian Church is unveiling an original five-panel sanctuary mural to launch its 50th Anniversary celebration. This event commemorates five decades of ministry and community service in Raleigh from 1977 to 2027 by showcasing a new piece of permanent art. The mural was created by Raleigh artist Clark Hipolito to complement the unique architecture of the church sanctuary. The five panels feature themes of baptism, communion, mission, fellowship, and the Triune God.",
+    "image": "https://raleighparent.com/assets/images/events/14005_gallery_6b2a666039b0b-medium.webp",
+    "cost": "Free",
+    "ages": "18+"
+   }
+  },
+  "https://downtowncarypark.com/things-to-do/calendar/w_glow-under-the-silver-moon-parade-our-town-2": {
+   "fetched_at": "2027-01-02",
+   "fields": {}
+  },
+  "https://raleighparent.com/event/mlk-community-celebration-on-jan-18-2027/": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "description": "The Town of Knightdale and the Chi Rho Omega Chapter of Alpha Kappa Alpha Sorority, Inc. invite you to the 2027 Martin Luther King Jr. Community Celebration. This annual event honors the life and enduring legacy of Dr. King while focusing on his vision of service and unity within our town. Attendees can look forward to an inspiring morning dedicated to reflection and meaningful connection. The program features local speakers and community leaders who will discuss the impact of Dr. King’s work on our society today.",
+    "image": "https://raleighparent.com/assets/images/events/14130_gallery_6b34f278e5d32-medium.webp",
+    "cost": "Free",
+    "ages": "5-11"
+   }
+  },
+  "https://raleighparent.com/event/broughton-play4kay-10th-annual-game-benefiting-the-kay-yow-cancer-fund-on-jan-22-2027/": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "description": "Broughton High School is hosting its 10th annual Play4Kay basketball event to benefit the Kay Yow Cancer Fund. This community fundraiser features four consecutive games between Broughton and its rival Leesville Road at the historic Holliday Gym. The primary goal is to support cancer research and provide resources for underserved women affected by all cancers. Students from the Sport and Event Marketing II program lead all planning and execution for this competition. Over the past nine years, this initiative has raised over 145000 dollars.",
+    "image": "https://raleighparent.com/assets/images/events/13845_gallery_6b1fda95f0da3-medium.webp",
+    "cost": "$10",
+    "ages": "18+"
+   }
+  },
+  "https://ncartmuseum.org/event/art-on-the-dot-3/2027-01-23/": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "image": "https://ncartmuseum.org/wp-content/uploads/2026/05/DI25424-51-2048x1363-1.jpg",
+    "cost": "Free"
+   }
+  },
+  "https://raleighparent.com/event/harry-potter-and-the-prisoner-of-azkabantm-in-concert-on-jan-29-2027/": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "description": "Relive the magic of your favorite wizard in Harry Potter and the Prisoner of Azkaban in Concert. Based on the third installment of the classic saga, the thrilling tale is accompanied by the music of a live symphony orchestra as Harry soars across the big screen. Get ready to encounter a Dementor?, ride the Knight Bus and discover just who Sirius Black really is. All characters and elements © &? Warner Bros. Entertainment Inc. Publishing Rights © JKR. Guests under the age of 6 are not allowed at this DPAC performance. All guests require a ticket, regardless of age.",
+    "image": "https://raleighparent.com/assets/images/events/13528_gallery_6b0d6559553a4-medium.webp"
+   }
+  },
+  "https://www.ncmuseumofhistory.org/news/events/26th-annual-african-american-cultural-celebration": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "description": "The North Carolina Museum of History proudly presents the annual African American Culture Celebration (AACC)! With support from its community partner, the North Carolina African American Commission, this signature event kicks off Black History Month by showcasing the rich history, achievements, and cultural contributions of African Americans in North Carolina.",
+    "image": "https://www.ncmuseumofhistory.org/media/3332",
+    "end": "4:00 PM"
+   }
+  },
+  "https://www.dpacnc.com/events/detail/harry_potter_in_concert2027": {
+   "fetched_at": "2027-01-02",
+   "fields": {}
+  },
+  "https://raleighparent.com/event/wfpd-polar-plunge-2027-on-jan-30-2027/": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "description": "The Wake Forest Police Department invites you to the third annual Polar Plunge to benefit Special Olympics North Carolina. Participants gather to plunge into a pool to help raise critical funds and awareness for athletes across the state through the Law Enforcement Torch Run. This community event offers more than just the main event. Attendees can enjoy an awards ceremony, costume contests, and raffles exclusive to registered plungers. Whether you choose to jump into the chilly water or prefer to stay dry as a bystander, the atmosphere is designed to be supportive and celebratory.",
+    "image": "https://raleighparent.com/assets/images/events/14013_gallery_6b2a667d0118e-medium.webp",
+    "ages": "18+"
+   }
+  },
+  "https://ncartmuseum.org/event/art-on-the-dot-3/2027-02-06/": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "image": "https://ncartmuseum.org/wp-content/uploads/2026/05/DI25424-51-2048x1363-1.jpg",
+    "cost": "Free"
+   }
+  },
+  "https://downtowncarypark.com/things-to-do/calendar/r_GAME0015_007": {
+   "fetched_at": "2027-01-02",
+   "fields": {}
+  },
+  "https://ncartmuseum.org/event/art-on-the-dot-3/2027-02-13/": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "image": "https://ncartmuseum.org/wp-content/uploads/2026/05/DI25424-51-2048x1363-1.jpg",
+    "cost": "Free"
+   }
+  },
+  "https://ncartmuseum.org/event/art-on-the-dot-3/2027-02-27/": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "image": "https://ncartmuseum.org/wp-content/uploads/2026/05/DI25424-51-2048x1363-1.jpg",
+    "cost": "Free"
+   }
+  },
+  "https://ncartmuseum.org/event/art-on-the-dot-3/2027-03-06/": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "image": "https://ncartmuseum.org/wp-content/uploads/2026/05/DI25424-51-2048x1363-1.jpg",
+    "cost": "Free"
+   }
+  },
+  "https://ncartmuseum.org/event/art-on-the-dot-3/2027-03-13/": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "image": "https://ncartmuseum.org/wp-content/uploads/2026/05/DI25424-51-2048x1363-1.jpg",
+    "cost": "Free"
+   }
+  },
+  "https://ncartmuseum.org/event/art-on-the-dot-3/2027-03-27/": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "image": "https://ncartmuseum.org/wp-content/uploads/2026/05/DI25424-51-2048x1363-1.jpg",
+    "cost": "Free"
+   }
+  },
+  "https://gardens.duke.edu/event/abanitu-a-family-documentary-film-screening/": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "description": "The third iteration of Rooted: African American Legacy in Gardening and Horticulture Symposium begins on Friday evening with a free film screening of Abanitu: A Family Documentary. Abanitu Organics, a century-certified farm, is also the first Black-owned, USDA organic-certified farm in Person County, North Carolina. Abanitu means “from the heart of God.” Follow five generations of the Obie Family as they heal through the Indigenous practice of farming and face heart-breaking challenges when people try to separate them from the land. \\n",
+    "image": "https://gardens.duke.edu/wp-content/uploads/04022027-Abanitu.jpg",
+    "cost": "Free",
+    "end": "8:30 PM"
+   }
+  },
+  "https://www.townofclaytonnc.org/Calendar.aspx?EID=2866&month=1&year=2027&day=2&calType=0": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "description": "Join us for some social gaming. Grab your deck, or borrow one of ours, and play a friendly game of Magic: The Gathering. This program is intended for Teens (ages 13+) and Adults.",
+    "image": "https://www.claytonnc.gov/ImageRepository/Document?documentID=8579",
+    "ages": "13+",
+    "end": "1:30 PM"
+   }
+  },
+  "https://durhamcountylibrary.libcal.com/event/18211379": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "description": "Drop by the East Regional Library to pick up a card for winter reading and win a prize! Open to ages 0-12! Return your completed sheet to the East Regional Library when you...",
+    "image": "https://d68g328n4ug0e.cloudfront.net/data/feat_img/963/14288/1757192094.png",
+    "ages": "0-12"
+   }
+  }
+ }
+}

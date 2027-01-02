@@ -1,6 +1,6 @@
 # scripts/fetch_events.py
 
-> Last updated: 2026-12-29 | Protection: STANDARD
+> Last updated: 2027-01-02 | Protection: STANDARD
 
 ## Purpose
 
@@ -16,6 +16,8 @@ Collects raw event listings from Triangle sources → `data/raw_events.json`.
 - **Dates:** `today_et()` uses America/New_York; `upcoming_weekend` keeps the current weekend on Fri/Sat/Sun and returns the coming weekend otherwise; `--days 90` range starts at today (or current weekend Friday).
 
 ## Important Notes / NEVER Change
+
+- 2027-01-02: Lane modules in `scripts/sources/*.py` load via `scripts/sources/__init__.py` (`SOURCES = {name: callable}`) with failure isolation; `failed_lane_modules` recorded. Sources run concurrently across domains (`MAX_CONCURRENT_SOURCES = 8`) with per-host locks serializing requests within a domain, keeping robots.txt/rate limits intact; unavailable previous sources carry forward; raleighparent trailing listing-count artifacts stripped in scraper and curator.
 
 - NEVER let one source failure kill the run (global rule).
 - Respect robots.txt and rate limits; cap detail-page fetches.

@@ -1,6 +1,6 @@
 # scripts/event_utils.py
 
-> Last updated: 2026-12-29 | Protection: STANDARD
+> Last updated: 2027-01-02 | Protection: STANDARD
 
 ## Purpose
 
@@ -19,6 +19,8 @@ Stdlib-only shared helpers for the scraper, curator, and tests.
 - `parse_ical` / `parse_ical_dt` — minimal iCalendar parser with UTC→ET conversion and folded-line unfolding that preserves/inserts spaces.
 
 ## Important Notes / NEVER Change
+
+- 2027-01-02: `clean_title` strips HTML, promo suffixes, address/venue remnants, known-city tails, and stray listing-count digits; `clean_venue` normalizes venue artifacts; `COUNTY_NAMES` rejects county names as cities; `VENUE_CITY` gained Athens Drive Community Library, Whitted Human Services Building, Southern Human Services Center, Efland Cheeks Community Park; `ADDRESS_RE` no longer consumes a 4-digit year before a street number.
 
 - Keep stdlib-only so tests and curate can import without requests/bs4.
 - Never infer ages or prices that the source did not state.

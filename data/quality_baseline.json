@@ -1,0 +1,372 @@
+{
+  "generated_for": "2027-01-02",
+  "weekends": {
+    "2027-01-01": {
+      "rows": 38,
+      "distinct_outings": 32,
+      "worth_planning": 4,
+      "recurring_share": 0.289,
+      "completeness": {
+        "description": 0.789,
+        "time": 0.921,
+        "cost": 0.368,
+        "image": 0.632,
+        "venue": 0.947,
+        "city": 0.947,
+        "url": 1.0,
+        "ages": 0.316
+      },
+      "complete_share": 0.237,
+      "duplicates": {
+        "exact": 0,
+        "near": 0
+      },
+      "source_variety": {
+        "distinct_sources": 9,
+        "top_source": "raleighparent",
+        "top_source_share": 0.316
+      }
+    },
+    "2027-01-08": {
+      "rows": 45,
+      "distinct_outings": 37,
+      "worth_planning": 5,
+      "recurring_share": 0.556,
+      "completeness": {
+        "description": 0.756,
+        "time": 1.0,
+        "cost": 0.267,
+        "image": 0.711,
+        "venue": 0.978,
+        "city": 1.0,
+        "url": 1.0,
+        "ages": 0.133
+      },
+      "complete_share": 0.222,
+      "duplicates": {
+        "exact": 0,
+        "near": 0
+      },
+      "source_variety": {
+        "distinct_sources": 11,
+        "top_source": "marbles",
+        "top_source_share": 0.289
+      }
+    },
+    "2027-01-15": {
+      "rows": 40,
+      "distinct_outings": 31,
+      "worth_planning": 9,
+      "recurring_share": 0.55,
+      "completeness": {
+        "description": 0.7,
+        "time": 1.0,
+        "cost": 0.425,
+        "image": 0.7,
+        "venue": 0.975,
+        "city": 1.0,
+        "url": 0.975,
+        "ages": 0.1
+      },
+      "complete_share": 0.375,
+      "duplicates": {
+        "exact": 0,
+        "near": 0
+      },
+      "source_variety": {
+        "distinct_sources": 9,
+        "top_source": "morehead",
+        "top_source_share": 0.25
+      }
+    },
+    "2027-01-22": {
+      "rows": 34,
+      "distinct_outings": 30,
+      "worth_planning": 2,
+      "recurring_share": 0.588,
+      "completeness": {
+        "description": 0.647,
+        "time": 1.0,
+        "cost": 0.324,
+        "image": 0.529,
+        "venue": 0.971,
+        "city": 0.971,
+        "url": 1.0,
+        "ages": 0.235
+      },
+      "complete_share": 0.206,
+      "duplicates": {
+        "exact": 0,
+        "near": 0
+      },
+      "source_variety": {
+        "distinct_sources": 10,
+        "top_source": "morehead",
+        "top_source_share": 0.294
+      }
+    },
+    "2027-01-29": {
+      "rows": 29,
+      "distinct_outings": 22,
+      "worth_planning": 5,
+      "recurring_share": 0.552,
+      "completeness": {
+        "description": 0.621,
+        "time": 1.0,
+        "cost": 0.379,
+        "image": 0.586,
+        "venue": 1.0,
+        "city": 1.0,
+        "url": 1.0,
+        "ages": 0.31
+      },
+      "complete_share": 0.345,
+      "duplicates": {
+        "exact": 0,
+        "near": 0
+      },
+      "source_variety": {
+        "distinct_sources": 9,
+        "top_source": "morehead",
+        "top_source_share": 0.379
+      }
+    },
+    "2027-02-05": {
+      "rows": 25,
+      "distinct_outings": 20,
+      "worth_planning": 2,
+      "recurring_share": 0.68,
+      "completeness": {
+        "description": 0.44,
+        "time": 1.0,
+        "cost": 0.44,
+        "image": 0.48,
+        "venue": 1.0,
+        "city": 1.0,
+        "url": 1.0,
+        "ages": 0.2
+      },
+      "complete_share": 0.24,
+      "duplicates": {
+        "exact": 0,
+        "near": 1
+      },
+      "source_variety": {
+        "distinct_sources": 7,
+        "top_source": "morehead",
+        "top_source_share": 0.4
+      }
+    },
+    "2027-02-12": {
+      "rows": 25,
+      "distinct_outings": 20,
+      "worth_planning": 1,
+      "recurring_share": 0.76,
+      "completeness": {
+        "description": 0.48,
+        "time": 1.0,
+        "cost": 0.32,
+        "image": 0.44,
+        "venue": 1.0,
+        "city": 1.0,
+        "url": 1.0,
+        "ages": 0.16
+      },
+      "complete_share": 0.2,
+      "duplicates": {
+        "exact": 0,
+        "near": 0
+      },
+      "source_variety": {
+        "distinct_sources": 6,
+        "top_source": "morehead",
+        "top_source_share": 0.48
+      }
+    },
+    "2027-02-19": {
+      "rows": 18,
+      "distinct_outings": 14,
+      "worth_planning": 4,
+      "recurring_share": 0.444,
+      "completeness": {
+        "description": 0.833,
+        "time": 1.0,
+        "cost": 0.556,
+        "image": 0.833,
+        "venue": 1.0,
+        "city": 1.0,
+        "url": 1.0,
+        "ages": 0.222
+      },
+      "complete_share": 0.556,
+      "duplicates": {
+        "exact": 0,
+        "near": 0
+      },
+      "source_variety": {
+        "distinct_sources": 7,
+        "top_source": "ncartmuseum",
+        "top_source_share": 0.389
+      }
+    },
+    "2027-02-26": {
+      "rows": 20,
+      "distinct_outings": 16,
+      "worth_planning": 1,
+      "recurring_share": 0.75,
+      "completeness": {
+        "description": 0.45,
+        "time": 1.0,
+        "cost": 0.4,
+        "image": 0.45,
+        "venue": 1.0,
+        "city": 1.0,
+        "url": 1.0,
+        "ages": 0.2
+      },
+      "complete_share": 0.25,
+      "duplicates": {
+        "exact": 0,
+        "near": 0
+      },
+      "source_variety": {
+        "distinct_sources": 4,
+        "top_source": "morehead",
+        "top_source_share": 0.55
+      }
+    },
+    "2027-03-05": {
+      "rows": 6,
+      "distinct_outings": 4,
+      "worth_planning": 0,
+      "recurring_share": 0.833,
+      "completeness": {
+        "description": 1.0,
+        "time": 1.0,
+        "cost": 0.667,
+        "image": 1.0,
+        "venue": 1.0,
+        "city": 1.0,
+        "url": 1.0,
+        "ages": 0.333
+      },
+      "complete_share": 0.667,
+      "duplicates": {
+        "exact": 0,
+        "near": 0
+      },
+      "source_variety": {
+        "distinct_sources": 3,
+        "top_source": "ncartmuseum",
+        "top_source_share": 0.667
+      }
+    },
+    "2027-03-12": {
+      "rows": 10,
+      "distinct_outings": 8,
+      "worth_planning": 0,
+      "recurring_share": 0.6,
+      "completeness": {
+        "description": 0.8,
+        "time": 1.0,
+        "cost": 0.7,
+        "image": 0.8,
+        "venue": 1.0,
+        "city": 1.0,
+        "url": 1.0,
+        "ages": 0.3
+      },
+      "complete_share": 0.4,
+      "duplicates": {
+        "exact": 0,
+        "near": 0
+      },
+      "source_variety": {
+        "distinct_sources": 4,
+        "top_source": "ncartmuseum",
+        "top_source_share": 0.5
+      }
+    },
+    "2027-03-19": {
+      "rows": 5,
+      "distinct_outings": 5,
+      "worth_planning": 0,
+      "recurring_share": 0.2,
+      "completeness": {
+        "description": 1.0,
+        "time": 1.0,
+        "cost": 0.8,
+        "image": 0.2,
+        "venue": 1.0,
+        "city": 1.0,
+        "url": 1.0,
+        "ages": 0.4
+      },
+      "complete_share": 0.0,
+      "duplicates": {
+        "exact": 0,
+        "near": 0
+      },
+      "source_variety": {
+        "distinct_sources": 3,
+        "top_source": "curated",
+        "top_source_share": 0.6
+      }
+    }
+  },
+  "overall": {
+    "weekends": 12,
+    "rows": 295,
+    "distinct_outings": 140,
+    "worth_planning": 33,
+    "recurring_share": 0.559,
+    "completeness": {
+      "description": 0.671,
+      "time": 0.99,
+      "cost": 0.397,
+      "image": 0.614,
+      "venue": 0.983,
+      "city": 0.99,
+      "url": 0.997,
+      "ages": 0.214
+    },
+    "complete_share": 0.288,
+    "duplicates": {
+      "exact": 0,
+      "near": 1
+    },
+    "source_variety": {
+      "distinct_sources": 19,
+      "top_source": "morehead",
+      "top_source_share": 0.278
+    },
+    "weakest_weekends": [
+      {
+        "weekend": "2027-03-05",
+        "worth_planning": 0,
+        "distinct_outings": 4
+      },
+      {
+        "weekend": "2027-03-19",
+        "worth_planning": 0,
+        "distinct_outings": 5
+      },
+      {
+        "weekend": "2027-03-12",
+        "worth_planning": 0,
+        "distinct_outings": 8
+      }
+    ]
+  },
+  "duplicate_details": [
+    {
+      "kind": "near",
+      "date": "2027-02-07",
+      "titles": [
+        "Speed Puzzling in the Park",
+        "Speed Puzzling in the Park"
+      ]
+    }
+  ],
+  "impossible_dates": []
+}

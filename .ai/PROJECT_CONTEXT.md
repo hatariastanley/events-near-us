@@ -12,7 +12,7 @@
 
 ## Architecture
 
-`scripts/fetch_events.py` → `data/raw_events.json` → agent curation (`REFRESH.md` runbook, scheduled Mon+Thu) → `data/events.json` → static frontend renders ranked cards.
+`scripts/fetch_events.py` (+ lane modules in `scripts/sources/`) → `data/raw_events.json` → `scripts/curate.py` (selection, `data/curated/*.json` + `data/curated_events.json`, enrichment via `scripts/enrich.py`, ranking) → `scripts/quality_report.py --check` → `data/events.json` → static frontend renders ranked cards. Workflow runs Mon/Thu/Fri with a 15-minute cap.
 
 ## Directory Structure
 
