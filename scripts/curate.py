@@ -39,6 +39,7 @@ ROOT = Path(__file__).resolve().parent.parent
 RAW = ROOT / "data" / "raw_events.json"
 OUT = ROOT / "data" / "events.json"
 CURATED = ROOT / "data" / "curated_events.json"
+CURATED_DIR = ROOT / "data" / "curated"
 
 CORE_TOWNS = {"Holly Springs", "Apex", "Cary", "Fuquay-Varina", "Morrisville", "New Hill"}
 NEAR_TOWNS = {"Raleigh", "Durham", "Wake Forest", "Knightdale", "Garner"}
@@ -1547,6 +1548,50 @@ def load_curated_events(path, today):
     return out
 
 
+def curated_paths(directory=None, primary=None):
+    """Lane curated files plus the primary curated_events.json (primary last)."""
+    directory = CURATED_DIR if directory is None else directory
+    primary = CURATED if primary is None else primary
+    paths = sorted(directory.glob("*.json")) if directory.exists() else []
+    if primary.exists() and primary not in paths:
+        paths.append(primary)
+    return paths
+
+
+def _merge_curated_item(base, extra):
+    merged = dict(base)
+    for key, value in extra.items():
+        if value not in ("", None, [], {}) or key not in merged:
+            merged[key] = value
+    return merged
+
+
+def load_curated_sources(today, paths=None):
+    """Load every curated file and collapse same-date near-duplicate items.
+
+    Later files (primary curated_events.json last) win on conflicting fields;
+    earlier items fill fields the later one leaves empty.
+    """
+    items = []
+    for path in (curated_paths() if paths is None else paths):
+        for item in load_curated_events(path, today):
+            match_idx = None
+            for idx, existing in enumerate(items):
+                if str(existing.get("date", ""))[:10] != str(item.get("date", ""))[:10]:
+                    continue
+                same_title = title_key(existing.get("title", "")) == title_key(item.get("title", ""))
+                similar = titles_similar(existing.get("title", ""), item.get("title", ""))
+                if _location_compatible(existing, item) and (
+                        same_title or (similar and not _title_conflict(existing, item))):
+                    match_idx = idx
+                    break
+            if match_idx is None:
+                items.append(dict(item))
+            else:
+                items[match_idx] = _merge_curated_item(items[match_idx], item)
+    return items
+
+
 def _curated_match_score(curated, e):
     score = 0
     if curated.get("url") and e.get("url") and curated["url"] == e["url"]:
@@ -2242,7 +2287,7 @@ def main():
 
     events = merge_duplicate_events(events)
 
-    curated = load_curated_events(CURATED, today)
+    curated = load_curated_sources(today)
     if curated:
         events = merge_curated(events, curated, wkmap, today)
     events = propagate_run_fields(events)

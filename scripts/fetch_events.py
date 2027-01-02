@@ -14,11 +14,16 @@ import argparse
 import json
 import re
 import sys
+import threading
 import time
+from concurrent.futures import ThreadPoolExecutor
 from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 from urllib.parse import urljoin, urlparse
 from urllib.robotparser import RobotFileParser
+
+if __name__ == "__main__":
+    sys.modules.setdefault("fetch_events", sys.modules[__name__])
 
 if __package__:
     from .clean_listings import clean_listings, is_noise
@@ -27,6 +32,7 @@ if __package__:
         norm, normalize_ages, parse_ical, parse_ical_dt, resolve_dates, today_et,
         upcoming_weekend,
     )
+    from .sources import load_lane_sources
 else:
     from clean_listings import clean_listings, is_noise
     from event_utils import (
@@ -34,6 +40,7 @@ else:
         norm, normalize_ages, parse_ical, parse_ical_dt, resolve_dates, today_et,
         upcoming_weekend,
     )
+    from sources import load_lane_sources
 
 try:
     import requests
@@ -56,6 +63,7 @@ UA = {
     "Accept-Language": "en-US,en;q=0.9",
 }
 TIMEOUT = 20
+MAX_CONCURRENT_SOURCES = 8
 PARTIAL_SOURCES = set()
 SKIPPED_SOURCES = {
     "fun4raleighkids": "robots.txt disallows /calendar/",
@@ -82,6 +90,19 @@ DETAIL_CAPS = {
     "tec": 80,
 }
 _detail_used = {}
+_DETAIL_LOCK = threading.Lock()
+_HOST_LOCKS = {}
+_HOST_LOCKS_GUARD = threading.Lock()
+
+
+def _host_lock(url):
+    host = urlparse(url).netloc.lower()
+    with _HOST_LOCKS_GUARD:
+        lock = _HOST_LOCKS.get(host)
+        if lock is None:
+            lock = threading.RLock()
+            _HOST_LOCKS[host] = lock
+        return lock
 
 
 def get_date_range(today=None):
@@ -146,11 +167,12 @@ def _https_url(value, base=""):
 
 def _detail_budget(source_key):
     cap = DETAIL_CAPS.get(source_key, 0)
-    used = _detail_used.get(source_key, 0)
-    if used >= cap:
-        return False
-    _detail_used[source_key] = used + 1
-    return True
+    with _DETAIL_LOCK:
+        used = _detail_used.get(source_key, 0)
+        if used >= cap:
+            return False
+        _detail_used[source_key] = used + 1
+        return True
 
 
 def _dedupe_raw(events):
@@ -209,17 +231,18 @@ class _Robots:
     def allowed(self, url):
         parsed = urlparse(url)
         origin = f"{parsed.scheme}://{parsed.netloc}"
-        if origin not in self.cache:
-            rp = None
-            try:
-                r = requests.get(origin + "/robots.txt", headers=UA, timeout=10)
-                if r.status_code == 200:
-                    rp = RobotFileParser()
-                    rp.parse(r.text.splitlines())
-            except Exception:
+        with _host_lock(url):
+            if origin not in self.cache:
                 rp = None
-            self.cache[origin] = rp
-        rp = self.cache[origin]
+                try:
+                    r = requests.get(origin + "/robots.txt", headers=UA, timeout=10)
+                    if r.status_code == 200:
+                        rp = RobotFileParser()
+                        rp.parse(r.text.splitlines())
+                except Exception:
+                    rp = None
+                self.cache[origin] = rp
+            rp = self.cache[origin]
         if rp is None:
             return True
         return rp.can_fetch(UA["User-Agent"], url)
@@ -240,29 +263,30 @@ def _rate_limit(url):
 
 
 def _request(url, params=None, headers=None, timeout=TIMEOUT):
-    if not _ROBOTS.allowed(url):
-        raise RuntimeError(f"robots.txt disallows {url}")
-    last_exc = None
-    for attempt in range(3):
-        _rate_limit(url)
-        try:
-            r = requests.get(url, params=params, headers=headers or UA, timeout=timeout)
-            if r.status_code in (406, 429, 500, 502, 503, 504) and attempt < 2:
-                time.sleep(1.5 * (attempt + 1))
-                continue
-            r.raise_for_status()
-            if "Browser Isolation" in r.text or "Zscaler" in r.text[:5000]:
-                raise RuntimeError("blocked by proxy browser isolation")
-            return r
-        except requests.RequestException as exc:
-            last_exc = exc
-            if attempt < 2:
-                time.sleep(1.5 * (attempt + 1))
-                continue
-            raise
-    if last_exc:
-        raise last_exc
-    raise RuntimeError(f"request failed: {url}")
+    with _host_lock(url):
+        if not _ROBOTS.allowed(url):
+            raise RuntimeError(f"robots.txt disallows {url}")
+        last_exc = None
+        for attempt in range(3):
+            _rate_limit(url)
+            try:
+                r = requests.get(url, params=params, headers=headers or UA, timeout=timeout)
+                if r.status_code in (406, 429, 500, 502, 503, 504) and attempt < 2:
+                    time.sleep(1.5 * (attempt + 1))
+                    continue
+                r.raise_for_status()
+                if "Browser Isolation" in r.text or "Zscaler" in r.text[:5000]:
+                    raise RuntimeError("blocked by proxy browser isolation")
+                return r
+            except requests.RequestException as exc:
+                last_exc = exc
+                if attempt < 2:
+                    time.sleep(1.5 * (attempt + 1))
+                    continue
+                raise
+        if last_exc:
+            raise last_exc
+        raise RuntimeError(f"request failed: {url}")
 
 
 def get(url):
@@ -1706,9 +1730,11 @@ def _previous_last_success(previous):
     return last
 
 
-def carry_forward_previous(current_events, previous, failed, partial, skipped, today, all_sources=None):
+def carry_forward_previous(current_events, previous, failed, partial, skipped, today, all_sources=None,
+                           unavailable=None):
     """Keep unexpired previous listings for sources that failed, were partial,
-    or suddenly returned zero where they previously had many listings."""
+    were unavailable (missing lane module/source), or suddenly returned zero
+    where they previously had many listings."""
     previous = previous if isinstance(previous, dict) else {}
     prev_events = previous.get("raw_events", []) or []
     prev_counts = _source_counts(prev_events)
@@ -1717,13 +1743,14 @@ def carry_forward_previous(current_events, previous, failed, partial, skipped, t
     failed_set = set(failed or [])
     partial_set = set(partial or [])
     skipped_set = set(skipped or {})
+    unavailable_set = set(unavailable or [])
     all_sources = set(all_sources or (set(prev_counts) | set(current_counts)))
 
     carry_sources = set()
     for src in set(prev_counts) | set(current_counts):
         if src in skipped_set:
             continue
-        if src in failed_set or src in partial_set:
+        if src in failed_set or src in partial_set or src in unavailable_set:
             carry_sources.add(src)
         elif current_counts.get(src, 0) == 0 and prev_counts.get(src, 0) >= ZERO_RESULT_PREVIOUS_MIN:
             carry_sources.add(src)
@@ -1762,7 +1789,7 @@ def carry_forward_previous(current_events, previous, failed, partial, skipped, t
         carried_sources.add(src)
 
     for src in all_sources:
-        if src in skipped_set or src in failed_set or src in partial_set:
+        if src in skipped_set or src in failed_set or src in partial_set or src in unavailable_set:
             continue
         if current_counts.get(src, 0) == 0 and prev_counts.get(src, 0) >= ZERO_RESULT_PREVIOUS_MIN:
             continue
@@ -1772,7 +1799,39 @@ def carry_forward_previous(current_events, previous, failed, partial, skipped, t
     return merged, sorted(carried_sources), {k: last_success[k] for k in sorted(last_success)}
 
 
-def run_fetch(sources, previous=None, today=None, days=None):
+def _execute_sources(sources):
+    """Run source callables concurrently; requests to one domain still
+    serialize through the per-host lock in _request/_rate_limit."""
+    names = list(sources)
+    if len(names) <= 1:
+        results = {}
+        for name in names:
+            try:
+                results[name] = (sources[name](), None)
+            except Exception as exc:
+                results[name] = ([], exc)
+    else:
+        results = {}
+        with ThreadPoolExecutor(max_workers=min(MAX_CONCURRENT_SOURCES, len(names))) as pool:
+            futures = {pool.submit(sources[name]): name for name in names}
+            for future, name in futures.items():
+                try:
+                    results[name] = (future.result(), None)
+                except Exception as exc:
+                    results[name] = ([], exc)
+    collected, failed = [], []
+    for name in names:
+        found, exc = results[name]
+        if exc is not None:
+            print(f"{name}: FAILED ({exc})", file=sys.stderr)
+            failed.append(name)
+        else:
+            print(f"{name}: {len(found)} listings")
+            collected.extend(found)
+    return collected, failed
+
+
+def run_fetch(sources, previous=None, today=None, days=None, lane_failures=None):
     """Run all source scrapers and return the raw feed dict without writing."""
     global FETCH_DAYS
     today = today or today_et()
@@ -1784,15 +1843,7 @@ def run_fetch(sources, previous=None, today=None, days=None):
 
     PARTIAL_SOURCES.clear()
     _detail_used.clear()
-    collected, failed = [], []
-    for name, fn in sources.items():
-        try:
-            found = fn()
-            print(f"{name}: {len(found)} listings")
-            collected.extend(found)
-        except Exception as exc:
-            print(f"{name}: FAILED ({exc})", file=sys.stderr)
-            failed.append(name)
+    collected, failed = _execute_sources(sources)
 
     collected = [e for e in collected if e.get("source") not in SKIPPED_SOURCES]
     collected = _dedupe_raw(list(clean_listings(collected)))
@@ -1800,13 +1851,20 @@ def run_fetch(sources, previous=None, today=None, days=None):
     if partial:
         print(f"partial sources: {', '.join(partial)}", file=sys.stderr)
 
+    prev_events = (previous or {}).get("raw_events", []) if isinstance(previous, dict) else []
+    current_names = set(sources.keys())
+    unavailable = sorted(
+        src for src in _source_counts(prev_events)
+        if src not in current_names and src not in SKIPPED_SOURCES)
+
     collected, carried_sources, last_success = carry_forward_previous(
-        collected, previous or {}, failed, partial, SKIPPED_SOURCES, today, sources.keys())
+        collected, previous or {}, failed, partial, SKIPPED_SOURCES, today, sources.keys(),
+        unavailable=unavailable)
     if not collected:
         raise RuntimeError("refusing to write empty raw feed")
 
     sat = fri + timedelta(days=1)
-    return {
+    feed = {
         "fetched_at": datetime.now(ET).isoformat(timespec="seconds"),
         "weekend": {"fri": fri.isoformat(), "sat": sat.isoformat(), "sun": sun.isoformat()},
         "range": {"start": start_date.isoformat(), "end": end_date.isoformat(), "mode": range_mode},
@@ -1817,6 +1875,23 @@ def run_fetch(sources, previous=None, today=None, days=None):
         "source_last_success": last_success,
         "raw_events": collected,
     }
+    if unavailable:
+        feed["unavailable_sources"] = unavailable
+    if lane_failures:
+        feed["failed_lane_modules"] = lane_failures
+    return feed
+
+
+def all_sources(lane_failures=None):
+    """Core sources plus any lane modules that load cleanly."""
+    merged = dict(SOURCES)
+    lane_errors = []
+    lane = load_lane_sources(errors=lane_errors)
+    for name, fn in lane.items():
+        merged.setdefault(name, fn)
+    if lane_failures is not None:
+        lane_failures.extend(lane_errors)
+    return merged
 
 
 def main():
@@ -1827,8 +1902,13 @@ def main():
 
     today = today_et()
     previous = load_previous_raw()
+    lane_failures = []
+    sources = all_sources(lane_failures)
+    if lane_failures:
+        print(f"lane module failures: {len(lane_failures)}", file=sys.stderr)
     try:
-        feed = run_fetch(SOURCES, previous=previous, today=today, days=args.days)
+        feed = run_fetch(sources, previous=previous, today=today, days=args.days,
+                         lane_failures=lane_failures)
     except RuntimeError as exc:
         raise SystemExit(str(exc))
 
