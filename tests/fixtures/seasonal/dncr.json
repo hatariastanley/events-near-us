@@ -1,0 +1,104 @@
+{
+ "events": [
+  {
+   "event": {
+    "title": "Twelfth Night Celebration",
+    "localist_url": "https://events.dncr.nc.gov/event/twelfth-night-celebration-1415",
+    "description_text": "Join Dr. Hugh Dussek, Professor of History at Central Piedmont Community College, as he leads a discussion on the history of this holiday, and its prominence in colonial Carolina.",
+    "location_name": "President James K. Polk Historic Site",
+    "address": "12031 Lancaster Highway, Pineville, NC 28134",
+    "ticket_cost": "Suggested Donation $5/adult",
+    "free": false,
+    "photo_url": "https://localist-images.azureedge.net/photos/54727373217874/huge/4ba4f1a9f30643505f709cc92431675d7f6f4285.jpg",
+    "event_instances": [
+     {
+      "event_instance": {
+       "id": 54727373168714,
+       "event_id": 54727373167689,
+       "start": "2027-01-02T10:00:00-05:00",
+       "end": "2027-01-02T14:00:00-05:00",
+       "ranking": 0.28,
+       "all_day": false,
+       "num_attending": 0
+      }
+     }
+    ]
+   }
+  },
+  {
+   "event": {
+    "title": "Deep Space Astronomy",
+    "localist_url": "https://events.dncr.nc.gov/event/copy-of-deep-sky-astronomy-5687",
+    "description_text": "This event is free to attend, but registration is requested. \n\nJoin local astronomers with the Greensboro Astronomy Club as we observe the night skies over the Iron Ore Belt Access. Attendees may expect to see closer-than-typical views of the moon, planets, star clusters, and other celestial objects subject to change with time of year and local sky darkness.\n\nTelescopes and viewing equipment will be set up on site but you may wish to bring your own binoculars or telescope, plus a chair or blanket for seating. Guests should plan to park in the paved parking lot at the trailhead and walk to the viewing area, the field next to the parking lot. Flashlights & headlamps should have a red-light option or filter to protect your night vision. Dress for the weather.\n\nSkywatching sessions may be cancelled at the last minute for weather. Please register at the Register link so you can be emailed in the event of cancellation.\n\nProgram equipment and instruction provided by members of the Greensboro Astronomy Club, which meet the third Friday of each month at the Greensboro Science Center. Learn more about their organization here: \n\nhttps://greensboroastronomyclub.org/\n\nStar-gazing Etiquette:\n\nPlease use a red light at the observing session and keep any light pointed at the ground. As your eyes adapt, a light is not needed at all. Parking in the designated paved parking lot will also help protect night vision of others by confining vehicle headlights to that area.Please do not touch any telescopes or other equipment unless permission is given and form a orderly line behind each telescope. Please do not allow children nor pets to run around the observing area. Pets must be on a leash no longer than 6 feet at all times. This is to protect others' safety and the equipment.",
+    "location_name": "Haw River State Park - Iron Ore Belt Access ",
+    "address": "6068 N. Church St., Greensboro, NC 27455",
+    "ticket_cost": null,
+    "free": true,
+    "photo_url": "https://localist-images.azureedge.net/photos/54611662584623/huge/ed90d7e78fe2ebbc017b3716446c7e0ee5d48cce.jpg",
+    "event_instances": [
+     {
+      "event_instance": {
+       "id": 54611647714221,
+       "event_id": 54611475557754,
+       "start": "2027-01-02T18:00:00-05:00",
+       "end": "2027-01-02T20:00:00-05:00",
+       "ranking": 3.68,
+       "all_day": false,
+       "num_attending": 21
+      }
+     }
+    ]
+   }
+  },
+  {
+   "event": {
+    "title": "Documenting Freedom: Historical Demonstrations ",
+    "localist_url": "https://events.dncr.nc.gov/event/documenting-freedom-historical-demonstrations",
+    "description_text": "\u201cSpirituality, Resistance and Persistence through the Freedom Struggle\u201d \n\n On January 1, 1863, President Abraham Lincoln issued the Emancipation Proclamation, inspiring many enslaved African Americans to seek freedom and join the Union Army. In its honor, Emancipation Day emerged as a celebration of freedom, traditionally observed on January 1 in North Carolina through parades, dances, and speeches. \n\nFollowing emancipation, African Americans faced the challenge of building lives and communities amid continued discrimination. The Black Church became central to this effort, providing spaces for worship, fellowship, and education while growing into a powerful institution in the fight for equality and freedom during the Jim Crow era. \n\nFor our Fourth Annual Emancipation Day Celebration, we will honor the history and resilience of African Americans, exploring the role of faith and spirituality from slavery through emancipation and beyond. \n\nFor Emancipation Day, the Pope House Museum has invited UNC\u2019s Wilson Library and NC Civil War Center for historical demonstrations. Items will include original documents from the Pope Family Papers from UNC\u2019s Southern Historical Collection! \n\nFREE EVENT",
+    "location_name": "Dr. MT Pope House Museum",
+    "address": "511 S. Wilmington Street Raleigh, NC 27601",
+    "ticket_cost": "FREE",
+    "free": true,
+    "photo_url": "https://localist-images.azureedge.net/photos/54789970278362/huge/87565b94df8465d0e099e15b9fc36cb1079c723f.jpg",
+    "event_instances": [
+     {
+      "event_instance": {
+       "id": 54789970030544,
+       "event_id": 54789970023375,
+       "start": "2027-01-09T10:00:00-05:00",
+       "end": "2027-01-09T16:00:00-05:00",
+       "ranking": 0.21,
+       "all_day": false,
+       "num_attending": 0
+      }
+     }
+    ]
+   }
+  },
+  {
+   "event": {
+    "title": "Teaching the Civil War, Reconstruction, and Historical Memory at Bennett Place",
+    "localist_url": "https://events.dncr.nc.gov/event/teaching-the-civil-war-reconstruction-and-historical-memory-at-bennett-place",
+    "description_text": "Teaching the Civil War, Reconstruction, and Historical Memory at Bennett Place\n\nJanuary 21 | 5:00-7:00 PM | Bennett Place State Historic Site, Durham\n\nJoin the NC History Center on the Civil War, Emancipation, and Reconstruction and the NC Department of Natural and Cultural Resources (DNCR) for an engaging professional development experience at Bennett Place, one of North Carolina's most significant Civil War sites.\n\nAs part of a special traveling exhibition developed by the renowned Gilder Lehrman Institute of American History, educators will explore how the Civil War and Reconstruction continue to shape North Carolina's communities, identities, and public memory today. Through a guided site experience, primary source analysis, and discussion with historians, participants will gain fresh perspectives and practical classroom connections for teaching this pivotal era.\n\nParticipants will:\n\nExplore Bennett Place through a private guided tour, including discussion of how interpretation of the site has evolved over time.Examine the ways North Carolinians have remembered, debated, and interpreted the Civil War and Reconstruction across generations.Learn about the forthcoming NC History Center on the Civil War, Emancipation, and Reconstruction, a new statewide institution currently under development and scheduled to open in 2028 under DNCR.Receive a packet of adaptable primary sources spanning the 1830s through 1900 for immediate classroom use.Earn .2 CEUs with documentation provided.Additional Benefits:\n\nComplimentary pizza dinnerA $20 gift card for participants who complete two brief follow-up surveysSpace is limited to 25 secondary social studies educators, so early registration is encouraged.\n\nWhether you teach U.S. History, American History, Civics, or African American Studies, this session offers an opportunity to deepen content knowledge, engage with place-based history, and bring new resources and perspectives back to your students.\n\nRegistration is required using this form. Space is limited to 25 participants.",
+    "location_name": "Bennett Place State Historic Site",
+    "address": "4409 Bennett Memorial Rd., Durham , NC 27705",
+    "ticket_cost": "",
+    "free": false,
+    "photo_url": "https://localist-images.azureedge.net/photos/54796473969298/huge/1202c763325fd4b40e7d7ab707407f936990cc80.jpg",
+    "event_instances": [
+     {
+      "event_instance": {
+       "id": 54796457677233,
+       "event_id": 54796457676208,
+       "start": "2027-01-21T17:00:00-05:00",
+       "end": "2027-01-21T19:00:00-05:00",
+       "ranking": 0.38,
+       "all_day": false,
+       "num_attending": 1
+      }
+     }
+    ]
+   }
+  }
+ ]
+}
