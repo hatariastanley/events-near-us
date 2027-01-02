@@ -88,35 +88,6 @@
       ]
     },
     {
-      "id": "ncbg-schools-out-camp-winter-wonders-2027-01-19",
-      "title": "School's Out Camp: Winter Wonders at the Botanical Garden",
-      "date": "2027-01-19",
-      "start": "8:45 AM",
-      "end": "3:15 PM",
-      "venue": "North Carolina Botanical Garden",
-      "city": "Chapel Hill",
-      "cost": "",
-      "cost_condition": "Registration required",
-      "url": "https://ncbg.unc.edu/event/schools-out-camp-winter-wonders/",
-      "indoor": false,
-      "tags": [
-        "nature",
-        "camp",
-        "science",
-        "kids"
-      ],
-      "description": "A drop-off day camp for school-out days: campers learn the clever ways native plants and animals survive the cold, then head outside as nature detectives looking for signs of winter life. Led by the garden's youth education staff.",
-      "image": "",
-      "category": "nature",
-      "ages": "",
-      "why": "A hands-on outdoor camp that fills a school holiday, but it is drop-off, runs a full school day and needs advance registration.",
-      "verified_at": "2027-01-02",
-      "source_urls": [
-        "https://ncbg.unc.edu/calendar/",
-        "https://ncbg.unc.edu/event/schools-out-camp-winter-wonders/"
-      ]
-    },
-    {
       "id": "yates-mill-history-hike-2027-01-23",
       "title": "History Hike at Historic Yates Mill",
       "date": "2027-01-23",
@@ -170,35 +141,6 @@
       "verified_at": "2027-01-02",
       "source_urls": [
         "https://www.wake.gov/departments-government/parks-recreation-open-space/all-parks-trails/historic-oak-view-county-park/historic-oak-view-programs-events/historic-oak-view-public-programs"
-      ]
-    },
-    {
-      "id": "ncbg-schools-out-camp-amphibians-2027-02-12",
-      "title": "School's Out Camp: Awesome Amphibians at the Botanical Garden",
-      "date": "2027-02-12",
-      "start": "8:45 AM",
-      "end": "5:00 PM",
-      "venue": "North Carolina Botanical Garden",
-      "city": "Chapel Hill",
-      "cost": "",
-      "cost_condition": "Registration required",
-      "url": "https://ncbg.unc.edu/event/schools-out-camp-awesome-amphibians/",
-      "indoor": false,
-      "tags": [
-        "nature",
-        "camp",
-        "animals",
-        "kids"
-      ],
-      "description": "A drop-off day camp exploring frogs, toads and salamanders: campers hunt the garden for amphibians, learn their life cycles and survival tricks, and meet some amphibians up close.",
-      "image": "",
-      "category": "nature",
-      "ages": "",
-      "why": "A full-day amphibian camp that turns a teacher workday into a nature day, but it is drop-off, needs registration, and runs until 5 p.m.",
-      "verified_at": "2027-01-02",
-      "source_urls": [
-        "https://ncbg.unc.edu/calendar/",
-        "https://ncbg.unc.edu/event/schools-out-camp-awesome-amphibians/"
       ]
     },
     {

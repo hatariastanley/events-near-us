@@ -128,9 +128,11 @@ class CarryForwardTests(unittest.TestCase):
         def skipped_current():
             return [raw("fun4raleighkids", "2027-01-02", "Skipped current")]
 
-        feed = fetch_events.run_fetch(
-            {"raleighparent": fail, "wakegov": ok, "fun4raleighkids": skipped_current},
-            previous=prev, today=TODAY, days=90)
+        with mock.patch.dict(fetch_events.SKIPPED_SOURCES,
+                             {"fun4raleighkids": "test skipped"}, clear=False):
+            feed = fetch_events.run_fetch(
+                {"raleighparent": fail, "wakegov": ok, "fun4raleighkids": skipped_current},
+                previous=prev, today=TODAY, days=90)
         self.assertNotIn("fun4raleighkids", feed["carried_forward_sources"])
         self.assertTrue(all(e["source"] != "fun4raleighkids" for e in feed["raw_events"]))
         self.assertIn("raleighparent", feed["carried_forward_sources"])

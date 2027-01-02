@@ -131,7 +131,8 @@
    "fetched_at": "2027-01-02",
    "fields": {
     "description": "A mother. A daughter. 3 possible dads. And a trip down the aisle you'll never forget! Set on a Greek island paradise where the sun always shines, a tale of love, friendship, and identity is beautifully told through the timeless hits of ABBA. On the eve of her wedding, a daughter's quest to discover the father she's never known brings three men from her mother's past back to the island they last visited decades ago. For over 25 years, people all around the world have fallen in love with the characters, the story, and the music that make MAMMA MIA! the ultimate feel-good show.",
-    "image": "https://raleighparent.com/assets/images/events/13331_gallery_6b0187e16a6a7-medium.webp"
+    "image": "https://raleighparent.com/assets/images/events/13331_gallery_6b0187e16a6a7-medium.webp",
+    "official_url": "https://ticketmaster.evyy.net/c/7791718/264167/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fmamma-mia-touring-durham-north-carolina-01-02-2027%2Fevent%2F2D0064FCBEA2F993&utm_medium=affiliate"
    }
   },
   "https://raleighparent.com/event/north-carolina-central-eagles-mens-basketball-vs-coppin-state-eagles-mens-basketball-on-jan-9-2027/": {
@@ -304,7 +305,8 @@
    "fields": {
     "description": "Book Harvest will host its 16th annual Dream Big Book Drive and Community Celebration on Monday, January 18, 2026, from 12:00 to 3:00 PM at Boxyard RTP in Durham. Held each year in honor of Dr. Martin Luther King Jr., Dream Big is a free, family-friendly festival and giant book drive that brings together people from all walks of life to celebrate the joy of reading and the power of community. Throughout December and January, individuals, businesses, and community groups across the Triangle collect new and gently used children’s books for donation.",
     "image": "https://raleighparent.com/assets/images/events/13706_gallery_6b16dae1e58a7-medium.webp",
-    "ages": "5-11"
+    "ages": "5-11",
+    "official_url": "https://www.bookharvest.org/event-details-registration/dream-big-book-drive-2027"
    }
   },
   "https://marbleskidsmuseum.org/event/47932/": {
@@ -663,7 +665,8 @@
     "description": "The Triangle African American Theatre Preview 2027 is a special showcase celebrating the tenth anniversary of local African American theatrical talent. This collaborative event features the Triangle Friends of African American Arts and Raleigh Little Theatre to highlight upcoming productions scheduled for the 2027 season. Its primary purpose is to unite performing arts organizations and preview new plays and musicals coming to area stages. Attendees can expect an evening filled with dramatic readings, live musical performances, and staged scenes from future productions.",
     "image": "https://raleighparent.com/assets/images/events/13740_gallery_6b1942eedb2cb-medium.webp",
     "cost": "$28",
-    "ages": "18+"
+    "ages": "18+",
+    "official_url": "https://raleighlittletheatre.my.salesforce-sites.com/ticket/#/instances/a0Fjh0000007f1eEAA"
    }
   },
   "https://raleighparent.com/event/mlk-5k-walk-4-hope-on-jan-18-2027/": {
@@ -681,7 +684,8 @@
     "description": "Chamber Pops 2027 is a live concert featuring talented high school musicians from across Wake County performing contemporary rock and pop arrangements. The event takes place on January 23rd to showcase regional student talent while raising funds for local music education initiatives. Attendees will enjoy a diverse program highlighting iconic hits including Neil Diamond’s Sweet Caroline and other popular favorites. Students representing schools such as Enloe, Leesville, and Athens Drive have dedicated significant time to preparing these unique chamber adaptations of modern classics.",
     "image": "https://raleighparent.com/assets/images/events/13872_gallery_6b212c1952909-medium.webp",
     "cost": "$12",
-    "ages": "12+"
+    "ages": "12+",
+    "official_url": "https://www.etix.com/ticket/p/56893316/chamber-pops-music-festival-2027-raleigh-the-rialto"
    }
   },
   "https://www.martinmariettacenter.com/events/detail/cafas-2027-lunar-new-year-gala": {
@@ -705,7 +709,8 @@
    "fields": {
     "description": "Join us for the closing reception of Behind the Studio: A Pullen Community Exhibition. This event marks the final opportunity to experience a diverse collection of artwork created by the talented members, instructors, and staff of the Pullen Arts Center. The exhibition highlights the creative spirit and artistic dedication found within our community space. Attendees can view a wide range of works including pottery, painting, drawing, fiber arts, and printmaking.",
     "image": "https://raleighparent.com/assets/images/events/13569_gallery_6b0eb72f77434-medium.webp",
-    "cost": "Free"
+    "cost": "Free",
+    "official_url": "https://raleighnc.gov/arts/events/closing-reception-behind-studio-pullen-community-exhibition"
    }
   },
   "https://raleighparent.com/event/emancipation-day-trolley-oberlin-village-tour-on-jan-9-2027/": {
@@ -723,7 +728,8 @@
     "description": "Saint Andrews Presbyterian Church is unveiling an original five-panel sanctuary mural to launch its 50th Anniversary celebration. This event commemorates five decades of ministry and community service in Raleigh from 1977 to 2027 by showcasing a new piece of permanent art. The mural was created by Raleigh artist Clark Hipolito to complement the unique architecture of the church sanctuary. The five panels feature themes of baptism, communion, mission, fellowship, and the Triune God.",
     "image": "https://raleighparent.com/assets/images/events/14005_gallery_6b2a666039b0b-medium.webp",
     "cost": "Free",
-    "ages": "18+"
+    "ages": "18+",
+    "official_url": "https://sapc.com/events/"
    }
   },
   "https://downtowncarypark.com/things-to-do/calendar/w_glow-under-the-silver-moon-parade-our-town-2": {
@@ -852,6 +858,1874 @@
     "description": "Drop by the East Regional Library to pick up a card for winter reading and win a prize! Open to ages 0-12! Return your completed sheet to the East Regional Library when you...",
     "image": "https://d68g328n4ug0e.cloudfront.net/data/feat_img/963/14288/1757192094.png",
     "ages": "0-12"
+   }
+  },
+  "https://goduke.com/game-center/25804": {
+   "fetched_at": "2027-01-02",
+   "fields": {}
+  },
+  "https://events.raleigh.com/events/kids-running-speed-conditioning-in-holly-springs/holly-springs/2027-01-10": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "description": "Kids Running Speed & Conditioning in Holly Springs at Womble Park in Holly Springs · Select dates, Jan. 10, 2027 – Feb. 28, 2027. Ticketed event.",
+    "image": "https://events.raleigh.com/raleigh-events-share.jpg",
+    "ages": "8-14",
+    "official_url": "https://runsignup.com/Race/NC/HollySprings/Winter2027KidsSpeedConditioningSundaysHollySprings"
+   }
+  },
+  "https://gopack.com/game-center/25067": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "description": "vs on - Game Center - NC State University Athletics"
+   }
+  },
+  "https://gopack.com/sports/womens-gymnastics/schedule": {
+   "fetched_at": "2027-01-02",
+   "fields": {}
+  },
+  "https://www.lenovocenter.com/events/detail/pwhltakeover-2": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "image": "https://www.lenovocenter.com/assets/img/_1420x500-07874b3c5a.jpg"
+   }
+  },
+  "https://goduke.com/game-center/25815": {
+   "fetched_at": "2027-01-02",
+   "fields": {}
+  },
+  "https://www.nccourage.com/schedule": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "description": "The Place to BE! Don't miss out on the historic 10th season of the NC Courage!",
+    "image": "https://images.nccourage.com/image/private/t_ratio16_9-size50-c_pad/v1725966942/prd/assets/assets/fallback-image.png"
+   }
+  },
+  "https://gopack.com/game-center/24933": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "description": "vs on - Game Center - NC State University Athletics"
+   }
+  },
+  "https://gopack.com/game-center/24935": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "description": "vs on - Game Center - NC State University Athletics"
+   }
+  },
+  "https://gopack.com/game-center/25074": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "description": "vs on - Game Center - NC State University Athletics"
+   }
+  },
+  "https://goduke.com/game-center/25818": {
+   "fetched_at": "2027-01-02",
+   "fields": {}
+  },
+  "https://goduke.com/game-center/25785": {
+   "fetched_at": "2027-01-02",
+   "fields": {}
+  },
+  "https://gopack.com/game-center/25076": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "description": "vs on - Game Center - NC State University Athletics"
+   }
+  },
+  "https://gopack.com/game-center/25079": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "description": "vs on - Game Center - NC State University Athletics"
+   }
+  },
+  "https://www.wakeforestnc.gov/event/2027-easter-eggstravaganza": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "description": "Join us for an EGG-citing Easter Eggstravaganza on Saturday, March 20, at E. Carroll Joyner Park, 701 Harris Road. Complete details coming soon!"
+   }
+  },
+  "https://www.milb.com/durham/schedule/2027-03": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "image": "https://www.mlbstatic.com/team-logos/share/234.jpg?1798920867882"
+   }
+  },
+  "https://www.milb.com/wilson/schedule/2027-04": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "image": "https://www.mlbstatic.com/team-logos/share/249.jpg?1798920869256"
+   }
+  },
+  "https://moreheadplanetarium.org/calendar/carolina-skies-558/": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "end": "5:30 PM"
+   }
+  },
+  "https://events.raleigh.com/events/q-fitness-triangle-january-hike-at-umstead/cary/2027-01-02": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "description": "Q Fitness Triangle – January Hike at Umstead at William B. Umstead State Park, Loblolly Trailhead in Cary · Jan. 2, 2027.",
+    "image": "https://events.raleigh.com/raleigh-events-share.jpg",
+    "end": "12:00 PM",
+    "official_url": "https://www.meetup.com/q-fitness-triangle-run-hike-and-adventure-club/events/317715431/"
+   }
+  },
+  "https://rdunow.com/e/a-thrill-of-hope-all-church-advent-program-9-45am-2027-01-03-42ag": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "description": "Celebrate Epiphany with fellowship, pastries, fresh fruit, hot chocolate, and coffee.",
+    "image": "https://rdunow.com/og.png",
+    "end": "10:50 AM",
+    "official_url": "https://congregation.chapel.duke.edu/children"
+   }
+  },
+  "https://calendar.duke.edu/show?fq=id:CAL-8a002cbd-9fb2e569-01a0-399d9770-00000a24demobedework@mysite.edu_20270104T171500Z": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "description": "Duke University Libraries will be turning the pages of the Birds of America on the first Friday of every month! We welcome you to stop by and watch-what bird will be next? Birds of America is one of the greatest undertakings in the history of both art and ornithology. Almost 200 years after its publication, it remains a primary resource for scientists and scholars. This four-volume, double-elephant-folio edition on handmade paper measures three feet tall and two feet wide and comprises 435 hand-colored prints impressed from copperplate engravings.",
+    "image": "https://calendar.duke.edu/images/2027/20270108/78507c081506acce53d5113e6aaefbd0-CR-foreventpage_20260825035023PM.jpg"
+   }
+  },
+  "https://waverlycary.com/events/come-meet-baby-joeys-color-me-mine/?occurrence=2027-01-09": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "image": "https://waverlycary.com/app/uploads/2026/09/ColorMeMine-square.jpg"
+   }
+  },
+  "https://rdunow.com/e/giftedexperience-showcase-2027-2027-01-09-k5zz": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "description": "Youth performance showcase featuring dance, musical theater, song, and spoken word.",
+    "image": "https://rdunow.com/og.png",
+    "cost": "$20",
+    "end": "4:45 PM",
+    "official_url": "https://unitedarts.org/calendar/giftedexperience-showcase-2027/"
+   }
+  },
+  "https://www.eventbrite.com/e/toddler-pizza-cooking-class-tickets-2005594519196": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "description": "Little chefs will make and enjoy their own mini pizzas in a fun, hands-on in-person class!",
+    "image": "https://www.eventbrite.com/_next/image?url=https%3A%2F%2Fimg.evbuc.com%2Fhttps%253A%252F%252Fcdn.evbuc.com%252Fimages%252F1198865503%252F390428746201%252F1%252Foriginal.20261129-171355%3Fcrop%3Dfocalpoint%26fit%3Dcrop%26w%3D940%26auto%3Dformat%252Ccompress%26q%3D75%26sharp%3D10%26fp-x%3D0.5%26fp-y%3D0.5%26s%3D3bc8045c805b72059aa2729617b55cd8&w=940&q=75",
+    "ages": "2-5"
+   }
+  },
+  "https://xplorfest.com/nc/near/raleigh": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "description": "137 fairs, rodeos and festivals within 25 miles of Raleigh, North Carolina, month by month: Raleigh St. Patrick’s Day Parade and Festival, Morrisville Holi…"
+   }
+  },
+  "https://hayti.app.neoncrm.com/nx/portal/neonevents/events?path=%2Fportal%2Fevents%2F50478%2Fstorefront%2F230162": {
+   "fetched_at": "2027-01-02",
+   "fields": {}
+  },
+  "https://rdunow.com/e/children-s-author-event-let-s-explore-the-grocery-store-2027-01-09-1tkv": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "description": "Meet a children's book author in Cary for a reading and story-themed activity.",
+    "image": "https://rdunow.com/og.png",
+    "end": "11:30 AM",
+    "official_url": "https://luma.com/raleigh"
+   }
+  },
+  "https://apm.activecommunities.com/wakeparks/Activity_Search/9518": {
+   "fetched_at": "2027-01-02",
+   "fields": {}
+  },
+  "https://galleryc.net/exhibits/a-place-to-call-home-celebrating-250-years-of-the-american-home-2/": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "description": "As the United States marks its 250th anniversary, Gallery C is proud to present A Place To Call Home, an exhibition celebrating one of the most enduring symbols of American life: the home. From the earliest colonial dwellings to the diverse spaces we inhabit today, the American home has always been more than four walls […]"
+   }
+  },
+  "https://allevents.in/raleigh/nc-collectors-roadshow/80008534301468": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "description": "🎉 The NC Collector's Roadshow is rolling into Raleigh for an exciting weekend of collecting fun! Join us Saturday–Sunday, January 2–3, 2027, from 9 AM–4 PM both days at the NC State Fairgrounds, 1025 Blue Ridge Rd, Raleigh, NC 27607. Hunt for treasures, trade with fellow fans, and explore toys, sports",
+    "image": "https://cdn2.allevents.in/thumbs/thumb6b353f5ad3903.jpg",
+    "official_url": ""
+   }
+  },
+  "https://thecarytheater.com/event/the-cat-in-the-hat-4/the-cary/cary/": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "description": "Rated PG | 107 minutes | 2026 | Animation, Adventure, Comedy Meet the Cat in the Hat you don't know! In the wonderfully whimsical tradition of Dr. Seuss, The Cat in the Hat comes to the big screen in his animated theatrical feature film debut, an all-new, epic adventure with an edge, where mischief, magic and mayhem reign supreme. Doing what he does best, the Cat—voiced by Bill Hader—spreads joy to kids in his hilarious, signature and singularly irreverent way, transporting them and audiences on a fantastical journey through a world they've never seen before.",
+    "image": "https://thecarytheater.com/wp-content/uploads/2026/11/the-cat-in-the-hat.jpeg",
+    "cost": "Free"
+   }
+  },
+  "https://www.lenovocenter.com/events/detail/annaheim-ducks-vs-carolina-hurricanes": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "image": "https://www.lenovocenter.com/assets/img/Lenovo-Center-Canes-Game-Header-b5fe21a286.png"
+   }
+  },
+  "https://www.lenovocenter.com/events/detail/governors-cup-3": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "image": "https://www.lenovocenter.com/assets/img/1420x500-3-a47a701557.jpg",
+    "cost": "$8"
+   }
+  },
+  "https://www.wake.gov/departments-government/parks-recreation-open-space/all-parks-trails/historic-oak-view-county-park/historic-oak-view-programs-events/historic-oak-view-public-programs": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "description": "Historic Oak View County Park offers programs covering history, nature and recreational topics. Public programs are open for registration to the general public."
+   }
+  },
+  "https://www.martinmariettacenter.com/events/detail/the-little-mermaid": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "image": "https://www.martinmariettacenter.com/assets/img/808x514_Mermaid-1feaaa93ee.png"
+   }
+  },
+  "https://downtowncarypark.com/things-to-do/calendar/w_cary-farmers-market-127": {
+   "fetched_at": "2027-01-02",
+   "fields": {}
+  },
+  "https://rdunow.com/e/cow-cuddles-2027-01-02-f6tu": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "description": "Pet, brush, and feed gentle rescue cows, relax with slacklines, and enjoy open farmland.",
+    "image": "https://assets.simpleviewinc.com/simpleview/image/fetch/c_limit,h_1200,q_75,w_1200/https://res.cloudinary.com/chapelhill/image/upload/v1716503565/dam/accounts/882/rla16arnpfen712dj0bx",
+    "end": "4:00 PM",
+    "official_url": ""
+   }
+  },
+  "https://triangleland.org/event/family-friendly-social-hike": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "description": "Explore Williamson Nature Preserve with TLC! Join TLC Trail Guide Katie. F on this family-friendly social hike at Williamson Nature Preserve. Bring your curiosity, binoculars, hiking poles, and anything else […] \\n",
+    "image": "https://triangleland.org/wp-content/uploads/Feb22_YouBelongHereSign_Williamson-300x200.jpg",
+    "cost": "Free",
+    "end": "11:30 AM"
+   }
+  },
+  "https://triangleland.org/event/saturday-birding-at-brumley-8": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "description": "Come join us for our Saturday birding hike at our Brumley North Nature Preserve! Did you know that Brumley North is the #2 Hotspot for birding in the state? Our […] \\n",
+    "image": "https://triangleland.org/wp-content/uploads/Get-Wild-Birds-WP-1-e1602175320827-1.png",
+    "cost": "Free",
+    "end": "11:00 AM"
+   }
+  },
+  "https://rdunow.com/e/cow-cuddles-2027-01-03-b49v": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "description": "Pet, brush, and feed gentle rescue cows, relax with slacklines, and enjoy open farmland.",
+    "image": "https://assets.simpleviewinc.com/simpleview/image/fetch/c_limit,h_1200,q_75,w_1200/https://res.cloudinary.com/chapelhill/image/upload/v1716503565/dam/accounts/882/rla16arnpfen712dj0bx",
+    "end": "4:00 PM",
+    "official_url": ""
+   }
+  },
+  "https://thecarytheater.com/event/the-cat-in-the-hat-5/the-cary/cary/": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "description": "Rated PG | 107 minutes | 2026 | Animation, Adventure, Comedy Meet the Cat in the Hat you don't know! In the wonderfully whimsical tradition of Dr. Seuss, The Cat in the Hat comes to the big screen in his animated theatrical feature film debut, an all-new, epic adventure with an edge, where mischief, magic and mayhem reign supreme. Doing what he does best, the Cat—voiced by Bill Hader—spreads joy to kids in his hilarious, signature and singularly irreverent way, transporting them and audiences on a fantastical journey through a world they've never seen before.",
+    "image": "https://thecarytheater.com/wp-content/uploads/2026/11/the-cat-in-the-hat.jpeg",
+    "cost": "Free"
+   }
+  },
+  "https://triangleland.org/event/birding-with-wake-audubon-13": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "description": "Join TLC and Wake Audubon for this wonderful birding walk! Our wonderful partners at Wake Audubon have joined TLC to lead a hike on the second Friday of each month […] \\n",
+    "image": "https://triangleland.org/wp-content/uploads/Sam-Upchurch-Horton-Grove-2014-1.jpg",
+    "cost": "Free",
+    "end": "10:30 AM"
+   }
+  },
+  "https://triangleland.org/event/friday-under-the-stars-12": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "description": "Come join us for our astronomical series: Friday Under the Stars! Raleigh Astronomy Club will be hosting a monthly night sky viewing session at one of our private sites that […] \\n",
+    "image": "https://triangleland.org/wp-content/uploads/Moon-NASA.jpg",
+    "cost": "Free",
+    "end": "9:00 PM"
+   }
+  },
+  "https://durhamcountylibrary.libcal.com/event/18215972": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "description": "How tall of a structure can you build using spaghetti and marshmallows? Use your creativity and some engineering thinking to find out! Registration requested, but not required.",
+    "end": "5:00 PM"
+   }
+  },
+  "https://www.ticketsmarter.com/e/north-carolina-symphony-legends-of-the-60s-and-70s-tickets-raleigh-1-8-2027-meymandi-concert-hall-at-martin-marietta-center-for-the-performing-arts/3559708?utm_source=dmo&utm_medium=raleighmag&utm_campaign=northcarolinasymphonylegendsofthe60sand70s-3559708": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "description": "Buy North Carolina Symphony - Legends of the 60s and 70s Tickets on Fri, Jan 8, 2027 8:00 pm in Raleigh, NC at Meymandi Concert Hall At Martin Marietta Center for the Performing Arts.",
+    "image": "https://ticketsmarter.com/content/uploaded/concert-game-theatre-tickets-ticketsmarter.jpg"
+   }
+  },
+  "https://rdunow.com/e/club-kid-2027-01-09-o0iw": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "description": "Catch a film screening at the historic downtown theater.",
+    "image": "https://thecarytheater.com/wp-content/uploads/2026/12/club-kid.jpeg",
+    "official_url": "https://thecarytheater.com/event/club-kid-6/the-cary/cary/"
+   }
+  },
+  "https://durhamcountylibrary.libcal.com/event/17967519": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "description": "It's time for a new craft to celebrate the new year! Are you looking for a new hobby to start the new year off? Do you have gently used craft supplies that you're ready to pass...",
+    "end": "3:00 PM"
+   }
+  },
+  "https://rdunow.com/e/kids-glass-craft-hour-glass-fusing-and-mosaic-classes-2027-01-09-1rxq": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "description": "Kids and parents create glass fusing and mosaic art projects, complete with studio playtime.",
+    "image": "https://assets.simpleviewinc.com/simpleview/image/fetch/c_limit,h_1200,q_75,w_1200/https://res.cloudinary.com/chapelhill/image/upload/v1794596151/apex/account_images/file/99e671f7-0ab2-4746-9caa-622e3d013416-a-kids-glass-craft.png.png",
+    "end": "2:00 PM",
+    "official_url": "https://assets.simpleviewinc.com/simpleview/image/fetch/c_limit,w_1200,h_1200,q_auto,f_auto/https://res.cloudinary.com/chapelhill/image/upload/v1794596151/apex/account_images/file/99e671f7-0ab2-4746-9caa-622e3d013416-a-kids-glass-craft.png.png"
+   }
+  },
+  "https://rdunow.com/e/stay-and-play-2027-01-09-0cjq": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "description": "Drop in for an informal play and social session at Athens Drive Community Library.",
+    "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1200502360%2F3003482254182%2F1%2Foriginal.20261229-001320?auto=format%2Ccompress&amp;q=75&amp;sharp=10&amp;s=eaf4d591553cbe7e4b9da5bc2161c7df",
+    "end": "11:30 AM",
+    "official_url": "https://www.wake.gov/events/stay-and-play-50"
+   }
+  },
+  "https://triangleland.org/event/winter-tree-id-ramble-2": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "description": "Let\\'s take a slow walk-through Bluestem\\'s woodland habitat and learn to identify Piedmont tree species! Join TLC Trail Guide Margot Lester and Coker Arboretum Curator Geoffrey Neal to have a […] \\n",
+    "image": "https://triangleland.org/wp-content/uploads/Bluestem_byBoHowes-scaled-2-1024x771.jpg",
+    "cost": "Free",
+    "end": "3:00 PM"
+   }
+  },
+  "https://apm.activecommunities.com/wakeparks/Activity_Search/9543": {
+   "fetched_at": "2027-01-02",
+   "fields": {}
+  },
+  "https://rdunow.com/e/club-kid-2027-01-10-poha": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "description": "Catch a film screening at the historic downtown theater.",
+    "image": "https://thecarytheater.com/wp-content/uploads/2026/12/club-kid.jpeg",
+    "official_url": "https://thecarytheater.com/event/club-kid-2/the-cary/cary/"
+   }
+  },
+  "https://triangleland.org/event/explore-williamson-nature-preserve-2": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "description": "Join TLC Trail Guide Katie. F on this 8-mile hike through the hardwood and pine forests of Williamson Nature Preserve. Enjoy the winter landscape as you traverse the multi-use trail […] \\n",
+    "image": "https://triangleland.org/wp-content/uploads/August23_Sunrise-on-Walnut-Hill-Way_Williamson-2-1-300x232.jpg",
+    "cost": "Free",
+    "end": "11:00 AM"
+   }
+  },
+  "https://fun4raleighkids.com/calendar/eventdetail/197032/-/marbles-canes-skills-series": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "description": "Practice your hockey skills and check out hockey gear in Curiosity Square with the Canes"
+   }
+  },
+  "https://www.tickettailor.com/events/lowesfoods/2588469": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "description": "A hands-on culinary activity where children build edible dessert terrariums, combining creativity, learning, social interaction, and indepen",
+    "cost": "$15",
+    "end": "1:00 PM"
+   }
+  },
+  "https://www.tickettailor.com/events/lowesfoods/2588483": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "description": "A hands-on culinary activity where children build edible dessert terrariums, combining creativity, learning, social interaction, and indepen",
+    "image": "https://uploads.tickettailorassets.com/c_scale,w_1920/v1/production/userfiles/maeepqtjzizerrzyfnkz.png?_a=BAAAEvGY",
+    "cost": "$15",
+    "end": "1:00 PM"
+   }
+  },
+  "https://events.raleigh.com/events/lunar-lab-chinese-calligraphy/morrisville/2027-02-01": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "description": "Lunar Lab: Chinese Calligraphy at Parks, Recreation & Cultural Resources Administration Office in Morrisville · Feb. 1, 2027. Ticketed event.",
+    "image": "https://events.raleigh.com/raleigh-events-share.jpg",
+    "end": "8:00 PM",
+    "official_url": "https://www.morrisvillenc.gov/Events-directory/Lunar-Lab"
+   }
+  },
+  "https://apexnc.org/1929/Run-the-Peak": {
+   "fetched_at": "2027-01-02",
+   "fields": {}
+  },
+  "https://www.foodeesfest.com/event/raleigh-nc-2027": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "description": "Foodees Fest brings food trucks, tented food vendors, restaurants, artisans, and crafters together for a free-admission weekend of food, flavor, and community in Raleigh",
+    "image": "https://static.wixstatic.com/media/d42a4f_85dd83f1c2ce4cea82946f697001c596~mv2.webp/v1/fill/w_4080,h_2040,al_c/d42a4f_85dd83f1c2ce4cea82946f697001c596~mv2.webp",
+    "cost": "Free"
+   }
+  },
+  "https://www.ncagr.gov/divisions/ncstatefair/events": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "image": "https://files.nc.gov/agriculture/images/2024-04/Event%20Header_1.jpg?VersionId=4PihfHVSNKBxjfhrSjIejGNeqplBdNKo",
+    "cost": "$10"
+   }
+  },
+  "https://frc-events.firstinspires.org/2027/NCWAK": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "description": "Official event information and results for the FNC District Wake County Event #1"
+   }
+  },
+  "https://frc-events.firstinspires.org/2027/NCWK2": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "description": "Official event information and results for the FNC District Wake County Event #2"
+   }
+  },
+  "https://rdunow.com/e/dungeons-and-dragons-2027-01-09-u2kf": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "description": "Tweens and teens embark on fantasy tabletop quests at North Regional Library.",
+    "image": "https://rdunow.com/og.png",
+    "cost": "Free",
+    "end": "4:00 PM",
+    "official_url": "https://durhamcountylibrary.libcal.com/event/18318224"
+   }
+  },
+  "https://rdunow.com/e/grow-your-sewing-skills-2027-01-09-1r2r": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "description": "Tweens and teens who know basic sewing expand their skills in this hands-on workshop series.",
+    "image": "https://rdunow.com/og.png",
+    "cost": "Free",
+    "end": "12:00 PM",
+    "official_url": "https://durhamcountylibrary.libcal.com/event/18069323"
+   }
+  },
+  "https://www.dprplaymore.org/Calendar.aspx?EID=7064": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "image": "https://www.dprplaymore.org/Images/SocialMedia/IconModuleCalendar.png",
+    "end": "5:00 PM"
+   }
+  },
+  "https://rdunow.com/e/sew-with-us-community-care-2027-01-09-daih": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "description": "Tweens and teens sew handmade pillowcases, stuffies, and bags to donate back to community members in need.",
+    "image": "https://rdunow.com/og.png",
+    "cost": "Free",
+    "end": "2:15 PM",
+    "official_url": "https://durhamcountylibrary.libcal.com/event/18045904"
+   }
+  },
+  "https://www.naturalsciences.org/calendar/event/dueling-dinosaurs-sensory-friendly-mornings": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "description": "Explore the Dueling Dinosaurs exhibit (https://duelingdinosaurs.org/) with reduced noise effects and smaller crowds. Please bring any noise-reducing headphones and fidgets you may need! A limited number of Sensory Friendly Bags are available for checkout at the front desk, and a limited number of noise-reducing headphones are available to borrow at the exhibit.",
+    "ages": "All ages"
+   }
+  },
+  "https://ncbg.unc.edu/event/nature-tales-story-time/2026-12-11/1/": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "description": "Bring your little one for a morning or afternoon of stories, songs, and outdoor discovery! Nature Tales is a monthly family program for children ages 3-7 and a grown-up, where... Read More",
+    "image": "https://ncbg.unc.edu/wp-content/uploads/sites/963/2026/11/IMG_5861-scaled.jpg",
+    "cost": "Free",
+    "ages": "3-7",
+    "end": "11:00 AM"
+   }
+  },
+  "https://triangleland.org/event/get-wild-birding-bonanza": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "description": "Join TLC for a family-friendly birdwatching adventure! Winter is a great time to do some bird-watching in North Carolina, as many northern species escape the cold by migrating to our […] \\n",
+    "image": "https://triangleland.org/wp-content/uploads/Get-Wild-Birds-WP-1-e1602175320827-1.png",
+    "ages": "5+",
+    "end": "3:30 PM"
+   }
+  },
+  "https://www.havenhealthandbirth.com/event-details-registration/postpartum-body-class-2027-01-16-09-30": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "description": "This supportive postpartum workshop gives you the space to better understand and reconnect with your body after birth. You’ll learn gentle, practical tools to help ease common challenges, support your healing, and feel more confident as you navigate this important season of motherhood.",
+    "image": "https://static.wixstatic.com/media/bdff19_497ca0e041fe4ab8b043e9963c45bcd6~mv2.png/v1/fill/w_2250,h_1181,al_c/bdff19_497ca0e041fe4ab8b043e9963c45bcd6~mv2.png",
+    "cost": "Free",
+    "end": "12:00 PM"
+   }
+  },
+  "https://events.raleigh.com/events/jane-austen-s-sense-and-sensibility-bookbinding-workshop/apex/2027-01-10": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "description": "Jane Austen's Sense and Sensibility Bookbinding Workshop at Bear Hands Cozy Creative Crafts in Apex · Jan. 10, 2027. Ticketed event. $72",
+    "image": "https://events.raleigh.com/raleigh-events-share.jpg",
+    "end": "3:00 PM",
+    "official_url": ""
+   }
+  },
+  "https://www.ticketsmarter.com/e/north-carolina-symphony-a-midsummer-nights-dream-tickets-raleigh-1-15-2027-meymandi-concert-hall-at-martin-marietta-center-for-the-performing-arts/3555441?utm_source=dmo&utm_medium=raleighmag&utm_campaign=northcarolinasymphonyamidsummernightsdream-3555441": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "description": "Buy North Carolina Symphony - A Midsummer Nights Dream Tickets on Fri, Jan 15, 2027 8:00 pm in Raleigh, NC at Meymandi Concert Hall At Martin Marietta Center for the Performing Arts.",
+    "image": "https://ticketsmarter.com/content/uploaded/concert-game-theatre-tickets-ticketsmarter.jpg"
+   }
+  },
+  "https://allevents.in/raleigh/bubblies-a-scuba-awards-show/200031300647952": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "description": "We're excited to bring a Diventures tradition to our dive community and celebrate our very first Bubblies as part of the Diventures family! 🏆 The Bubblies is our annual celebration honoring the divers, dive professionals, and accomplishments that make our diving community so special. Whether you ea",
+    "image": "https://cdn-az.allevents.in/events9/banners/d51ed8c4dc210dee8976a4c8829104f21c1ac32fe98d597f074c657fb8137ca7-rimg-w1200-h675-dc083878-gmir?v=1798621494",
+    "cost": "$30",
+    "end": "9:00 PM",
+    "official_url": "https://gypsydivers.dive360.biz/trips/the_bubblies_raleigh_0"
+   }
+  },
+  "https://www.ticketsmarter.com/e/north-carolina-symphony-a-midsummer-nights-dream-tickets-raleigh-1-16-2027-meymandi-concert-hall-at-martin-marietta-center-for-the-performing-arts/3562821?utm_source=dmo&utm_medium=raleighmag&utm_campaign=northcarolinasymphonyamidsummernightsdream-3562821": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "description": "Buy North Carolina Symphony - A Midsummer Nights Dream Tickets on Sat, Jan 16, 2027 8:00 pm in Raleigh, NC at Meymandi Concert Hall At Martin Marietta Center for the Performing Arts.",
+    "image": "https://ticketsmarter.com/content/uploaded/concert-game-theatre-tickets-ticketsmarter.jpg"
+   }
+  },
+  "https://rdunow.com/e/sit-stay-read-with-d-oreo-2027-01-16-dzhz": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "description": "Elementary readers can build reading confidence by practicing aloud one-on-one with D'Oreo the therapy dog.",
+    "image": "https://rdunow.com/og.png",
+    "cost": "Free",
+    "end": "3:45 PM",
+    "official_url": "https://www.chapelhillpubliclibrary.org/event/sit-stay-read-doreo-40501"
+   }
+  },
+  "https://www.wake.gov/departments-government/parks-recreation-open-space/all-parks-trails/historic-yates-mill-county-park/historic-yates-mill-programs-events/historic-yates-mill-public-programs": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "description": "Historic Yates Mill County Park offers programs covering history, nature, agricultural and recreational topics. Public programs are open for registration to the general public."
+   }
+  },
+  "https://www.carrboronc.gov/calendar.aspx?EID=9769": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "image": "https://www.carrboronc.gov/Images/SocialMedia/IconModuleCalendar.png",
+    "cost": "$3",
+    "end": "11:30 AM"
+   }
+  },
+  "https://iar.to/TheEpicStory": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "description": "Join the 6th annual Ramadan Lights bazaar and lighting celebration on Saturday, January 30, 2027, from 1 to 6:30 PM at 808 Atwater Street, Raleigh. Free admission.",
+    "cost": "Free",
+    "end": "6:30 PM"
+   }
+  },
+  "https://www.visitraleigh.com/event/glow-light-installations-%2b-lantern-parade/112616/": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "description": "GLOW is an annual temporary outdoor display of technology and light installations on view in Downtown Cary, January - March. These pop-up installations illuminate the darkest part of winter, surprising and delighting viewers when the artworks are discovered. GLOW will create a dynamic sense of place that adds energy to the street environment, creating memories and moments of celebration for all who encounter each work of art.",
+    "image": "https://assets.simpleviewinc.com/sv-raleigh/image/fetch/c_limit,h_1200,q_75,w_1200/https://assets.simpleviewinc.com/simpleview/image/upload/crm/raleigh/Screenshot-2026-11-15-at-9.58.33-AM_BD3A1F40-B74A-66E5-41E2E80588EA244B_bd3d192c-d7f0-40b6-9a2d9a28e50abfae.png",
+    "cost": "Free",
+    "official_url": "https://www.caryjaycees.org/parade"
+   }
+  },
+  "https://ncbg.unc.edu/event/winter-backyard-birds-family-workshop/": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "description": "Join us for a fun and family-friendly adventure into the world of winter birds! From the vibrant yellow-bellied sapsucker to the cheerful Carolina chickadee, you’ll learn how to identify common... Read More",
+    "image": "https://ncbg.unc.edu/wp-content/uploads/sites/963/2026/12/IMG_3747-scaled-e1796920807298.jpg",
+    "cost": "$10 – $12",
+    "end": "11:30 AM"
+   }
+  },
+  "https://shows.tica.org/index.php?option=com_toes&view=show&layout=short&id=2728": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "end": "4:30 PM"
+   }
+  },
+  "https://ncbg.unc.edu/event/nature-tales-story-time/2027-02-26/1/": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "description": "Bring your little one for a morning or afternoon of stories, songs, and outdoor discovery! Nature Tales is a monthly family program for children ages 3-7 and a grown-up, where... Read More",
+    "image": "https://ncbg.unc.edu/wp-content/uploads/sites/963/2026/11/IMG_5861-scaled.jpg",
+    "cost": "Free",
+    "ages": "3-7",
+    "end": "11:00 AM"
+   }
+  },
+  "https://www.triangletrain.com/schedule/": {
+   "fetched_at": "2027-01-02",
+   "fields": {}
+  },
+  "https://humsub.org/event/holi-2027": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "description": "Holi 2027. Salem Middle School, 6150 Old Jenks Rd, Apex, NC 27523. Mar 20, 2027. Join us for this exciting Hum Sub event.",
+    "image": "https://humsub.org/api/og?title=Holi+2027&date=Mar+20%2C+2027&location=Salem+Middle+School%2C+6150+Old+Jenks+Rd%2C+Apex%2C+NC+27523"
+   }
+  },
+  "https://raleighparent.com/event/purple-schoolbus-live-at-kings-on-jan-2-2027/": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "description": "Purple Schoolbus performs live at Kings to showcase their signature southern fried jam band sound. This concert features the band presenting music from their decades of performance history, including selections from their recently released 2026 project titled Movin On. The ensemble features Scott Scala on drums, Bernie Taylor on bass and vocals, Mark Harris on saxophones, and Kevin Sledge on guitar and vocals. Attendees can expect a high energy performance defined by original songwriting, improvisation, and dynamic grooves.",
+    "image": "https://raleighparent.com/assets/images/events/13417_gallery_6b057c5a6d847-medium.webp",
+    "cost": "$12",
+    "official_url": "https://www.etix.com/ticket/p/98038309/purple-schoolbus-live-at-kings-raleigh-kings"
+   }
+  },
+  "https://www.visitraleigh.com/event/community-stories%3a-sustaining-north-carolina-black-heritage/108713/": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "description": "Community Stories: Sustaining North Carolina Black Heritage presents a series of vignettes exploring spaces of dignity, belonging, safety, and imagination within Black communities across North Carolina. Featuring historical photographs, contemporary images, artworks from the Gregg Museum of Art & Design collection including a handmade guitar by Freeman Vines, and ephemera from community partners, the exhibition reflects on place, memory, creativity, and spiritual resilience across generations.",
+    "image": "https://assets.simpleviewinc.com/sv-raleigh/image/fetch/c_limit,h_1200,q_75,w_1200/https://assets.simpleviewinc.com/simpleview/image/upload/crm/raleigh/use-for-exhibition-web-banner--2048x1276_08BB46A2-DA66-2072-B835CCA7A3D09FC3_08c57c37-c46a-18ea-bca60a5301864745.png",
+    "cost": "Free",
+    "official_url": "https://gregg.arts.ncsu.edu/exhibitions/community-stories-sustaining-north-carolinas-black-heritage/"
+   }
+  },
+  "https://www.visitraleigh.com/event/crafting-sanctuaries%3a-black-spaces-of-the-great-depression-south/108717/": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "description": "Crafting Sanctuaries: Black Spaces of the Great Depression South expands the popular visual memory of the Great Depression by highlighting rarely seen Farm Security Administration (FSA) images of rural Black Southerners and their spatial worlds. Spanning the work of seven FSA photographers and six Southern states, the photographs in this exhibition reveal how Depression-era Black Southerners shaped their domestic and communal spaces into sanctuaries—sites of expression, comfort, and refuge—during a period of unprecedented economic turmoil and racial violence in the country.",
+    "image": "https://assets.simpleviewinc.com/sv-raleigh/image/fetch/c_limit,h_1200,q_75,w_1200/https://assets.simpleviewinc.com/simpleview/image/upload/crm/raleigh/CS_26_Rothstein_Full-2048x1483_09093E33-BEE6-FBCC-7A712DF019877137_090ea8a1-9414-6f14-47398b2a32005dc4.jpg",
+    "cost": "Free",
+    "official_url": "https://gregg.arts.ncsu.edu/exhibitions/crafting-sanctuaries-black-spaces-of-the-great-depression-south/"
+   }
+  },
+  "https://allevents.in/raleigh/farm-club-new-year-celebration/100002007935955495": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "description": "Club for kids to experience farm life while making friends who love animals, farms, nature, kindness, and being outdoors.",
+    "image": "https://cdn-az.allevents.in/events3/banners/054a6d164debd1bf6c240a98cfc1600dac89592ec0e7ca3cd82a14989aa272b8-rimg-w1200-h1600-dc080808-gmir.jpg?v=1798339626",
+    "cost": "Free",
+    "ages": "5+",
+    "official_url": ""
+   }
+  },
+  "https://www.boothamphitheatre.com/nc-chinese-lantern-festival/": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "image": "https://www.boothamphitheatre.com/wp-content/uploads/2026/11/600x600-CLF-Dragon-.png"
+   }
+  },
+  "https://rdunow.com/e/sawdust-sidekids-birdhouse-2027-01-02-b3y8": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "description": "Youth woodworking session to build a wooden birdhouse at Rockler Woodworking in Cary.",
+    "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1190075581%2F166473302630%2F1%2Foriginal.20260801-003608?crop=focalpoint&fit=crop&w=940&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=74abe4b22a3c859e28a3b8d611b604fa",
+    "cost": "$160.88",
+    "end": "7:30 PM",
+    "official_url": ""
+   }
+  },
+  "https://www.boothamphitheatre.com/events-tickets/events/chinese-lantern-festival": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "image": "https://www.boothamphitheatre.com/wp-content/uploads/2026/11/600x600-CLF-Dragon-.png"
+   }
+  },
+  "https://www.wake.gov/events/baby-playdate-65": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "description": "Join us for a Baby Playdate for children from birth to crawling and their caregivers. Little ones can experience a range of textures and sensations while exploring stations and meeting other families. No registration is required.",
+    "image": "https://s3.us-west-1.amazonaws.com/wakegov.com.if-us-west-1/s3fs-public/images/2026-12/event_calendar_image_0.png"
+   }
+  },
+  "https://rdunow.com/e/incredible-science-at-n-c-museum-of-natural-sciences-2027-01-08-ixiu": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "description": "Live, engaging science experiments and demonstrations on physics, chemistry, and biology in Raleigh.",
+    "image": "https://assets.simpleviewinc.com/sv-raleigh/image/fetch/c_limit,h_1200,q_75,w_1200/https://assets.simpleviewinc.com/simpleview/image/upload/crm/raleigh/p1_DAC8AB66-9CC0-BD63-AF17D6A05D3328D8_dad1d580-faa6-af7e-2788ea6493266bf1.png",
+    "cost": "$7",
+    "official_url": ""
+   }
+  },
+  "https://rdunow.com/e/robotics-drop-in-program-lead-by-roboknights-2027-01-08-yguo": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "description": "Explore robotics hands-on, test-drive a real robot, and meet the Roboknights team.",
+    "image": "https://d68g328n4ug0e.cloudfront.net/misc/963/events/14288/2026_12_29_12_38_44.png",
+    "cost": "Free",
+    "end": "5:30 PM",
+    "official_url": "https://durhamcountylibrary.libcal.com/event/18066663"
+   }
+  },
+  "https://rdunow.com/e/incredible-science-at-n-c-museum-of-natural-sciences-2027-01-09-dclr": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "description": "Live, engaging science experiments and demonstrations on physics, chemistry, and biology in Raleigh.",
+    "image": "https://assets.simpleviewinc.com/sv-raleigh/image/fetch/c_limit,h_1200,q_75,w_1200/https://assets.simpleviewinc.com/simpleview/image/upload/crm/raleigh/p1_DAC8AB66-9CC0-BD63-AF17D6A05D3328D8_dad1d580-faa6-af7e-2788ea6493266bf1.png",
+    "cost": "$7",
+    "official_url": ""
+   }
+  },
+  "https://www.unitedskates.com/raleigh/event/indoor-snowball-fight-skate/": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "description": "Indoor Snowball Fight & Skate at United Skates Raleigh – Saturday, January 9, 2027 · 1:00–3:30 PM. $14 online / $16 at the door. \\n",
+    "image": "https://www.unitedskates.com/raleigh/wp-content/uploads/sites/22/2026/12/rink58-snowball-0109.png",
+    "cost": "$14",
+    "end": "3:30 PM"
+   }
+  },
+  "https://durhamcountylibrary.libcal.com/event/18178285": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "description": "When you only have one life, that's what makes it special. - Kitty Softpaws (Puss In Boots: The Last Wish, 2022) In 2004, we were introduced to a legend. In 2011, he got his...",
+    "image": "https://d68g328n4ug0e.cloudfront.net/misc/963/events/14288/2026_12_07_16_47_55.jpg",
+    "end": "4:00 PM"
+   }
+  },
+  "https://durhamcountylibrary.libcal.com/event/18036108": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "description": "Students will create games, animations, and interactive projects while learning important programming concepts. Program is intended for ages 8-15.",
+    "image": "https://d68g328n4ug0e.cloudfront.net/misc/963/events/14288/2026_07_28_13_20_53.jpg",
+    "ages": "8-15",
+    "end": "4:00 PM"
+   }
+  },
+  "https://www.wake.gov/events/sensory-saturday-stories-playtime-5": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "description": "Come for the Stories, stay for the Play! Join us for an interactive sensory program designed for families with children on the autism spectrum, as well as those with sensory processing needs. This program is geared towards children ages 3-5 years old, but children of all ages are welcome.",
+    "image": "https://s3.us-west-1.amazonaws.com/wakegov.com.if-us-west-1/s3fs-public/images/2026-05/sensory.png",
+    "ages": "3-5"
+   }
+  },
+  "https://rdunow.com/e/slime-lab-build-your-own-slime-creation-2027-01-09-6wls": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "description": "Kids mix, stretch, and build their own custom slime creations in this hands-on lab.",
+    "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1194934337%2F3012905238556%2F1%2Foriginal.20261002-192709?crop=focalpoint&fit=crop&w=940&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.488&fp-y=0.069&s=0ada9ee7e5d5784b6f16d7ce9b664d6a",
+    "cost": "$28.52",
+    "end": "12:30 PM",
+    "official_url": ""
+   }
+  },
+  "https://rdunow.com/e/youth-art-series-spring-2027-01-09-gnyn": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "description": "Elementary schoolers explore mixed media, painting, and fiber crafts in a creative studio session.",
+    "image": "https://assets.simpleviewinc.com/sv-raleigh/image/fetch/c_limit,h_1200,q_75,w_1200/https://assets.simpleviewinc.com/simpleview/image/upload/crm/raleigh/Screenshot-2026-12-13-at-10.44.20-AM_60C5D9F6-EED8-79AE-0083443656E6F730_60c6e683-c095-7302-583c0d22b68d580a.png",
+    "cost": "$9",
+    "end": "11:45 AM",
+    "official_url": ""
+   }
+  },
+  "https://www.lifeandscience.org/explore/biotech-blast/": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "description": "January 10, daytime and special evening time as well! Included with admission Explore how biotechnology impacts our everyday lives",
+    "image": "https://www.lifeandscience.org/wp-content/uploads/2021/12/25_Biotech-Blast_900x600.png",
+    "ages": "65+"
+   }
+  },
+  "https://rdunow.com/e/sunday-steam-2027-01-10-dy9c": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "description": "Hands-on science, engineering, and art activities for curious kids at the library.",
+    "image": "https://www.chapelhillpubliclibrary.org/sites/default/files/2025-02/Screen%20Shot%202025-02-28%20at%2010.24.42%20AM.png",
+    "cost": "Free",
+    "end": "3:45 PM",
+    "official_url": "https://www.chapelhillpubliclibrary.org/event/sunday-steam-35904"
+   }
+  },
+  "https://durhamcountylibrary.libcal.com/event/17568604": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "description": "Design and build a working drum that you can use to explore how music and sound are created. All supplies provided. Registration required. Registration opens January 1.",
+    "image": "https://d68g328n4ug0e.cloudfront.net/misc/963/events/14288/2026_09_03_15_49_24.png",
+    "end": "5:00 PM"
+   }
+  },
+  "https://rdunow.com/e/infinity-cubes-3-5th-steam-lab-2027-01-16-ysic": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "description": "Kids in grades 3-5 build their own geometric infinity cubes in a weekend STEAM workshop.",
+    "image": "https://s3.us-west-1.amazonaws.com/wakegov.com.if-us-west-1/s3fs-public/images/2026-08/steam-lab-event-image2_0.jpg",
+    "cost": "Free",
+    "end": "3:30 PM",
+    "official_url": "https://www.wake.gov/events/infinity-cubes-3-5th-steam-lab"
+   }
+  },
+  "https://www.wake.gov/events/steam-lab-3rd-5th-graders-rocks-and-geology": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "description": "Explore science, technology, engineering, arts, and math through hands-on activities and themed programs for 3rd–5th graders. Space and supplies are limited and reserved for children in 3rd-5th grade on a first-come, first-served basis.",
+    "image": "https://s3.us-west-1.amazonaws.com/wakegov.com.if-us-west-1/s3fs-public/images/2026-08/steam-lab-event-image2_0.jpg"
+   }
+  },
+  "https://rdunow.com/e/steam-lab-for-3rd-5th-graders-rocks-and-geology-2027-01-16-8um3": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "description": "Hands-on geology and rock science activities designed especially for 3rd through 5th graders.",
+    "image": "https://s3.us-west-1.amazonaws.com/wakegov.com.if-us-west-1/s3fs-public/images/2026-08/steam-lab-event-image2_0.jpg",
+    "cost": "Free",
+    "end": "3:30 PM",
+    "official_url": "https://www.wake.gov/events/steam-lab-3rd-5th-graders-rocks-and-geology"
+   }
+  },
+  "https://www.wake.gov/events/three-little-pigs-3rd-5th-steam-lab": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "description": "3rd-5th graders explore science, technology, engineering, arts and math through hands-on activities.",
+    "image": "https://s3.us-west-1.amazonaws.com/wakegov.com.if-us-west-1/s3fs-public/images/2026-08/steam-lab-event-image2_0.jpg"
+   }
+  },
+  "https://rdunow.com/e/youth-crochet-level-1-intro-to-crochet-2027-01-16-dwge": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "description": "Young beginners learn the fundamentals of crochet and stitch their own coaster over two guided sessions.",
+    "image": "https://assets.simpleviewinc.com/sv-raleigh/image/fetch/c_limit,h_1200,q_75,w_1200/https://assets.simpleviewinc.com/simpleview/image/upload/crm/raleigh/Screenshot-2026-10-23-at-3.25.01-PM_264E64B9-DBE0-4F14-94C2EC04972980F5_264f56b3-cd66-5c3c-bd4feed18d4b30a5.png",
+    "cost": "$7",
+    "end": "11:45 AM",
+    "official_url": ""
+   }
+  },
+  "https://www.wake.gov/events/3rd-5th-steam-lab-building-bridges": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "description": "3rd-5th graders explore science, technology, engineering, arts and math through hands-on activities; this month - Building Bridges!",
+    "image": "https://s3.us-west-1.amazonaws.com/wakegov.com.if-us-west-1/s3fs-public/images/2026-08/steam-lab-event-image2_0.jpg"
+   }
+  },
+  "https://allevents.in/raleigh/rdu-dolls-raleigh-game-show/100002008184677429": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "description": "RDU Dolls bring trivia, Family Feud-style face-offs, puzzles, and game-show challenges to Raleigh Game Show.",
+    "image": "https://cdn-az.allevents.in/events7/banners/4ffafb9068fa5df6b180e6d90c550a30fdf52a591215e7238f76af739dd1ea70-rimg-w1170-h1408-dc080808-gmir.jpg?v=1798617847",
+    "cost": "$48.26",
+    "ages": "45-59",
+    "end": "4:30 PM",
+    "official_url": ""
+   }
+  },
+  "https://rdunow.com/e/youth-crochet-level-1-intro-to-crochet-2027-01-17-8xp3": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "description": "Young beginners learn the fundamentals of crochet and stitch their own coaster over two guided sessions.",
+    "image": "https://assets.simpleviewinc.com/sv-raleigh/image/fetch/c_limit,h_1200,q_75,w_1200/https://assets.simpleviewinc.com/simpleview/image/upload/crm/raleigh/Screenshot-2026-10-23-at-3.25.01-PM_264E64B9-DBE0-4F14-94C2EC04972980F5_264f56b3-cd66-5c3c-bd4feed18d4b30a5.png",
+    "cost": "$7",
+    "end": "11:45 AM",
+    "official_url": ""
+   }
+  },
+  "https://krispykremechallenge.com/registration-info": {
+   "fetched_at": "2027-01-02",
+   "fields": {}
+  },
+  "https://www.lifeandscience.org/explore/heartthrob/": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "description": "Included with admission Celebrate the organ that makes us tick: the heart!",
+    "image": "https://www.lifeandscience.org/wp-content/uploads/2022/02/26_HeartThrob_900x600.png",
+    "ages": "65+"
+   }
+  },
+  "https://carolinaperformingarts.org/all-together-now-2027/": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "description": "A new multi-day arts festival from Carolina Performing Arts, February 19–21, 2027 — performances, conversations, and free experiences in Chapel Hill.",
+    "image": "https://carolinaperformingarts.org/wp-content/uploads/2026/08/AdobeStock_455873122-scaled.jpeg"
+   }
+  },
+  "https://cvm.ncsu.edu/outreach/open-house/": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "description": "We look forward to celebrating our annual Open House on March 23 from 9 a.m. to 3 p.m.",
+    "image": "https://cvm.ncsu.edu/wp-content/uploads/sites/444/2025/02/24025-open-house-2024-16x9-051-1.jpg"
+   }
+  },
+  "https://www.carrboronc.gov/calendar.aspx?EID=9718": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "image": "https://www.carrboronc.gov/ImageRepository/Document?documentID=16971",
+    "cost": "$5",
+    "ages": "5-15",
+    "end": "11:00 AM"
+   }
+  },
+  "https://www.lenovocenter.com/events/detail/wtr-ral27": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "image": "https://www.lenovocenter.com/assets/img/1400-x-500-940c531c96.jpg"
+   }
+  },
+  "https://www.dpacnc.com/events/detail/wicked-2027": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "image": "https://www.dpacnc.com/assets/img/Wicked780x4002-54f0c91976.jpg"
+   }
+  },
+  "https://www.starrlightmead.com/events-calendar/a-visit-with-friends-claws-dec26": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "description": "CLAWS is bringing its group of winged friends to the meadery for a visit! See owls, hawks, and Grip the Raven up close and personal and learn more about the efforts of this great non-profit! Bring the kids!",
+    "image": "https://static1.squarespace.com/static/57f804b715d5dbb87f678b2b/57feed833e00bec47b63bbbf/6b1c71cdcc5ebc0b6782e54d/1797026284149/CLAWS.png?format=1500w"
+   }
+  },
+  "https://raleighmomclub.com/events/meet-the-artists-jan-29": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "description": "Meet the Artists: Sterling Stevens and Wendy Spears — event hosted by the Town of Cary. Visit carync.gov for details.",
+    "image": "https://raleighmomclub.com/events/meet-the-artists-jan-29/opengraph-image?36853c3bea97ecd4",
+    "official_url": "https://www.carync.gov/Home/Components/Calendar/Event/27551/1636"
+   }
+  },
+  "https://join.ctf.org/event/2027-cupids-undie-run-raleigh-durham/e763150": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "image": "https://assets.classy.org/28333153/1f4dc63e-ee1d-11ef-8c44-0affc5a2236b.png",
+    "cost": "$25"
+   }
+  },
+  "https://raleighmomclub.com/events/golden-a-k-pop-party": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "description": "Golden: A K-Pop Party at the Ritz",
+    "image": "https://raleighmomclub.com/events/golden-a-k-pop-party/opengraph-image?36853c3bea97ecd4",
+    "cost": "$17",
+    "official_url": ""
+   }
+  },
+  "https://events.raleigh.com/events/saturday-youth-tennis-february/fuquay-varina/2027-02-13": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "description": "Saturday Youth Tennis (February) at Action Park Tennis Courts in Fuquay-Varina · Select dates, Feb. 13, 2027 – Mar. 20, 2027. Ticketed event.",
+    "image": "https://events.raleigh.com/raleigh-events-share.jpg",
+    "cost": "$80",
+    "ages": "6-12",
+    "official_url": "https://www.fuquay-varina.org/DocumentCenter/View/17941/2027-January---April-Brochure-#:~:text=FIT0015"
+   }
+  },
+  "https://raleighmomclub.com/events/crochet-level-2-feb-28": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "description": "This Round Coaster class teaches techniques of crochet which can be used for projects like amigurumi, rugs, and blankets. In this class, you will learn the Magic Ring technique/crocheting in the round using the stitches you have learned in our Crochet Level 1: Square Coaster class: chain, single cro",
+    "image": "https://raleighmomclub.com/events/crochet-level-2-feb-28/opengraph-image?36853c3bea97ecd4",
+    "cost": "$46",
+    "official_url": ""
+   }
+  },
+  "https://fun4raleighkids.com/calendar/eventdetail/193170/-/artspace-s-first-friday": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "description": "Swing by Artspace each month to view new exhibitions, enjoy a hands-on art activity, and shop with our 30+ studio artists First Friday is celebrated on the first Friday of each month throughout",
+    "cost": "Free",
+    "official_url": "https://artspacenc.org/calendar/"
+   }
+  },
+  "https://anc.apm.activecommunities.com/wakeparks/activity/search/detail/9509?onlineSiteId=0&locale=en-US&from_original_cui=true": {
+   "fetched_at": "2027-01-02",
+   "fields": {}
+  },
+  "https://events.raleigh.com/events/winter-bulb-forcing-workshop/pittsboro/2027-01-24": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "description": "Winter Bulb Forcing Workshop at Buck Naked Farm in Pittsboro · Jan. 24, 2027. Ticketed event. Check the farm’s workshop schedule for ticket releases and directions.",
+    "image": "https://events.raleigh.com/raleigh-events-share.jpg",
+    "end": "3:00 PM",
+    "official_url": "https://www.bucknakedfarmnc.com/workshops"
+   }
+  },
+  "https://rdunow.com/e/our-common-home-celebrating-our-beautiful-planet-earth-2027-01-31-evor": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "description": "An interactive orchestral adventure with storytelling and music from E. T., Narnia, and The Planets.",
+    "image": "https://rdunow.com/og.png",
+    "end": "5:00 PM",
+    "official_url": "https://www.dmomusic.org/our-common-home-jan2027/"
+   }
+  },
+  "https://rdunow.com/e/addressing-global-youth-mental-health-inequities-community-engaged-app-2027-02-12-a52i": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "description": "Campus talk on community-engaged research and policy addressing youth mental health inequities.",
+    "image": "https://rdunow.com/og.png",
+    "end": "12:30 PM",
+    "official_url": "https://calendar.duke.edu/show?fq=id:CAL-8a006058-a1c5b0c6-01a2-4281e4f4-00007863demobedework@mysite.edu"
+   }
+  },
+  "https://raleighmomclub.com/events/still-into-you-valentines-mini-market": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "description": "Fall in love like it's 2005. We're throwing a pop-punk Valentine's market packed with alternative makers! Come shop unique gifts and handmade goods, indulge in sweet treats, and enjoy plenty of other goodies from some seriously cool small businesses! Our 10+ talented local creators have so much to o",
+    "image": "https://raleighmomclub.com/events/still-into-you-valentines-mini-market/opengraph-image?36853c3bea97ecd4",
+    "cost": "Free",
+    "end": "3:00 PM",
+    "official_url": ""
+   }
+  },
+  "https://www.resourceroom.com/programs/camps#:~:text=Feb%2022%20%E2%80%93%20Feb%2026%20%E2%80%94%20book%20a%20camp%20week": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "description": "Full weeks and single days for grades K-6, on every Wake County track. Hands-on science, LEGO robotics, coding, nature and creative building.",
+    "image": "https://www.resourceroom.com/images/program-camps.jpg"
+   }
+  },
+  "https://raleighmomclub.com/events/crochet-level-1-feb-28": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "description": "Join Craft Habit's Amy Stagner for this two-part beginner crochet series in our new project based format. You do not have to take both square and round coaster classes but we recommend you do for a more balanced and in depth learning experience! These classes are a great starting place for our more",
+    "image": "https://raleighmomclub.com/events/crochet-level-1-feb-28/opengraph-image?36853c3bea97ecd4",
+    "cost": "$46",
+    "ages": "12+",
+    "end": "12:15 PM",
+    "official_url": ""
+   }
+  },
+  "https://durhamcountylibrary.libcal.com/event/17996221": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "description": "Join us for Bilingual Storytime at the Bragtown Branch Library! This engaging and interactive program is perfect for children and families looking to enjoy stories, songs, and...",
+    "end": "11:00 AM"
+   }
+  },
+  "https://www.resourceroom.com/programs/camps#:~:text=Mar%201%20%E2%80%93%20Mar%205%20%E2%80%94%20book%20a%20camp%20week": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "description": "Full weeks and single days for grades K-6, on every Wake County track. Hands-on science, LEGO robotics, coding, nature and creative building.",
+    "image": "https://www.resourceroom.com/images/program-camps.jpg"
+   }
+  },
+  "https://rdunow.com/e/the-magic-of-annarose-2027-03-06-wcal": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "description": "Illusionist and magician Anna Rose takes the Clayton stage for an evening of live magic.",
+    "image": "https://rdunow.com/og.png",
+    "end": "11:59 PM",
+    "official_url": "https://www.townofclaytonnc.org/calendar.aspx?EID=3184"
+   }
+  },
+  "https://www.resourceroom.com/programs/camps#:~:text=Mar%208%20%E2%80%93%20Mar%2012%20%E2%80%94%20book%20a%20camp%20week": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "description": "Full weeks and single days for grades K-6, on every Wake County track. Hands-on science, LEGO robotics, coding, nature and creative building.",
+    "image": "https://www.resourceroom.com/images/program-camps.jpg"
+   }
+  },
+  "https://www.resourceroom.com/programs/camps#:~:text=Mar%2015%20%E2%80%93%20Mar%2019%20%E2%80%94%20book%20a%20camp%20week": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "description": "Full weeks and single days for grades K-6, on every Wake County track. Hands-on science, LEGO robotics, coding, nature and creative building.",
+    "image": "https://www.resourceroom.com/images/program-camps.jpg"
+   }
+  },
+  "https://rdunow.com/e/2027-easter-eggstravaganza-2027-03-20-qmwa": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "description": "Wake Forest's annual community Easter egg hunt and seasonal celebration.",
+    "image": "https://rdunow.com/og.png",
+    "end": "1:00 PM"
+   }
+  },
+  "https://anc.apm.activecommunities.com/wakeparks/activity/search/detail/9508?onlineSiteId=0&locale=en-US&from_original_cui=true": {
+   "fetched_at": "2027-01-02",
+   "fields": {}
+  },
+  "https://anc.apm.activecommunities.com/wakeparks/activity/search/detail/9510?onlineSiteId=0&locale=en-US&from_original_cui=true": {
+   "fetched_at": "2027-01-02",
+   "fields": {}
+  },
+  "https://www.eventbrite.com/e/kids-cheese-burger-egg-roll-class-tickets-2006673434260": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "description": "Kids ages 6-14 will have a blast making cheeseburger egg rolls and learning fun kitchen skills in person!",
+    "image": "https://www.eventbrite.com/_next/image?url=https%3A%2F%2Fimg.evbuc.com%2Fhttps%253A%252F%252Fcdn.evbuc.com%252Fimages%252F1199723844%252F390428746201%252F1%252Foriginal.20261213-214922%3Fcrop%3Dfocalpoint%26fit%3Dcrop%26w%3D940%26auto%3Dformat%252Ccompress%26q%3D75%26sharp%3D10%26fp-x%3D0.52%26fp-y%3D0.398%26s%3D8b21dbfd969b18b4d1c49f6ab074ecd3&w=940&q=75",
+    "ages": "6-14"
+   }
+  },
+  "https://allevents.in/raleigh/painting-it-forward-for-crisis-dogs/200031178256003": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "description": "Who rescued whom was inspired by those wonderful four legged friends we call pets. However, to many of us they are much more than just a pet, they are family! This painting is created in a way that you can add in your own personal touches to the silhouettes so that it resembles you and your furry fr",
+    "image": "https://cdn-az.allevents.in/events2/banners/11f989d3624d080bc4f021e98158db5e34f218475af29136c14714844d3387ce-rimg-w1200-h628-dc181828-gmir?v=1796076963",
+    "official_url": "https://crisisdogsnc.org/"
+   }
+  },
+  "https://allevents.in/raleigh/painting-it-forward-who-rescued-who/200031022370042": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "description": "Register to attend here: https://www.pinotspalette.com/briercreek/event/946095 YOU MUST REGISTER TO ATTEND! Sunday, January 24th, 5pm - 7pm $39 per guest - 20% of proceeds benefit Crisis Dogs NC Who rescued whom was inspired by those wonderful four-legged friends we call pets. However, to many of",
+    "image": "https://cdn-az.allevents.in/events10/banners/070f6039916dcb7d66b95f7a01840f8dbcdcf1af40e4719eea3137c24e3ec8ee-rimg-w1200-h446-dc181828-gmir?v=1794382361",
+    "official_url": ""
+   }
+  },
+  "https://www.wake.gov/events/3rd-5th-steam-lab-paper-circuits": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "description": "3rd-5th graders explore science, technology, engineering, arts and math through hands-on activities.",
+    "image": "https://s3.us-west-1.amazonaws.com/wakegov.com.if-us-west-1/s3fs-public/images/2026-08/steam-lab-event-image2.jpg"
+   }
+  },
+  "https://allevents.in/raleigh/krispy-kreme-challenge/200031010661159": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "description": "🍩🏃‍♀️ REGISTRATION IS NOW OPEN FOR THE 2027 KRISPY KREME CHALLENGE! 🏃‍♂️🍩 Join us for the 2027 Krispy Kreme Challenge and take on the ultimate NC State tradition on February 6th. Race starts at the NC State Belltower. Costumes are encouraged for this family friendly event! Grab your team, get rea",
+    "image": "https://cdn-az.allevents.in/events4/banners/c93de4e5b27457fe67a297464ef7cf1b302c31b2066691849945463acfffa792-rimg-w1200-h359-dcc82828-gmir?v=1794218818",
+    "ages": "21+"
+   }
+  },
+  "https://allevents.in/raleigh/run-for-the-roses-5k/200031421925937": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "description": "One of the oldest 5K’s in the Triangle where every female finisher receives a red rose, the North Carolina Roadrunners Club is proud to present the 46th Annual Run for the Roses 5K. This fun traditional weekend race offers a fun-filled afternoon for the family including face painting and children’s",
+    "image": "https://cdn-az.allevents.in/events7/banners/0e6654974dea8ff76d872cdb0bffb0ec77fd1eb80c4d084b469ff62ab745c604-rimg-w643-h315-dc3888c8-gmir?v=1798886557",
+    "official_url": ""
+   }
+  },
+  "https://www.dpacnc.com/events/detail/jrad_2027": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "image": "https://www.dpacnc.com/assets/img/JoeRusso780x400-b6c4fe9b7f.jpg"
+   }
+  },
+  "https://allevents.in/raleigh/vintage-market-days-of-nc-triangle-presents-lovely-day/200031127879146": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "description": "🎉 Raleigh, We're Coming Back This Spring! 🎉 Join us for a \"Lovely Day\" hosted by Vintage Market Days® of NC Triangle, a one-of-a-kind shopping experience filled with amazing vendors, unique finds, and a fun day out with friends and family! 📅 May 5-7 • NC State Fairgrounds 130+ vendors, all indoor",
+    "image": "https://cdn-az.allevents.in/events7/banners/070293c6fa015d254c81546f18f93d6c80db4365498f9e721070824091a2c194-rimg-w1200-h800-dcf8f8f8-gmir?v=1795597666",
+    "official_url": ""
+   }
+  },
+  "https://allevents.in/raleigh/special-car-show-rev-up-your-future/200031311123456": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "description": "Join us on Jan 16th @ 3901 Capital Blvd Raleigh for a \"Rev Up YOUR Future\" Car Show with our partners Miller Motte College. See some AWESOME Rides! Come and enjoy a good time seeing some nice cars, have some car talk & grab breakfast at Dunkin Donuts on property. Restrooms on-site. See the new",
+    "image": "https://cdn-az.allevents.in/events10/banners/c759f861489f76f3592bbdbf4b323ed308577d3a20bd70c08bcf05067c2ed38a-rimg-w1200-h628-dc282888-gmir?v=1798755499",
+    "end": "12:00 PM",
+    "official_url": ""
+   }
+  },
+  "https://apm.activecommunities.com/wakeparks/Activity_Search/9522": {
+   "fetched_at": "2027-01-02",
+   "fields": {}
+  },
+  "https://www.wake.gov/events/k-5th-adventures-mlk-mobile-hangers": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "description": "Read, create, discover and explore through hands-on activities! This week: In honor of Martin Luther King Jr. Day this week, you are invited to join us to learn about Dr King’s legacy and the meaning behind his \"I Have a Dream speech. You will have an opportunity to create your own \"I Have a Dream mobile hanger to take home with you.",
+    "image": "https://s3.us-west-1.amazonaws.com/wakegov.com.if-us-west-1/s3fs-public/images/2026-04/adventures_programs_event_image.png"
+   }
+  },
+  "https://www.ticketsmarter.com/e/north-carolina-symphony-mozart-piano-concerto-no-25-tickets-raleigh-1-22-2027-meymandi-concert-hall-at-martin-marietta-center-for-the-performing-arts/3558823?utm_source=dmo&utm_medium=raleighmag&utm_campaign=northcarolinasymphonymozartpianoconcertono25-3558823": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "description": "Buy North Carolina Symphony - Mozart Piano Concerto No. 25 Tickets on Fri, Jan 22, 2027 8:00 pm in Raleigh, NC at Meymandi Concert Hall At Martin Marietta Center for the Performing Arts.",
+    "image": "https://ticketsmarter.com/content/uploaded/concert-game-theatre-tickets-ticketsmarter.jpg"
+   }
+  },
+  "https://www.wake.gov/events/crafternoon-7": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199763445%2F2986659449134%2F1%2Foriginal.20261214-152922?auto=format%2Ccompress&q=75&sharp=10&s=ed4bea51b137c9353c5f6ab94802d5cb"
+   }
+  },
+  "https://rdunow.com/e/baby-open-play-2027-01-29-xfux": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "description": "Drop-in playtime for babies and caregivers to connect and play.",
+    "image": "https://rdunow.com/og.png",
+    "cost": "Free",
+    "ages": "0-5",
+    "end": "12:00 PM",
+    "official_url": "https://www.chapelhillpubliclibrary.org/event/baby-open-play-39470"
+   }
+  },
+  "https://rdunow.com/e/ponder-program-winter-wildlife-2027-01-29-3wm1": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "description": "Explore winter wildlife habits and seasonal nature at Downtown Cary Park.",
+    "image": "https://assets.simpleviewinc.com/sv-raleigh/image/fetch/c_limit,h_1200,q_75,w_1200/https://assets.simpleviewinc.com/simpleview/image/upload/crm/raleigh/Screenshot-2026-11-19-at-4.52.53-PM_9A113444-C840-5BB5-8AF8FAF2B7FB9EB2_9a119805-e76f-a71d-b95122089d19e03b.png",
+    "end": "12:00 PM",
+    "official_url": "https://downtowncarypark.com/things-to-do/calendar/w_ponder-program-winter-wildlife"
+   }
+  },
+  "https://rdunow.com/e/duke-arts-presents-parched-created-by-official-puppet-business-2027-02-05-wefp": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "description": "Post-apocalyptic puppetry show follows a sentient mushroom searching for water in the desert wastes.",
+    "image": "https://www.discoverdurham.com/imager/files_idss_com/C534/5a829673-409b-4dcc-8916-9a4b3b4c705a_91852798b59be8b28fc00edfe4aec23a.jpg",
+    "end": "9:05 PM",
+    "official_url": "https://arts.duke.edu/events/parched/"
+   }
+  },
+  "https://rdunow.com/e/duke-arts-presents-parched-created-by-official-puppet-business-2027-02-06-0c3y": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "description": "Post-apocalyptic puppetry show follows a sentient mushroom searching for water in the desert wastes.",
+    "image": "https://www.discoverdurham.com/imager/files_idss_com/C534/5a829673-409b-4dcc-8916-9a4b3b4c705a_91852798b59be8b28fc00edfe4aec23a.jpg",
+    "end": "9:05 PM",
+    "official_url": "https://arts.duke.edu/events/parched/"
+   }
+  },
+  "https://allevents.in/raleigh/the-raleigh-stampede/200031371232819": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "description": "February 12th and 13th Doors open @6:00 pm show starts @7:30 pm Wild and Western The Raleigh Stampede is a 2 day rodeo showcasing the top cowboys and cowgirls from the Southern Rodeo Association. This is a full 8 event rodeo featuring bronc riding, roping, barrel racing, and of course bull riding.",
+    "image": "https://cdn-az.allevents.in/events8/banners/db91b47051acce5b153178dca2d747bb767cade2db356f3ceecd7823b30621d2-rimg-w730-h960-dcf8f8f8-gmir?v=1798154539",
+    "end": "10:00 PM",
+    "official_url": ""
+   }
+  },
+  "https://www.wake.gov/events/valentine-cookie-decorating-2": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "description": "Join us for a fun morning of cookie decorating to celebrate Valentine’s Day! Use the provided frosting and toppings to turn your sugar cookie into a masterpiece. Before you go, don't forget to make a card for someone special! Space is limited for all youth programs! Please plan to arrive early to pick up your free tickets at the Youth Services Desk. Each participant must be present in the library to receive a ticket.",
+    "image": "https://s3.us-west-1.amazonaws.com/wakegov.com.if-us-west-1/s3fs-public/images/2026-12/pop-up_slides_3.png"
+   }
+  },
+  "https://allevents.in/raleigh/2027-cafa-lunar-new-year-banquet/200031073534641": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "description": "🐐 Celebrate the Year of the Goat with CAFA! Join us for a wonderful evening of celebration, culture, friendship, and community at the 2027 CAFA Lunar New Year Banquet! Hosted by the Chinese American Friendship Association of North Carolina (CAFA), this cherished annual tradition brings together hu",
+    "image": "https://cdn-az.allevents.in/events8/banners/4adde64c1ee4ac105e69bbcde5f11c5175b102c39953069a82c2567543aeda20-rimg-w1200-h450-dc880808-gmir?v=1795007620",
+    "end": "9:00 PM",
+    "official_url": ""
+   }
+  },
+  "https://rdunow.com/e/adventures-in-crafting-make-a-love-bug-2027-02-15-h79p": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "description": "Elementary schoolers get creative building love bug crafts at the library.",
+    "image": "https://rdunow.com/og.png",
+    "cost": "Free",
+    "end": "5:00 PM",
+    "official_url": "https://durhamcountylibrary.libcal.com/event/17809997"
+   }
+  },
+  "https://www.ticketsmarter.com/e/north-carolina-symphony-beethoven-symphony-no-5-tickets-raleigh-2-20-2027-meymandi-concert-hall-at-martin-marietta-center-for-the-performing-arts/3559034?utm_source=dmo&utm_medium=raleighmag&utm_campaign=northcarolinasymphonybeethovensymphonyno5-3559034": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "description": "Buy North Carolina Symphony - Beethoven Symphony No. 5 Tickets on Sat, Feb 20, 2027 8:00 pm in Raleigh, NC at Meymandi Concert Hall At Martin Marietta Center for the Performing Arts.",
+    "image": "https://ticketsmarter.com/content/uploaded/concert-game-theatre-tickets-ticketsmarter.jpg"
+   }
+  },
+  "https://rdunow.com/e/harpsichord-diaries-a-musical-journey-2027-03-06-z0be": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "description": "Mallarmé Music presents an hour-long, kid-friendly musical trip through five centuries of harpsichord history.",
+    "image": "https://carolinatheatre.org/wp-content/uploads/2026/06/26-27_FSS_TheHarpsichordDiaries_1440x810.png"
+   }
+  },
+  "https://rdunow.com/e/varsity-vocals-ichsa-2027-south-semifinal-2027-03-12-zyym": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "description": "Top high school a cappella groups square off in the South Semifinal live at Fletcher Hall.",
+    "image": "https://carolinatheatre.org/wp-content/uploads/2026/12/27_VarsityVocals_ICHSA_South_Semi_1280.jpg",
+    "ages": "5-10",
+    "official_url": "https://carolinatheatre.org/events/live-event/icca-south-semifinal-3/"
+   }
+  },
+  "https://rdunow.com/e/book-harvest-dream-big-book-drive-and-community-celebration-2027-01-18-0ysr": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "description": "Donate children's books and celebrate community literacy with Book Harvest at Boxyard RTP.",
+    "image": "https://boxyard.rtp.org/wp-content/uploads/sites/9/2026/11/b93a4f6b-b687-4416-8a6f-80d32d9e9d12-scaled.png",
+    "end": "3:00 PM",
+    "official_url": "https://www.bookharvest.org/dreambig"
+   }
+  },
+  "https://www.wake.gov/events/steamlab-solar-system-0": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "description": "STEAM LAB is a fun, hands-on learning series for kids in 3rd through 5th grade. Each event blends science, technology, engineering, art, and/or math to spark creativity and encourage learning in exciting ways. Learn about Simple Machines",
+    "image": "https://s3.us-west-1.amazonaws.com/wakegov.com.if-us-west-1/s3fs-public/images/2026-08/steam-lab-event-image2_0.jpg"
+   }
+  },
+  "https://orangecountync.librarycalendar.com/event/draft-music-and-movement-40422": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "description": "Dance the morning away to our favorite songs and enjoy instructor-led movement activities to really get the wiggles out! For ages 2 - 5, with a caregiver. Siblings are welcome.",
+    "image": "https://orangecountync.librarycalendar.com/sites/default/files/2026-10/Music%20%26%20Movement%20%281340%20x%20950%20px%29.png",
+    "ages": "2-5",
+    "end": "11:00 AM"
+   }
+  },
+  "https://rdunow.com/e/working-in-layers-beginning-watercolor-all-ages-2027-01-30-2xtd": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "description": "Build color depth and paint a winter scene in this hands-on beginner watercolor workshop.",
+    "image": "https://assets.simpleviewinc.com/simpleview/image/fetch/c_limit,h_1200,q_75,w_1200/https://res.cloudinary.com/chapelhill/image/upload/v1794345377/apex/account_images/file/aea5a763-ef50-4cd8-a7f7-5f01a5df1a77-a-appointmentType-thumb-99952499.png.png",
+    "end": "7:00 PM",
+    "official_url": "https://assets.simpleviewinc.com/simpleview/image/fetch/c_limit,w_1200,h_1200,q_auto,f_auto/https://res.cloudinary.com/chapelhill/image/upload/v1794345377/apex/account_images/file/aea5a763-ef50-4cd8-a7f7-5f01a5df1a77-a-appointmentType-thumb-99952499.png.png"
+   }
+  },
+  "https://rdunow.com/e/children-s-bingo-2027-02-15-r4sx": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "description": "Fun, kid-friendly rounds of outdoor bingo in Downtown Cary Park.",
+    "image": "https://assets.simpleviewinc.com/sv-raleigh/image/fetch/c_limit,h_1200,q_75,w_1200/https://assets.simpleviewinc.com/simpleview/image/upload/crm/raleigh/Childrens-Bingo-1-scaled_7804D907-F69B-82AD-20E6D00E253D224E_78091675-ea64-2445-61158ee8cb1bfbea.jpg",
+    "end": "6:30 PM",
+    "official_url": "https://downtowncarypark.com/things-to-do/calendar/w_childrens-bingo-36"
+   }
+  },
+  "https://www.wake.gov/events/family-storytime-4918": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "description": "For children ages 0-5. An interactive program with books, music, rhymes, and movement to nurture pre-reading skills. Space is limited. Please plan to arrive early to pick up your free tickets at the Youth Services desk.",
+    "image": "https://s3.us-west-1.amazonaws.com/wakegov.com.if-us-west-1/s3fs-public/images/2026-04/family_storytime_event_image_0.png",
+    "ages": "0-5"
+   }
+  },
+  "https://rdunow.com/e/silly-stories-with-ms-olivia-2027-02-15-fd3k": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "description": "Lighthearted morning storytime packed with fun books, music, and giggles for kids.",
+    "image": "https://rdunow.com/og.png",
+    "cost": "Free",
+    "end": "11:00 AM",
+    "official_url": "https://durhamcountylibrary.libcal.com/event/17646995"
+   }
+  },
+  "https://www.wake.gov/events/3rd-5th-steam-lab-rocks-and-geology-1": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "description": "3rd-5th graders explore science, technology, engineering, arts and math through hands-on activities; this month - Rocks and Geology!",
+    "image": "https://s3.us-west-1.amazonaws.com/wakegov.com.if-us-west-1/s3fs-public/images/2026-08/steam-lab-event-image2_0.jpg"
+   }
+  },
+  "https://ncbg.unc.edu/series/nature-tales-story-time/": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "description": "Bring your little one for a morning or afternoon of stories, songs, and outdoor discovery! Nature Tales is a monthly family program for children ages 3-7 and a grown-up, where... \\n",
+    "image": "https://ncbg.unc.edu/wp-content/uploads/sites/963/2026/11/JTC_1751-scaled.jpg",
+    "cost": "Free",
+    "end": "11:00 AM"
+   }
+  },
+  "https://allevents.in/raleigh/artist-alley-raleigh-ii/100002004447092211": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "description": "Find tickets & information for Artist Alley Raleigh II. happening at 3801 Sumner Blvd, Raleigh, NC on Sat, 23 Jan, 2027 at 10:00 am. Register or Buy Tickets, Price information.",
+    "image": "https://cdn-az.allevents.in/events9/banners/0161826e4527b2d9f0c34a6a765206f94c20f6e4b9333b259176dc131db09155-rimg-w1200-h628-dcf8f8f8-gmir.jpg?v=1793923085",
+    "cost": "Free",
+    "official_url": ""
+   }
+  },
+  "https://allevents.in/raleigh/foodeesfest-raleigh-nc-40-food-trucks-and-craft-vendors/100001992659104021": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "description": "Come for the food, leave with a story. Join us for a mouth-watering culinary experience you can’t get anywhere else in Raleigh, NC!",
+    "image": "https://cdn-az.allevents.in/events9/banners/a9826c24184efd9540d11bb7edbdefc278aa62b389f16d832eb59412cd231f38-rimg-w1200-h600-dcf8f8f8-gmir.jpg?v=1790350412",
+    "cost": "Free"
+   }
+  },
+  "https://events.raleigh.com/events/chatham-park-ymca-leprechaun-dash-5k-10k-kids-run/pittsboro/2027-03-13": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "description": "Chatham Park YMCA Leprechaun Dash 5K, 10K & Kids Run at Chatham Park YMCA in Pittsboro · Mar. 13, 2027. Ticketed event.",
+    "image": "https://events.raleigh.com/raleigh-events-share.jpg",
+    "official_url": "https://runsignup.com/Race/Info/NC/Pittsboro/YMCA"
+   }
+  },
+  "https://durhamcountylibrary.libcal.com/event/17886367": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "description": "Join us for a Saturday morning Family Storytime that will include stories, fingerplays and interactive songs! Drop in and join us, no registration is required! All ages welcome....",
+    "end": "11:00 AM"
+   }
+  },
+  "https://rdunow.com/e/movie-night-2027-04-02-nl00": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "description": "Enjoy an outdoor movie night on the lawn at Downtown Cary Park.",
+    "image": "https://assets.simpleviewinc.com/sv-raleigh/image/fetch/c_limit,h_1200,q_75,w_1200/https://assets.simpleviewinc.com/simpleview/image/upload/crm/raleigh/Screenshot-2026-11-22-at-8.38.54-AM_22F2FBAA-C1DB-2F6C-44DA2CDEDCD12676_22f3c5ee-d49e-6eaa-baf19a8493209c53.png",
+    "end": "10:00 PM",
+    "official_url": "https://downtowncarypark.com/things-to-do/calendar/w_movie-night-15"
+   }
+  },
+  "https://www.ticketsmarter.com/p/north-carolina-symphony-tickets?utm_source=dmo&utm_medium=raleighmag&utm_campaign=northcarolinasymphonyarodgersandhammersteincelebration_20270402_20270403": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "description": "Get North Carolina Symphony Concert Tickets At Ticket Smarter Today! Discover The Hottest Seats And Ticket Prices With Our Seating Chart.",
+    "image": "https://ticketsmarter.com/content/uploaded/concert-game-theatre-tickets-ticketsmarter.jpg",
+    "cost": "$117.31"
+   }
+  },
+  "https://rdunow.com/e/breaking-the-silence-youth-revival-2027-01-16-hl0g": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "description": "A youth revival service focused on overcoming fear and struggles at New Elevation Church.",
+    "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199908506%2F106884380737%2F1%2Foriginal.20261216-152227?crop=focalpoint&fit=crop&w=940&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=3963e84a873a2dbf563c39cfb9273fb7",
+    "cost": "Free",
+    "end": "4:00 PM",
+    "official_url": ""
+   }
+  },
+  "https://rdunow.com/e/frosty-s-flower-flurries-workshop-at-the-cottage-2027-01-18-6bp8": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "description": "Create winter floral arrangements together in this hands-on workshop for an adult and child pair.",
+    "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1200635307%2F2899038255371%2F1%2Foriginal.20261231-145142?crop=focalpoint&fit=crop&w=940&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=426d9b374f91b7c7ad052df0b3a02220",
+    "cost": "$41.83",
+    "end": "12:00 PM",
+    "official_url": ""
+   }
+  },
+  "https://allevents.in/raleigh/mlk-dream-vision-board-youth-and-adult-day-of-service/100002008388619425": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "description": "Create MLK dream boards, join breakout sessions, and talk about Dr. King’s Dream speech at this hands-on day of service for youth and adults",
+    "image": "https://cdn-az.allevents.in/events3/banners/fe007f5cd008ab2939ac190b95fb0f2c5a248ce0ea4b75d66ebc4ae74528a655-rimg-w940-h470-dc180808-gmir.jpg?v=1798918271",
+    "cost": "Free",
+    "end": "2:00 PM",
+    "official_url": ""
+   }
+  },
+  "https://rdunow.com/e/story-time-craft-farm-animals-2027-01-18-tkev": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "description": "Feed chickens, cuddle goats, listen to an interactive story, and make a farm-themed craft.",
+    "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F777009449%2F189476628584%2F1%2Foriginal.20240527-165903?w=940&auto=format%2Ccompress&q=75&sharp=10&rect=0%2C0%2C4032%2C2016&s=398443d0b7680cbf7ba3bd00f5d6bd01",
+    "cost": "$10.38",
+    "end": "12:30 PM",
+    "official_url": ""
+   }
+  },
+  "https://rdunow.com/e/tech-take-apart-2027-01-18-u7si": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "description": "Kids ages 6 and up take apart old electronics to explore how gadgets work on the inside.",
+    "image": "https://d68g328n4ug0e.cloudfront.net/misc/963/events/14288/2026_12_15_16_28_54.png",
+    "cost": "Free",
+    "end": "5:00 PM",
+    "official_url": "https://durhamcountylibrary.libcal.com/event/18156881"
+   }
+  },
+  "https://durhamcountylibrary.libcal.com/event/17543723": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "description": "Let's make an easy healthy snack together that's yummy of course! Registration is required. All materials provided.",
+    "image": "https://d68g328n4ug0e.cloudfront.net/misc/963/events/14288/2026_08_31_17_50_35.png",
+    "end": "5:00 PM"
+   }
+  },
+  "https://www.wake.gov/events/sensory-playdate-winter-chill-out": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "description": "Chill out as we play with cold ice, fluffy pretend snow and sparkly glitter snowballs. It's wintery fun for all the senses! Join us for a drop-in, interactive sensory program designed for (but not limited to) children on the autism spectrum, as well as those with sensory processing needs. This program is geared towards children ages 3-5 years old, but children of all ages and abilities are welcome.",
+    "image": "https://s3.us-west-1.amazonaws.com/wakegov.com.if-us-west-1/s3fs-public/images/2026-05/sensory.png",
+    "ages": "3-5"
+   }
+  },
+  "https://www.wake.gov/events/stuffie-sleepover-library-0": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "description": "Bring a stuffie to the library for a fun sleepover event! Make sure it’s a stuffie your child can go to bed without. Pick up your stuffie on Saturday, 1/23 and learn about their adventures at the library!",
+    "image": "https://s3.us-west-1.amazonaws.com/wakegov.com.if-us-west-1/s3fs-public/images/2025-10/teddy_bear_sleepy.png"
+   }
+  },
+  "https://durhamcountylibrary.libcal.com/event/18091915": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "description": "Duke Ballet & Books is a group of Duke University student volunteers who run free arts and literacy programming for 6-9 year olds. There are two parts to every Ballet & Books...",
+    "image": "https://d68g328n4ug0e.cloudfront.net/misc/963/events/14288/2026_09_10_14_36_05.png",
+    "end": "1:30 PM"
+   }
+  },
+  "https://durhamcountylibrary.libcal.com/event/18028147": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "description": "Relax and read with a dog and other animals! This program brings dogs and other animals together with emergent readers for 15 minutes of companionship. Handlers and their dogs...",
+    "image": "https://d68g328n4ug0e.cloudfront.net/misc/963/events/14288/2026_11_05_15_41_21.jpg",
+    "end": "11:00 AM"
+   }
+  },
+  "https://www.wake.gov/events/steam-lab-3rd-5th-grade-collage-art": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "description": "Learn about collage art and how artists go through a design process to create works of art.",
+    "image": "https://s3.us-west-1.amazonaws.com/wakegov.com.if-us-west-1/s3fs-public/images/2026-08/steam-lab-event-image2_0.jpg"
+   }
+  },
+  "https://rdunow.com/e/youth-sewing-level-1-intro-to-sewing-machines-2027-01-23-6t4w": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "description": "A two-session beginner course teaching young makers machine basics and how to sew a tote bag.",
+    "image": "https://assets.simpleviewinc.com/sv-raleigh/image/fetch/c_limit,h_1200,q_75,w_1200/https://assets.simpleviewinc.com/simpleview/image/upload/crm/raleigh/Screenshot-2026-10-23-at-4.27.15-PM_28845E88-C61F-B541-135372486BAA26A8_28857b32-e825-36e9-afff0ee5fff5522d.png",
+    "cost": "$7",
+    "end": "5:00 PM",
+    "official_url": ""
+   }
+  },
+  "https://www.wake.gov/events/sticker-palooza-k-5th-grade": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "description": "Calling all kindergarten through 5th graders. Do you like stickers? Join us for a day of collecting stickers and creating art in your new sticker journal! Please plan to arrive early to pick up your free tickets at the Youth Services desk. Each participant must be present in the library to receive a ticket.",
+    "image": "https://s3.us-west-1.amazonaws.com/wakegov.com.if-us-west-1/s3fs-public/images/2026-12/2026-09_blog_stickers-guide_1_hero_3000x1400.jpg"
+   }
+  },
+  "https://www.wake.gov/events/strings-science-3rd-5th-steam-lab": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "description": "Discover the art and science of puppetry as you design your own puppet and explore creative storytelling through hands-on STEAM activities for grades 3-5.",
+    "image": "https://s3.us-west-1.amazonaws.com/wakegov.com.if-us-west-1/s3fs-public/images/2026-08/steam-lab-event-image2_0.jpg"
+   }
+  },
+  "https://rdunow.com/e/youth-sewing-level-1-intro-to-sewing-machines-2027-01-24-jeby": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "description": "A two-session beginner course teaching young makers machine basics and how to sew a tote bag.",
+    "image": "https://assets.simpleviewinc.com/sv-raleigh/image/fetch/c_limit,h_1200,q_75,w_1200/https://assets.simpleviewinc.com/simpleview/image/upload/crm/raleigh/Screenshot-2026-10-23-at-4.27.15-PM_28845E88-C61F-B541-135372486BAA26A8_28857b32-e825-36e9-afff0ee5fff5522d.png",
+    "cost": "$7",
+    "end": "5:00 PM",
+    "official_url": ""
+   }
+  },
+  "https://rdunow.com/e/bookmobile-marbles-kids-museum-2027-01-29-d9h7": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "description": "Browse and check out library books outside Marbles Kids Museum via the Wake County Bookmobile.",
+    "image": "https://s3.us-west-1.amazonaws.com/wakegov.com.if-us-west-1/s3fs-public/images/2026-05/sneak_peek_tour_event_tile_2_0.png",
+    "cost": "Free",
+    "end": "3:00 PM",
+    "official_url": "https://www.wake.gov/events/bookmobile-marbles-kids-museum-2"
+   }
+  },
+  "https://rdunow.com/e/stuffed-animal-sleepover-pick-up-2027-01-29-hd70": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "description": "Pick up your stuffed animal and check out photos of the overnight shenanigans at the library.",
+    "image": "https://www.chapelhillpubliclibrary.org/sites/default/files/2023-03/%28Lib%20Cal%20graphic%29%20Stuffed%20animal%20sleepover.png",
+    "cost": "Free",
+    "ages": "0-5",
+    "end": "5:00 PM",
+    "official_url": "https://www.chapelhillpubliclibrary.org/event/stuffed-animal-sleepover-drop-40402"
+   }
+  },
+  "https://www.lib.ncsu.edu/events/family-film-screening-anastasia-1997": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "description": "A magical musical filled with romance and adventure about the lost princess Anastasia. Remembering nothing about her royal heritage, and her only clue a music box key that says 'together in Paris,' th",
+    "image": "https://www.lib.ncsu.edu/sites/default/files/styles/thumbnail_4_3/public/Anastasia.jpg?itok=V2fim2kd",
+    "cost": "Free",
+    "end": "2:45 PM"
+   }
+  },
+  "https://rdunow.com/e/where-should-artemis-astronauts-land-on-the-moon-drop-in-program-2027-01-30-6sjk": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "description": "Explore the lunar surface through hands-on STEAM stations and discover how NASA plans Moon missions.",
+    "image": "https://d68g328n4ug0e.cloudfront.net/misc/963/events/14288/2026_12_10_17_06_26.png",
+    "cost": "Free",
+    "end": "1:00 PM",
+    "official_url": "https://durhamcountylibrary.libcal.com/event/18220347"
+   }
+  },
+  "https://rdunow.com/e/around-the-world-2027-02-05-fire": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "description": "Free global classical concert featuring trombonist Tetsuya Endo and pianist Luna Knudsen.",
+    "image": "https://assets.simpleviewinc.com/sv-raleigh/image/fetch/c_limit,h_1200,q_75,w_1200/https://assets.simpleviewinc.com/simpleview/image/upload/crm/raleigh/Screenshot-2026-10-12-at-3.41.19-PM_F04A8E6E-C2C0-24AE-B6B0A2DC72745DF5_f04ae550-ed15-e28a-e1d40c89129810d4.png",
+    "cost": "Free",
+    "official_url": ""
+   }
+  },
+  "https://rdunow.com/e/hgf-family-day-durham-nc-usa-2027-02-06-djxx": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "description": "An afternoon educational gathering for families hosted by the Human Growth Foundation in Durham.",
+    "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1200311324%2F110705325425%2F1%2Foriginal.20261223-141429?crop=focalpoint&fit=crop&w=940&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=b2bf2e7b798171502342601f8541ab30",
+    "cost": "$7.72",
+    "ages": "5-10",
+    "end": "4:30 PM",
+    "official_url": ""
+   }
+  },
+  "https://rdunow.com/e/pet-partners-east-2027-02-06-qcds": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "description": "Kids practice reading aloud in a relaxed 20-minute session with a certified therapy animal.",
+    "image": "https://d68g328n4ug0e.cloudfront.net/misc/963/events/14288/2026_12_14_11_16_58.png",
+    "cost": "Free",
+    "ages": "5-10",
+    "end": "3:00 PM",
+    "official_url": "https://durhamcountylibrary.libcal.com/event/18240290"
+   }
+  },
+  "https://allevents.in/raleigh/2-canvas-1-picture-paint-and-sip/100002008115251775": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "description": "This event is for two people to come together and paint a combined picture across two canvases. Join me at Ambiance Event Center in Raleigh",
+    "image": "https://cdn-az.allevents.in/events3/banners/d8b413361a10c185204e9fa218eb044243a75c70154d5d4f92dced88a1c85ae7-rimg-w1200-h1600-dce8e8e8-gmir.jpg?v=1798661764",
+    "cost": "$87.21",
+    "end": "3:00 PM",
+    "official_url": ""
+   }
+  },
+  "https://www.wake.gov/events/baby-storytime-1244": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "description": "A lapsit program for babies and caregivers that incorporates books, music, rhymes, and movement.",
+    "image": "https://s3.us-west-1.amazonaws.com/wakegov.com.if-us-west-1/s3fs-public/images/2026-04/baby_storytime_event_image_0.png"
+   }
+  },
+  "https://rdunow.com/e/cooking-for-the-kids-round-1-2027-02-15-i3ph": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "description": "Eight top regional chefs face off in a multi-course culinary competition supporting vulnerable children.",
+    "image": "https://assets.simpleviewinc.com/sv-raleigh/image/fetch/c_limit,h_1200,q_75,w_1200/https://assets.simpleviewinc.com/simpleview/image/upload/crm/raleigh/Finale-2025-93_A06B07BE-97A4-E089-85EBE65E2863C50D_a06c73f4-a560-ff68-6f7486aaed30762c.jpg",
+    "cost": "$25",
+    "official_url": ""
+   }
+  },
+  "https://rdunow.com/e/k-5th-adventures-celebrate-black-brilliance-beau-mccall-and-christophe-2027-02-15-unlt": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "description": "Elementary students celebrate Black artists Beau Mc Call and Christopher Myers with creative activities.",
+    "image": "https://s3.us-west-1.amazonaws.com/wakegov.com.if-us-west-1/s3fs-public/images/2026-04/adventures_programs_event_image.png",
+    "cost": "Free",
+    "end": "5:15 PM"
+   }
+  },
+  "https://rdunow.com/e/young-child-lunar-new-year-2027-02-19-xa58": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "description": "Celebrate Lunar New Year with festive stories, crafts, and activities designed for young children.",
+    "image": "https://s3.us-west-1.amazonaws.com/wakegov.com.if-us-west-1/s3fs-public/images/2026-12/images.png",
+    "cost": "Free",
+    "end": "11:00 AM",
+    "official_url": "https://www.wake.gov/events/young-child-lunar-new-year-0"
+   }
+  },
+  "https://rdunow.com/e/purpose-driven-empowerment-youth-program-2027-02-20-1n32": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "description": "A fun, casual youth empowerment program gathering open to the general public.",
+    "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199489733%2F348697584683%2F1%2Foriginal.20261209-162038?crop=focalpoint&fit=crop&w=940&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.498&fp-y=0.484&s=da5fb5b714351838e49a09892ace3389",
+    "cost": "$23.18",
+    "end": "1:00 PM",
+    "official_url": ""
+   }
+  },
+  "https://rdunow.com/e/our-youth-our-future-a-call-to-action-2027-02-21-e6ft": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "description": "Honor Black History Month at Chavis Park with youth empowerment discussions, speakers, and community action.",
+    "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199303566%2F124087447111%2F1%2Foriginal.20261206-235002?crop=focalpoint&fit=crop&w=940&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=e270729f1bca697168d82b4f5795cad2",
+    "cost": "Free",
+    "end": "6:00 PM",
+    "official_url": ""
+   }
+  },
+  "https://www.wake.gov/events/baby-storytime-1275": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "description": "A lap-sit program for babies and caregivers that incorporates books, music, rhymes, and movement.",
+    "image": "https://s3.us-west-1.amazonaws.com/wakegov.com.if-us-west-1/s3fs-public/images/2026-05/baby_storytime_event_image.png"
+   }
+  },
+  "https://www.wake.gov/events/k-5th-adventures-97": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "description": "Read, create, discover and explore through hands-on activities!",
+    "image": "https://s3.us-west-1.amazonaws.com/wakegov.com.if-us-west-1/s3fs-public/images/2026-04/k-5_event_image.png"
+   }
+  },
+  "https://rdunow.com/e/circle-and-square-theater-performance-2027-03-13-8ueg": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "description": "Catch a live theater performance by Circle and Square at East Regional Library.",
+    "image": "https://s3.us-west-1.amazonaws.com/wakegov.com.if-us-west-1/s3fs-public/images/2026-12/circle_and_square.jpg",
+    "cost": "Free",
+    "end": "10:30 AM",
+    "official_url": "https://www.wake.gov/events/circle-and-square-theater-performance"
+   }
+  },
+  "https://rdunow.com/e/holiday-at-the-springs-2027-03-20-duic": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "description": "Celebrate the season with festive favorites spanning Mozart to Mariah Carey at the Cultural Center.",
+    "image": "https://assets.simpleviewinc.com/sv-raleigh/image/fetch/c_limit,h_1200,q_75,w_1200/https://assets.simpleviewinc.com/simpleview/image/upload/crm/raleigh/Screenshot-2026-12-07-at-11.36.27-AM_2DBA272B-C790-E7D4-AB57B67B844A026E_2dbd4aee-d4e9-28f2-443812727f07930c.png",
+    "cost": "$5",
+    "official_url": ""
+   }
+  },
+  "https://www.eventbrite.com/e/artspace-open-studio-tickets-1996826188884": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "description": "Let your imagination soar in Artspace's Open Studio and enjoy a free self-guided art making activity for ages 5 and up",
+    "image": "https://www.eventbrite.com/_next/image?url=https%3A%2F%2Fimg.evbuc.com%2Fhttps%253A%252F%252Fcdn.evbuc.com%252Fimages%252F1190398710%252F315035295646%252F1%252Foriginal.20260805-185145%3Fcrop%3Dfocalpoint%26fit%3Dcrop%26w%3D940%26auto%3Dformat%252Ccompress%26q%3D75%26sharp%3D10%26fp-x%3D0.146%26fp-y%3D0.493%26s%3Dea1729f77611d1dd819babcae3d32d49&w=940&q=75"
+   }
+  },
+  "https://www.eventbrite.com/e/artspace-open-studio-tickets-1996826189887": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "description": "Let your imagination soar in Artspace's Open Studio and enjoy a free self-guided art making activity for ages 5 and up",
+    "image": "https://www.eventbrite.com/_next/image?url=https%3A%2F%2Fimg.evbuc.com%2Fhttps%253A%252F%252Fcdn.evbuc.com%252Fimages%252F1190398710%252F315035295646%252F1%252Foriginal.20260805-185145%3Fcrop%3Dfocalpoint%26fit%3Dcrop%26w%3D940%26auto%3Dformat%252Ccompress%26q%3D75%26sharp%3D10%26fp-x%3D0.146%26fp-y%3D0.493%26s%3Dea1729f77611d1dd819babcae3d32d49&w=940&q=75"
+   }
+  },
+  "https://goduke.com/game-center/26056": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "description": "vs on - Game Center - Duke University"
+   }
+  },
+  "https://durhamcountylibrary.libcal.com/event/17674316": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "description": "Preschoolers (ages 3-5 years) and their caregivers are welcome to join Ms. Natalie for a STEAM (Science, Technology, Engineering, Arts, and Mathematics) storytime! On the 1st and...",
+    "ages": "3-5",
+    "end": "12:00 PM"
+   }
+  },
+  "https://www.wake.gov/events/k-5th-adventures-artist-alma-thomas": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "description": "Read, create, discover and explore through hands-on activities! This week: Artist Alma Thomas Celebrate Black Brilliance with explosions of color inspired by Black artist Alma Thomas.",
+    "image": "https://s3.us-west-1.amazonaws.com/wakegov.com.if-us-west-1/s3fs-public/images/2026-04/k-5_event_image.png"
+   }
+  },
+  "https://fun4raleighkids.com/calendar/eventdetail/196736/-/holidays-at-the-crooked-hammock": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "description": "Welcome to the merriest backyard around! From November 16–January 17, the Hammock transforms into a cozy winter wonderland filled with twinkling lights, handmade snowflakes, glowing fire pits, and",
+    "official_url": "https://www.crookedhammockbrewery.com/holidays-at-the-hammock"
+   }
+  },
+  "https://www.visitraleigh.com/event/family-fun-day/107117/": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "description": "Join the City of Raleigh Museum for a program that is both educational and entertaining for families. This program will run the second Saturday of each month, where you’ll find a fresh theme that allows you to explore the museum in exciting and new ways. Don’t miss out on this fantastic opportunity to bond with your family while learning something new each month!",
+    "image": "https://assets.simpleviewinc.com/sv-raleigh/image/fetch/c_limit,h_1200,q_75,w_1200/https://assets.simpleviewinc.com/simpleview/image/upload/crm/raleigh/Fun_2D8E0336-A828-9D96-92560A2890096C65_2d8e9934-dfff-36f3-fb2828ecb1b30e38.png",
+    "cost": "Free",
+    "official_url": "https://www.cityofraleighmuseum.org/Events#calendar-39e0f154-a333-4359-9989-f54eaa47b3d4-event-m5ob3soy-1781362800000"
+   }
+  },
+  "https://rdunow.com/e/project-lounge-drop-in-2027-01-09-ax3i": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "description": "Middle and high schoolers can drop into the teen area to grab free supplies for school projects.",
+    "image": "https://d68g328n4ug0e.cloudfront.net/misc/963/events/14288/2026_12_04_09_51_12.png",
+    "cost": "Free",
+    "end": "5:30 PM",
+    "official_url": "https://durhamcountylibrary.libcal.com/event/18043047"
+   }
+  },
+  "https://fun4raleighkids.com/calendar/eventdetail/196737/-/holidays-at-the-crooked-hammock": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "description": "Welcome to the merriest backyard around! From November 16–January 17, the Hammock transforms into a cozy winter wonderland filled with twinkling lights, handmade snowflakes, glowing fire pits, and",
+    "official_url": "https://www.crookedhammockbrewery.com/holidays-at-the-hammock"
+   }
+  },
+  "https://rdunow.com/e/minis-meetup-warhammer-d-and-d-or-other-all-ages-2027-01-10-cjj7": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "description": "Bring your Warhammer, D&D, or other miniatures and paints for a casual, free drop-in community painting session.",
+    "image": "https://assets.simpleviewinc.com/simpleview/image/fetch/c_limit,h_1200,q_75,w_1200/https://res.cloudinary.com/chapelhill/image/upload/v1791995595/apex/account_images/file/dbf83f2c-d7c3-44f9-90a5-6f555f81aceb-a-appointmentType-thumb-97292311.png.png",
+    "cost": "Free",
+    "end": "4:00 PM",
+    "official_url": "https://assets.simpleviewinc.com/simpleview/image/fetch/c_limit,w_1200,h_1200,q_auto,f_auto/https://res.cloudinary.com/chapelhill/image/upload/v1791995595/apex/account_images/file/dbf83f2c-d7c3-44f9-90a5-6f555f81aceb-a-appointmentType-thumb-97292311.png.png"
+   }
+  },
+  "https://www.visitchapelhill.org/event/dr-martin-luther-king-jr-youth-celebration/35955/": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "description": "Join us on Saturday, Jan. 16, 2027, at 1 p.m. for the Town of Carrboro's Dr. Martin Luther King Jr. Celebration. The public event will be held in Century Hall located at the Carrboro Century Center, 100 N. Greensboro St. Carrboro, NC 27510. Activities will include trivia, performances by Sisters Voices Choir and more! Join us to hear from speakers and friends of the community. This youth led event strives to bring the community together to celebrate the legacy of Dr. Martin Luther King Jr.",
+    "image": "https://assets.simpleviewinc.com/simpleview/image/fetch/c_limit,h_1200,q_75,w_1200/https://res.cloudinary.com/chapelhill/image/upload/v1798577685/apex/account_images/file/e7a21dc3-3a42-4140-9499-af26878ac06c-a-927436585_2363196557766623_1568723418031290700_n.jpg.jpg",
+    "official_url": "https://www.unc.edu/"
+   }
+  },
+  "https://rdunow.com/e/kids-monthly-craft-event-2027-01-16-c6st": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "description": "Monthly themed craft session for kids with all supplies provided.",
+    "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1195206346%2F2985758499325%2F1%2Foriginal.20261006-182359?crop=focalpoint&fit=crop&w=940&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.398&fp-y=0.481&s=43efb0a7e6af70effd5de64aaa42618d",
+    "cost": "Free",
+    "end": "4:00 PM",
+    "official_url": ""
+   }
+  },
+  "https://rdunow.com/e/cat-castles-2027-01-17-8v3x": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "description": "Craft fun cardboard castles for your feline friends at Eva Perry Regional Library.",
+    "image": "https://s3.us-west-1.amazonaws.com/wakegov.com.if-us-west-1/s3fs-public/images/2026-12/event_calendar_image_1.png",
+    "cost": "Free",
+    "end": "4:00 PM",
+    "official_url": "https://www.wake.gov/events/cat-castles"
+   }
+  },
+  "https://fun4raleighkids.com/calendar/eventdetail/196738/-/holidays-at-the-crooked-hammock": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "description": "Welcome to the merriest backyard around! From November 16–January 17, the Hammock transforms into a cozy winter wonderland filled with twinkling lights, handmade snowflakes, glowing fire pits, and",
+    "official_url": "https://www.crookedhammockbrewery.com/holidays-at-the-hammock"
+   }
+  },
+  "https://rdunow.com/e/steamlab-simple-machines-2027-01-23-an3v": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "description": "Hands-on science and engineering exploration for kids, focusing on simple machines at the library.",
+    "image": "https://s3.us-west-1.amazonaws.com/wakegov.com.if-us-west-1/s3fs-public/images/2026-08/steam-lab-event-image2_0.jpg",
+    "cost": "Free",
+    "end": "4:00 PM",
+    "official_url": "https://www.wake.gov/events/steamlab-simple-machines"
+   }
+  },
+  "https://rdunow.com/e/parent-child-blacksmithing-experience-2027-01-23-u12h": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "description": "Parents and kids ages 10-13 team up at the forge to hammer and shape hot metal into a custom wall hook.",
+    "image": "https://assets.simpleviewinc.com/sv-raleigh/image/fetch/c_limit,h_1200,q_75,w_1200/https://assets.simpleviewinc.com/simpleview/image/upload/crm/raleigh/1_E89AD614-AC25-2745-23F55BAF029C7261_e89d00f5-ba4d-4049-37f8fee2eaa0ccbb.png",
+    "cost": "$10",
+    "ages": "10-13",
+    "end": "12:00 PM",
+    "official_url": ""
+   }
+  },
+  "https://rdunow.com/e/leyendo-con-el-centro-2027-01-29-247n": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "description": "Spanish-language storytime with books, songs, and activities for ages 0-5 and their families.",
+    "image": "https://www.chapelhillpubliclibrary.org/sites/default/files/2025-02/Leyendo%20con%20El%20Centro%20%28FB%20Cover%29%20%28Facebook%20Post%29.png",
+    "cost": "Free",
+    "ages": "0-5",
+    "end": "11:45 AM",
+    "official_url": "https://www.chapelhillpubliclibrary.org/event/leyendo-con-el-centro-38341"
+   }
+  },
+  "https://rdunow.com/e/kate-dicamillo-love-and-mercy-offsite-2027-01-30-nbdk": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "description": "Children's author Kate Di Camillo presents her heartwarming picture book about kindness and love.",
+    "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197440887%2F478016695873%2F1%2Foriginal.20261106-170059?crop=focalpoint&fit=crop&w=940&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.839&fp-y=0.613&s=c63dce0765116247262e90f50c84c2a0",
+    "cost": "$10.06",
+    "end": "3:00 PM",
+    "official_url": ""
+   }
+  },
+  "https://rdunow.com/e/kids-cheese-burger-egg-roll-class-2027-02-20-jxg4": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "description": "Kids ages 6 to 14 learn kitchen skills while making homemade cheeseburger egg rolls.",
+    "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199723844%2F390428746201%2F1%2Foriginal.20261213-214922?crop=focalpoint&fit=crop&w=940&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.52&fp-y=0.398&s=8b21dbfd969b18b4d1c49f6ab074ecd3",
+    "cost": "$44.52",
+    "ages": "6-14",
+    "end": "1:00 PM",
+    "official_url": ""
+   }
+  },
+  "https://naturalsciences.ticketapp.org/portal/product/139/events": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "official_url": "https://duelingdinosaurs.org/"
+   }
+  },
+  "https://www.hollyspringsnc.us/Calendar.aspx?EID=16560": {
+   "fetched_at": "2027-01-02",
+   "fields": {
+    "image": "https://www.hollyspringsnc.gov/ImageRepository/Document?documentID=44135",
+    "cost": "Free",
+    "end": "2:00 PM",
+    "official_url": "https://maps.live.com/default.aspx?where1=301+Stinson+Avenue, Holly+Springs, NC 27540"
    }
   }
  }

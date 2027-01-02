@@ -41,8 +41,10 @@ ADULT_RE = re.compile(
 
 
 def _fe():
-    from .. import fetch_events as fe
-
+    try:
+        from scripts import fetch_events as fe
+    except ImportError:  # pragma: no cover
+        from .. import fetch_events as fe
     return fe
 
 

@@ -9,6 +9,7 @@ is recorded and skipped, never fatal to the run.
 """
 
 import importlib
+import importlib.util
 import sys
 import traceback
 from pathlib import Path
@@ -57,7 +58,6 @@ def load_lane_sources(errors=None, directory=None):
     for name in lane_module_names(directory):
         try:
             if directory is not None:
-                import importlib.util
                 path = Path(directory) / f"{name}.py"
                 spec = importlib.util.spec_from_file_location(f"_lane_test_{name}", path)
                 module = importlib.util.module_from_spec(spec)

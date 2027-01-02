@@ -21,7 +21,7 @@ def load(name):
 class RegistryTests(unittest.TestCase):
     def test_every_source_takes_no_arguments(self):
         self.assertIn("wakeparks", westwake.SOURCES)
-        self.assertIn("eventsraleigh", westwake.SOURCES)
+        self.assertIn("eventsraleigh_html", westwake.SOURCES)
         for name, fn in westwake.SOURCES.items():
             self.assertTrue(callable(fn), name)
             params = inspect.signature(fn).parameters

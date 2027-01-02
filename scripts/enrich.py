@@ -38,6 +38,22 @@ USER_AGENT = (
     "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
     "(KHTML, like Gecko) Chrome/126.0 Safari/537.36"
 )
+AGGREGATOR_HOSTS = (
+    "macaronikid.com", "raleighparent.com", "kidsoutandabout.com",
+    "fun4raleighkids.com", "allevents.in", "events.raleigh.com",
+    "visitraleigh.com", "visitchapelhill.org", "familyweekendguide.com",
+    "rdunow.com", "midtownmag.com", "raleighmag.com", "raleighmomclub.com",
+    "reddit.com", "hollyspringsdaily.com",
+)
+NONOFFICIAL_HOSTS = (
+    "facebook.com", "instagram.com", "twitter.com", "x.com", "tiktok.com",
+    "youtube.com", "google.com", "calendar.google.com", "outlook.live.com",
+    "maps.google.com", "eventbrite.com", "privacy.cptn.co", "yodel.today",
+    "joinmacaronikid.com", "certifikid.com", "national.macaronikid.com",
+)
+OFFICIAL_LINK_CUES = re.compile(
+    r"\b(?:official|organizer|event details|more details|details|website|"
+    r"event page|register|registration|tickets?|buy tickets|learn more)\b", re.I)
 
 CLOCK_RE = re.compile(r"^\d{1,2}:\d{2}\s*[AP]M$")
 BOILERPLATE_DESC_RE = re.compile(
@@ -234,6 +250,60 @@ def _valid_end_time(start, end):
     return em <= 3 * 60
 
 
+def _is_aggregator_url(url):
+    host = (urlparse(url).netloc or "").lower()
+    return any(host == d or host.endswith("." + d) for d in AGGREGATOR_HOSTS)
+
+
+def _official_candidate(url, base_url=""):
+    url = _clean_url(url, base_url)
+    if not url.startswith("https://"):
+        return ""
+    host = (urlparse(url).netloc or "").lower().replace("www.", "")
+    if any(host == d or host.endswith("." + d) for d in AGGREGATOR_HOSTS + NONOFFICIAL_HOSTS):
+        return ""
+    if base_url:
+        base_host = (urlparse(base_url).netloc or "").lower().replace("www.", "")
+        if host == base_host:
+            return ""
+    return url
+
+
+def extract_official_url(html_text, base_url="", title=""):
+    """Find an organizer/official event link from an aggregator page."""
+    events = extract_jsonld_events(html_text)
+    for item in events:
+        organizer = item.get("organizer")
+        orgs = organizer if isinstance(organizer, list) else [organizer]
+        for org in orgs:
+            if isinstance(org, dict):
+                cand = _official_candidate(org.get("url", ""), base_url)
+                if cand:
+                    return cand
+    scored = []
+    for m in re.finditer(r'<a\b[^>]*href=["\']([^"\']+)["\'][^>]*>(.*?)</a>', html_text, flags=re.I | re.S):
+        href = html.unescape(m.group(1))
+        text = " ".join(html.unescape(re.sub(r"<[^>]+>", " ", m.group(2))).split())
+        cand = _official_candidate(href, base_url)
+        if not cand:
+            continue
+        score = 0
+        if OFFICIAL_LINK_CUES.search(text):
+            score += 3
+        if re.search(r"\b(?:organizer|event details|more details|official)\b", text, re.I):
+            score += 2
+        if title:
+            toks = [t for t in re.findall(r"[a-z0-9]+", norm(title)) if len(t) >= 4]
+            if any(t in norm(cand) or t in norm(text) for t in toks):
+                score += 1
+        if score:
+            scored.append((score, cand))
+    if scored:
+        scored.sort(key=lambda x: -x[0])
+        return scored[0][1]
+    return ""
+
+
 def extract_fields(html_text, event):
     """Extract only values present on the page for fields the event lacks."""
     fields = {}
@@ -339,6 +409,8 @@ def extract_fields(html_text, event):
             if time_key(range_start) == sk and _valid_end_time(range_start, range_end):
                 fields["end"] = range_end
                 break
+    fields["official_url"] = extract_official_url(
+        html_text, event.get("url", ""), title)
     return fields
 
 
@@ -448,6 +520,9 @@ def _missing_fields(e):
     start = (e.get("start") or "").strip()
     if not e.get("end") and start and start not in ("All day", "Time TBA"):
         missing.append("end")
+    url = (e.get("url") or "").strip()
+    if not url.startswith("https://") or _is_aggregator_url(url):
+        missing.append("url")
     return missing
 
 
@@ -473,6 +548,12 @@ def _apply_fields(event, fields):
                     session["end"] = fields["end"]
                     break
         applied += 1
+    official_url = fields.get("official_url", "")
+    current_url = (event.get("url") or "").strip()
+    if (official_url and not _is_aggregator_url(official_url)
+            and (not current_url.startswith("https://") or _is_aggregator_url(current_url))):
+        event["url"] = official_url
+        applied += 1
     return applied
 
 
@@ -491,13 +572,14 @@ def enrich_events(events, cache_path=None, today=None, fetcher=None, cap=ENRICH_
     candidates = []
     for e in events:
         url = (e.get("url") or "").strip()
-        if not url.startswith("https://"):
+        if not url.startswith("https://") or "macaronikid.com" in url:
             continue
         missing = _missing_fields(e)
         if not missing:
             continue
         priority = (
-            (4 if "description" in missing else 0)
+            (5 if "url" in missing else 0)
+            + (4 if "description" in missing else 0)
             + (3 if "image" in missing else 0)
             + (3 if "cost" in missing else 0)
             + (1 if "ages" in missing else 0)
@@ -509,9 +591,11 @@ def enrich_events(events, cache_path=None, today=None, fetcher=None, cap=ENRICH_
     fetched = 0
     for _priority, _date, _title, event, url in candidates:
         entry = cache.get(url)
-        if _entry_fresh(entry, today):
+        entry_fields = (entry or {}).get("fields") or {}
+        needs_url_check = _is_aggregator_url(url) and "official_url" not in entry_fields
+        if _entry_fresh(entry, today) and not needs_url_check:
             stats["cache_hits"] += 1
-            stats["filled"] += _apply_fields(event, entry.get("fields") or {})
+            stats["filled"] += _apply_fields(event, entry_fields)
             continue
         if fetched >= cap:
             continue
@@ -526,7 +610,7 @@ def enrich_events(events, cache_path=None, today=None, fetcher=None, cap=ENRICH_
             stats["failed"] += 1
             continue
         fields = extract_fields(html_text, event)
-        fields = {k: v for k, v in fields.items() if v}
+        fields = {k: v for k, v in fields.items() if v or k == "official_url"}
         cache[url] = {"fetched_at": today.isoformat(), "fields": fields}
         cache_changed = True
         stats["filled"] += _apply_fields(event, fields)

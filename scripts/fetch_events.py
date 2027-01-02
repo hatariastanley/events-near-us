@@ -65,9 +65,7 @@ UA = {
 TIMEOUT = 20
 MAX_CONCURRENT_SOURCES = 8
 PARTIAL_SOURCES = set()
-SKIPPED_SOURCES = {
-    "fun4raleighkids": "robots.txt disallows /calendar/",
-}
+SKIPPED_SOURCES = {}
 
 FETCH_DAYS = 90
 CARRY_FORWARD_MAX_DAYS = 14

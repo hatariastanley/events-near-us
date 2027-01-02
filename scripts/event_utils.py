@@ -168,6 +168,8 @@ VENUE_CITY = {
     "weymouth woods": "Southern Pines",
     "carvers creek": "Spring Lake",
     "dorton arena": "Raleigh",
+    "halle cultural arts center": "Apex",
+    "the halle": "Apex",
     "witherspoon campus cinema": "Raleigh",
     "southwest regional library": "Durham",
     "richard b. harrison community library": "Raleigh",

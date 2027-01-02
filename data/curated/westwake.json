@@ -29,34 +29,6 @@
       ]
     },
     {
-      "id": "morrisville-no-school-hangout-2027-01-19",
-      "title": "No School Hangout at Cedar Fork Community Center",
-      "date": "2027-01-19",
-      "start": "7:30 AM",
-      "end": "6:00 PM",
-      "venue": "Cedar Fork Community Center, 1050 #B Town Hall Drive",
-      "city": "Morrisville",
-      "cost": "",
-      "cost_condition": "Registration required",
-      "url": "https://www.morrisvillenc.gov/Events-directory/No-School-Hangout",
-      "indoor": true,
-      "tags": [
-        "camp",
-        "school-holiday",
-        "kids",
-        "crafts"
-      ],
-      "description": "A full-day camp for teacher-workday school holidays: kids play games, do crafts and take a field trip with peers, and each child brings a lunch, two snacks and a water bottle. Runs 7:30 a.m. to 6:00 p.m.",
-      "image": "",
-      "category": "play",
-      "ages": "",
-      "why": "A drop-close, all-day option for the January school holiday in Morrisville; it is paid and you must register in advance, and younger kids need a full day of stamina.",
-      "verified_at": "2027-01-02",
-      "source_urls": [
-        "https://events.raleigh.com/events/no-school-hangout/morrisville/2027-01-19"
-      ]
-    },
-    {
       "id": "morrisville-lunar-lab-calligraphy-2027-02-01",
       "title": "Lunar Lab: Lunar New Year Calligraphy",
       "date": "2027-02-01",
@@ -143,36 +115,6 @@
       "verified_at": "2027-01-02",
       "source_urls": [
         "https://events.raleigh.com/events/eid-bazaar-night-market/morrisville/2027-03-12"
-      ]
-    },
-    {
-      "id": "morrisville-holi-festival-2027-03-13",
-      "title": "Morrisville Holi Festival",
-      "date": "2027-03-13",
-      "start": "",
-      "end": "",
-      "venue": "Shiloh Park, 922 Church Street",
-      "city": "Morrisville",
-      "cost": "",
-      "cost_condition": "",
-      "url": "https://xplorfest.com/nc/near/raleigh",
-      "indoor": false,
-      "tags": [
-        "festival",
-        "holi",
-        "culture",
-        "outdoor",
-        "family"
-      ],
-      "description": "The Town of Morrisville's spring Holi festival, the Hindu festival of colors, at Shiloh Park. Guides list it as a free community festival with colored powder, dancing and food; start time was not published on an openly reachable page when checked.",
-      "image": "",
-      "category": "festivals",
-      "ages": "",
-      "why": "The only Holi festival close to home and 15 minutes from Holly Springs; check the town's own page for the start time before you go, since the date is confirmed but the hours were not published openly.",
-      "verified_at": "2027-01-02",
-      "source_urls": [
-        "https://xplorfest.com/nc/near/raleigh",
-        "https://magazine.wakenewsandevents.com/winter-festivals"
       ]
     }
   ]

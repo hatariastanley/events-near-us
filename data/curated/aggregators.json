@@ -1,1279 +1,1067 @@
 {
- "events": [
-  {
-   "id": "nc-collectors-roadshow-2027-01-02",
-   "title": "NC Collector's Roadshow: Sports Cards, Pokémon & Toys",
-   "date": "2027-01-02",
-   "start": "9:00 AM",
-   "end": "4:00 PM",
-   "venue": "Exposition Center, NC State Fairgrounds",
-   "city": "Raleigh",
-   "cost": "$5 adults; free for kids 10 and under",
-   "cost_condition": "Weekend pass $7; free parking",
-   "url": "https://www.insidepitchpromo.com/",
-   "indoor": true,
-   "tags": [
-    "family",
-    "kids",
-    "toys",
-    "cards",
-    "indoor",
-    "community"
-   ],
-   "description": "Inside Pitch Promotions fills the Exposition Center with 375+ tables of sports cards, Pokémon and gaming cards, vintage toys, Hot Wheels, die-cast, comics, action figures and Funko Pop. Kids can dig through bins for singles, trade cards and hunt cheap packs; parking is free and admission is free for kids 10 and under.",
-   "image": "https://images.squarespace-cdn.com/content/v1/64f7ed2fa2a3d61b0c9ce6f7/f13eff1d-12c0-42f2-9795-48bd199f3ffb/66254.jpg",
-   "category": "community",
-   "ages": "",
-   "why": "Hundreds of tables of Pokémon cards and Hot Wheels under one roof, with free entry for kids 10 and under and free parking; it is a dealer hall rather than an activity fair, so expect crowded aisles on Saturday morning.",
-   "verified_at": "2027-01-02",
-   "source_urls": [
-    "https://www.insidepitchpromo.com/",
-    "https://triangleonthecheap.com/collectible-show-inside-pitch/"
-   ]
-  },
-  {
-   "id": "nc-collectors-roadshow-2027-01-03",
-   "title": "NC Collector's Roadshow: Sports Cards, Pokémon & Toys",
-   "date": "2027-01-03",
-   "start": "10:00 AM",
-   "end": "3:00 PM",
-   "venue": "Exposition Center, NC State Fairgrounds",
-   "city": "Raleigh",
-   "cost": "$5 adults; free for kids 10 and under",
-   "cost_condition": "Weekend pass $7; free parking",
-   "url": "https://www.insidepitchpromo.com/",
-   "indoor": true,
-   "tags": [
-    "family",
-    "kids",
-    "toys",
-    "cards",
-    "indoor",
-    "community"
-   ],
-   "description": "Inside Pitch Promotions fills the Exposition Center with 375+ tables of sports cards, Pokémon and gaming cards, vintage toys, Hot Wheels, die-cast, comics, action figures and Funko Pop. Kids can dig through bins for singles, trade cards and hunt cheap packs; parking is free and admission is free for kids 10 and under.",
-   "image": "https://images.squarespace-cdn.com/content/v1/64f7ed2fa2a3d61b0c9ce6f7/f13eff1d-12c0-42f2-9795-48bd199f3ffb/66254.jpg",
-   "category": "community",
-   "ages": "",
-   "why": "Hundreds of tables of Pokémon cards and Hot Wheels under one roof, with free entry for kids 10 and under and free parking; it is a dealer hall rather than an activity fair, so expect crowded aisles on Saturday morning.",
-   "verified_at": "2027-01-02",
-   "source_urls": [
-    "https://www.insidepitchpromo.com/",
-    "https://triangleonthecheap.com/collectible-show-inside-pitch/"
-   ]
-  },
-  {
-   "id": "cat-in-the-hat-cary-theater-2027-01-02",
-   "title": "The Cat in the Hat at The Cary Theater",
-   "date": "2027-01-02",
-   "start": "1:00 PM",
-   "end": "",
-   "venue": "The Cary Theater",
-   "city": "Cary",
-   "cost": "",
-   "cost_condition": "",
-   "url": "https://thecarytheater.com/event/the-cat-in-the-hat-4/the-cary/cary/",
-   "indoor": true,
-   "tags": [
-    "family",
-    "kids",
-    "movie",
-    "indoor",
-    "shows"
-   ],
-   "description": "The Cary Theater screens the animated feature of Dr. Seuss's The Cat in the Hat, rated PG and running 107 minutes. A cheap, sit-down family movie in downtown Cary with the theater's regular concessions.",
-   "image": "https://thecarytheater.com/wp-content/uploads/2026/11/the-cat-in-the-hat.jpeg",
-   "category": "shows",
-   "ages": "",
-   "why": "A familiar Seuss story on a big screen close to home; the PG rating and 107-minute run time mean it is best for kids 5 and up.",
-   "verified_at": "2027-01-02",
-   "source_urls": [
-    "https://thecarytheater.com/event/the-cat-in-the-hat-4/the-cary/cary/"
-   ]
-  },
-  {
-   "id": "jc-raulston-garden-story-walk-2027-01-02",
-   "title": "Garden Story Walk at JC Raulston Arboretum",
-   "date": "2027-01-02",
-   "start": "9:00 AM",
-   "end": "5:00 PM",
-   "venue": "JC Raulston Arboretum",
-   "city": "Raleigh",
-   "cost": "Free",
-   "cost_condition": "Self-guided; no registration",
-   "url": "https://jcra.ncsu.edu/events/details.php?ID=4502",
-   "indoor": false,
-   "tags": [
-    "family",
-    "kids",
-    "free",
-    "outdoor",
-    "storytime",
-    "nature"
-   ],
-   "description": "Pages of a picture book are posted along the arboretum paths for a self-guided Story Walk that starts near the Bobby G. Wilder Visitor Center and takes roughly 30 to 60 minutes. Kids read their way through the winter garden at their own pace; the story stays up January 2 through January 10 during garden open hours, and parking is free.",
-   "image": "https://jcra.ncsu.edu/photographs/website_media/events/776365-GardenStoryWalk.jpg",
-   "category": "nature",
-   "ages": "All ages",
-   "why": "A free, unhurried story walk that suits a 5- to 10-year-old's pace; it is a short outing, so pair it with the arboretum paths or the Yeti scavenger hunt to fill a morning.",
-   "verified_at": "2027-01-02",
-   "source_urls": [
-    "https://jcra.ncsu.edu/events/details.php?ID=4502"
-   ]
-  },
-  {
-   "id": "jc-raulston-garden-story-walk-2027-01-09",
-   "title": "Garden Story Walk at JC Raulston Arboretum",
-   "date": "2027-01-09",
-   "start": "9:00 AM",
-   "end": "5:00 PM",
-   "venue": "JC Raulston Arboretum",
-   "city": "Raleigh",
-   "cost": "Free",
-   "cost_condition": "Self-guided; no registration",
-   "url": "https://jcra.ncsu.edu/events/details.php?ID=4502",
-   "indoor": false,
-   "tags": [
-    "family",
-    "kids",
-    "free",
-    "outdoor",
-    "storytime",
-    "nature"
-   ],
-   "description": "Pages of a picture book are posted along the arboretum paths for a self-guided Story Walk that starts near the Bobby G. Wilder Visitor Center and takes roughly 30 to 60 minutes. Kids read their way through the winter garden at their own pace; the story stays up January 2 through January 10 during garden open hours, and parking is free.",
-   "image": "https://jcra.ncsu.edu/photographs/website_media/events/776365-GardenStoryWalk.jpg",
-   "category": "nature",
-   "ages": "All ages",
-   "why": "A free, unhurried story walk that suits a 5- to 10-year-old's pace; it is a short outing, so pair it with the arboretum paths or the Yeti scavenger hunt to fill a morning.",
-   "verified_at": "2027-01-02",
-   "source_urls": [
-    "https://jcra.ncsu.edu/events/details.php?ID=4502"
-   ]
-  },
-  {
-   "id": "engine-23-wetdown-ceremony-2027-01-08",
-   "title": "Engine 23 Wetdown Ceremony",
-   "date": "2027-01-08",
-   "start": "4:30 PM",
-   "end": "5:00 PM",
-   "venue": "Morrisville Fire Station 3",
-   "city": "Morrisville",
-   "cost": "Free",
-   "cost_condition": "",
-   "url": "https://www.morrisvillenc.gov/Events-directory/Engine-23-Wetdown-Ceremony",
-   "indoor": false,
-   "tags": [
-    "family",
-    "free",
-    "fire-trucks",
-    "community"
-   ],
-   "description": "The Town of Morrisville welcomes its new fire engine with a traditional wetdown ceremony at Fire Station 3, 1021 Harris Mill Road. It runs 4:30 to 5:00 p.m., a quick look at the truck and the crew for fire-truck fans.",
-   "image": "",
-   "category": "community",
-   "ages": "",
-   "why": "A free half-hour chance to see the town's new fire engine up close; it is a brief ceremony rather than an open house, so don't plan the whole evening around it.",
-   "verified_at": "2027-01-02",
-   "source_urls": [
-    "https://www.morrisvillenc.gov/Events-directory/Engine-23-Wetdown-Ceremony"
-   ]
-  },
-  {
-   "id": "picture-perfect-princess-winter-ball-2027-01-09",
-   "title": "Picture Perfect Princess Winter Ball",
-   "date": "2027-01-09",
-   "start": "10:00 AM",
-   "end": "11:30 AM",
-   "venue": "John Chavis Community Center",
-   "city": "Raleigh",
-   "cost": "From $23",
-   "cost_condition": "Ticket listing shows child $55, adult $34; tiara upgrade $23 and group photo upgrade $45",
-   "url": "https://www.eventbrite.com/e/picture-perfect-princess-winter-ball-tickets-2004820558258",
-   "indoor": true,
-   "tags": [
-    "family",
-    "kids",
-    "princess",
-    "indoor",
-    "play"
-   ],
-   "description": "At least five princesses meet and greet kids, perform songs from favorite movies and pose for photos, with themed sensory bins and a crowning upgrade with the Ice Queens. Tickets are capped so each child gets time with the characters; the venue has free parking and a playground next door.",
-   "image": "",
-   "category": "play",
-   "ages": "Toddlers",
-   "why": "A small, unhurried character meet-and-greet where every child gets a turn with the princesses; tickets are pricey at $55 per child and $34 per adult.",
-   "verified_at": "2027-01-02",
-   "source_urls": [
-    "https://www.eventbrite.com/e/picture-perfect-princess-winter-ball-tickets-2004820558258"
-   ]
-  },
-  {
-   "id": "indoor-snowball-fight-and-skate-2027-01-09",
-   "title": "Indoor Snowball Fight & Skate",
-   "date": "2027-01-09",
-   "start": "1:00 PM",
-   "end": "3:30 PM",
-   "venue": "United Skates of America Raleigh",
-   "city": "Raleigh",
-   "cost": "$14 online; $16 at the door",
-   "cost_condition": "",
-   "url": "https://www.unitedskates.com/raleigh/event/indoor-snowball-fight-skate/",
-   "indoor": true,
-   "tags": [
-    "family",
-    "kids",
-    "skating",
-    "indoor",
-    "play"
-   ],
-   "description": "An indoor rink session with a snowball fight built into the afternoon, running 1:00 to 3:30 p.m. Skate rental is included, so kids can burn off energy without worrying about the weather.",
-   "image": "https://www.unitedskates.com/raleigh/wp-content/uploads/sites/22/2026/12/rink58-snowball-0109.png",
-   "category": "play",
-   "ages": "",
-   "why": "A weather-proof Saturday afternoon that combines skating with a snowball fight for $14 online; the rink is busy on weekends and tickets are cheaper bought ahead.",
-   "verified_at": "2027-01-02",
-   "source_urls": [
-    "https://www.unitedskates.com/raleigh/event/indoor-snowball-fight-skate/"
-   ]
-  },
-  {
-   "id": "little-fentonian-skate-the-square-2027-01-09",
-   "title": "Little Fentonian Skate the Square",
-   "date": "2027-01-09",
-   "start": "10:00 AM",
-   "end": "11:00 AM",
-   "venue": "Skate the Square, Fenton",
-   "city": "Cary",
-   "cost": "Adult $18; child $12",
-   "cost_condition": "Buy in person for the child discount",
-   "url": "https://fentonnc.com/event/little-fentonian-skate-the-square/2027-01-09/",
-   "indoor": false,
-   "tags": [
-    "family",
-    "kids",
-    "skating",
-    "outdoor",
-    "play"
-   ],
-   "description": "An hour-long outdoor ice session reserved for kids under 7 and their parents at Fenton's rink, so little skaters have room without the usual weekend crowd. Skate aids are available on a first-come basis.",
-   "image": "https://fentonnc.com/app/uploads/2025/10/skate-the-square-little-fentonians.jpg",
-   "category": "play",
-   "ages": "Under 7",
-   "why": "A calmer, kid-only ice session at a pleasant outdoor rink; it is aimed at under-7s, so older siblings will get more out of the general Skate the Square sessions.",
-   "verified_at": "2027-01-02",
-   "source_urls": [
-    "https://fentonnc.com/event/little-fentonian-skate-the-square/2027-01-09/"
-   ]
-  },
-  {
-   "id": "dueling-dinosaurs-sensory-friendly-mornings-2027-01-10",
-   "title": "Dueling Dinosaurs Sensory Friendly Mornings",
-   "date": "2027-01-10",
-   "start": "10:00 AM",
-   "end": "12:00 PM",
-   "venue": "NC Museum of Natural Sciences",
-   "city": "Raleigh",
-   "cost": "Free",
-   "cost_condition": "Free registration encouraged",
-   "url": "https://www.naturalsciences.org/calendar/event/dueling-dinosaurs-sensory-friendly-mornings",
-   "indoor": true,
-   "tags": [
-    "family",
-    "kids",
-    "dinosaurs",
-    "museum",
-    "sensory-friendly",
-    "indoor",
-    "free"
-   ],
-   "description": "The Dueling Dinosaurs exhibit runs with reduced noise and smaller crowds for two hours, and families can borrow sensory bags and noise-reducing headphones at the front desk. It is a self-guided walk-through, and kids can watch the research team in the SECU DinoLab.",
-   "image": "",
-   "category": "museums",
-   "ages": "All ages",
-   "why": "A quieter, less crowded window on a dinosaur exhibit that normally overwhelms sound-sensitive kids; it is self-guided rather than staff-led, and registration is encouraged.",
-   "verified_at": "2027-01-02",
-   "source_urls": [
-    "https://www.naturalsciences.org/calendar/event/dueling-dinosaurs-sensory-friendly-mornings"
-   ]
-  },
-  {
-   "id": "yeti-in-the-garden-2027-01-16",
-   "title": "There's a Yeti in the Garden! at JC Raulston Arboretum",
-   "date": "2027-01-16",
-   "start": "9:00 AM",
-   "end": "5:00 PM",
-   "venue": "JC Raulston Arboretum",
-   "city": "Raleigh",
-   "cost": "Free",
-   "cost_condition": "Self-guided; no registration",
-   "url": "https://jcra.ncsu.edu/events/details.php?ID=4506",
-   "indoor": false,
-   "tags": [
-    "family",
-    "kids",
-    "free",
-    "outdoor",
-    "scavenger-hunt",
-    "nature"
-   ],
-   "description": "Two friendly yetis hide somewhere in the arboretum for a self-guided winter scavenger hunt. Find both, scan the QR code by the treasure-chest yeti to hear a message, and take or bring an item to trade; the yetis move to new hiding spots on January 19, January 26 and February 2 before leaving February 7. Open during garden hours (Mon-Fri 9-4:30, Sat-Sun 9-5), free parking.",
-   "image": "",
-   "category": "nature",
-   "ages": "All ages",
-   "why": "A free, eagle-eyed scavenger hunt that turns a winter garden walk into a game; the yetis are just two hidden spots, so it works best paired with the Story Walk or a run around the arboretum.",
-   "verified_at": "2027-01-02",
-   "source_urls": [
-    "https://jcra.ncsu.edu/events/details.php?ID=4506"
-   ]
-  },
-  {
-   "id": "yeti-in-the-garden-2027-01-23",
-   "title": "There's a Yeti in the Garden! at JC Raulston Arboretum",
-   "date": "2027-01-23",
-   "start": "9:00 AM",
-   "end": "5:00 PM",
-   "venue": "JC Raulston Arboretum",
-   "city": "Raleigh",
-   "cost": "Free",
-   "cost_condition": "Self-guided; no registration",
-   "url": "https://jcra.ncsu.edu/events/details.php?ID=4506",
-   "indoor": false,
-   "tags": [
-    "family",
-    "kids",
-    "free",
-    "outdoor",
-    "scavenger-hunt",
-    "nature"
-   ],
-   "description": "Two friendly yetis hide somewhere in the arboretum for a self-guided winter scavenger hunt. Find both, scan the QR code by the treasure-chest yeti to hear a message, and take or bring an item to trade; the yetis move to new hiding spots on January 19, January 26 and February 2 before leaving February 7. Open during garden hours (Mon-Fri 9-4:30, Sat-Sun 9-5), free parking.",
-   "image": "",
-   "category": "nature",
-   "ages": "All ages",
-   "why": "A free, eagle-eyed scavenger hunt that turns a winter garden walk into a game; the yetis are just two hidden spots, so it works best paired with the Story Walk or a run around the arboretum.",
-   "verified_at": "2027-01-02",
-   "source_urls": [
-    "https://jcra.ncsu.edu/events/details.php?ID=4506"
-   ]
-  },
-  {
-   "id": "skate-the-square-fenton-2027-01-16",
-   "title": "Skate the Square at Fenton",
-   "date": "2027-01-16",
-   "start": "",
-   "end": "",
-   "venue": "Skate the Square, Fenton",
-   "city": "Cary",
-   "cost": "$18 plus tax and fees",
-   "cost_condition": "75-minute sessions; skate aids $6 per 30 minutes",
-   "url": "https://fentonnc.com/event/skate-the-square-2026-27-season/",
-   "indoor": false,
-   "tags": [
-    "family",
-    "kids",
-    "skating",
-    "outdoor",
-    "play"
-   ],
-   "description": "Fenton's outdoor ice rink is open daily through February 7 in Fenton Square by Paragon Theaters. Tickets cover 75 minutes of skating with rental skates included; skaters must be 3 or older and anyone under 12 needs an adult. Skate aids rent for $6 per 30 minutes.",
-   "image": "https://fentonnc.com/app/uploads/2025/10/skate-the-square-little-fentonians.jpg",
-   "category": "play",
-   "ages": "",
-   "why": "A walkable outdoor rink with rental skates included and plenty of restaurants around the square; tickets are per 75-minute session and sell out on weekends, so book a slot online.",
-   "verified_at": "2027-01-02",
-   "source_urls": [
-    "https://fentonnc.com/event/skate-the-square-2026-27-season/"
-   ]
-  },
-  {
-   "id": "smores-with-goats-spring-haven-2027-01-16",
-   "title": "S'mores with Goats at Spring Haven Farm",
-   "date": "2027-01-16",
-   "start": "10:00 AM",
-   "end": "5:00 PM",
-   "venue": "Spring Haven Farm",
-   "city": "Chapel Hill",
-   "cost": "$20.95 per person",
-   "cost_condition": "Includes farm admission, animal encounters, tractor ride and one s'mores kit",
-   "url": "https://www.springhavenfarm.com/farm-events",
-   "indoor": false,
-   "tags": [
-    "family",
-    "kids",
-    "animals",
-    "farm",
-    "outdoor",
-    "winter"
-   ],
-   "description": "Spring Haven Farm's winter ticket includes up-close time with goats, pigs, cows and donkeys, tractor train rides, a hayride through the winter forest on weekends, and a s'mores kit to roast at the fire pit. It runs daily January 1-31, 10 a.m. to 5 p.m.; arrive at your scheduled time and stay until close.",
-   "image": "https://static.wixstatic.com/media/6e7a40_f363d3c997b44690b27ca54cdce1b5d4~mv2.jpg/v1/fill/w_1309,h_872,al_c/6e7a40_f363d3c997b446",
-   "category": "nature",
-   "ages": "All ages",
-   "why": "A farm day with animals, tractor rides and s'mores in one ticket; at $20.95 a person it adds up for a family, and the January-only format means weekends book early.",
-   "verified_at": "2027-01-02",
-   "source_urls": [
-    "https://www.springhavenfarm.com/farm-events"
-   ]
-  },
-  {
-   "id": "greater-raleigh-boat-show-2027-01-22",
-   "title": "The Greater Raleigh Boat Show & Sale",
-   "date": "2027-01-22",
-   "start": "10:00 AM",
-   "end": "7:00 PM",
-   "venue": "Jim Graham Building, NC State Fairgrounds",
-   "city": "Raleigh",
-   "cost": "$12 adults (13-64); $10 seniors 65+ and military; free for ages 12 and under",
-   "cost_condition": "One ticket good all three days; free parking",
-   "url": "https://raleighboatshow.com/",
-   "indoor": true,
-   "tags": [
-    "family",
-    "kids",
-    "indoor",
-    "boats",
-    "community"
-   ],
-   "description": "Eighteen regional dealers bring more than 200 boats to the Jim Graham Building, including pontoons, sport boats, ski boats and fishing boats that families can climb aboard and explore. There is watersports gear to browse too, and one ticket is good for all three days. Free parking at the fairgrounds; kids 12 and under get in free with an adult.",
-   "image": "",
-   "category": "community",
-   "ages": "",
-   "why": "Kids can climb aboard 200-plus boats indoors while adults compare models, and admission is free for ages 12 and under; it is a dealership show with sales pitches, so treat it as a look-and-climb outing.",
-   "verified_at": "2027-01-02",
-   "source_urls": [
-    "https://raleighboatshow.com/",
-    "https://www.visitraleigh.com/event/the-greater-raleigh-boat-show/113140/"
-   ]
-  },
-  {
-   "id": "greater-raleigh-boat-show-2027-01-23",
-   "title": "The Greater Raleigh Boat Show & Sale",
-   "date": "2027-01-23",
-   "start": "9:00 AM",
-   "end": "6:00 PM",
-   "venue": "Jim Graham Building, NC State Fairgrounds",
-   "city": "Raleigh",
-   "cost": "$12 adults (13-64); $10 seniors 65+ and military; free for ages 12 and under",
-   "cost_condition": "One ticket good all three days; free parking",
-   "url": "https://raleighboatshow.com/",
-   "indoor": true,
-   "tags": [
-    "family",
-    "kids",
-    "indoor",
-    "boats",
-    "community"
-   ],
-   "description": "Eighteen regional dealers bring more than 200 boats to the Jim Graham Building, including pontoons, sport boats, ski boats and fishing boats that families can climb aboard and explore. There is watersports gear to browse too, and one ticket is good for all three days. Free parking at the fairgrounds; kids 12 and under get in free with an adult.",
-   "image": "",
-   "category": "community",
-   "ages": "",
-   "why": "Kids can climb aboard 200-plus boats indoors while adults compare models, and admission is free for ages 12 and under; it is a dealership show with sales pitches, so treat it as a look-and-climb outing.",
-   "verified_at": "2027-01-02",
-   "source_urls": [
-    "https://raleighboatshow.com/",
-    "https://www.visitraleigh.com/event/the-greater-raleigh-boat-show/113140/"
-   ]
-  },
-  {
-   "id": "greater-raleigh-boat-show-2027-01-24",
-   "title": "The Greater Raleigh Boat Show & Sale",
-   "date": "2027-01-24",
-   "start": "10:00 AM",
-   "end": "5:00 PM",
-   "venue": "Jim Graham Building, NC State Fairgrounds",
-   "city": "Raleigh",
-   "cost": "$12 adults (13-64); $10 seniors 65+ and military; free for ages 12 and under",
-   "cost_condition": "One ticket good all three days; free parking",
-   "url": "https://raleighboatshow.com/",
-   "indoor": true,
-   "tags": [
-    "family",
-    "kids",
-    "indoor",
-    "boats",
-    "community"
-   ],
-   "description": "Eighteen regional dealers bring more than 200 boats to the Jim Graham Building, including pontoons, sport boats, ski boats and fishing boats that families can climb aboard and explore. There is watersports gear to browse too, and one ticket is good for all three days. Free parking at the fairgrounds; kids 12 and under get in free with an adult.",
-   "image": "",
-   "category": "community",
-   "ages": "",
-   "why": "Kids can climb aboard 200-plus boats indoors while adults compare models, and admission is free for ages 12 and under; it is a dealership show with sales pitches, so treat it as a look-and-climb outing.",
-   "verified_at": "2027-01-02",
-   "source_urls": [
-    "https://raleighboatshow.com/",
-    "https://www.visitraleigh.com/event/the-greater-raleigh-boat-show/113140/"
-   ]
-  },
-  {
-   "id": "vault-theatre-amelia-earhart-2027-01-23",
-   "title": "Vault Theatre presents Amelia Earhart",
-   "date": "2027-01-23",
-   "start": "11:00 AM",
-   "end": "",
-   "venue": "The Carolina Theatre of Durham",
-   "city": "Durham",
-   "cost": "$5",
-   "cost_condition": "Family Saturday Series pricing",
-   "url": "https://carolinatheatre.org/events/live-event/vault-theatre-presents-amelia-earhart/",
-   "indoor": true,
-   "tags": [
-    "family",
-    "kids",
-    "theatre",
-    "history",
-    "indoor",
-    "shows"
-   ],
-   "description": "Vault Theatre's fast-paced show follows a curious reporter trying to solve the mystery of Amelia Earhart's disappearance, bringing 1930s headlines and her daring flights to life on stage. It is part of the Carolina Theatre's Family Saturday Series, which is built for young audiences and costs $5 a ticket.",
-   "image": "",
-   "category": "shows",
-   "ages": "6+",
-   "why": "A professional, hour-sized history play for young audiences at $5 a seat; it is a sit-and-watch theater show, so bring kids who can follow a story for 45 minutes or so.",
-   "verified_at": "2027-01-02",
-   "source_urls": [
-    "https://carolinatheatre.org/events/live-event/vault-theatre-presents-amelia-earhart/",
-    "https://triangleonthecheap.com/event/carolina-theatre-durham-6",
-    "https://vaulttheatre.org/season"
-   ]
-  },
-  {
-   "id": "jc-raulston-winter-storytime-2027-01-29",
-   "title": "Winter Storytime at JC Raulston Arboretum",
-   "date": "2027-01-29",
-   "start": "10:00 AM",
-   "end": "11:00 AM",
-   "venue": "Bobby G. Wilder Visitor Center, JC Raulston Arboretum",
-   "city": "Raleigh",
-   "cost": "$5 per child",
-   "cost_condition": "Free for accompanying adult; advance registration required",
-   "url": "https://jcra.ncsu.edu/events/details.php?ID=4481",
-   "indoor": false,
-   "tags": [
-    "family",
-    "kids",
-    "storytime",
-    "nature",
-    "outdoor"
-   ],
-   "description": "Preschoolers stroll the winter garden with children's program staff, hear a couple of garden-themed books and make a garden craft to take home. The hour starts at the Bobby G. Wilder Visitor Center; dress for the weather, as the group is outdoors unless conditions are severe. Suggested for ages 3 to 5.",
-   "image": "https://jcra.ncsu.edu/photographs/website_media/events/762038-6017747768006681-761751-3424.IMG_5621.jpg",
-   "category": "storytime",
-   "ages": "3-5",
-   "why": "A small, hands-on story hour plus craft in a real garden for $5; it is aimed at ages 3 to 5, so older siblings may find the books a bit young.",
-   "verified_at": "2027-01-02",
-   "source_urls": [
-    "https://jcra.ncsu.edu/events/details.php?ID=4481"
-   ]
-  },
-  {
-   "id": "raleigh-tcg-con-xvii-2027-01-30",
-   "title": "Raleigh TCG Con XVII",
-   "date": "2027-01-30",
-   "start": "10:00 AM",
-   "end": "5:00 PM",
-   "venue": "CCS Raleigh",
-   "city": "Raleigh",
-   "cost": "Free",
-   "cost_condition": "Free parking",
-   "url": "https://ccs-raleigh.com/events/raleigh-tcg-con-xvii",
-   "indoor": true,
-   "tags": [
-    "family",
-    "kids",
-    "cards",
-    "pokemon",
-    "indoor",
-    "community"
-   ],
-   "description": "CCS Raleigh hosts a three-day marketplace for Pokémon, Magic: The Gathering, Yu-Gi-Oh!, One Piece, Lorcana, Riftbound, Dragon Ball Super and Digimon, with singles, sealed product, Japanese imports and graded cards. Kids can trade, hunt for deck upgrades and talk with experienced collectors; entry and parking are free.",
-   "image": "",
-   "category": "community",
-   "ages": "",
-   "why": "Free entry and free parking for a hall full of Pokémon and Lorcana vendors, which makes it an easy half-day for young collectors; it is a card-buying show, so set a spending limit before you walk in.",
-   "verified_at": "2027-01-02",
-   "source_urls": [
-    "https://ccs-raleigh.com/events/raleigh-tcg-con-xvii"
-   ]
-  },
-  {
-   "id": "raleigh-tcg-con-xvii-2027-01-31",
-   "title": "Raleigh TCG Con XVII",
-   "date": "2027-01-31",
-   "start": "10:00 AM",
-   "end": "5:00 PM",
-   "venue": "CCS Raleigh",
-   "city": "Raleigh",
-   "cost": "Free",
-   "cost_condition": "Free parking",
-   "url": "https://ccs-raleigh.com/events/raleigh-tcg-con-xvii",
-   "indoor": true,
-   "tags": [
-    "family",
-    "kids",
-    "cards",
-    "pokemon",
-    "indoor",
-    "community"
-   ],
-   "description": "CCS Raleigh hosts a three-day marketplace for Pokémon, Magic: The Gathering, Yu-Gi-Oh!, One Piece, Lorcana, Riftbound, Dragon Ball Super and Digimon, with singles, sealed product, Japanese imports and graded cards. Kids can trade, hunt for deck upgrades and talk with experienced collectors; entry and parking are free.",
-   "image": "",
-   "category": "community",
-   "ages": "",
-   "why": "Free entry and free parking for a hall full of Pokémon and Lorcana vendors, which makes it an easy half-day for young collectors; it is a card-buying show, so set a spending limit before you walk in.",
-   "verified_at": "2027-01-02",
-   "source_urls": [
-    "https://ccs-raleigh.com/events/raleigh-tcg-con-xvii"
-   ]
-  },
-  {
-   "id": "jc-raulston-budding-explorers-2027-01-30",
-   "title": "Budding Explorers: Birds of the Winter Gardens",
-   "date": "2027-01-30",
-   "start": "10:00 AM",
-   "end": "11:30 AM",
-   "venue": "Bobby G. Wilder Visitor Center, JC Raulston Arboretum",
-   "city": "Raleigh",
-   "cost": "$8 per participant",
-   "cost_condition": "Free for accompanying adult; advance registration required",
-   "url": "https://jcra.ncsu.edu/events/details.php?ID=4500",
-   "indoor": false,
-   "tags": [
-    "family",
-    "kids",
-    "nature",
-    "birds",
-    "hands-on",
-    "outdoor"
-   ],
-   "description": "Kids become junior ornithologists for the morning, spotting birds in the winter gardens and then doing a hands-on activity tied to ecoEXPLORE, a community-science program for grades K-8. No ecoEXPLORE account is needed; suggested for ages 8 to 10 with an accompanying adult.",
-   "image": "https://jcra.ncsu.edu/events/2027/4500/Birds%20of%20the%20Winter%20Gardens.jpg",
-   "category": "nature",
-   "ages": "8-10",
-   "why": "Real birding with a scientist-led activity for $8, pitched right at 8- to 10-year-olds; it is a drop-in-style class that requires advance registration and is held partly outdoors.",
-   "verified_at": "2027-01-02",
-   "source_urls": [
-    "https://jcra.ncsu.edu/events/details.php?ID=4500"
-   ]
-  },
-  {
-   "id": "morehead-sensory-friendly-science-night-2027-01-30",
-   "title": "Sensory-Friendly Science Night at Morehead Planetarium",
-   "date": "2027-01-30",
-   "start": "6:00 PM",
-   "end": "8:00 PM",
-   "venue": "Morehead Planetarium and Science Center",
-   "city": "Chapel Hill",
-   "cost": "",
-   "cost_condition": "",
-   "url": "https://moreheadplanetarium.org/calendar/sensory-friendly-science-night-2/",
-   "indoor": true,
-   "tags": [
-    "family",
-    "kids",
-    "science",
-    "museum",
-    "sensory-friendly",
-    "indoor"
-   ],
-   "description": "Morehead opens for a two-hour evening of hands-on science activities, fulldome theater shows, exhibits and science performances with adjustments made for sensory sensitivities. It is designed for all ages and is a calmer alternative to a packed daytime visit.",
-   "image": "https://moreheadplanetarium.org/wp-content/uploads/2024/07/MainAreaTwoExhibits-1.jpg",
-   "category": "museums",
-   "ages": "All ages",
-   "why": "A sensory-friendly evening where the planetarium dims the noise and adjusts programming for sensitive kids; the listing did not show a price, so check Morehead's ticket page before going.",
-   "verified_at": "2027-01-02",
-   "source_urls": [
-    "https://moreheadplanetarium.org/calendar/sensory-friendly-science-night-2/"
-   ]
-  },
-  {
-   "id": "ackland-fam-day-laughing-matters-2027-01-31",
-   "title": "Ackland F.A.M. Day: Laughing Matters",
-   "date": "2027-01-31",
-   "start": "2:00 PM",
-   "end": "4:30 PM",
-   "venue": "Ackland Art Museum",
-   "city": "Chapel Hill",
-   "cost": "Free",
-   "cost_condition": "Drop in; no registration",
-   "url": "https://events.ackland.org/event/ackland-f-a-m-day-laughing-matters/",
-   "indoor": true,
-   "tags": [
-    "family",
-    "kids",
-    "free",
-    "art",
-    "hands-on",
-    "indoor",
-    "arts"
-   ],
-   "description": "A free drop-in afternoon where families make art inspired by the exhibition Laughing Matters: Social Satire from an Unruly Age, listen to children's stories tied to the show, and work through a scavenger hunt and coloring pages. Come any time between 2:00 and 4:30 p.m.",
-   "image": "",
-   "category": "arts",
-   "ages": "All ages",
-   "why": "A free, flexible museum afternoon with artmaking, stories and a scavenger hunt; the gallery subject is historical satire, so the art prompts matter more to younger kids than the exhibit itself.",
-   "verified_at": "2027-01-02",
-   "source_urls": [
-    "https://events.ackland.org/event/ackland-f-a-m-day-laughing-matters/"
-   ]
-  },
-  {
-   "id": "krispy-kreme-challenge-2027-02-06",
-   "title": "Krispy Kreme Challenge",
-   "date": "2027-02-06",
-   "start": "8:00 AM",
-   "end": "",
-   "venue": "NC State Memorial Belltower",
-   "city": "Raleigh",
-   "cost": "",
-   "cost_condition": "Registration required for participants 8 and older; children under 8 may run alongside parents",
-   "url": "https://krispykremechallenge.com/registration-info",
-   "indoor": false,
-   "tags": [
-    "family",
-    "kids",
-    "sports",
-    "race",
-    "charity",
-    "outdoor"
-   ],
-   "description": "The 23rd annual Krispy Kreme Challenge sends runners 2.5 miles from the NC State Memorial Belltower to the Krispy Kreme at Peace and Person Streets, where challengers eat a dozen original glazed doughnuts before running 2.5 miles back. The race starts at 8:00 a.m. and raises money for UNC Children's Hospital; kids under 8 can run alongside a parent or ride in a stroller.",
-   "image": "https://images.squarespace-cdn.com/content/v1/57a36fac9f74561d105839fb/1473291114191-GW4KHJVY5HSJ88EMZ4E9/6817376793_1701c805c2_b.jpg",
-   "category": "sports",
-   "ages": "",
-   "why": "A one-of-a-kind Raleigh spectacle that kids can watch or join for free as a family; the 8 a.m. start is early and the doughnut stop is geared to adult runners.",
-   "verified_at": "2027-01-02",
-   "source_urls": [
-    "https://krispykremechallenge.com/registration-info"
-   ]
-  },
-  {
-   "id": "glow-light-installations-2027-02-13",
-   "title": "GLOW Light Installations in Downtown Cary",
-   "date": "2027-02-13",
-   "start": "",
-   "end": "",
-   "venue": "Downtown Cary Park and Academy Street",
-   "city": "Cary",
-   "cost": "Free",
-   "cost_condition": "",
-   "url": "https://www.visitraleigh.com/event/glow-light-installations-%2b-lantern-parade/112616/",
-   "indoor": false,
-   "tags": [
-    "family",
-    "kids",
-    "free",
-    "lights",
-    "art",
-    "outdoor",
-    "arts"
-   ],
-   "description": "GLOW is Cary's annual temporary outdoor exhibition of light and technology installations scattered through downtown and Downtown Cary Park, on view from January 16 through March 1. Families walk from piece to piece and discover the artworks as they go; the opening night lantern parade kicked off the run on January 16.",
-   "image": "",
-   "category": "arts",
-   "ages": "All ages",
-   "why": "A free, walk-around light-art trail that works for restless kids because you move between pieces; it is outdoors and spread across downtown, so pick a mild evening and plan parking.",
-   "verified_at": "2027-01-02",
-   "source_urls": [
-    "https://www.visitraleigh.com/event/glow-light-installations-%2b-lantern-parade/112616/",
-    "https://www.carync.gov/recreation-enjoyment/arts-culture/gallery-exhibitions/glow"
-   ]
-  },
-  {
-   "id": "all-together-now-festival-2027-02-20",
-   "title": "All. Together. Now. Festival",
-   "date": "2027-02-20",
-   "start": "",
-   "end": "",
-   "venue": "Carolina Performing Arts venues and downtown Chapel Hill",
-   "city": "Chapel Hill",
-   "cost": "Day passes from $15",
-   "cost_condition": "Free events also listed; passes sold per day",
-   "url": "https://carolinaperformingarts.org/all-together-now-2027/",
-   "indoor": false,
-   "tags": [
-    "family",
-    "kids",
-    "festival",
-    "arts",
-    "music",
-    "outdoor",
-    "arts"
-   ],
-   "description": "Carolina Performing Arts turns its buildings and outdoor spaces across Carolina's campus and downtown Chapel Hill into a three-day playground of performances, conversations, collective artmaking, film and shared discovery, February 19-21. Day passes start at $15, and a set of free events is listed alongside the ticketed lineup.",
-   "image": "https://carolinaperformingarts.org/wp-content/uploads/2026/08/AdobeStock_455873122-scaled.jpeg",
-   "category": "arts",
-   "ages": "",
-   "why": "A multi-day festival with hands-on making and free events mixed in; some programming leans adult, so check the lineup and pick family-friendly slots before buying a pass.",
-   "verified_at": "2027-01-02",
-   "source_urls": [
-    "https://carolinaperformingarts.org/all-together-now-2027/"
-   ]
-  },
-  {
-   "id": "durham-community-day-2027-02-27",
-   "title": "Durham Community Day at the Museum of Life and Science",
-   "date": "2027-02-27",
-   "start": "10:00 AM",
-   "end": "5:00 PM",
-   "venue": "Museum of Life and Science",
-   "city": "Durham",
-   "cost": "Free for Durham County residents",
-   "cost_condition": "Proof of Durham residency required; each adult may bring up to five children",
-   "url": "https://lifeandscience.org/visit/durham-community-days",
-   "indoor": true,
-   "tags": [
-    "family",
-    "kids",
-    "museum",
-    "science",
-    "free",
-    "indoor",
-    "museums"
-   ],
-   "description": "On Durham Community Days, Durham County residents get into the Museum of Life and Science free with proof of address, and each adult can bring up to five children. The museum's indoor exhibits, treehouses and dinosaur trail are open 10 a.m. to 5 p.m.",
-   "image": "https://www.lifeandscience.org/wp-content/uploads/2021/09/Dinosaur-Trail-59.jpg",
-   "category": "museums",
-   "ages": "All ages",
-   "why": "A free museum day with room for up to five kids per adult; it only helps if you live in Durham County, because everyone else pays regular admission.",
-   "verified_at": "2027-01-02",
-   "source_urls": [
-    "https://lifeandscience.org/visit/durham-community-days"
-   ]
-  },
-  {
-   "id": "repticon-raleigh-2027-02-27",
-   "title": "Repticon Raleigh",
-   "date": "2027-02-27",
-   "start": "9:00 AM",
-   "end": "4:00 PM",
-   "venue": "Exposition Center, NC State Fairgrounds",
-   "city": "Raleigh",
-   "cost": "$15 adults; $7 ages 5-12; ages 4 and under free",
-   "cost_condition": "Two-day super ticket $20 adult / $7 ages 5-12",
-   "url": "https://repticon.com/north-carolina/raleigh/",
-   "indoor": true,
-   "tags": [
-    "family",
-    "kids",
-    "animals",
-    "reptiles",
-    "indoor",
-    "nature"
-   ],
-   "description": "Repticon brings breeders and vendors of reptiles, amphibians and supplies to the Exposition Center, with animals on display and many exhibitors happy to talk about them. Kids can see snakes, lizards and more up close; ask before touching, and bring hand sanitizer. Ages 5 to 12 are $7 and ages 4 and under are free.",
-   "image": "",
-   "category": "nature",
-   "ages": "",
-   "why": "A big indoor reptile show where kids can see and ask about dozens of species for a modest ticket; it is a sales floor with breeders, so decide ahead whether holding animals is okay.",
-   "verified_at": "2027-01-02",
-   "source_urls": [
-    "https://repticon.com/north-carolina/raleigh/"
-   ]
-  },
-  {
-   "id": "repticon-raleigh-2027-02-28",
-   "title": "Repticon Raleigh",
-   "date": "2027-02-28",
-   "start": "10:00 AM",
-   "end": "4:00 PM",
-   "venue": "Exposition Center, NC State Fairgrounds",
-   "city": "Raleigh",
-   "cost": "$15 adults; $7 ages 5-12; ages 4 and under free",
-   "cost_condition": "Two-day super ticket $20 adult / $7 ages 5-12",
-   "url": "https://repticon.com/north-carolina/raleigh/",
-   "indoor": true,
-   "tags": [
-    "family",
-    "kids",
-    "animals",
-    "reptiles",
-    "indoor",
-    "nature"
-   ],
-   "description": "Repticon brings breeders and vendors of reptiles, amphibians and supplies to the Exposition Center, with animals on display and many exhibitors happy to talk about them. Kids can see snakes, lizards and more up close; ask before touching, and bring hand sanitizer. Ages 5 to 12 are $7 and ages 4 and under are free.",
-   "image": "",
-   "category": "nature",
-   "ages": "",
-   "why": "A big indoor reptile show where kids can see and ask about dozens of species for a modest ticket; it is a sales floor with breeders, so decide ahead whether holding animals is okay.",
-   "verified_at": "2027-01-02",
-   "source_urls": [
-    "https://repticon.com/north-carolina/raleigh/"
-   ]
-  },
-  {
-   "id": "ackland-studio-saturday-art-adventures-2027-03-06",
-   "title": "Studio Saturday: Art Adventures at the Ackland",
-   "date": "2027-03-06",
-   "start": "10:30 AM",
-   "end": "12:00 PM",
-   "venue": "Ackland Art Museum",
-   "city": "Chapel Hill",
-   "cost": "$5 per child",
-   "cost_condition": "Free for Ackland member households; registration required",
-   "url": "https://events.ackland.org/event/3-6-27l-studio-saturday-art-adventures-morning-session/",
-   "indoor": true,
-   "tags": [
-    "family",
-    "kids",
-    "art",
-    "hands-on",
-    "indoor",
-    "arts"
-   ],
-   "description": "A hands-on art-making class for six- to nine-year-olds inspired by the exhibition Laughing Matters: Social Satire from an Unruly Age. Participants make their own artwork in the museum studio; space is limited and registration is required. An afternoon session runs the same day.",
-   "image": "",
-   "category": "arts",
-   "ages": "6-9",
-   "why": "A small, artist-led studio class for $5 that matches the 6- to 9-year-old range; registration is limited to 12 tickets, so book early.",
-   "verified_at": "2027-01-02",
-   "source_urls": [
-    "https://events.ackland.org/event/3-6-27l-studio-saturday-art-adventures-morning-session/"
-   ]
-  },
-  {
-   "id": "harpsichord-diaries-carolina-theatre-2027-03-06",
-   "title": "Harpsichord Diaries: A Musical Journey",
-   "date": "2027-03-06",
-   "start": "11:00 AM",
-   "end": "",
-   "venue": "The Carolina Theatre of Durham",
-   "city": "Durham",
-   "cost": "$5",
-   "cost_condition": "Family Saturday Series pricing",
-   "url": "https://tickets.carolinatheatre.org/websales/pages/info.aspx?evtinfo=1016784~05de892e-fe79-4e77-8f75-9f03e89f9235",
-   "indoor": true,
-   "tags": [
-    "family",
-    "kids",
-    "music",
-    "theatre",
-    "indoor",
-    "shows"
-   ],
-   "description": "Elena finds a magical book in her grandmother's attic, The Harpsichord Diaries, and is carried through five centuries of music in this Family Saturday Series performance at the Carolina Theatre. It is built for young audiences and costs $5 a ticket.",
-   "image": "",
-   "category": "shows",
-   "ages": "",
-   "why": "A storytelling music show that introduces the harpsichord to kids for $5; it is a seated concert-style program, so it suits kids who can sit through a short performance.",
-   "verified_at": "2027-01-02",
-   "source_urls": [
-    "https://tickets.carolinatheatre.org/websales/pages/info.aspx?evtinfo=1016784~05de892e-fe79-4e77-8f75-9f03e89f9235",
-    "https://triangleonthecheap.com/event/carolina-theatre-durham-6"
-   ]
-  },
-  {
-   "id": "pierce-freelon-gas-giants-2027-03-13",
-   "title": "Pierce Freelon's Gas Giants",
-   "date": "2027-03-13",
-   "start": "12:00 PM",
-   "end": "",
-   "venue": "Hayti Heritage Center",
-   "city": "Durham",
-   "cost": "",
-   "cost_condition": "",
-   "url": "https://hayti.app.neoncrm.com/nx/portal/neonevents/events?path=%2Fportal%2Fevents%2F50478%2Fstorefront%2F230162",
-   "indoor": true,
-   "tags": [
-    "family",
-    "kids",
-    "music",
-    "science",
-    "black-history",
-    "indoor",
-    "shows"
-   ],
-   "description": "Grammy-nominated, Durham-raised artist Pierce Freelon premieres Gas Giants, a science-themed family concert blending hip-hop, jazz and Afrofuturism with songs about the solar system. The Saturday noon show is open to the whole community; the Friday performance is reserved for school groups.",
-   "image": "",
-   "category": "shows",
-   "ages": "6+",
-   "why": "A world-premiere family concert from a nationally known Durham artist, aimed at kids 6 and up; tickets were not priced on the public listing, so check Hayti's ticket portal before you go.",
-   "verified_at": "2027-01-02",
-   "source_urls": [
-    "https://hayti.app.neoncrm.com/nx/portal/neonevents/events?path=%2Fportal%2Fevents%2F50478%2Fstorefront%2F230162",
-    "https://rdunow.com/e/pierce-freelon-s-gas-giants-2027-03-13-ctj7"
-   ]
-  },
-  {
-   "id": "foodeesfest-raleigh-2027-03-13",
-   "title": "FOODEESFEST Raleigh",
-   "date": "2027-03-13",
-   "start": "11:00 AM",
-   "end": "7:00 PM",
-   "venue": "Triangle Town Center",
-   "city": "Raleigh",
-   "cost": "Free",
-   "cost_condition": "",
-   "url": "https://www.foodeesfest.com/event/raleigh-nc-2027",
-   "indoor": false,
-   "tags": [
-    "family",
-    "kids",
-    "food",
-    "festival",
-    "outdoor",
-    "festivals"
-   ],
-   "description": "More than 40 food trucks and craft vendors fill Triangle Town Center for a three-day festival: Friday 1-7 p.m., Saturday and Sunday 11 a.m. to 7 p.m. Admission is free, so families can graze, browse craft stalls and let kids pick their own lunch.",
-   "image": "",
-   "category": "festivals",
-   "ages": "",
-   "why": "Free admission and dozens of trucks mean everyone can pick something they like; it is a food-truck lot rather than a structured program, and weekend afternoons get busy.",
-   "verified_at": "2027-01-02",
-   "source_urls": [
-    "https://www.foodeesfest.com/event/raleigh-nc-2027",
-    "https://www.eventbrite.com/e/foodeesfest-raleigh-nc-40-food-trucks-and-craft-vendors-tickets-1992659104021"
-   ]
-  },
-  {
-   "id": "foodeesfest-raleigh-2027-03-14",
-   "title": "FOODEESFEST Raleigh",
-   "date": "2027-03-14",
-   "start": "11:00 AM",
-   "end": "7:00 PM",
-   "venue": "Triangle Town Center",
-   "city": "Raleigh",
-   "cost": "Free",
-   "cost_condition": "",
-   "url": "https://www.foodeesfest.com/event/raleigh-nc-2027",
-   "indoor": false,
-   "tags": [
-    "family",
-    "kids",
-    "food",
-    "festival",
-    "outdoor",
-    "festivals"
-   ],
-   "description": "More than 40 food trucks and craft vendors fill Triangle Town Center for a three-day festival: Friday 1-7 p.m., Saturday and Sunday 11 a.m. to 7 p.m. Admission is free, so families can graze, browse craft stalls and let kids pick their own lunch.",
-   "image": "",
-   "category": "festivals",
-   "ages": "",
-   "why": "Free admission and dozens of trucks mean everyone can pick something they like; it is a food-truck lot rather than a structured program, and weekend afternoons get busy.",
-   "verified_at": "2027-01-02",
-   "source_urls": [
-    "https://www.foodeesfest.com/event/raleigh-nc-2027",
-    "https://www.eventbrite.com/e/foodeesfest-raleigh-nc-40-food-trucks-and-craft-vendors-tickets-1992659104021"
-   ]
-  },
-  {
-   "id": "carolina-fiberfest-2027-03-19",
-   "title": "Carolina FiberFest",
-   "date": "2027-03-19",
-   "start": "9:00 AM",
-   "end": "6:00 PM",
-   "venue": "Jim Graham Building, NC State Fairgrounds",
-   "city": "Raleigh",
-   "cost": "$7 per day; $12 both days",
-   "cost_condition": "Youth 16 and under free",
-   "url": "https://carolinafiberfest.org/",
-   "indoor": true,
-   "tags": [
-    "family",
-    "kids",
-    "festival",
-    "animals",
-    "crafts",
-    "indoor",
-    "festivals"
-   ],
-   "description": "Carolina FiberFest fills the Jim Graham Building with 80-plus vendors of yarn, fiber and tools along with workshops, live demonstrations and fiber animals. Kids 16 and under get in free, so it is a cheap way to watch spinning and weaving and pet the sheep and alpacas. Festival hours are Friday 9 a.m. to 6 p.m. and Saturday 9 a.m. to 5 p.m.",
-   "image": "https://carolinafiberfest.org/wp-content/uploads/elementor/thumbs/46-pg2n07ken6brfcuilrb3qyw8wamj6g6zdql2tge0w0.png",
-   "category": "festivals",
-   "ages": "",
-   "why": "Free for kids 16 and under and full of animals and live spinning demos; adults pay $7 a day, and it is a shopping-heavy show rather than a hands-on kids' event.",
-   "verified_at": "2027-01-02",
-   "source_urls": [
-    "https://carolinafiberfest.org/",
-    "https://www.eventbrite.com/e/carolina-fiberfest-2027-tickets-2004795535414"
-   ]
-  },
-  {
-   "id": "carolina-fiberfest-2027-03-20",
-   "title": "Carolina FiberFest",
-   "date": "2027-03-20",
-   "start": "9:00 AM",
-   "end": "5:00 PM",
-   "venue": "Jim Graham Building, NC State Fairgrounds",
-   "city": "Raleigh",
-   "cost": "$7 per day; $12 both days",
-   "cost_condition": "Youth 16 and under free",
-   "url": "https://carolinafiberfest.org/",
-   "indoor": true,
-   "tags": [
-    "family",
-    "kids",
-    "festival",
-    "animals",
-    "crafts",
-    "indoor",
-    "festivals"
-   ],
-   "description": "Carolina FiberFest fills the Jim Graham Building with 80-plus vendors of yarn, fiber and tools along with workshops, live demonstrations and fiber animals. Kids 16 and under get in free, so it is a cheap way to watch spinning and weaving and pet the sheep and alpacas. Festival hours are Friday 9 a.m. to 6 p.m. and Saturday 9 a.m. to 5 p.m.",
-   "image": "https://carolinafiberfest.org/wp-content/uploads/elementor/thumbs/46-pg2n07ken6brfcuilrb3qyw8wamj6g6zdql2tge0w0.png",
-   "category": "festivals",
-   "ages": "",
-   "why": "Free for kids 16 and under and full of animals and live spinning demos; adults pay $7 a day, and it is a shopping-heavy show rather than a hands-on kids' event.",
-   "verified_at": "2027-01-02",
-   "source_urls": [
-    "https://carolinafiberfest.org/",
-    "https://www.eventbrite.com/e/carolina-fiberfest-2027-tickets-2004795535414"
-   ]
-  },
-  {
-   "id": "knightdale-centennial-celebration-2027-03-20",
-   "title": "Knightdale Centennial Celebration",
-   "date": "2027-03-20",
-   "start": "10:00 AM",
-   "end": "3:00 PM",
-   "venue": "Knightdale Station Park",
-   "city": "Knightdale",
-   "cost": "Free",
-   "cost_condition": "",
-   "url": "https://www.knightdalenc.gov/event/knightdale-centennial-celebration",
-   "indoor": false,
-   "tags": [
-    "family",
-    "kids",
-    "free",
-    "festival",
-    "community",
-    "outdoor",
-    "festivals"
-   ],
-   "description": "Knightdale marks 100 years with a free town birthday party at Knightdale Station Park: live entertainment, food, activities and special commemorations for the town's centennial, 10 a.m. to 3 p.m. The park has playgrounds and open lawns for kids between events.",
-   "image": "",
-   "category": "festivals",
-   "ages": "",
-   "why": "A once-in-a-century town festival with free entertainment and kid activities in a park with a playground; the schedule of specific activities has not been posted in detail yet.",
-   "verified_at": "2027-01-02",
-   "source_urls": [
-    "https://www.knightdalenc.gov/event/knightdale-centennial-celebration"
-   ]
-  },
-  {
-   "id": "wake-forest-easter-eggstravaganza-2027-03-20",
-   "title": "2027 Easter Eggstravaganza",
-   "date": "2027-03-20",
-   "start": "10:00 AM",
-   "end": "",
-   "venue": "E. Carroll Joyner Park",
-   "city": "Wake Forest",
-   "cost": "",
-   "cost_condition": "",
-   "url": "https://www.wakeforestnc.gov/event/2027-easter-eggstravaganza",
-   "indoor": false,
-   "tags": [
-    "family",
-    "kids",
-    "easter",
-    "egg-hunt",
-    "festival",
-    "outdoor",
-    "festivals"
-   ],
-   "description": "The Town of Wake Forest's Easter Eggstravaganza returns to E. Carroll Joyner Park, 701 Harris Road, on Saturday, March 20, with times listed at 10 a.m. and 1 p.m. The town says complete details are coming soon; the park has wide lawns and paved paths for families waiting between hunts.",
-   "image": "",
-   "category": "festivals",
-   "ages": "",
-   "why": "A town-run egg hunt at a big, easy-to-navigate park with two posted start times; the town had not posted full details yet, so confirm the age groups and hunt times before driving out.",
-   "verified_at": "2027-01-02",
-   "source_urls": [
-    "https://www.wakeforestnc.gov/event/2027-easter-eggstravaganza"
-   ]
-  },
-  {
-   "id": "carrboro-youth-fishing-clinic-2027-03-20",
-   "title": "Youth Fishing Clinic",
-   "date": "2027-03-20",
-   "start": "9:00 AM",
-   "end": "11:00 AM",
-   "venue": "Hank Anderson Park Pond",
-   "city": "Carrboro",
-   "cost": "$5",
-   "cost_condition": "Registration required",
-   "url": "https://www.carrboronc.gov/calendar.aspx?EID=9718",
-   "indoor": false,
-   "tags": [
-    "family",
-    "kids",
-    "fishing",
-    "outdoors",
-    "hands-on",
-    "outdoor",
-    "nature"
-   ],
-   "description": "Parents and children learn the basics of fishing together at Hank Anderson Park Pond: equipment, techniques, sites and regulations, with a chance to meet a fishing buddy. The clinic runs 9 to 11 a.m. and costs $5; register in advance.",
-   "image": "https://www.carrboronc.gov/ImageRepository/Document?documentID=16971",
-   "category": "nature",
-   "ages": "",
-   "why": "A hands-on clinic that teaches kids to fish with a parent beside them for $5; it is a two-hour class with registration required, and supplies are not spelled out on the listing.",
-   "verified_at": "2027-01-02",
-   "source_urls": [
-    "https://www.carrboronc.gov/calendar.aspx?EID=9718"
-   ]
-  },
-  {
-   "id": "abanitu-family-documentary-screening-2027-04-02",
-   "title": "Abanitu: A Family Documentary Film Screening",
-   "date": "2027-04-02",
-   "start": "6:30 PM",
-   "end": "8:30 PM",
-   "venue": "Sarah P. Duke Gardens",
-   "city": "Durham",
-   "cost": "Free",
-   "cost_condition": "",
-   "url": "https://gardens.duke.edu/event/abanitu-a-family-documentary-film-screening/",
-   "indoor": true,
-   "tags": [
-    "family",
-    "kids",
-    "movie",
-    "black-history",
-    "free",
-    "indoor",
-    "arts"
-   ],
-   "description": "A free Friday evening screening of Abanitu: A Family Documentary opens Duke Gardens' Rooted symposium on African American legacy in gardening and horticulture. The film follows Abanitu Organics, a century-certified farm that is the first Black-owned, USDA organic-certified farm in Person County; it runs 6:30 to 8:30 p.m.",
-   "image": "",
-   "category": "arts",
-   "ages": "",
-   "why": "A free documentary that connects kids to a real North Carolina farm and Black farming history; it is a seated film screening, so it suits families with kids who can watch a documentary.",
-   "verified_at": "2027-01-02",
-   "source_urls": [
-    "https://gardens.duke.edu/event/abanitu-a-family-documentary-film-screening/"
-   ]
-  },
-  {
-   "id": "sunrise-community-farm-saturdays-2027-01-09",
-   "title": "Saturdays at the Farm at Sunrise Community Farm Center",
-   "date": "2027-01-09",
-   "start": "10:00 AM",
-   "end": "5:00 PM",
-   "venue": "Sunrise Community Farm Center",
-   "city": "Chapel Hill",
-   "cost": "$8 per person farm visit",
-   "cost_condition": "Pony rides $18 per person including farm admission",
-   "url": "https://sunrisecommunityfarmcenter.com/saturdays",
-   "indoor": false,
-   "tags": [
-    "family",
-    "kids",
-    "animals",
-    "farm",
-    "outdoor",
-    "nature"
-   ],
-   "description": "Open farm every Saturday, 10 a.m. to 5 p.m.: feed the chickens, cuddle a bunny, explore the garden, pick your own produce and eat a picnic under the covered pavilion. Farm admission is $8 a person, and hand-led pony rides at 11, noon, 2, 3 and 4:30 are $18 including admission. The animal barn is heated in winter.",
-   "image": "https://static.wixstatic.com/media/b2e8a7_fae7d795d08e420aa021e1bf67b1f936%7Emv2.png/v1/fit/w_2500,h_1330,al_c/b2e8a7_fae7d795d08e",
-   "category": "nature",
-   "ages": "All ages",
-   "why": "A low-key, weather-proofed farm visit with chickens, bunnies and pony rides for $8 a person; the farm runs every Saturday, so it is a reliable backup when a special event sells out.",
-   "verified_at": "2027-01-02",
-   "source_urls": [
-    "https://sunrisecommunityfarmcenter.com/saturdays"
-   ]
-  }
- ]
+  "events": [
+    {
+      "id": "cat-in-the-hat-cary-theater-2027-01-02",
+      "title": "The Cat in the Hat at The Cary Theater",
+      "date": "2027-01-02",
+      "start": "1:00 PM",
+      "end": "",
+      "venue": "The Cary Theater",
+      "city": "Cary",
+      "cost": "",
+      "cost_condition": "",
+      "url": "https://thecarytheater.com/event/the-cat-in-the-hat-4/the-cary/cary/",
+      "indoor": true,
+      "tags": [
+        "family",
+        "kids",
+        "movie",
+        "indoor",
+        "shows"
+      ],
+      "description": "The Cary Theater screens the animated feature of Dr. Seuss's The Cat in the Hat, rated PG and running 107 minutes. A cheap, sit-down family movie in downtown Cary with the theater's regular concessions.",
+      "image": "https://thecarytheater.com/wp-content/uploads/2026/11/the-cat-in-the-hat.jpeg",
+      "category": "shows",
+      "ages": "",
+      "why": "A familiar Seuss story on a big screen close to home; the PG rating and 107-minute run time mean it is best for kids 5 and up.",
+      "verified_at": "2027-01-02",
+      "source_urls": [
+        "https://thecarytheater.com/event/the-cat-in-the-hat-4/the-cary/cary/"
+      ]
+    },
+    {
+      "id": "jc-raulston-garden-story-walk-2027-01-02",
+      "title": "Garden Story Walk at JC Raulston Arboretum",
+      "date": "2027-01-02",
+      "start": "9:00 AM",
+      "end": "5:00 PM",
+      "venue": "JC Raulston Arboretum",
+      "city": "Raleigh",
+      "cost": "Free",
+      "cost_condition": "Self-guided; no registration",
+      "url": "https://jcra.ncsu.edu/events/details.php?ID=4502",
+      "indoor": false,
+      "tags": [
+        "family",
+        "kids",
+        "free",
+        "outdoor",
+        "storytime",
+        "nature"
+      ],
+      "description": "Pages of a picture book are posted along the arboretum paths for a self-guided Story Walk that starts near the Bobby G. Wilder Visitor Center and takes roughly 30 to 60 minutes. Kids read their way through the winter garden at their own pace; the story stays up January 2 through January 10 during garden open hours, and parking is free.",
+      "image": "https://jcra.ncsu.edu/photographs/website_media/events/776365-GardenStoryWalk.jpg",
+      "category": "nature",
+      "ages": "All ages",
+      "why": "A free, unhurried story walk that suits a 5- to 10-year-old's pace; it is a short outing, so pair it with the arboretum paths or the Yeti scavenger hunt to fill a morning.",
+      "verified_at": "2027-01-02",
+      "source_urls": [
+        "https://jcra.ncsu.edu/events/details.php?ID=4502"
+      ]
+    },
+    {
+      "id": "jc-raulston-garden-story-walk-2027-01-09",
+      "title": "Garden Story Walk at JC Raulston Arboretum",
+      "date": "2027-01-09",
+      "start": "9:00 AM",
+      "end": "5:00 PM",
+      "venue": "JC Raulston Arboretum",
+      "city": "Raleigh",
+      "cost": "Free",
+      "cost_condition": "Self-guided; no registration",
+      "url": "https://jcra.ncsu.edu/events/details.php?ID=4502",
+      "indoor": false,
+      "tags": [
+        "family",
+        "kids",
+        "free",
+        "outdoor",
+        "storytime",
+        "nature"
+      ],
+      "description": "Pages of a picture book are posted along the arboretum paths for a self-guided Story Walk that starts near the Bobby G. Wilder Visitor Center and takes roughly 30 to 60 minutes. Kids read their way through the winter garden at their own pace; the story stays up January 2 through January 10 during garden open hours, and parking is free.",
+      "image": "https://jcra.ncsu.edu/photographs/website_media/events/776365-GardenStoryWalk.jpg",
+      "category": "nature",
+      "ages": "All ages",
+      "why": "A free, unhurried story walk that suits a 5- to 10-year-old's pace; it is a short outing, so pair it with the arboretum paths or the Yeti scavenger hunt to fill a morning.",
+      "verified_at": "2027-01-02",
+      "source_urls": [
+        "https://jcra.ncsu.edu/events/details.php?ID=4502"
+      ]
+    },
+    {
+      "id": "engine-23-wetdown-ceremony-2027-01-08",
+      "title": "Engine 23 Wetdown Ceremony",
+      "date": "2027-01-08",
+      "start": "4:30 PM",
+      "end": "5:00 PM",
+      "venue": "Morrisville Fire Station 3",
+      "city": "Morrisville",
+      "cost": "Free",
+      "cost_condition": "",
+      "url": "https://www.morrisvillenc.gov/Events-directory/Engine-23-Wetdown-Ceremony",
+      "indoor": false,
+      "tags": [
+        "family",
+        "free",
+        "fire-trucks",
+        "community"
+      ],
+      "description": "The Town of Morrisville welcomes its new fire engine with a traditional wetdown ceremony at Fire Station 3, 1021 Harris Mill Road. It runs 4:30 to 5:00 p.m., a quick look at the truck and the crew for fire-truck fans.",
+      "image": "",
+      "category": "community",
+      "ages": "",
+      "why": "A free half-hour chance to see the town's new fire engine up close; it is a brief ceremony rather than an open house, so don't plan the whole evening around it.",
+      "verified_at": "2027-01-02",
+      "source_urls": [
+        "https://www.morrisvillenc.gov/Events-directory/Engine-23-Wetdown-Ceremony"
+      ]
+    },
+    {
+      "id": "picture-perfect-princess-winter-ball-2027-01-09",
+      "title": "Picture Perfect Princess Winter Ball",
+      "date": "2027-01-09",
+      "start": "10:00 AM",
+      "end": "11:30 AM",
+      "venue": "John Chavis Community Center",
+      "city": "Raleigh",
+      "cost": "From $23",
+      "cost_condition": "Ticket listing shows child $55, adult $34; tiara upgrade $23 and group photo upgrade $45",
+      "url": "https://www.eventbrite.com/e/picture-perfect-princess-winter-ball-tickets-2004820558258",
+      "indoor": true,
+      "tags": [
+        "family",
+        "kids",
+        "princess",
+        "indoor",
+        "play"
+      ],
+      "description": "At least five princesses meet and greet kids, perform songs from favorite movies and pose for photos, with themed sensory bins and a crowning upgrade with the Ice Queens. Tickets are capped so each child gets time with the characters; the venue has free parking and a playground next door.",
+      "image": "",
+      "category": "play",
+      "ages": "Toddlers",
+      "why": "A small, unhurried character meet-and-greet where every child gets a turn with the princesses; tickets are pricey at $55 per child and $34 per adult.",
+      "verified_at": "2027-01-02",
+      "source_urls": [
+        "https://www.eventbrite.com/e/picture-perfect-princess-winter-ball-tickets-2004820558258"
+      ]
+    },
+    {
+      "id": "indoor-snowball-fight-and-skate-2027-01-09",
+      "title": "Indoor Snowball Fight & Skate",
+      "date": "2027-01-09",
+      "start": "1:00 PM",
+      "end": "3:30 PM",
+      "venue": "United Skates of America Raleigh",
+      "city": "Raleigh",
+      "cost": "$14 online; $16 at the door",
+      "cost_condition": "",
+      "url": "https://www.unitedskates.com/raleigh/event/indoor-snowball-fight-skate/",
+      "indoor": true,
+      "tags": [
+        "family",
+        "kids",
+        "skating",
+        "indoor",
+        "play"
+      ],
+      "description": "An indoor rink session with a snowball fight built into the afternoon, running 1:00 to 3:30 p.m. Skate rental is included, so kids can burn off energy without worrying about the weather.",
+      "image": "https://www.unitedskates.com/raleigh/wp-content/uploads/sites/22/2026/12/rink58-snowball-0109.png",
+      "category": "play",
+      "ages": "",
+      "why": "A weather-proof Saturday afternoon that combines skating with a snowball fight for $14 online; the rink is busy on weekends and tickets are cheaper bought ahead.",
+      "verified_at": "2027-01-02",
+      "source_urls": [
+        "https://www.unitedskates.com/raleigh/event/indoor-snowball-fight-skate/"
+      ]
+    },
+    {
+      "id": "little-fentonian-skate-the-square-2027-01-09",
+      "title": "Little Fentonian Skate the Square",
+      "date": "2027-01-09",
+      "start": "10:00 AM",
+      "end": "11:00 AM",
+      "venue": "Skate the Square, Fenton",
+      "city": "Cary",
+      "cost": "Adult $18; child $12",
+      "cost_condition": "Buy in person for the child discount",
+      "url": "https://fentonnc.com/event/little-fentonian-skate-the-square/2027-01-09/",
+      "indoor": false,
+      "tags": [
+        "family",
+        "kids",
+        "skating",
+        "outdoor",
+        "play"
+      ],
+      "description": "An hour-long outdoor ice session reserved for kids under 7 and their parents at Fenton's rink, so little skaters have room without the usual weekend crowd. Skate aids are available on a first-come basis.",
+      "image": "https://fentonnc.com/app/uploads/2025/10/skate-the-square-little-fentonians.jpg",
+      "category": "play",
+      "ages": "Under 7",
+      "why": "A calmer, kid-only ice session at a pleasant outdoor rink; it is aimed at under-7s, so older siblings will get more out of the general Skate the Square sessions.",
+      "verified_at": "2027-01-02",
+      "source_urls": [
+        "https://fentonnc.com/event/little-fentonian-skate-the-square/2027-01-09/"
+      ]
+    },
+    {
+      "id": "dueling-dinosaurs-sensory-friendly-mornings-2027-01-10",
+      "title": "Dueling Dinosaurs Sensory Friendly Mornings",
+      "date": "2027-01-10",
+      "start": "10:00 AM",
+      "end": "12:00 PM",
+      "venue": "NC Museum of Natural Sciences",
+      "city": "Raleigh",
+      "cost": "Free",
+      "cost_condition": "Free registration encouraged",
+      "url": "https://www.naturalsciences.org/calendar/event/dueling-dinosaurs-sensory-friendly-mornings",
+      "indoor": true,
+      "tags": [
+        "family",
+        "kids",
+        "dinosaurs",
+        "museum",
+        "sensory-friendly",
+        "indoor",
+        "free"
+      ],
+      "description": "The Dueling Dinosaurs exhibit runs with reduced noise and smaller crowds for two hours, and families can borrow sensory bags and noise-reducing headphones at the front desk. It is a self-guided walk-through, and kids can watch the research team in the SECU DinoLab.",
+      "image": "",
+      "category": "museums",
+      "ages": "All ages",
+      "why": "A quieter, less crowded window on a dinosaur exhibit that normally overwhelms sound-sensitive kids; it is self-guided rather than staff-led, and registration is encouraged.",
+      "verified_at": "2027-01-02",
+      "source_urls": [
+        "https://www.naturalsciences.org/calendar/event/dueling-dinosaurs-sensory-friendly-mornings"
+      ]
+    },
+    {
+      "id": "yeti-in-the-garden-2027-01-16",
+      "title": "There's a Yeti in the Garden! at JC Raulston Arboretum",
+      "date": "2027-01-16",
+      "start": "9:00 AM",
+      "end": "5:00 PM",
+      "venue": "JC Raulston Arboretum",
+      "city": "Raleigh",
+      "cost": "Free",
+      "cost_condition": "Self-guided; no registration",
+      "url": "https://jcra.ncsu.edu/events/details.php?ID=4506",
+      "indoor": false,
+      "tags": [
+        "family",
+        "kids",
+        "free",
+        "outdoor",
+        "scavenger-hunt",
+        "nature"
+      ],
+      "description": "Two friendly yetis hide somewhere in the arboretum for a self-guided winter scavenger hunt. Find both, scan the QR code by the treasure-chest yeti to hear a message, and take or bring an item to trade; the yetis move to new hiding spots on January 19, January 26 and February 2 before leaving February 7. Open during garden hours (Mon-Fri 9-4:30, Sat-Sun 9-5), free parking.",
+      "image": "",
+      "category": "nature",
+      "ages": "All ages",
+      "why": "A free, eagle-eyed scavenger hunt that turns a winter garden walk into a game; the yetis are just two hidden spots, so it works best paired with the Story Walk or a run around the arboretum.",
+      "verified_at": "2027-01-02",
+      "source_urls": [
+        "https://jcra.ncsu.edu/events/details.php?ID=4506"
+      ]
+    },
+    {
+      "id": "yeti-in-the-garden-2027-01-23",
+      "title": "There's a Yeti in the Garden! at JC Raulston Arboretum",
+      "date": "2027-01-23",
+      "start": "9:00 AM",
+      "end": "5:00 PM",
+      "venue": "JC Raulston Arboretum",
+      "city": "Raleigh",
+      "cost": "Free",
+      "cost_condition": "Self-guided; no registration",
+      "url": "https://jcra.ncsu.edu/events/details.php?ID=4506",
+      "indoor": false,
+      "tags": [
+        "family",
+        "kids",
+        "free",
+        "outdoor",
+        "scavenger-hunt",
+        "nature"
+      ],
+      "description": "Two friendly yetis hide somewhere in the arboretum for a self-guided winter scavenger hunt. Find both, scan the QR code by the treasure-chest yeti to hear a message, and take or bring an item to trade; the yetis move to new hiding spots on January 19, January 26 and February 2 before leaving February 7. Open during garden hours (Mon-Fri 9-4:30, Sat-Sun 9-5), free parking.",
+      "image": "",
+      "category": "nature",
+      "ages": "All ages",
+      "why": "A free, eagle-eyed scavenger hunt that turns a winter garden walk into a game; the yetis are just two hidden spots, so it works best paired with the Story Walk or a run around the arboretum.",
+      "verified_at": "2027-01-02",
+      "source_urls": [
+        "https://jcra.ncsu.edu/events/details.php?ID=4506"
+      ]
+    },
+    {
+      "id": "skate-the-square-fenton-2027-01-16",
+      "title": "Skate the Square at Fenton",
+      "date": "2027-01-16",
+      "start": "",
+      "end": "",
+      "venue": "Skate the Square, Fenton",
+      "city": "Cary",
+      "cost": "$18 plus tax and fees",
+      "cost_condition": "75-minute sessions; skate aids $6 per 30 minutes",
+      "url": "https://fentonnc.com/event/skate-the-square-2026-27-season/",
+      "indoor": false,
+      "tags": [
+        "family",
+        "kids",
+        "skating",
+        "outdoor",
+        "play"
+      ],
+      "description": "Fenton's outdoor ice rink is open daily through February 7 in Fenton Square by Paragon Theaters. Tickets cover 75 minutes of skating with rental skates included; skaters must be 3 or older and anyone under 12 needs an adult. Skate aids rent for $6 per 30 minutes.",
+      "image": "https://fentonnc.com/app/uploads/2025/10/skate-the-square-little-fentonians.jpg",
+      "category": "play",
+      "ages": "",
+      "why": "A walkable outdoor rink with rental skates included and plenty of restaurants around the square; tickets are per 75-minute session and sell out on weekends, so book a slot online.",
+      "verified_at": "2027-01-02",
+      "source_urls": [
+        "https://fentonnc.com/event/skate-the-square-2026-27-season/"
+      ]
+    },
+    {
+      "id": "smores-with-goats-spring-haven-2027-01-16",
+      "title": "S'mores with Goats at Spring Haven Farm",
+      "date": "2027-01-16",
+      "start": "10:00 AM",
+      "end": "5:00 PM",
+      "venue": "Spring Haven Farm",
+      "city": "Chapel Hill",
+      "cost": "$20.95 per person",
+      "cost_condition": "Includes farm admission, animal encounters, tractor ride and one s'mores kit",
+      "url": "https://www.springhavenfarm.com/farm-events",
+      "indoor": false,
+      "tags": [
+        "family",
+        "kids",
+        "animals",
+        "farm",
+        "outdoor",
+        "winter"
+      ],
+      "description": "Spring Haven Farm's winter ticket includes up-close time with goats, pigs, cows and donkeys, tractor train rides, a hayride through the winter forest on weekends, and a s'mores kit to roast at the fire pit. It runs daily January 1-31, 10 a.m. to 5 p.m.; arrive at your scheduled time and stay until close.",
+      "image": "https://static.wixstatic.com/media/6e7a40_f363d3c997b44690b27ca54cdce1b5d4~mv2.jpg/v1/fill/w_1309,h_872,al_c/6e7a40_f363d3c997b446",
+      "category": "nature",
+      "ages": "All ages",
+      "why": "A farm day with animals, tractor rides and s'mores in one ticket; at $20.95 a person it adds up for a family, and the January-only format means weekends book early.",
+      "verified_at": "2027-01-02",
+      "source_urls": [
+        "https://www.springhavenfarm.com/farm-events"
+      ]
+    },
+    {
+      "id": "vault-theatre-amelia-earhart-2027-01-23",
+      "title": "Vault Theatre presents Amelia Earhart",
+      "date": "2027-01-23",
+      "start": "11:00 AM",
+      "end": "",
+      "venue": "The Carolina Theatre of Durham",
+      "city": "Durham",
+      "cost": "$5",
+      "cost_condition": "Family Saturday Series pricing",
+      "url": "https://carolinatheatre.org/events/live-event/vault-theatre-presents-amelia-earhart/",
+      "indoor": true,
+      "tags": [
+        "family",
+        "kids",
+        "theatre",
+        "history",
+        "indoor",
+        "shows"
+      ],
+      "description": "Vault Theatre's fast-paced show follows a curious reporter trying to solve the mystery of Amelia Earhart's disappearance, bringing 1930s headlines and her daring flights to life on stage. It is part of the Carolina Theatre's Family Saturday Series, which is built for young audiences and costs $5 a ticket.",
+      "image": "",
+      "category": "shows",
+      "ages": "6+",
+      "why": "A professional, hour-sized history play for young audiences at $5 a seat; it is a sit-and-watch theater show, so bring kids who can follow a story for 45 minutes or so.",
+      "verified_at": "2027-01-02",
+      "source_urls": [
+        "https://carolinatheatre.org/events/live-event/vault-theatre-presents-amelia-earhart/",
+        "https://triangleonthecheap.com/event/carolina-theatre-durham-6",
+        "https://vaulttheatre.org/season"
+      ]
+    },
+    {
+      "id": "jc-raulston-winter-storytime-2027-01-29",
+      "title": "Winter Storytime at JC Raulston Arboretum",
+      "date": "2027-01-29",
+      "start": "10:00 AM",
+      "end": "11:00 AM",
+      "venue": "Bobby G. Wilder Visitor Center, JC Raulston Arboretum",
+      "city": "Raleigh",
+      "cost": "$5 per child",
+      "cost_condition": "Free for accompanying adult; advance registration required",
+      "url": "https://jcra.ncsu.edu/events/details.php?ID=4481",
+      "indoor": false,
+      "tags": [
+        "family",
+        "kids",
+        "storytime",
+        "nature",
+        "outdoor"
+      ],
+      "description": "Preschoolers stroll the winter garden with children's program staff, hear a couple of garden-themed books and make a garden craft to take home. The hour starts at the Bobby G. Wilder Visitor Center; dress for the weather, as the group is outdoors unless conditions are severe. Suggested for ages 3 to 5.",
+      "image": "https://jcra.ncsu.edu/photographs/website_media/events/762038-6017747768006681-761751-3424.IMG_5621.jpg",
+      "category": "storytime",
+      "ages": "3-5",
+      "why": "A small, hands-on story hour plus craft in a real garden for $5; it is aimed at ages 3 to 5, so older siblings may find the books a bit young.",
+      "verified_at": "2027-01-02",
+      "source_urls": [
+        "https://jcra.ncsu.edu/events/details.php?ID=4481"
+      ]
+    },
+    {
+      "id": "jc-raulston-budding-explorers-2027-01-30",
+      "title": "Budding Explorers: Birds of the Winter Gardens",
+      "date": "2027-01-30",
+      "start": "10:00 AM",
+      "end": "11:30 AM",
+      "venue": "Bobby G. Wilder Visitor Center, JC Raulston Arboretum",
+      "city": "Raleigh",
+      "cost": "$8 per participant",
+      "cost_condition": "Free for accompanying adult; advance registration required",
+      "url": "https://jcra.ncsu.edu/events/details.php?ID=4500",
+      "indoor": false,
+      "tags": [
+        "family",
+        "kids",
+        "nature",
+        "birds",
+        "hands-on",
+        "outdoor"
+      ],
+      "description": "Kids become junior ornithologists for the morning, spotting birds in the winter gardens and then doing a hands-on activity tied to ecoEXPLORE, a community-science program for grades K-8. No ecoEXPLORE account is needed; suggested for ages 8 to 10 with an accompanying adult.",
+      "image": "https://jcra.ncsu.edu/events/2027/4500/Birds%20of%20the%20Winter%20Gardens.jpg",
+      "category": "nature",
+      "ages": "8-10",
+      "why": "Real birding with a scientist-led activity for $8, pitched right at 8- to 10-year-olds; it is a drop-in-style class that requires advance registration and is held partly outdoors.",
+      "verified_at": "2027-01-02",
+      "source_urls": [
+        "https://jcra.ncsu.edu/events/details.php?ID=4500"
+      ]
+    },
+    {
+      "id": "morehead-sensory-friendly-science-night-2027-01-30",
+      "title": "Sensory-Friendly Science Night at Morehead Planetarium",
+      "date": "2027-01-30",
+      "start": "6:00 PM",
+      "end": "8:00 PM",
+      "venue": "Morehead Planetarium and Science Center",
+      "city": "Chapel Hill",
+      "cost": "",
+      "cost_condition": "",
+      "url": "https://moreheadplanetarium.org/calendar/sensory-friendly-science-night-2/",
+      "indoor": true,
+      "tags": [
+        "family",
+        "kids",
+        "science",
+        "museum",
+        "sensory-friendly",
+        "indoor"
+      ],
+      "description": "Morehead opens for a two-hour evening of hands-on science activities, fulldome theater shows, exhibits and science performances with adjustments made for sensory sensitivities. It is designed for all ages and is a calmer alternative to a packed daytime visit.",
+      "image": "https://moreheadplanetarium.org/wp-content/uploads/2024/07/MainAreaTwoExhibits-1.jpg",
+      "category": "museums",
+      "ages": "All ages",
+      "why": "A sensory-friendly evening where the planetarium dims the noise and adjusts programming for sensitive kids; the listing did not show a price, so check Morehead's ticket page before going.",
+      "verified_at": "2027-01-02",
+      "source_urls": [
+        "https://moreheadplanetarium.org/calendar/sensory-friendly-science-night-2/"
+      ]
+    },
+    {
+      "id": "ackland-fam-day-laughing-matters-2027-01-31",
+      "title": "Ackland F.A.M. Day: Laughing Matters",
+      "date": "2027-01-31",
+      "start": "2:00 PM",
+      "end": "4:30 PM",
+      "venue": "Ackland Art Museum",
+      "city": "Chapel Hill",
+      "cost": "Free",
+      "cost_condition": "Drop in; no registration",
+      "url": "https://events.ackland.org/event/ackland-f-a-m-day-laughing-matters/",
+      "indoor": true,
+      "tags": [
+        "family",
+        "kids",
+        "free",
+        "art",
+        "hands-on",
+        "indoor",
+        "arts"
+      ],
+      "description": "A free drop-in afternoon where families make art inspired by the exhibition Laughing Matters: Social Satire from an Unruly Age, listen to children's stories tied to the show, and work through a scavenger hunt and coloring pages. Come any time between 2:00 and 4:30 p.m.",
+      "image": "",
+      "category": "arts",
+      "ages": "All ages",
+      "why": "A free, flexible museum afternoon with artmaking, stories and a scavenger hunt; the gallery subject is historical satire, so the art prompts matter more to younger kids than the exhibit itself.",
+      "verified_at": "2027-01-02",
+      "source_urls": [
+        "https://events.ackland.org/event/ackland-f-a-m-day-laughing-matters/"
+      ]
+    },
+    {
+      "id": "krispy-kreme-challenge-2027-02-06",
+      "title": "Krispy Kreme Challenge",
+      "date": "2027-02-06",
+      "start": "8:00 AM",
+      "end": "",
+      "venue": "NC State Memorial Belltower",
+      "city": "Raleigh",
+      "cost": "",
+      "cost_condition": "Registration required for participants 8 and older; children under 8 may run alongside parents",
+      "url": "https://krispykremechallenge.com/registration-info",
+      "indoor": false,
+      "tags": [
+        "family",
+        "kids",
+        "sports",
+        "race",
+        "charity",
+        "outdoor"
+      ],
+      "description": "The 23rd annual Krispy Kreme Challenge sends runners 2.5 miles from the NC State Memorial Belltower to the Krispy Kreme at Peace and Person Streets, where challengers eat a dozen original glazed doughnuts before running 2.5 miles back. The race starts at 8:00 a.m. and raises money for UNC Children's Hospital; kids under 8 can run alongside a parent or ride in a stroller.",
+      "image": "https://images.squarespace-cdn.com/content/v1/57a36fac9f74561d105839fb/1473291114191-GW4KHJVY5HSJ88EMZ4E9/6817376793_1701c805c2_b.jpg",
+      "category": "sports",
+      "ages": "",
+      "why": "A one-of-a-kind Raleigh spectacle that kids can watch or join for free as a family; the 8 a.m. start is early and the doughnut stop is geared to adult runners.",
+      "verified_at": "2027-01-02",
+      "source_urls": [
+        "https://krispykremechallenge.com/registration-info"
+      ]
+    },
+    {
+      "id": "glow-light-installations-2027-02-13",
+      "title": "GLOW Light Installations in Downtown Cary",
+      "date": "2027-02-13",
+      "start": "",
+      "end": "",
+      "venue": "Downtown Cary Park and Academy Street",
+      "city": "Cary",
+      "cost": "Free",
+      "cost_condition": "",
+      "url": "https://www.visitraleigh.com/event/glow-light-installations-%2b-lantern-parade/112616/",
+      "indoor": false,
+      "tags": [
+        "family",
+        "kids",
+        "free",
+        "lights",
+        "art",
+        "outdoor",
+        "arts"
+      ],
+      "description": "GLOW is Cary's annual temporary outdoor exhibition of light and technology installations scattered through downtown and Downtown Cary Park, on view from January 16 through March 1. Families walk from piece to piece and discover the artworks as they go; the opening night lantern parade kicked off the run on January 16.",
+      "image": "",
+      "category": "arts",
+      "ages": "All ages",
+      "why": "A free, walk-around light-art trail that works for restless kids because you move between pieces; it is outdoors and spread across downtown, so pick a mild evening and plan parking.",
+      "verified_at": "2027-01-02",
+      "source_urls": [
+        "https://www.visitraleigh.com/event/glow-light-installations-%2b-lantern-parade/112616/",
+        "https://www.carync.gov/recreation-enjoyment/arts-culture/gallery-exhibitions/glow"
+      ]
+    },
+    {
+      "id": "all-together-now-festival-2027-02-20",
+      "title": "All. Together. Now. Festival",
+      "date": "2027-02-20",
+      "start": "",
+      "end": "",
+      "venue": "Carolina Performing Arts venues and downtown Chapel Hill",
+      "city": "Chapel Hill",
+      "cost": "Day passes from $15",
+      "cost_condition": "Free events also listed; passes sold per day",
+      "url": "https://carolinaperformingarts.org/all-together-now-2027/",
+      "indoor": false,
+      "tags": [
+        "family",
+        "kids",
+        "festival",
+        "arts",
+        "music",
+        "outdoor",
+        "arts"
+      ],
+      "description": "Carolina Performing Arts turns its buildings and outdoor spaces across Carolina's campus and downtown Chapel Hill into a three-day playground of performances, conversations, collective artmaking, film and shared discovery, February 19-21. Day passes start at $15, and a set of free events is listed alongside the ticketed lineup.",
+      "image": "https://carolinaperformingarts.org/wp-content/uploads/2026/08/AdobeStock_455873122-scaled.jpeg",
+      "category": "arts",
+      "ages": "",
+      "why": "A multi-day festival with hands-on making and free events mixed in; some programming leans adult, so check the lineup and pick family-friendly slots before buying a pass.",
+      "verified_at": "2027-01-02",
+      "source_urls": [
+        "https://carolinaperformingarts.org/all-together-now-2027/"
+      ]
+    },
+    {
+      "id": "durham-community-day-2027-02-27",
+      "title": "Durham Community Day at the Museum of Life and Science",
+      "date": "2027-02-27",
+      "start": "10:00 AM",
+      "end": "5:00 PM",
+      "venue": "Museum of Life and Science",
+      "city": "Durham",
+      "cost": "Free for Durham County residents",
+      "cost_condition": "Proof of Durham residency required; each adult may bring up to five children",
+      "url": "https://lifeandscience.org/visit/durham-community-days",
+      "indoor": true,
+      "tags": [
+        "family",
+        "kids",
+        "museum",
+        "science",
+        "free",
+        "indoor",
+        "museums"
+      ],
+      "description": "On Durham Community Days, Durham County residents get into the Museum of Life and Science free with proof of address, and each adult can bring up to five children. The museum's indoor exhibits, treehouses and dinosaur trail are open 10 a.m. to 5 p.m.",
+      "image": "https://www.lifeandscience.org/wp-content/uploads/2021/09/Dinosaur-Trail-59.jpg",
+      "category": "museums",
+      "ages": "All ages",
+      "why": "A free museum day with room for up to five kids per adult; it only helps if you live in Durham County, because everyone else pays regular admission.",
+      "verified_at": "2027-01-02",
+      "source_urls": [
+        "https://lifeandscience.org/visit/durham-community-days"
+      ]
+    },
+    {
+      "id": "repticon-raleigh-2027-02-27",
+      "title": "Repticon Raleigh",
+      "date": "2027-02-27",
+      "start": "9:00 AM",
+      "end": "4:00 PM",
+      "venue": "Exposition Center, NC State Fairgrounds",
+      "city": "Raleigh",
+      "cost": "$15 adults; $7 ages 5-12; ages 4 and under free",
+      "cost_condition": "Two-day super ticket $20 adult / $7 ages 5-12",
+      "url": "https://repticon.com/north-carolina/raleigh/",
+      "indoor": true,
+      "tags": [
+        "family",
+        "kids",
+        "animals",
+        "reptiles",
+        "indoor",
+        "nature"
+      ],
+      "description": "Repticon brings breeders and vendors of reptiles, amphibians and supplies to the Exposition Center, with animals on display and many exhibitors happy to talk about them. Kids can see snakes, lizards and more up close; ask before touching, and bring hand sanitizer. Ages 5 to 12 are $7 and ages 4 and under are free.",
+      "image": "",
+      "category": "nature",
+      "ages": "",
+      "why": "A big indoor reptile show where kids can see and ask about dozens of species for a modest ticket; it is a sales floor with breeders, so decide ahead whether holding animals is okay.",
+      "verified_at": "2027-01-02",
+      "source_urls": [
+        "https://repticon.com/north-carolina/raleigh/"
+      ]
+    },
+    {
+      "id": "repticon-raleigh-2027-02-28",
+      "title": "Repticon Raleigh",
+      "date": "2027-02-28",
+      "start": "10:00 AM",
+      "end": "4:00 PM",
+      "venue": "Exposition Center, NC State Fairgrounds",
+      "city": "Raleigh",
+      "cost": "$15 adults; $7 ages 5-12; ages 4 and under free",
+      "cost_condition": "Two-day super ticket $20 adult / $7 ages 5-12",
+      "url": "https://repticon.com/north-carolina/raleigh/",
+      "indoor": true,
+      "tags": [
+        "family",
+        "kids",
+        "animals",
+        "reptiles",
+        "indoor",
+        "nature"
+      ],
+      "description": "Repticon brings breeders and vendors of reptiles, amphibians and supplies to the Exposition Center, with animals on display and many exhibitors happy to talk about them. Kids can see snakes, lizards and more up close; ask before touching, and bring hand sanitizer. Ages 5 to 12 are $7 and ages 4 and under are free.",
+      "image": "",
+      "category": "nature",
+      "ages": "",
+      "why": "A big indoor reptile show where kids can see and ask about dozens of species for a modest ticket; it is a sales floor with breeders, so decide ahead whether holding animals is okay.",
+      "verified_at": "2027-01-02",
+      "source_urls": [
+        "https://repticon.com/north-carolina/raleigh/"
+      ]
+    },
+    {
+      "id": "ackland-studio-saturday-art-adventures-2027-03-06",
+      "title": "Studio Saturday: Art Adventures at the Ackland",
+      "date": "2027-03-06",
+      "start": "10:30 AM",
+      "end": "12:00 PM",
+      "venue": "Ackland Art Museum",
+      "city": "Chapel Hill",
+      "cost": "$5 per child",
+      "cost_condition": "Free for Ackland member households; registration required",
+      "url": "https://events.ackland.org/event/3-6-27l-studio-saturday-art-adventures-morning-session/",
+      "indoor": true,
+      "tags": [
+        "family",
+        "kids",
+        "art",
+        "hands-on",
+        "indoor",
+        "arts"
+      ],
+      "description": "A hands-on art-making class for six- to nine-year-olds inspired by the exhibition Laughing Matters: Social Satire from an Unruly Age. Participants make their own artwork in the museum studio; space is limited and registration is required. An afternoon session runs the same day.",
+      "image": "",
+      "category": "arts",
+      "ages": "6-9",
+      "why": "A small, artist-led studio class for $5 that matches the 6- to 9-year-old range; registration is limited to 12 tickets, so book early.",
+      "verified_at": "2027-01-02",
+      "source_urls": [
+        "https://events.ackland.org/event/3-6-27l-studio-saturday-art-adventures-morning-session/"
+      ]
+    },
+    {
+      "id": "harpsichord-diaries-carolina-theatre-2027-03-06",
+      "title": "Harpsichord Diaries: A Musical Journey",
+      "date": "2027-03-06",
+      "start": "11:00 AM",
+      "end": "",
+      "venue": "The Carolina Theatre of Durham",
+      "city": "Durham",
+      "cost": "$5",
+      "cost_condition": "Family Saturday Series pricing",
+      "url": "https://tickets.carolinatheatre.org/websales/pages/info.aspx?evtinfo=1016784~05de892e-fe79-4e77-8f75-9f03e89f9235",
+      "indoor": true,
+      "tags": [
+        "family",
+        "kids",
+        "music",
+        "theatre",
+        "indoor",
+        "shows"
+      ],
+      "description": "Elena finds a magical book in her grandmother's attic, The Harpsichord Diaries, and is carried through five centuries of music in this Family Saturday Series performance at the Carolina Theatre. It is built for young audiences and costs $5 a ticket.",
+      "image": "",
+      "category": "shows",
+      "ages": "",
+      "why": "A storytelling music show that introduces the harpsichord to kids for $5; it is a seated concert-style program, so it suits kids who can sit through a short performance.",
+      "verified_at": "2027-01-02",
+      "source_urls": [
+        "https://tickets.carolinatheatre.org/websales/pages/info.aspx?evtinfo=1016784~05de892e-fe79-4e77-8f75-9f03e89f9235",
+        "https://triangleonthecheap.com/event/carolina-theatre-durham-6"
+      ]
+    },
+    {
+      "id": "pierce-freelon-gas-giants-2027-03-13",
+      "title": "Pierce Freelon's Gas Giants",
+      "date": "2027-03-13",
+      "start": "12:00 PM",
+      "end": "",
+      "venue": "Hayti Heritage Center",
+      "city": "Durham",
+      "cost": "",
+      "cost_condition": "",
+      "url": "https://hayti.app.neoncrm.com/nx/portal/neonevents/events?path=%2Fportal%2Fevents%2F50478%2Fstorefront%2F230162",
+      "indoor": true,
+      "tags": [
+        "family",
+        "kids",
+        "music",
+        "science",
+        "black-history",
+        "indoor",
+        "shows"
+      ],
+      "description": "Grammy-nominated, Durham-raised artist Pierce Freelon premieres Gas Giants, a science-themed family concert blending hip-hop, jazz and Afrofuturism with songs about the solar system. The Saturday noon show is open to the whole community; the Friday performance is reserved for school groups.",
+      "image": "",
+      "category": "shows",
+      "ages": "6+",
+      "why": "A world-premiere family concert from a nationally known Durham artist, aimed at kids 6 and up; tickets were not priced on the public listing, so check Hayti's ticket portal before you go.",
+      "verified_at": "2027-01-02",
+      "source_urls": [
+        "https://hayti.app.neoncrm.com/nx/portal/neonevents/events?path=%2Fportal%2Fevents%2F50478%2Fstorefront%2F230162",
+        "https://rdunow.com/e/pierce-freelon-s-gas-giants-2027-03-13-ctj7"
+      ]
+    },
+    {
+      "id": "foodeesfest-raleigh-2027-03-13",
+      "title": "FOODEESFEST Raleigh",
+      "date": "2027-03-13",
+      "start": "11:00 AM",
+      "end": "7:00 PM",
+      "venue": "Triangle Town Center",
+      "city": "Raleigh",
+      "cost": "Free",
+      "cost_condition": "",
+      "url": "https://www.foodeesfest.com/event/raleigh-nc-2027",
+      "indoor": false,
+      "tags": [
+        "family",
+        "kids",
+        "food",
+        "festival",
+        "outdoor",
+        "festivals"
+      ],
+      "description": "More than 40 food trucks and craft vendors fill Triangle Town Center for a three-day festival: Friday 1-7 p.m., Saturday and Sunday 11 a.m. to 7 p.m. Admission is free, so families can graze, browse craft stalls and let kids pick their own lunch.",
+      "image": "",
+      "category": "festivals",
+      "ages": "",
+      "why": "Free admission and dozens of trucks mean everyone can pick something they like; it is a food-truck lot rather than a structured program, and weekend afternoons get busy.",
+      "verified_at": "2027-01-02",
+      "source_urls": [
+        "https://www.foodeesfest.com/event/raleigh-nc-2027",
+        "https://www.eventbrite.com/e/foodeesfest-raleigh-nc-40-food-trucks-and-craft-vendors-tickets-1992659104021"
+      ]
+    },
+    {
+      "id": "foodeesfest-raleigh-2027-03-14",
+      "title": "FOODEESFEST Raleigh",
+      "date": "2027-03-14",
+      "start": "11:00 AM",
+      "end": "7:00 PM",
+      "venue": "Triangle Town Center",
+      "city": "Raleigh",
+      "cost": "Free",
+      "cost_condition": "",
+      "url": "https://www.foodeesfest.com/event/raleigh-nc-2027",
+      "indoor": false,
+      "tags": [
+        "family",
+        "kids",
+        "food",
+        "festival",
+        "outdoor",
+        "festivals"
+      ],
+      "description": "More than 40 food trucks and craft vendors fill Triangle Town Center for a three-day festival: Friday 1-7 p.m., Saturday and Sunday 11 a.m. to 7 p.m. Admission is free, so families can graze, browse craft stalls and let kids pick their own lunch.",
+      "image": "",
+      "category": "festivals",
+      "ages": "",
+      "why": "Free admission and dozens of trucks mean everyone can pick something they like; it is a food-truck lot rather than a structured program, and weekend afternoons get busy.",
+      "verified_at": "2027-01-02",
+      "source_urls": [
+        "https://www.foodeesfest.com/event/raleigh-nc-2027",
+        "https://www.eventbrite.com/e/foodeesfest-raleigh-nc-40-food-trucks-and-craft-vendors-tickets-1992659104021"
+      ]
+    },
+    {
+      "id": "carolina-fiberfest-2027-03-19",
+      "title": "Carolina FiberFest",
+      "date": "2027-03-19",
+      "start": "9:00 AM",
+      "end": "6:00 PM",
+      "venue": "Jim Graham Building, NC State Fairgrounds",
+      "city": "Raleigh",
+      "cost": "$7 per day; $12 both days",
+      "cost_condition": "Youth 16 and under free",
+      "url": "https://carolinafiberfest.org/",
+      "indoor": true,
+      "tags": [
+        "family",
+        "kids",
+        "festival",
+        "animals",
+        "crafts",
+        "indoor",
+        "festivals"
+      ],
+      "description": "Carolina FiberFest fills the Jim Graham Building with 80-plus vendors of yarn, fiber and tools along with workshops, live demonstrations and fiber animals. Kids 16 and under get in free, so it is a cheap way to watch spinning and weaving and pet the sheep and alpacas. Festival hours are Friday 9 a.m. to 6 p.m. and Saturday 9 a.m. to 5 p.m.",
+      "image": "https://carolinafiberfest.org/wp-content/uploads/elementor/thumbs/46-pg2n07ken6brfcuilrb3qyw8wamj6g6zdql2tge0w0.png",
+      "category": "festivals",
+      "ages": "",
+      "why": "Free for kids 16 and under and full of animals and live spinning demos; adults pay $7 a day, and it is a shopping-heavy show rather than a hands-on kids' event.",
+      "verified_at": "2027-01-02",
+      "source_urls": [
+        "https://carolinafiberfest.org/",
+        "https://www.eventbrite.com/e/carolina-fiberfest-2027-tickets-2004795535414"
+      ]
+    },
+    {
+      "id": "carolina-fiberfest-2027-03-20",
+      "title": "Carolina FiberFest",
+      "date": "2027-03-20",
+      "start": "9:00 AM",
+      "end": "5:00 PM",
+      "venue": "Jim Graham Building, NC State Fairgrounds",
+      "city": "Raleigh",
+      "cost": "$7 per day; $12 both days",
+      "cost_condition": "Youth 16 and under free",
+      "url": "https://carolinafiberfest.org/",
+      "indoor": true,
+      "tags": [
+        "family",
+        "kids",
+        "festival",
+        "animals",
+        "crafts",
+        "indoor",
+        "festivals"
+      ],
+      "description": "Carolina FiberFest fills the Jim Graham Building with 80-plus vendors of yarn, fiber and tools along with workshops, live demonstrations and fiber animals. Kids 16 and under get in free, so it is a cheap way to watch spinning and weaving and pet the sheep and alpacas. Festival hours are Friday 9 a.m. to 6 p.m. and Saturday 9 a.m. to 5 p.m.",
+      "image": "https://carolinafiberfest.org/wp-content/uploads/elementor/thumbs/46-pg2n07ken6brfcuilrb3qyw8wamj6g6zdql2tge0w0.png",
+      "category": "festivals",
+      "ages": "",
+      "why": "Free for kids 16 and under and full of animals and live spinning demos; adults pay $7 a day, and it is a shopping-heavy show rather than a hands-on kids' event.",
+      "verified_at": "2027-01-02",
+      "source_urls": [
+        "https://carolinafiberfest.org/",
+        "https://www.eventbrite.com/e/carolina-fiberfest-2027-tickets-2004795535414"
+      ]
+    },
+    {
+      "id": "knightdale-centennial-celebration-2027-03-20",
+      "title": "Knightdale Centennial Celebration",
+      "date": "2027-03-20",
+      "start": "10:00 AM",
+      "end": "3:00 PM",
+      "venue": "Knightdale Station Park",
+      "city": "Knightdale",
+      "cost": "Free",
+      "cost_condition": "",
+      "url": "https://www.knightdalenc.gov/event/knightdale-centennial-celebration",
+      "indoor": false,
+      "tags": [
+        "family",
+        "kids",
+        "free",
+        "festival",
+        "community",
+        "outdoor",
+        "festivals"
+      ],
+      "description": "Knightdale marks 100 years with a free town birthday party at Knightdale Station Park: live entertainment, food, activities and special commemorations for the town's centennial, 10 a.m. to 3 p.m. The park has playgrounds and open lawns for kids between events.",
+      "image": "",
+      "category": "festivals",
+      "ages": "",
+      "why": "A once-in-a-century town festival with free entertainment and kid activities in a park with a playground; the schedule of specific activities has not been posted in detail yet.",
+      "verified_at": "2027-01-02",
+      "source_urls": [
+        "https://www.knightdalenc.gov/event/knightdale-centennial-celebration"
+      ]
+    },
+    {
+      "id": "wake-forest-easter-eggstravaganza-2027-03-20",
+      "title": "2027 Easter Eggstravaganza",
+      "date": "2027-03-20",
+      "start": "10:00 AM",
+      "end": "",
+      "venue": "E. Carroll Joyner Park",
+      "city": "Wake Forest",
+      "cost": "",
+      "cost_condition": "",
+      "url": "https://www.wakeforestnc.gov/event/2027-easter-eggstravaganza",
+      "indoor": false,
+      "tags": [
+        "family",
+        "kids",
+        "easter",
+        "egg-hunt",
+        "festival",
+        "outdoor",
+        "festivals"
+      ],
+      "description": "The Town of Wake Forest's Easter Eggstravaganza returns to E. Carroll Joyner Park, 701 Harris Road, on Saturday, March 20, with times listed at 10 a.m. and 1 p.m. The town says complete details are coming soon; the park has wide lawns and paved paths for families waiting between hunts.",
+      "image": "",
+      "category": "festivals",
+      "ages": "",
+      "why": "A town-run egg hunt at a big, easy-to-navigate park with two posted start times; the town had not posted full details yet, so confirm the age groups and hunt times before driving out.",
+      "verified_at": "2027-01-02",
+      "source_urls": [
+        "https://www.wakeforestnc.gov/event/2027-easter-eggstravaganza"
+      ]
+    },
+    {
+      "id": "carrboro-youth-fishing-clinic-2027-03-20",
+      "title": "Youth Fishing Clinic",
+      "date": "2027-03-20",
+      "start": "9:00 AM",
+      "end": "11:00 AM",
+      "venue": "Hank Anderson Park Pond",
+      "city": "Carrboro",
+      "cost": "$5",
+      "cost_condition": "Registration required",
+      "url": "https://www.carrboronc.gov/calendar.aspx?EID=9718",
+      "indoor": false,
+      "tags": [
+        "family",
+        "kids",
+        "fishing",
+        "outdoors",
+        "hands-on",
+        "outdoor",
+        "nature"
+      ],
+      "description": "Parents and children learn the basics of fishing together at Hank Anderson Park Pond: equipment, techniques, sites and regulations, with a chance to meet a fishing buddy. The clinic runs 9 to 11 a.m. and costs $5; register in advance.",
+      "image": "https://www.carrboronc.gov/ImageRepository/Document?documentID=16971",
+      "category": "nature",
+      "ages": "",
+      "why": "A hands-on clinic that teaches kids to fish with a parent beside them for $5; it is a two-hour class with registration required, and supplies are not spelled out on the listing.",
+      "verified_at": "2027-01-02",
+      "source_urls": [
+        "https://www.carrboronc.gov/calendar.aspx?EID=9718"
+      ]
+    },
+    {
+      "id": "abanitu-family-documentary-screening-2027-04-02",
+      "title": "Abanitu: A Family Documentary Film Screening",
+      "date": "2027-04-02",
+      "start": "6:30 PM",
+      "end": "8:30 PM",
+      "venue": "Sarah P. Duke Gardens",
+      "city": "Durham",
+      "cost": "Free",
+      "cost_condition": "",
+      "url": "https://gardens.duke.edu/event/abanitu-a-family-documentary-film-screening/",
+      "indoor": true,
+      "tags": [
+        "family",
+        "kids",
+        "movie",
+        "black-history",
+        "free",
+        "indoor",
+        "arts"
+      ],
+      "description": "A free Friday evening screening of Abanitu: A Family Documentary opens Duke Gardens' Rooted symposium on African American legacy in gardening and horticulture. The film follows Abanitu Organics, a century-certified farm that is the first Black-owned, USDA organic-certified farm in Person County; it runs 6:30 to 8:30 p.m.",
+      "image": "",
+      "category": "arts",
+      "ages": "",
+      "why": "A free documentary that connects kids to a real North Carolina farm and Black farming history; it is a seated film screening, so it suits families with kids who can watch a documentary.",
+      "verified_at": "2027-01-02",
+      "source_urls": [
+        "https://gardens.duke.edu/event/abanitu-a-family-documentary-film-screening/"
+      ]
+    },
+    {
+      "id": "sunrise-community-farm-saturdays-2027-01-09",
+      "title": "Saturdays at the Farm at Sunrise Community Farm Center",
+      "date": "2027-01-09",
+      "start": "10:00 AM",
+      "end": "5:00 PM",
+      "venue": "Sunrise Community Farm Center",
+      "city": "Chapel Hill",
+      "cost": "$8 per person farm visit",
+      "cost_condition": "Pony rides $18 per person including farm admission",
+      "url": "https://sunrisecommunityfarmcenter.com/saturdays",
+      "indoor": false,
+      "tags": [
+        "family",
+        "kids",
+        "animals",
+        "farm",
+        "outdoor",
+        "nature"
+      ],
+      "description": "Open farm every Saturday, 10 a.m. to 5 p.m.: feed the chickens, cuddle a bunny, explore the garden, pick your own produce and eat a picnic under the covered pavilion. Farm admission is $8 a person, and hand-led pony rides at 11, noon, 2, 3 and 4:30 are $18 including admission. The animal barn is heated in winter.",
+      "image": "https://static.wixstatic.com/media/b2e8a7_fae7d795d08e420aa021e1bf67b1f936%7Emv2.png/v1/fit/w_2500,h_1330,al_c/b2e8a7_fae7d795d08e",
+      "category": "nature",
+      "ages": "All ages",
+      "why": "A low-key, weather-proofed farm visit with chickens, bunnies and pony rides for $8 a person; the farm runs every Saturday, so it is a reliable backup when a special event sells out.",
+      "verified_at": "2027-01-02",
+      "source_urls": [
+        "https://sunrisecommunityfarmcenter.com/saturdays"
+      ]
+    }
+  ]
 }

@@ -93,12 +93,18 @@ LARGE_CONCERT_VENUES = (
 )
 
 MIN_RANK_SCORE = 30
-MAX_EVENTS = 360
+MAX_EVENTS = 520
 
 # Selection by value: routine programmes get one row per weekend, below
 # specials, and never fill a weekend beyond the routine cap.
 MAX_ROUTINE_PER_WEEKEND = 5
 MAX_ROUTINE_SHARE_OF_QUOTA = 0.25
+MAX_SPORTS_PER_WEEKEND = 2
+RANK_NEAR_HOME_LIFT = 4
+RANK_MID_HOME_LIFT = 2
+RANK_OFFICIAL_LINK_BONUS = 3
+PENALTY_AGGREGATOR_LINK = 6
+PENALTY_TODDLER_ONLY = 14
 ROUTINE_WEEKEND_DAY_ORDER = {"sat": 0, "sun": 1, "fri": 2}
 # Ranking quality guards: a row without copy or a confirmed clock time cannot
 # outrank a complete row in the same weekend (so never reaches the top five).
@@ -145,7 +151,7 @@ ALCOHOL_RE = re.compile(
     r"trophy\s+brewing|raleigh\s+brewing|crank\s+arm|boxcar|motorco|cat'?s\s+cradle|"
     r"local\s+506|the\s+cave|nightlight|wicked\s+witch|ruby\s+deluxe|"
     r"berkeley\s+cafe|irregardless|the\s+station|fullsteam|ponysaurus|"
-    r"tin\s+roof|peak\s+of\s+the\s+vine|abbey\s+road|kings\b|tavern|grill\b|"
+    r"tin\s+roof|peak\s+of\s+the\s+vine|abbey\s+road|kings\s+(?:raleigh|nightclub)|tavern|grill\b|"
     r"durham\s+distillery|the\s+haymaker|circa\s+1888|house\s+of\s+hops)\b")
 ADULT_SHOW_RE = re.compile(
     r"\b(?:drag\s+(?:brunch|show)|burlesque|cabaret|adult\s+comedy|"
@@ -175,6 +181,8 @@ NOT_EVENT_RE = re.compile(
     r"\bbirthday\s+party\b|\bprivate\s+event\b|\brentals?\b|\bhost\s+your\s+event\b|"
     r"\bevents\s+next\s+weekend\b|\bsee\s+listing\b|\bview\s+all\s+events\b|"
     r"\bmember\s+exclusive\b|\bmembers\s+only\b|\bsummer\s+camp\b|"
+    r"\b(?:school'?s?\s+out|teacher\s+workday|track[- ]?out|winter|spring|fall|holiday|day)\s+camp\b|\bcamp\b|"
+    r"\bcamp\s+day\b|\bchild\s*care\b|\bparents?'?\s+(?:night|day)\s+out\b|\bkids?\s+night\s+out\b|\bno\s+school\s+hangout\b|"
     r"\bschool\s+open\s+house\b|\breal\s+estate\s+open\s+house\b|"
     r"\bholiday\s*\(observed\)|\bholiday\s+observed\b|\bchristmas\s+holiday\b|"
     r"\bnew\s+year'?s?\s+day\s+holiday\b|\bgarbage\b|\brecycling\b|"
@@ -217,6 +225,8 @@ HARD_EXCLUDE_RE = re.compile(
 LOW_VALUE_RE = re.compile(
     r"\b(?:clinics?|consignment(?:\s+sale)?|members?\s+(?:meetup|meeting|mixer|social|preview)|"
     r"trading[- ]cards?|tcg|sports\s+cards?|card\s+show|"
+    r"(?:boat|deer|hunting|fishing|sportsman|outdoor|rv|trailer)\s+(?:show|expo|exposition)|deer\s+classic|undie\s+run|"
+    r"(?:teen|adult|youth|horror|anime|gaming)\s+con(?:vention)?|"
     r"registration\s+(?:is\s+)?(?:now\s+)?(?:open|opens|closes|deadline|begins)|"
     r"register\s+(?:now|today|by)|sign[- ]?ups?\s+open|"
     r"bocc|board\s+of\s+county\s+commissioners|strategic\s+plan(?:\s+engagement)?|"
@@ -369,6 +379,11 @@ def exclusion_reason(e):
     ages = normalize_ages(e.get("ages", ""))
     if ages == "Adults" or ADULT_AUDIENCE_RE.search(title + " " + desc):
         return "adult audience"
+    toddler_age = ages == "Toddlers" or (
+        re.fullmatch(r"\d+\s*-\s*\d+", ages or "") and int(ages.split("-")[1]) < 4)
+    if toddler_age:
+        if re.search(r"\b(?:toddler|baby|babies|lapsit|lap\s+sit|story\s?time|storytime|playgroup|wee\s+ones|waddler|infant)\b", title) or not KID_SIGNAL_RE.search(title + " " + desc):
+            return "toddler-only"
     min_age = min_age_from_text(" ".join([title, desc, cost, norm(e.get("cost_condition", "")), ages]))
     if min_age is not None and min_age > 10:
         return "min age over 10"
@@ -813,6 +828,39 @@ def is_routine_event(e):
     return True
 
 
+def is_sports_event(e):
+    """College/pro sports listings (never more than two per weekend)."""
+    if e.get("category") == "sports":
+        return True
+    tags = {norm(t) for t in e.get("tags") or []}
+    if tags & {"sports", "college sports", "basketball", "baseball", "football",
+               "soccer", "hockey", "softball", "volleyball", "wrestling", "lacrosse"}:
+        return True
+    title = clean_title(e.get("title", ""))
+    if VS_RE.search(title):
+        return True
+    return bool(re.search(
+        r"\b(?:basketball|baseball|football|soccer|hockey|volleyball|softball|wrestling|"
+        r"lacrosse|gymnastics\s+meet|swimming\s+meet|track\s+and\s+field|tennis\s+match)\b",
+        norm(title)) and re.search(
+        r"\b(?:unc|nc\s+state|duke|wake\s+forest|east\s+carolina|ecu|app\s+state|"
+        r"campbell|elon|nc\s+central|shaw|saint\s+augustine|methodist|william\s+peace|"
+        r"greensboro|high\s+point|clemson|virginia|louisville|syracuse|pittsburgh|"
+        r"notre\s+dame|florida\s+state|miami|boston\s+college|georgia\s+tech|"
+        r"virginia\s+tech|north\s+carolina)\b", norm(title)))
+
+
+def has_core_facts(e):
+    """A top-ten row needs copy, a clock time, a place, and an https link."""
+    if len(clean_text(e.get("description", ""))) < 20:
+        return False
+    if not has_confirmed_time(e):
+        return False
+    if not (clean_venue(e.get("venue", "")) or e.get("city")):
+        return False
+    return (e.get("url") or "").strip().startswith("https://")
+
+
 def routine_programme_key(e):
     return base_title(e.get("title", "")) or title_key(e.get("title", ""))
 
@@ -833,27 +881,31 @@ def _weekend_day_rank(date_iso):
 
 
 def enforce_weekend_ranking(events):
-    """Order each weekend by tier so incomplete rows never reach the top five
-    and routine rows always sit below specials: complete specials first, then
-    complete routine, then rows missing a description or confirmed time."""
+    """Order each weekend by tier so incomplete rows never reach the top five,
+    routine rows sit below specials, sports sit below routine and never lead,
+    and the top ten keeps a sensible spread of outings, categories, and towns."""
     by_week = defaultdict(list)
     for e in events:
         key = ""
         if e.get("date"):
             try:
-                key = _weekend_friday(date.fromisoformat(e["date"])).isoformat()
+                d = date.fromisoformat(e["date"])
+                fri = _weekend_friday(d).isoformat()
+                key = ("we:" if d.weekday() >= 4 else "wd:") + fri
             except Exception:
                 key = ""
         by_week[key].append(e)
     for rows in by_week.values():
         def tier(e):
-            if not e.get("description") or not has_confirmed_time(e):
-                return 2
+            if not has_core_facts(e):
+                return 3
             if is_routine_event(e):
                 return 1
+            if is_sports_event(e):
+                return 2
             return 0
         higher_min = None
-        for t in (0, 1, 2):
+        for t in (0, 1, 2, 3):
             tier_rows = [e for e in rows if tier(e) == t]
             if not tier_rows:
                 continue
@@ -864,8 +916,64 @@ def enforce_weekend_ranking(events):
                         e["rank_score"] = cap
             tier_min = min(e.get("rank_score", 0) for e in tier_rows)
             higher_min = tier_min if higher_min is None else min(higher_min, tier_min)
+        def top_ten_ok(e):
+            return has_core_facts(e) and not _is_aggregator_url(e.get("url", ""))
+        top_candidates = [e for e in rows if top_ten_ok(e)]
+        if top_candidates:
+            ordered = sorted(rows, key=lambda e: (
+                -e.get("rank_score", 0), e.get("date", ""), e.get("start", ""), e.get("title", "")))
+            picked = []
+            picked_ids = set()
+            seen_groups = set()
+            cat_counts = defaultdict(int)
+            city_counts = defaultdict(int)
+            for e in ordered:
+                if len(picked) >= 10:
+                    break
+                if not top_ten_ok(e):
+                    continue
+                group = (title_key(e.get("title", "")), _venue_key(e), norm(e.get("city", "")))
+                if group in seen_groups:
+                    continue
+                cat = e.get("category") or "community"
+                city = norm(e.get("city", ""))
+                if cat_counts[cat] >= 4:
+                    continue
+                if city and city_counts[city] >= 4:
+                    continue
+                picked.append(e)
+                picked_ids.add(id(e))
+                seen_groups.add(group)
+                cat_counts[cat] += 1
+                if city:
+                    city_counts[city] += 1
+            for e in ordered:
+                if len(picked) >= 10:
+                    break
+                if id(e) in picked_ids or not top_ten_ok(e):
+                    continue
+                group = (title_key(e.get("title", "")), _venue_key(e), norm(e.get("city", "")))
+                if group in seen_groups:
+                    continue
+                picked.append(e)
+                picked_ids.add(id(e))
+                seen_groups.add(group)
+            for e in ordered:
+                if len(picked) >= 10:
+                    break
+                if id(e) in picked_ids or not top_ten_ok(e):
+                    continue
+                picked.append(e)
+                picked_ids.add(id(e))
+            if picked:
+                threshold = min(e.get("rank_score", 0) for e in picked)
+                demote_to = threshold - 1
+                for e in rows:
+                    if id(e) in picked_ids:
+                        continue
+                    if e.get("rank_score", 0) >= threshold:
+                        e["rank_score"] = demote_to
     return events
-
 
 def score_family(e):
     """Family-fit score 0-100 using the brainstorm rubric weights."""
@@ -1195,8 +1303,19 @@ def compute_rank(e, date_counts, feed_dates):
     if not has_confirmed_time(e):
         raw -= PENALTY_NO_CONFIRMED_TIME
     dist = distance_from_home(e.get("city", ""))
-    if dist is not None and 30 <= dist <= 45:
-        raw -= PENALTY_DISTANCE_BAND
+    if dist is not None:
+        if dist <= 15:
+            raw += RANK_NEAR_HOME_LIFT
+        elif dist < 30:
+            raw += RANK_MID_HOME_LIFT
+        elif dist <= 45:
+            raw -= PENALTY_DISTANCE_BAND
+    url = (e.get("url") or "").strip()
+    if url.startswith("https://"):
+        if _is_aggregator_url(url):
+            raw -= PENALTY_AGGREGATOR_LINK
+        else:
+            raw += RANK_OFFICIAL_LINK_BONUS
     is_movie = bool(re.search(r"\b(?:3d|imax|film|movie|documentary|cinema)\b", title_desc))
     is_planetarium = "planetarium" in norm(e.get("venue", "")) or "planetarium" in norm(" ".join(e.get("tags", [])))
     if (e.get("category") == "shows" and not e.get("editor_pick")
@@ -1300,8 +1419,7 @@ def _venue_key(e):
             if re.fullmatch(r"(?:north carolina|nc)?\s*\d{5}", part):
                 continue
             kept.append(part)
-        if kept:
-            v = ",".join(kept).strip()
+        v = ",".join(kept).strip()
     return v
 
 
@@ -1326,6 +1444,10 @@ def _venue_compatible(a, b):
         return True
     if va in vb or vb in va:
         return True
+    sa = re.sub(r"^the\s+", "", va)
+    sb = re.sub(r"^the\s+", "", vb)
+    if sa and sb and (sa in sb or sb in sa):
+        return True
     if ("regency park" in va and "koka booth" in vb) or ("regency park" in vb and "koka booth" in va):
         return True
     if _presenter_matches(a, b) or _presenter_matches(b, a):
@@ -1349,7 +1471,9 @@ def _venue_compatible(a, b):
     }
     ta = {t for t in re.findall(r"[a-z0-9]+", va) if len(t) > 4 and t not in generic}
     tb = {t for t in re.findall(r"[a-z0-9]+", vb) if len(t) > 4 and t not in generic}
-    return bool(ta & tb)
+    if ta & tb:
+        return True
+    return any(a in b or b in a for a in ta for b in tb if len(a) >= 5 and len(b) >= 5)
 
 
 def _location_compatible(a, b):
@@ -1573,13 +1697,40 @@ def _apply_sessions(primary, sessions):
         primary["showtimes"] = sessions
         primary["start"] = sessions[0]["start"]
         primary["end"] = sessions[0]["end"]
-        primary["url"] = sessions[0]["url"]
+        if sessions[0].get("url"):
+            primary["url"] = sessions[0]["url"]
     else:
         primary.pop("showtimes", None)
         if sessions:
             primary["start"] = sessions[0]["start"]
             primary["end"] = sessions[0]["end"]
-            primary["url"] = sessions[0]["url"]
+            if sessions[0].get("url"):
+                primary["url"] = sessions[0]["url"]
+
+
+def _pick_cluster_time(ordered):
+    by_trust = defaultdict(list)
+    for e in ordered:
+        by_trust[_source_trust(e)].append(e)
+    for trust in sorted(by_trust):
+        rows = by_trust[trust]
+        starts = {}
+        for e in rows:
+            k = time_key(e.get("start", ""))
+            if re.fullmatch(r"\d{2}:\d{2}", k or ""):
+                starts.setdefault(k, e)
+        if not starts:
+            continue
+        if len(starts) == 1:
+            key = next(iter(starts))
+            return {"mode": "single", "row": starts[key], "key": key}
+        if trust <= 1:
+            return {"mode": "sessions", "rows": [starts[k] for k in sorted(starts)]}
+        return {"mode": "conflict"}
+    for e in ordered:
+        if e.get("showtimes"):
+            return {"mode": "showtimes", "showtimes": _normalize_showtimes(e["showtimes"])}
+    return {"mode": "none"}
 
 
 def _merge_cluster(cluster):
@@ -1601,7 +1752,7 @@ def _merge_cluster(cluster):
         reddit_score = max(reddit_score, donor.get("_reddit_score", 0))
         if _title_quality(donor.get("title", "")) > _title_quality(best_title):
             best_title = donor.get("title", "")
-        for field in ("start", "end", "venue", "city", "cost", "url", "image", "ages", "category"):
+        for field in ("category", "image", "indoor"):
             if not primary.get(field) and donor.get(field):
                 primary[field] = donor[field]
         if donor.get("description") and len(donor["description"]) > len(primary.get("description") or ""):
@@ -1611,7 +1762,27 @@ def _merge_cluster(cluster):
             primary["tags"] = sorted(tags)
         if donor.get("indoor") is not None and primary.get("indoor") is None:
             primary["indoor"] = donor["indoor"]
+    # Official/curated values win for place and price facts; richest copy wins.
+    for field in ("venue", "city", "cost", "ages"):
+        chosen_val = None
+        for idx, member in enumerate(ordered):
+            val = member.get(field)
+            if val:
+                chosen_val = val
+                break
+        # ordered is preference-sorted; for facts use lowest trust tier first.
+        candidates = [( _source_trust(m), idx, m.get(field)) for idx, m in enumerate(ordered) if m.get(field)]
+        if candidates:
+            primary[field] = sorted(candidates, key=lambda x: (x[0], x[1]))[0][2]
+    url_candidates = []
+    for idx, member in enumerate(ordered):
+        u = (member.get("url") or "").strip()
+        if u.startswith("https://"):
+            url_candidates.append((_source_trust(member), 1 if _is_aggregator_url(u) else 0, idx, u))
+    if url_candidates:
+        primary["url"] = sorted(url_candidates, key=lambda x: (x[0], x[1], x[2]))[0][3]
     primary["title"] = best_title
+
     curated_showtimes = None
     for member in ordered:
         if "showtimes" in (member.get("_curated_fields") or set()) and member.get("showtimes"):
@@ -1620,10 +1791,41 @@ def _merge_cluster(cluster):
     if curated_showtimes:
         _apply_sessions(primary, curated_showtimes)
     else:
-        session_rows = []
-        for member in ordered:
-            session_rows.extend(_sessions_from_event(member))
-        _apply_sessions(primary, _merge_sessions(session_rows))
+        time_info = _pick_cluster_time(ordered)
+        if time_info["mode"] == "single":
+            chosen = time_info["row"]
+            chosen_key = time_info["key"]
+            session_rows = list(_sessions_from_event(chosen))
+            for member in ordered:
+                if member is chosen:
+                    continue
+                mk = time_key(member.get("start", ""))
+                if mk == chosen_key or not mk:
+                    session_rows.extend(_sessions_from_event(member))
+            _apply_sessions(primary, _merge_sessions(session_rows))
+            if chosen.get("start"):
+                primary["start"] = chosen["start"]
+            if chosen.get("end"):
+                primary["end"] = chosen["end"]
+        elif time_info["mode"] == "sessions":
+            session_rows = []
+            for member in time_info["rows"]:
+                session_rows.extend(_sessions_from_event(member))
+            _apply_sessions(primary, _merge_sessions(session_rows))
+        elif time_info["mode"] == "showtimes":
+            _apply_sessions(primary, time_info["showtimes"])
+        elif time_info["mode"] == "conflict":
+            primary.pop("showtimes", None)
+            primary["start"] = "Time TBA"
+            primary["end"] = ""
+        else:
+            session_rows = []
+            for member in ordered:
+                session_rows.extend(_sessions_from_event(member))
+            _apply_sessions(primary, _merge_sessions(session_rows))
+    # Keep the chosen official/curated URL after session merging.
+    if url_candidates:
+        primary["url"] = sorted(url_candidates, key=lambda x: (x[0], x[1], x[2]))[0][3]
     primary["_sources"] = sorted(s for s in sources if s)
     if reddit_rank is not None:
         primary["_reddit_rank"] = reddit_rank
@@ -1631,6 +1833,80 @@ def _merge_cluster(cluster):
         primary["_reddit_score"] = reddit_score
     primary["id"] = re.sub(r"[^a-z0-9]+", "-", norm(primary["title"])).strip("-")[:60]
     return primary
+
+
+def resolve_fact_conflicts(events):
+    """Resolve cross-date conflicts before duplicate merging.
+
+    An official/curated date wins over aggregator-only dates (donating copy
+    and image to the surviving row). With no official source, two nearby
+    dates from different sources sharing one confirmed start time are
+    disputed and dropped rather than shown as two events.
+    """
+    groups = defaultdict(list)
+    for e in events:
+        if e.get("date"):
+            groups[title_key(e.get("title", ""))].append(e)
+    drop_ids = set()
+    for rows in groups.values():
+        clusters = []
+        for e in rows:
+            for cluster in clusters:
+                if any(_location_compatible(e, rep) for rep in cluster):
+                    cluster.append(e)
+                    break
+            else:
+                clusters.append([e])
+        for cluster in clusters:
+            official = [e for e in cluster if _source_trust(e) <= 1]
+            official_dates = {e["date"] for e in official if e.get("date")}
+            if official_dates:
+                for e in cluster:
+                    if e.get("date") in official_dates:
+                        continue
+                    if _source_trust(e) <= 1:
+                        continue
+                    try:
+                        ed = date.fromisoformat(e["date"])
+                    except Exception:
+                        drop_ids.add(id(e))
+                        continue
+                    target = None
+                    for o in official:
+                        if not o.get("date"):
+                            continue
+                        try:
+                            od = date.fromisoformat(o["date"])
+                        except Exception:
+                            continue
+                        if abs((od - ed).days) <= 2 and _location_compatible(o, e):
+                            target = o
+                            break
+                    if target:
+                        for field in ("description", "image", "cost", "ages"):
+                            if not target.get(field) and e.get(field):
+                                target[field] = e[field]
+                    drop_ids.add(id(e))
+            else:
+                dates = sorted({e["date"] for e in cluster})
+                if len(dates) == 2:
+                    try:
+                        gap = abs((date.fromisoformat(dates[1]) - date.fromisoformat(dates[0])).days)
+                    except Exception:
+                        gap = 99
+                    starts = {time_key(e.get("start", "")) for e in cluster}
+                    confirmed = {k for k in starts if re.fullmatch(r"\d{2}:\d{2}", k or "")}
+                    sources_by_date = defaultdict(set)
+                    for e in cluster:
+                        sources_by_date[e["date"]].add(norm(e.get("source", "")))
+                    all_sources = set().union(*sources_by_date.values())
+                    source_lists_both = any(
+                        s in sources_by_date[dates[0]] and s in sources_by_date[dates[1]]
+                        for s in all_sources)
+                    if gap in (1, 2) and len(confirmed) == 1 and not source_lists_both:
+                        for e in cluster:
+                            drop_ids.add(id(e))
+    return [e for e in events if id(e) not in drop_ids]
 
 
 def merge_duplicate_events(events):
@@ -1686,6 +1962,8 @@ def load_curated_events(path, today):
             continue
         if d < today:
             continue
+        if CURATED_DROP_RE.search(clean_title(item.get("title", ""))):
+            continue
         out.append(item)
     return out
 
@@ -1723,8 +2001,13 @@ def load_curated_sources(today, paths=None):
                     continue
                 same_title = title_key(existing.get("title", "")) == title_key(item.get("title", ""))
                 similar = titles_similar(existing.get("title", ""), item.get("title", ""))
-                if _location_compatible(existing, item) and (
-                        same_title or (similar and not _title_conflict(existing, item))):
+                shared = _shared_title_tokens(existing, item)
+                same_url = bool(existing.get("url") and item.get("url")
+                                and existing["url"] == item["url"])
+                if (same_url and same_title) or (_location_compatible(existing, item) and (
+                        same_title
+                        or (similar and not _title_conflict(existing, item))
+                        or (shared and not _title_conflict(existing, item)))):
                     match_idx = idx
                     break
             if match_idx is None:
@@ -1747,7 +2030,7 @@ def _curated_match_score(curated, e):
     else:
         if not _sports_conflict(curated.get("title", ""), e.get("title", "")):
             shared = _shared_title_tokens(curated, e)
-            if len(shared) >= 2:
+            if len(shared) >= 2 or any(len(t) >= 8 for t in shared):
                 score += 6
     if curated.get("venue") and e.get("venue") and _venue_compatible(curated, e):
         score += 3
@@ -1895,15 +2178,41 @@ def split_title_venue(title, venue, city):
     return title, venue, city
 
 
-AGGREGATOR_DATE_SOURCES = {
+AGGREGATOR_SOURCES = {
     "raleighparent", "kidsoutandabout", "macaronikid", "reddit", "reddit_raleigh",
-    "fun4raleighkids",
+    "fun4raleighkids", "familyweekendguide", "rdunow", "midtownmag", "raleighmag",
+    "raleighmomclub", "allevents", "hollyspringsdaily", "eventsraleigh",
+    "eventsraleigh_html", "visitraleigh", "visitchapelhill",
 }
+CURATED_DROP_RE = re.compile(
+    r"\b(?:sports?\s+cards?|card\s+show|tcg|trading[- ]cards?|collector'?s?\s+roadshow|"
+    r"consignment(?:\s+sale)?|boat\s+show|deer\s+(?:classic|expo)|hunting\s+(?:show|expo)|"
+    r"gun\s+show|school'?s?\s+out\s+camp|no\s+school\s+hangout|kids?\s+night\s+out|"
+    r"parents?'?\s+night\s+out|camp)\b", re.I)
+AGGREGATOR_DATE_SOURCES = AGGREGATOR_SOURCES
+AGGREGATOR_DOMAINS = (
+    "macaronikid.com", "raleighparent.com", "kidsoutandabout.com",
+    "fun4raleighkids.com", "allevents.in", "events.raleigh.com",
+    "visitraleigh.com", "visitchapelhill.org", "familyweekendguide.com",
+    "rdunow.com", "midtownmag.com", "raleighmag.com", "raleighmomclub.com",
+    "reddit.com", "hollyspringsdaily.com", "eventbrite.com",
+)
 
 
 def _is_aggregator_source(source):
     src = norm(source)
-    return src in AGGREGATOR_DATE_SOURCES or "aggregator" in src or "reddit" in src
+    return src in AGGREGATOR_SOURCES or "aggregator" in src or "reddit" in src
+
+
+def _is_aggregator_url(url):
+    u = norm(url)
+    return any(dom in u for dom in AGGREGATOR_DOMAINS)
+
+
+def _source_trust(e):
+    if e.get("editor_pick") or norm(e.get("source", "")) == "curated":
+        return 0
+    return 2 if _is_aggregator_source(e.get("source", "")) else 1
 
 
 def drop_curated_date_conflicts(events, curated):
@@ -2029,7 +2338,11 @@ def normalize_event(e, wkmap, feed_dates, today, notable_dates, range_start, ran
         cost_condition = "; ".join(x for x in [cost_condition, free_cond] if x)
     start = fmt_time(e.get("time_hint", ""))
     end = fmt_time(e.get("time_end", ""))
-    if start == "12:00 AM" and re.search(r"\btimes?\s*:?\s*(?:tbd|tba)\b", norm(desc)):
+    if start == "12:00 AM" and (
+            re.search(r"\btimes?\s*:?\s*(?:tbd|tba)\b", norm(desc))
+            or (not e.get("editor_pick") and not end
+                and not re.search(r"\b(?:midnight|new\s+year'?s?\s+eve|ball\s+drop|fireworks)\b",
+                                  norm(title + " " + desc)))):
         start = "Time TBA"
     if is_all_day_span(start, end):
         start, end = "All day", ""
@@ -2158,7 +2471,7 @@ def _run_match(a, b):
     if _sports_conflict(a.get("title", ""), b.get("title", "")):
         return False
     shared = _shared_title_tokens(a, b)
-    return len(shared) >= 2
+    return len(shared) >= 2 or any(len(t) >= 8 for t in shared)
 
 
 def propagate_run_fields(events):
@@ -2212,13 +2525,30 @@ def propagate_run_fields(events):
             if not best_why and e.get("why"):
                 best_why = e["why"]
 
+        url_candidates = []
+        for idx, e in enumerate(cluster):
+            u = (e.get("url") or "").strip()
+            if u.startswith("https://"):
+                url_candidates.append((_source_trust(e), 1 if _is_aggregator_url(u) else 0, idx, u))
+        best_url = sorted(url_candidates, key=lambda x: (x[0], x[1], x[2]))[0][3] if url_candidates else ""
         canonical_title = canonical.get("title", "")
         canonical_venue = canonical.get("venue", "")
         canonical_start_key = time_key(canonical.get("start", ""))
         curated_end = ""
         if "end" in (canonical.get("_curated_fields") or set()):
             curated_end = canonical.get("end", "") or ""
+        canonical_date = str(canonical.get("date") or "")[:10]
         for e in cluster:
+            if best_url:
+                target_url = best_url
+                event_date = str(e.get("date") or "")[:10]
+                if (canonical_date and event_date and canonical_date != event_date
+                        and canonical_date in best_url):
+                    target_url = best_url.replace(canonical_date, event_date)
+                existing_url = (e.get("url") or "").strip()
+                if (not existing_url.startswith("https://")
+                        or (_is_aggregator_url(existing_url) and not _is_aggregator_url(target_url))):
+                    e["url"] = target_url
             if canonical_title:
                 e["title"] = canonical_title
             if canonical_venue:
@@ -2469,8 +2799,19 @@ def distribute_by_week(events, today, max_total=MAX_EVENTS):
         when = e.get("date") or ",".join(e.get("days") or [])
         return (base_title(e.get("title", ""))[:80], when)
 
-    curated = [e for e in events if e.get("editor_pick")]
+    curated_all = [e for e in events if e.get("editor_pick")]
     non_curated = [e for e in events if not e.get("editor_pick")]
+    curated = []
+    curated_sports_by_week = defaultdict(list)
+    for e in curated_all:
+        if is_sports_event(e):
+            curated_sports_by_week[week_key(e)].append(e)
+        else:
+            curated.append(e)
+    for wk, sports_rows in curated_sports_by_week.items():
+        sports_rows.sort(key=lambda x: (
+            -x.get("rank_score", 0), x.get("date", ""), x.get("title", "")))
+        curated.extend(sports_rows[:MAX_SPORTS_PER_WEEKEND])
     selected = list(curated)
 
     by_week = defaultdict(list)
@@ -2482,10 +2823,15 @@ def distribute_by_week(events, today, max_total=MAX_EVENTS):
     for week in sorted(by_week.keys()):
         quota = WEEK_QUOTAS.get(week, DEFAULT_QUOTA)
         special_groups = defaultdict(list)
+        sports_groups = defaultdict(list)
         routine_groups = defaultdict(list)
         for e in by_week[week]:
+            if not has_core_facts(e):
+                continue
             if is_routine_event(e):
                 routine_groups[routine_programme_key(e)].append(e)
+            elif is_sports_event(e):
+                sports_groups[occurrence_key(e)].append(e)
             else:
                 special_groups[occurrence_key(e)].append(e)
 
@@ -2514,6 +2860,20 @@ def distribute_by_week(events, today, max_total=MAX_EVENTS):
                 continue
             selected.extend(group)
             week_groups += 1
+
+        sports_added = sum(1 for e in selected if e.get("editor_pick") and is_sports_event(e)
+                           and week_key(e) == week)
+        ordered_sports = sorted(
+            sports_groups.values(),
+            key=lambda g: -max(x.get("rank_score", 0) for x in g))
+        for group in ordered_sports:
+            if sports_added >= MAX_SPORTS_PER_WEEKEND or week_groups >= quota:
+                break
+            if len(selected) + len(group) > max_total:
+                continue
+            selected.extend(group)
+            week_groups += 1
+            sports_added += 1
 
         added_routine = 0
         for e in routine_reps:
@@ -2595,6 +2955,7 @@ def main(argv=None):
             evt["family_score"] = score_family(evt)
             events.append(evt)
 
+    events = resolve_fact_conflicts(events)
     events = merge_duplicate_events(events)
 
     curated = load_curated_sources(today)

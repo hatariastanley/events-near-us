@@ -467,7 +467,9 @@ def _pittsboro():
 
 
 SOURCES = {
-    "eventsraleigh": _events_raleigh,
+    # events.raleigh.com HTML adapter; the JSON API adapter lives in
+    # aggregators.py under the same "eventsraleigh" source name.
+    "eventsraleigh_html": _events_raleigh,
     "wakeparks": _wakeparks,
     "pittsboro": _pittsboro,
 }

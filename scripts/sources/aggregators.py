@@ -189,6 +189,8 @@ def _parse_macaroni(page_text, start, end):
                 not _family_relevant(title, ev.get("desc") or "", cats):
             continue
         desc = eu.clean_description(ev.get("desc") or "")
+        if len(desc) > 160:
+            desc = desc[:159].rsplit(" ", 1)[0].rstrip(" ,;:-") + "…"
         venue = eu.clean_text(ev.get("place") or "")
         city = eu.detect_city({"venue": venue, "title": title, "description": desc})
         if venue and (eu.ADDRESS_RE.search(venue) or
