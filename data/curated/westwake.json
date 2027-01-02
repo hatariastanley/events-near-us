@@ -1,0 +1,179 @@
+{
+  "events": [
+    {
+      "id": "morrisville-engine-23-wetdown-2027-01-08",
+      "title": "Engine 23 Wetdown Ceremony",
+      "date": "2027-01-08",
+      "start": "4:30 PM",
+      "end": "5:00 PM",
+      "venue": "Fire Station 3, 1021 Harris Mill Road",
+      "city": "Morrisville",
+      "cost": "Free",
+      "cost_condition": "",
+      "url": "https://www.morrisvillenc.gov/Events-directory/Engine-23-Wetdown-Ceremony",
+      "indoor": false,
+      "tags": [
+        "free",
+        "fire-trucks",
+        "community",
+        "kids"
+      ],
+      "description": "The Morrisville Fire Department's traditional wetdown ceremony for its newest engine, Engine 23: the old fire-service ritual of pushing a new truck into the station and spraying it down, with the community invited.",
+      "image": "",
+      "category": "community",
+      "ages": "",
+      "why": "Fire trucks, a 30-minute ceremony and free entry - a quick win on a Friday afternoon; it is short, so it is a stop rather than an afternoon out.",
+      "verified_at": "2027-01-02",
+      "source_urls": [
+        "https://events.raleigh.com/events/engine-23-wetdown-ceremony/morrisville/2027-01-08"
+      ]
+    },
+    {
+      "id": "morrisville-no-school-hangout-2027-01-19",
+      "title": "No School Hangout at Cedar Fork Community Center",
+      "date": "2027-01-19",
+      "start": "7:30 AM",
+      "end": "6:00 PM",
+      "venue": "Cedar Fork Community Center, 1050 #B Town Hall Drive",
+      "city": "Morrisville",
+      "cost": "",
+      "cost_condition": "Registration required",
+      "url": "https://www.morrisvillenc.gov/Events-directory/No-School-Hangout",
+      "indoor": true,
+      "tags": [
+        "camp",
+        "school-holiday",
+        "kids",
+        "crafts"
+      ],
+      "description": "A full-day camp for teacher-workday school holidays: kids play games, do crafts and take a field trip with peers, and each child brings a lunch, two snacks and a water bottle. Runs 7:30 a.m. to 6:00 p.m.",
+      "image": "",
+      "category": "play",
+      "ages": "",
+      "why": "A drop-close, all-day option for the January school holiday in Morrisville; it is paid and you must register in advance, and younger kids need a full day of stamina.",
+      "verified_at": "2027-01-02",
+      "source_urls": [
+        "https://events.raleigh.com/events/no-school-hangout/morrisville/2027-01-19"
+      ]
+    },
+    {
+      "id": "morrisville-lunar-lab-calligraphy-2027-02-01",
+      "title": "Lunar Lab: Lunar New Year Calligraphy",
+      "date": "2027-02-01",
+      "start": "6:00 PM",
+      "end": "8:00 PM",
+      "venue": "Parks, Recreation & Cultural Resources Admin Office, 260 A Town Hall Drive",
+      "city": "Morrisville",
+      "cost": "",
+      "cost_condition": "Ticketed, registration required",
+      "url": "https://events.raleigh.com/events/lunar-lab-chinese-calligraphy/morrisville/2027-02-01",
+      "indoor": true,
+      "tags": [
+        "workshop",
+        "lunar-new-year",
+        "calligraphy",
+        "arts",
+        "kids"
+      ],
+      "description": "A two-hour Chinese calligraphy workshop for the Lunar New Year: kids learn brush techniques and traditional materials and take home a finished calligraphy piece celebrating the Year of the Fire Goat. Open to all skill levels.",
+      "image": "",
+      "category": "arts",
+      "ages": "",
+      "why": "A hands-on Lunar New Year workshop you cannot find elsewhere in the area and it runs after school; it is registration-priced, so it is a paid activity rather than a drop-in event.",
+      "verified_at": "2027-01-02",
+      "source_urls": [
+        "https://events.raleigh.com/events/lunar-lab-chinese-calligraphy/morrisville/2027-02-01"
+      ]
+    },
+    {
+      "id": "holly-springs-healthy-springs-2027-02-27",
+      "title": "Healthy Springs at Hunt Recreation Center",
+      "date": "2027-02-27",
+      "start": "10:00 AM",
+      "end": "2:00 PM",
+      "venue": "Hunt Recreation Center, 301 Stinson Avenue",
+      "city": "Holly Springs",
+      "cost": "Free",
+      "cost_condition": "",
+      "url": "https://www.hollyspringsnc.us/Calendar.aspx?EID=16560",
+      "indoor": true,
+      "tags": [
+        "free",
+        "health",
+        "wellness",
+        "demos",
+        "family",
+        "holly-springs"
+      ],
+      "description": "Holly Springs' new community-wide health and wellness day: health and wellness resource booths, live demonstrations, hands-on activities and chances to try out services from local providers, all inside the Hunt Recreation Center.",
+      "image": "",
+      "category": "community",
+      "ages": "",
+      "why": "A free indoor Saturday wellness event a five-minute drive from home with hands-on demos for kids; it is a resource fair rather than a show, so it suits an hour or two rather than a whole day.",
+      "verified_at": "2027-01-02",
+      "source_urls": [
+        "https://www.hollyspringsnc.us/Calendar.aspx?EID=16560"
+      ]
+    },
+    {
+      "id": "morrisville-eid-bazaar-night-market-2027-03-12",
+      "title": "Eid Bazaar Night Market",
+      "date": "2027-03-12",
+      "start": "7:00 PM",
+      "end": "10:00 PM",
+      "venue": "Morrisville Community Park, 1520 Morrisville Parkway",
+      "city": "Morrisville",
+      "cost": "Free",
+      "cost_condition": "Food for purchase",
+      "url": "https://www.morrisvillenc.gov/Events-directory/Eid-Bazaar-Night-Market",
+      "indoor": false,
+      "tags": [
+        "free",
+        "market",
+        "eid",
+        "culture",
+        "food",
+        "family"
+      ],
+      "description": "Morrisville closes out Ramadan with an evening market of halal food, artisan vendors and family shopping at Morrisville Community Park, open to everyone as a celebration of Eid al-Fitr.",
+      "image": "",
+      "category": "festivals",
+      "ages": "",
+      "why": "Free evening market with halal food trucks and vendors, close to home and easy to pair with dinner; it runs 7-10 p.m., so it is a late night for younger kids.",
+      "verified_at": "2027-01-02",
+      "source_urls": [
+        "https://events.raleigh.com/events/eid-bazaar-night-market/morrisville/2027-03-12"
+      ]
+    },
+    {
+      "id": "morrisville-holi-festival-2027-03-13",
+      "title": "Morrisville Holi Festival",
+      "date": "2027-03-13",
+      "start": "",
+      "end": "",
+      "venue": "Shiloh Park, 922 Church Street",
+      "city": "Morrisville",
+      "cost": "",
+      "cost_condition": "",
+      "url": "https://xplorfest.com/nc/near/raleigh",
+      "indoor": false,
+      "tags": [
+        "festival",
+        "holi",
+        "culture",
+        "outdoor",
+        "family"
+      ],
+      "description": "The Town of Morrisville's spring Holi festival, the Hindu festival of colors, at Shiloh Park. Guides list it as a free community festival with colored powder, dancing and food; start time was not published on an openly reachable page when checked.",
+      "image": "",
+      "category": "festivals",
+      "ages": "",
+      "why": "The only Holi festival close to home and 15 minutes from Holly Springs; check the town's own page for the start time before you go, since the date is confirmed but the hours were not published openly.",
+      "verified_at": "2027-01-02",
+      "source_urls": [
+        "https://xplorfest.com/nc/near/raleigh",
+        "https://magazine.wakenewsandevents.com/winter-festivals"
+      ]
+    }
+  ]
+}
