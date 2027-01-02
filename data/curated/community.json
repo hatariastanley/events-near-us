@@ -1,0 +1,938 @@
+{
+ "events": [
+  {
+   "id": "skywatch-with-chaos-2027-01-08",
+   "title": "Skywatch with CHAOS",
+   "date": "2027-01-08",
+   "start": "7:00 PM",
+   "end": "9:00 PM",
+   "venue": "Blackwood Farm Park",
+   "city": "Hillsborough",
+   "cost": "Free",
+   "cost_condition": "Booking requested; telescopes provided",
+   "url": "https://www.orangecountync.gov/skywatch",
+   "indoor": false,
+   "tags": [
+    "free",
+    "astronomy",
+    "nature",
+    "family",
+    "outdoor"
+   ],
+   "description": "Look through telescopes provided by members of the Chapel Hill Astronomical and Observational Society (CHAOS) at Blackwood Farm Park. The free two-hour session is open to all ages, and booking is requested online so the club can plan for visitors.",
+   "image": "https://res.cloudinary.com/chapelhill/image/upload/v1798735163/apex/account_images/file/13f9e6f0-9ffa-4e83-b431-7e1a347f5cb6-a-BLACKWOOD-STARGAZING_1344X950.png.png",
+   "category": "nature",
+   "ages": "All ages",
+   "why": "A free, staffed telescope night that needs no equipment; it is weather-dependent and booking is requested, so check the forecast before driving to Hillsborough.",
+   "verified_at": "2027-01-02",
+   "source_urls": [
+    "https://www.orangecountync.gov/skywatch",
+    "https://www.visitchapelhill.org/event/skywatch-with-chaos-(chapel-hill-astronomical-and-observational-society)/35598/"
+   ]
+  },
+  {
+   "id": "three-kings-day-gift-giving-2027-01-09",
+   "title": "Three Kings Day Gift Giving Celebration",
+   "date": "2027-01-09",
+   "start": "11:00 AM",
+   "end": "2:00 PM",
+   "venue": "Diamante Arts & Cultural Center",
+   "city": "Raleigh",
+   "cost": "Free",
+   "cost_condition": "Groceries and toys for pre-registered families; free photos with the Three Kings, donations welcome",
+   "url": "https://diamanteartsculturalcenter.org/three-kings-day",
+   "indoor": true,
+   "tags": [
+    "free",
+    "culture",
+    "holiday",
+    "family",
+    "crafts",
+    "community"
+   ],
+   "description": "Meet the Three Kings and take a free photo at Diamante Arts & Cultural Center's 22nd annual celebration. The afternoon includes Rosca de Reyes, hot chocolate, and groceries and toys for families who pre-registered; everyone is welcome to stop by.",
+   "image": "https://i0.wp.com/diamanteartsculturalcenter.org/wp-content/uploads/2026/12/ThreeKingsGiftGivingCelebration.png?resize=1080%2C1350&ssl=1",
+   "category": "community",
+   "ages": "All ages",
+   "why": "A free, welcoming cultural celebration with photos and Rosca de Reyes; groceries and toys require pre-registration, so check whether your family signed up before promising gifts.",
+   "verified_at": "2027-01-02",
+   "source_urls": [
+    "https://diamanteartsculturalcenter.org/three-kings-day"
+   ]
+  },
+  {
+   "id": "not-entirely-strauss-kids-edition-2027-01-09",
+   "title": "Not Entirely Strauss *Kids edition",
+   "date": "2027-01-09",
+   "start": "3:00 PM",
+   "end": "4:00 PM",
+   "venue": "Bay 7 at American Tobacco",
+   "city": "Durham",
+   "cost": "$10 adults; kids free",
+   "cost_condition": "Kids attend free with a parent or guardian; adult tickets $10; max 5 kids per adult purchase; 60-minute concert",
+   "url": "https://thecot.org/event/not-entirely-strauss-kids-edition/",
+   "indoor": true,
+   "tags": [
+    "music",
+    "orchestra",
+    "kids",
+    "family",
+    "indoor"
+   ],
+   "description": "The Chamber Orchestra of the Triangle brings Vienna to Durham with a kids' edition of its New Year's concert. Clapping, stomping, and dancing are encouraged during the 60-minute program, and children attend free with a parent or guardian.",
+   "image": "https://www.discoverdurham.com/imager/files_idss_com/C534/db50b900-827e-440c-af5d-5c9c65b657e6_91852798b59be8b28fc00edfe4aec23a.png",
+   "category": "shows",
+   "ages": "All ages",
+   "why": "Kids are free with a $10 adult ticket, making it a cheap first orchestra outing; Discover Durham lists a 3:30 p.m. start while the COT page says 3 p.m., so arrive at 3.",
+   "verified_at": "2027-01-02",
+   "source_urls": [
+    "https://thecot.org/event/not-entirely-strauss-kids-edition/"
+   ]
+  },
+  {
+   "id": "raleigh-fire-museum-open-2027-01-09",
+   "title": "Raleigh Fire Museum is Open",
+   "date": "2027-01-09",
+   "start": "10:00 AM",
+   "end": "2:00 PM",
+   "venue": "Keeter Training Center",
+   "city": "Raleigh",
+   "cost": "Free",
+   "cost_condition": "Free admission and parking; open the second Saturday of each month",
+   "url": "https://raleighfiremuseum.org/visit-the-museum/",
+   "indoor": true,
+   "tags": [
+    "free",
+    "museum",
+    "firefighters",
+    "kids",
+    "family"
+   ],
+   "description": "The Raleigh Fire Museum opens its doors for its monthly second-Saturday open house. Kids can touch a fire truck, spray a fire hose, and explore antique fire engines while learning about more than 150 years of Raleigh firefighting history.",
+   "image": "",
+   "category": "museums",
+   "ages": "All ages",
+   "why": "Free and hands-on, with fire trucks and a hose spray; it only opens one Saturday a month for four hours, so plan around the 10 a.m.-2 p.m. window.",
+   "verified_at": "2027-01-02",
+   "source_urls": [
+    "https://raleighfiremuseum.org/visit-the-museum/"
+   ]
+  },
+  {
+   "id": "mlk-celebrating-legacy-through-arts-2027-01-09",
+   "title": "MLK Event: Celebrating the Legacy Through the Arts",
+   "date": "2027-01-09",
+   "start": "2:00 PM",
+   "end": "5:00 PM",
+   "venue": "W.D. Hill Recreation Center",
+   "city": "Durham",
+   "cost": "Free",
+   "cost_condition": "No pre-registration required",
+   "url": "https://www.dprplaymore.org/Calendar.aspx?EID=7064",
+   "indoor": true,
+   "tags": [
+    "free",
+    "mlk",
+    "arts",
+    "crafts",
+    "community",
+    "family"
+   ],
+   "description": "Durham Parks and Recreation honors Dr. Martin Luther King Jr. with an afternoon of hands-on arts and crafts, live entertainment, and community conversations. The free event is open to all ages and does not require pre-registration.",
+   "image": "",
+   "category": "community",
+   "ages": "All ages",
+   "why": "A free, drop-in MLK program with crafts and performances; it runs alongside several other Jan. 9 events, so it pairs best with a morning in Durham.",
+   "verified_at": "2027-01-02",
+   "source_urls": [
+    "https://www.dprplaymore.org/Calendar.aspx?EID=7064"
+   ]
+  },
+  {
+   "id": "family-fun-day-cor-museum-2027-01-09",
+   "title": "Family Fun Day",
+   "date": "2027-01-09",
+   "start": "11:00 AM",
+   "end": "2:00 PM",
+   "venue": "City of Raleigh Museum (COR Museum)",
+   "city": "Raleigh",
+   "cost": "Free",
+   "cost_condition": "Drop-in; monthly second-Saturday program",
+   "url": "https://www.visitraleigh.com/event/family-fun-day/107117/",
+   "indoor": true,
+   "tags": [
+    "free",
+    "museum",
+    "history",
+    "crafts",
+    "family"
+   ],
+   "description": "The City of Raleigh Museum's monthly Family Fun Day combines education and entertainment for families, with a fresh theme each month that helps kids explore the museum in new ways. Drop in between 11 a.m. and 2 p.m. to join the activities and bond over local history.",
+   "image": "https://assets.simpleviewinc.com/simpleview/image/upload/crm/raleigh/Fun_2D8E0336-A828-9D96-92560A2890096C65_2d8e9934-dfff-36f3-fb2828ecb1b30e38.png",
+   "category": "museums",
+   "ages": "All ages",
+   "why": "Free, indoors, and drop-in, with a downtown Raleigh museum visit built in; the listing gives few specifics about the monthly theme, so check the museum's page before promising a particular craft.",
+   "verified_at": "2027-01-02",
+   "source_urls": [
+    "https://www.visitraleigh.com/event/family-fun-day/107117/"
+   ]
+  },
+  {
+   "id": "mlk-jr-youth-celebration-carrboro-2027-01-16",
+   "title": "Dr. Martin Luther King Jr. Youth Celebration",
+   "date": "2027-01-16",
+   "start": "1:00 PM",
+   "end": "",
+   "venue": "Carrboro Century Center",
+   "city": "Carrboro",
+   "cost": "Free",
+   "cost_condition": "",
+   "url": "https://www.visitchapelhill.org/event/dr-martin-luther-king-jr-youth-celebration/35955/",
+   "indoor": true,
+   "tags": [
+    "free",
+    "mlk",
+    "youth",
+    "music",
+    "community",
+    "family"
+   ],
+   "description": "Carrboro's youth-led MLK celebration fills Century Hall with trivia, speakers, and performances by the Sisters Voices Choir. The free event is designed to bring the community together to honor Dr. King's legacy.",
+   "image": "https://res.cloudinary.com/chapelhill/image/upload/v1798577685/apex/account_images/file/e7a21dc3-3a42-4140-9499-af26878ac06c-a-927436585_2363196557766623_1568723418031290700_n.jpg.jpg",
+   "category": "community",
+   "ages": "All ages",
+   "why": "A free, youth-led program with choir performances and trivia; the listing gives a 1 p.m. start but no end time, so plan for an hour or two.",
+   "verified_at": "2027-01-02",
+   "source_urls": [
+    "https://www.visitchapelhill.org/event/dr-martin-luther-king-jr-youth-celebration/35955/"
+   ]
+  },
+  {
+   "id": "yeti-in-the-garden-2027-01-16",
+   "title": "There's a Yeti in the Garden",
+   "date": "2027-01-16",
+   "start": "9:00 AM",
+   "end": "5:00 PM",
+   "venue": "JC Raulston Arboretum",
+   "city": "Raleigh",
+   "cost": "Free",
+   "cost_condition": "Garden hours: Mon-Fri 9 a.m.-4:30 p.m., Sat-Sun 9 a.m.-5 p.m.",
+   "url": "https://jcra.ncsu.edu/events/details.php?ID=4506",
+   "indoor": false,
+   "tags": [
+    "free",
+    "nature",
+    "scavenger-hunt",
+    "family",
+    "outdoor",
+    "winter"
+   ],
+   "description": "Two friendly Yetis hide somewhere in the JC Raulston Arboretum gardens during a winter scavenger hunt, moving to new spots on Tuesdays. Find the Yeti guarding the treasure chest, scan the QR code for a special message, and trade an item from the chest; all ages are welcome.",
+   "image": "https://assets.simpleviewinc.com/simpleview/image/upload/crm/raleigh/yeti-in-the-garden_357D204B-E28A-FBC2-5F8B1D7FE2F9BED2_358413b8-a04b-217b-fa24b758138438e6.jpg",
+   "category": "nature",
+   "ages": "All ages",
+   "why": "A free, self-paced garden hunt that runs rain, snow, or shine; the Yetis only stay through Feb. 7 and there are no clues, so expect to wander.",
+   "verified_at": "2027-01-02",
+   "source_urls": [
+    "https://jcra.ncsu.edu/events/details.php?ID=4506",
+    "https://www.visitraleigh.com/event/theres-a-yeti-in-the-garden-2027/113200/"
+   ]
+  },
+  {
+   "id": "family-fun-sunday-triggle-academy-2027-01-24",
+   "title": "Family Fun Sunday Series - Triggle Academy",
+   "date": "2027-01-24",
+   "start": "2:00 PM",
+   "end": "3:00 PM",
+   "venue": "Century Hall",
+   "city": "Carrboro",
+   "cost": "$3",
+   "cost_condition": "$3 per person; children 12 months and under free; registration recommended",
+   "url": "https://www.carrboronc.gov/calendar.aspx?EID=9770",
+   "indoor": true,
+   "tags": [
+    "irish-dance",
+    "performance",
+    "kids",
+    "family",
+    "low-cost"
+   ],
+   "description": "Triggle Academy brings a world-class Irish dance performance to Century Hall as part of Carrboro's Family Fun Sunday Series. All ages are welcome for the hour-long show.",
+   "image": "",
+   "category": "shows",
+   "ages": "All ages",
+   "why": "A $3, hour-long Sunday show with Irish dance; tickets are inexpensive but the series is popular, so register early and note children under 12 months are free.",
+   "verified_at": "2027-01-02",
+   "source_urls": [
+    "https://www.carrboronc.gov/calendar.aspx?EID=9770"
+   ]
+  },
+  {
+   "id": "lollipop-series-wayward-falconry-2027-01-27",
+   "title": "Lollipop Series for Young Children - Wayward Falconry Academy",
+   "date": "2027-01-27",
+   "start": "10:30 AM",
+   "end": "11:30 AM",
+   "venue": "Drakeford Library Complex",
+   "city": "Carrboro",
+   "cost": "$3",
+   "cost_condition": "$3 per person; children 12 months and under free; registration recommended",
+   "url": "https://www.carrboronc.gov/calendar.aspx?EID=9769",
+   "indoor": true,
+   "tags": [
+    "birds",
+    "nature",
+    "kids",
+    "family",
+    "low-cost"
+   ],
+   "description": "Wayward Falconry Academy brings raptors to the Drakeford Library Complex for a 10:30 a.m. presentation in Carrboro's Lollipop Series for young children. All ages can meet the birds and learn about falconry.",
+   "image": "",
+   "category": "shows",
+   "ages": "All ages",
+   "why": "A $3 weekday morning raptor show that suits preschoolers; it runs only one hour, so arrive a few minutes early to park and settle in.",
+   "verified_at": "2027-01-02",
+   "source_urls": [
+    "https://www.carrboronc.gov/calendar.aspx?EID=9769"
+   ]
+  },
+  {
+   "id": "ramadan-lights-2027-01-30",
+   "title": "6th Annual Ramadan Lights",
+   "date": "2027-01-30",
+   "start": "1:00 PM",
+   "end": "6:30 PM",
+   "venue": "Islamic Association of Raleigh",
+   "city": "Raleigh",
+   "cost": "Free",
+   "cost_condition": "RSVP requested",
+   "url": "https://iar.to/TheEpicStory",
+   "indoor": null,
+   "tags": [
+    "free",
+    "ramadan",
+    "culture",
+    "community",
+    "family",
+    "bazaar"
+   ],
+   "description": "The Islamic Association of Raleigh hosts an afternoon bazaar with local vendors, neighbors, and a lighting celebration as the masjid's lights come on at Maghrib (sunset prayer). Admission is free and RSVP is requested so organizers can plan for visitors.",
+   "image": "",
+   "category": "community",
+   "ages": "All ages",
+   "why": "A free, family-friendly bazaar and sunset lighting; the event runs into Maghrib and RSVP is requested, so check the prayer time and register before going.",
+   "verified_at": "2027-01-02",
+   "source_urls": [
+    "https://iar.to/TheEpicStory"
+   ]
+  },
+  {
+   "id": "robotics-fair-2027-01-31",
+   "title": "Robotics Fair",
+   "date": "2027-01-31",
+   "start": "2:00 PM",
+   "end": "3:30 PM",
+   "venue": "West Regional Library",
+   "city": "Cary",
+   "cost": "Free",
+   "cost_condition": "",
+   "url": "https://www.wake.gov/events/robotics-fair",
+   "indoor": true,
+   "tags": [
+    "free",
+    "robotics",
+    "stem",
+    "kids",
+    "teens",
+    "library"
+   ],
+   "description": "Local robotics teams show off their builds at West Regional Library in a science-fair-style afternoon. School-age kids and teens can talk with teams, try hands-on activities, and make a craft to take home.",
+   "image": "",
+   "category": "community",
+   "ages": "School-age kids and teens",
+   "why": "Free, indoors, and interactive with local robotics teams; the 90-minute window is short, so come at 2 p.m. to see everything.",
+   "verified_at": "2027-01-02",
+   "source_urls": [
+    "https://www.wake.gov/events/robotics-fair"
+   ]
+  },
+  {
+   "id": "mardi-gras-weekend-pluck-farm-2027-02-06",
+   "title": "Mardi Gras Celebration Weekend",
+   "date": "2027-02-06",
+   "start": "12:00 PM",
+   "end": "7:00 PM",
+   "venue": "Steel String Brewery at Pluck Farm",
+   "city": "Mebane",
+   "cost": "Free",
+   "cost_condition": "Food, King Cake, and craft beer for purchase",
+   "url": "https://steelstringbrewery.com/events/mardi-gras/",
+   "indoor": false,
+   "tags": [
+    "free",
+    "mardi-gras",
+    "crafts",
+    "music",
+    "family",
+    "outdoor"
+   ],
+   "description": "Steel String Brewery at Pluck Farm celebrates Mardi Gras weekend with live music, a mask-making craft station, face painting, Creole and Cajun food, King Cake, and craft beer. Festive purple, green, and gold attire is encouraged; the celebration runs Saturday and Sunday.",
+   "image": "https://res.cloudinary.com/chapelhill/image/upload/v1716503565/dam/accounts/882/lyqy7c7exf7pwqovjpon",
+   "category": "festivals",
+   "ages": "All ages",
+   "why": "Free entry with crafts, face painting, and live music; it is at a brewery in Mebane and food and drinks are extra, so plan a designated driver or picnic.",
+   "verified_at": "2027-01-02",
+   "source_urls": [
+    "https://steelstringbrewery.com/events/mardi-gras/",
+    "https://www.visitchapelhill.org/event/mardi-gras-celebration-weekend/35962/"
+   ]
+  },
+  {
+   "id": "national-geographic-live-animal-athletes-2027-02-07",
+   "title": "National Geographic Live: Incredible Animal Athletes",
+   "date": "2027-02-07",
+   "start": "2:00 PM",
+   "end": "3:30 PM",
+   "venue": "Reynolds Industries Theater",
+   "city": "Durham",
+   "cost": "From $35",
+   "cost_condition": "Student tickets $10",
+   "url": "https://arts.duke.edu/events/national-geographic-live-lucy-hawkes/",
+   "indoor": true,
+   "tags": [
+    "science",
+    "animals",
+    "lecture",
+    "family",
+    "indoor"
+   ],
+   "description": "National Geographic explorer Lucy Hawkes shares stories of animal migration and the incredible athletic feats animals perform to survive. The illustrated talk runs 90 minutes at Duke's Reynolds Industries Theater.",
+   "image": "https://www.discoverdurham.com/imager/files_idss_com/C534/e14635d1-5ddc-441a-9513-e9f76448edd8_91852798b59be8b28fc00edfe4aec23a.jpg",
+   "category": "shows",
+   "ages": "All ages",
+   "why": "A big-screen animal science talk that can hook older kids; tickets start at $35 ($10 for students), so it is a splurge compared with the free library and park events.",
+   "verified_at": "2027-01-02",
+   "source_urls": [
+    "https://arts.duke.edu/events/national-geographic-live-lucy-hawkes/"
+   ]
+  },
+  {
+   "id": "cupid-run-5k-2027-02-13",
+   "title": "Cupid Run 5K",
+   "date": "2027-02-13",
+   "start": "8:00 AM",
+   "end": "10:30 AM",
+   "venue": "Knightdale Station Park",
+   "city": "Knightdale",
+   "cost": "$20",
+   "cost_condition": "Registration ends Feb. 7; first 300 registrants get a gift and medal",
+   "url": "https://runsignup.com/Race/NC/Knightdale/CupidRun5k",
+   "indoor": false,
+   "tags": [
+    "5k",
+    "run",
+    "valentines",
+    "family",
+    "outdoor",
+    "sport"
+   ],
+   "description": "Knightdale's annual Cupid Run 5K welcomes solo runners, couples, and friends for a Valentine-themed morning race at Knightdale Station Park. Dress in festive pinks, reds, and wings, and enjoy music and Valentine's Day cheer along the course.",
+   "image": "https://assets.simpleviewinc.com/simpleview/image/upload/crm/raleigh/Cupid_9961840E-AA27-88C6-2019EC678D84B516_9961d09f-edfa-82b6-613aab785fb2df1e.png",
+   "category": "sports",
+   "ages": "All ages",
+   "why": "A $20, family-friendly 5K with a finisher gift for the first 300; registration closes a week early on Feb. 7, so sign up before race week.",
+   "verified_at": "2027-01-02",
+   "source_urls": [
+    "https://runsignup.com/Race/NC/Knightdale/CupidRun5k",
+    "https://www.knightdalenc.gov/event/cupid-run-5k-0",
+    "https://www.visitraleigh.com/event/cupid-run-5k/113762/"
+   ]
+  },
+  {
+   "id": "love-at-first-bark-2027-02-13",
+   "title": "Love at First Bark",
+   "date": "2027-02-13",
+   "start": "12:00 PM",
+   "end": "2:00 PM",
+   "venue": "Morrisville Dog Park",
+   "city": "Morrisville",
+   "cost": "Free",
+   "cost_condition": "Proof of rabies vaccination required for dogs",
+   "url": "https://www.morrisvillenc.gov/Events-directory/Love-at-First-Bark",
+   "indoor": false,
+   "tags": [
+    "free",
+    "dogs",
+    "valentines",
+    "family",
+    "outdoor",
+    "community"
+   ],
+   "description": "Bring your pup to Morrisville Dog Park for a Valentine-themed afternoon with vendors, photo ops, themed activities, and food trucks. Proof of rabies vaccination is required for dogs.",
+   "image": "https://assets.simpleviewinc.com/simpleview/image/upload/crm/raleigh/Screenshot-2026-04-27-at-3.10.51-PM_2379DCCF-A3C1-4624-636E4425603B662E_237b5c1e-b9a9-4f88-3b27402df130b7b4.png",
+   "category": "community",
+   "ages": "All ages",
+   "why": "Free and dog-friendly with photo ops and food trucks; it is outdoors and requires proof of rabies vaccination, so bring your dog's records.",
+   "verified_at": "2027-01-02",
+   "source_urls": [
+    "https://www.morrisvillenc.gov/Events-directory/Love-at-First-Bark",
+    "https://www.visitraleigh.com/event/love-at-first-bark/113413/"
+   ]
+  },
+  {
+   "id": "all-together-now-festival-2027-02-20",
+   "title": "All. Together. Now. Festival",
+   "date": "2027-02-20",
+   "start": "10:00 AM",
+   "end": "9:00 PM",
+   "venue": "UNC campus and downtown Chapel Hill",
+   "city": "Chapel Hill",
+   "cost": "Day passes from $15",
+   "cost_condition": "Saturday $20 students, $59 UNC, $69 general; Friday from $59 general; Sunday from $35 general; free Open Gatherings and Families itinerary need no pass",
+   "url": "https://carolinaperformingarts.org/all-together-now-2027/",
+   "indoor": null,
+   "tags": [
+    "festival",
+    "arts",
+    "music",
+    "family",
+    "free",
+    "outdoor"
+   ],
+   "description": "Carolina Performing Arts turns UNC's campus and downtown Chapel Hill into a three-day arts playground with performances, conversations, film, and collective artmaking. Saturday's program runs 10 a.m.-9 p.m. with 15 free Open Gatherings and a free Families itinerary; day passes cover all stage performances that day.",
+   "image": "https://carolinaperformingarts.org/wp-content/uploads/2026/08/AdobeStock_455873122-scaled.jpeg",
+   "category": "festivals",
+   "ages": "All ages",
+   "why": "The free Families itinerary and 15 Open Gatherings let you sample a major arts festival without buying a pass; stage shows need a day pass ($20 students, $59 UNC, $69 general Saturday), so pick free stops or budget for tickets.",
+   "verified_at": "2027-01-02",
+   "source_urls": [
+    "https://carolinaperformingarts.org/all-together-now-2027/",
+    "https://www.visitchapelhill.org/event/all-together-now-%7c-a-new-arts-festival-from-carolina-performing-arts/35114/"
+   ]
+  },
+  {
+   "id": "cat-show-tica-time-2027-02-20",
+   "title": "Cat Show: It's TICA Time",
+   "date": "2027-02-20",
+   "start": "9:00 AM",
+   "end": "4:30 PM",
+   "venue": "Holshouser Building, NC State Fairgrounds",
+   "city": "Raleigh",
+   "cost": "$15 adults; $10 seniors; $8 children 5-12",
+   "cost_condition": "Cash, PayPal, or Zelle accepted; Saturday 9 a.m.-4:30 p.m., Sunday 9:30 a.m.-4:30 p.m.",
+   "url": "https://shows.tica.org/index.php?option=com_toes&view=show&layout=short&id=2728",
+   "indoor": true,
+   "tags": [
+    "cats",
+    "animals",
+    "show",
+    "family",
+    "indoor",
+    "weekend"
+   ],
+   "description": "The TICA Time cat show, \"Alice in Whiskerland,\" brings more than 40 breeds of pedigreed cats and household-pet competitors to the Holshouser Building at the NC State Fairgrounds. Watch judging, browse cat vendors, and meet adoptable cats; the show runs Saturday 9 a.m.-4:30 p.m. and Sunday 9:30 a.m.-4:30 p.m.",
+   "image": "",
+   "category": "shows",
+   "ages": "All ages",
+   "why": "A full weekend of cat judging and vendors for $8-$15; admission is cash, PayPal, or Zelle at the door, and the fairgrounds show is indoors.",
+   "verified_at": "2027-01-02",
+   "source_urls": [
+    "https://shows.tica.org/index.php?option=com_toes&view=show&layout=short&id=2728"
+   ]
+  },
+  {
+   "id": "future-of-black-history-cary-2027-02-20",
+   "title": "The Future of Black History: Champions of Culture & Community Impact",
+   "date": "2027-02-20",
+   "start": "2:00 PM",
+   "end": "4:00 PM",
+   "venue": "DCP Academy Pavilion",
+   "city": "Cary",
+   "cost": "Free",
+   "cost_condition": "",
+   "url": "https://downtowncarypark.com/things-to-do/calendar/w_the-future-of-black-history-champions-of-culture-community-impact",
+   "indoor": null,
+   "tags": [
+    "free",
+    "black-history",
+    "history",
+    "community",
+    "family"
+   ],
+   "description": "A keynote by Tru Pettigrew, founder of Tru Access, and a recognition of four local Champions of Culture & Community Impact highlight this free Downtown Cary Park program. The afternoon closes with a panel discussion about what inspires the honorees' work and how they create lasting change across the Triangle.",
+   "image": "https://assets.simpleviewinc.com/simpleview/image/upload/crm/raleigh/Screenshot-2026-11-19-at-6.15.19-PM_9CF175D2-DA42-1E2A-F06590E1BE305BA2_9cf3787c-de02-478a-559aa0450cff468f.png",
+   "category": "community",
+   "ages": "All ages",
+   "why": "Free and discussion-based, with a keynote and panel; it is best for older kids who can sit through a talk, and it shares a Feb. 20 date with the TICA cat show.",
+   "verified_at": "2027-01-02",
+   "source_urls": [
+    "https://downtowncarypark.com/things-to-do/calendar/w_the-future-of-black-history-champions-of-culture-community-impact",
+    "https://www.visitraleigh.com/event/the-future-of-black-history%3a-champions-of-culture-%26-community-impact/112849/"
+   ]
+  },
+  {
+   "id": "keeping-the-circle-strong-2027-02-27",
+   "title": "Keeping the Circle Strong: A Tribute to Chuck \"Baba\" Davis",
+   "date": "2027-02-27",
+   "start": "6:30 PM",
+   "end": "",
+   "venue": "Cary Arts Center",
+   "city": "Cary",
+   "cost": "$20",
+   "cost_condition": "Doors open 6 p.m.; show starts 6:30 p.m.; tickets via Etix and Cary Box Office",
+   "url": "https://www.carync.gov/recreation-enjoyment/events/special-events/black-history-month-cultural-performance-cary-arts-center/-fsiteid-1",
+   "indoor": true,
+   "tags": [
+    "black-history",
+    "dance",
+    "performance",
+    "music",
+    "family"
+   ],
+   "description": "The Willie Hinton Collective presents a tribute to African dance legend Chuck \"Baba\" Davis through rhythm, movement, song, and shared energy. Doors open at 6 p.m. and the performance begins at 6:30 p.m. at Cary Arts Center.",
+   "image": "https://assets.simpleviewinc.com/simpleview/image/upload/crm/raleigh/Screenshot-2026-12-27-at-8.29.11-AM_2D01CF89-002E-C333-7FCB91B4B26C1707_2d060270-d3ea-95d5-ec97ee98d234d63e.png",
+   "category": "shows",
+   "ages": "All ages",
+   "why": "A $20 evening of African dance and live music that celebrates Black History Month; the show starts at 6:30 p.m. and is best for kids who can enjoy a seated performance.",
+   "verified_at": "2027-01-02",
+   "source_urls": [
+    "https://www.carync.gov/recreation-enjoyment/events/special-events/black-history-month-cultural-performance-cary-arts-center/-fsiteid-1",
+    "https://www.visitraleigh.com/event/keeping-the-circle-strong%3a-a-tribute-to-chuck-baba-davis/113638/"
+   ]
+  },
+  {
+   "id": "owl-pellet-study-2027-03-06",
+   "title": "Owl Pellet Study",
+   "date": "2027-03-06",
+   "start": "1:00 PM",
+   "end": "2:30 PM",
+   "venue": "Annie Louise Wilkerson Nature Preserve",
+   "city": "Raleigh",
+   "cost": "$6",
+   "cost_condition": "Ages 8-adult; pre-registration required",
+   "url": "https://ncraleighweb.myvscloud.com/webtrac/web/iteminfo.html?Module=AR&FMID=566939364",
+   "indoor": null,
+   "tags": [
+    "nature",
+    "owls",
+    "science",
+    "kids",
+    "hands-on",
+    "outdoor"
+   ],
+   "description": "Learn about the owls that live at Annie Louise Wilkerson Nature Preserve and the adaptations that help them survive, then dissect owl pellets to see what an owl had for dinner. The class is for ages 8 through adult and requires pre-registration.",
+   "image": "https://fun4raleighkids.com/images/jevents/6b2b045e75faa9.64528456.jpeg",
+   "category": "nature",
+   "ages": "8+",
+   "why": "A $6 hands-on dissection class that lets kids see what owls eat; it is limited to ages 8 and up and requires pre-registration.",
+   "verified_at": "2027-01-02",
+   "source_urls": [
+    "https://ncraleighweb.myvscloud.com/webtrac/web/iteminfo.html?Module=AR&FMID=566939364"
+   ]
+  },
+  {
+   "id": "nature-journaling-2027-03-13",
+   "title": "Nature Journaling in Nature",
+   "date": "2027-03-13",
+   "start": "10:00 AM",
+   "end": "12:00 PM",
+   "venue": "Annie Louise Wilkerson Nature Preserve",
+   "city": "Raleigh",
+   "cost": "$4",
+   "cost_condition": "Pre-registration required; class held outdoors as weather permits",
+   "url": "https://ncraleighweb.myvscloud.com/webtrac/web/iteminfo.html?Module=AR&FMID=567657414",
+   "indoor": false,
+   "tags": [
+    "nature",
+    "journaling",
+    "crafts",
+    "outdoor",
+    "class"
+   ],
+   "description": "Try different nature journaling activities while recording observations through writing, sketching, and diagramming. Materials are provided, no artistic experience is needed, and the class is held completely outdoors as weather permits.",
+   "image": "https://fun4raleighkids.com/images/jevents/6b2b07e719c343.31220281.jpeg",
+   "category": "nature",
+   "ages": "",
+   "why": "A $4 outdoor class that supplies materials and welcomes beginners; pre-registration is required and the class is weather-dependent, so dress for the forecast.",
+   "verified_at": "2027-01-02",
+   "source_urls": [
+    "https://ncraleighweb.myvscloud.com/webtrac/web/iteminfo.html?Module=AR&FMID=567657414"
+   ]
+  },
+  {
+   "id": "leprechaun-village-2027-03-17",
+   "title": "Leprechaun Village",
+   "date": "2027-03-17",
+   "start": "10:00 AM",
+   "end": "12:00 PM",
+   "venue": "Annie Louise Wilkerson Nature Preserve",
+   "city": "Raleigh",
+   "cost": "Free",
+   "cost_condition": "Drop in between 10 a.m. and noon; parents must accompany children",
+   "url": "https://ncraleighweb.myvscloud.com/webtrac/web/iteminfo.html?Module=AR&FMID=567656380",
+   "indoor": false,
+   "tags": [
+    "free",
+    "nature",
+    "st-patricks-day",
+    "crafts",
+    "kids",
+    "outdoor",
+    "drop-in"
+   ],
+   "description": "Help build little houses for leprechauns in Wilkerson's Woodland Village using sticks, rocks, and other natural materials. All materials are provided, and families can drop in any time between 10 a.m. and noon; parents must stay with their children.",
+   "image": "https://fun4raleighkids.com/images/jevents/6b2b0877d85460.70007942.jpeg",
+   "category": "nature",
+   "ages": "All ages",
+   "why": "Free, drop-in, and outdoorsy for St. Patrick's Day week; parents must stay with their children and there is no registration, so come early while materials last.",
+   "verified_at": "2027-01-02",
+   "source_urls": [
+    "https://ncraleighweb.myvscloud.com/webtrac/web/iteminfo.html?Module=AR&FMID=567656380"
+   ]
+  },
+  {
+   "id": "equinox-astronomy-2027-03-20",
+   "title": "Equinox Astronomy",
+   "date": "2027-03-20",
+   "start": "2:00 PM",
+   "end": "3:30 PM",
+   "venue": "Annie Louise Wilkerson Nature Preserve",
+   "city": "Raleigh",
+   "cost": "$4",
+   "cost_condition": "Pre-registration required",
+   "url": "https://ncraleighweb.myvscloud.com/webtrac/web/iteminfo.html?Module=AR&FMID=566914254",
+   "indoor": null,
+   "tags": [
+    "nature",
+    "astronomy",
+    "science",
+    "class",
+    "kids"
+   ],
+   "description": "Why do we have seasons, and how do animals know when to migrate? Kids use simulations and build models to understand how the Earth's tilt creates the seasons and the equinox.",
+   "image": "https://fun4raleighkids.com/images/jevents/6b2c1fa1a5cbc5.22408934.jpeg",
+   "category": "nature",
+   "ages": "",
+   "why": "A $4 hands-on astronomy class tied to the spring equinox; pre-registration is required, and it runs opposite Cary's Arbor Day and Knightdale's Centennial that afternoon.",
+   "verified_at": "2027-01-02",
+   "source_urls": [
+    "https://ncraleighweb.myvscloud.com/webtrac/web/iteminfo.html?Module=AR&FMID=566914254"
+   ]
+  },
+  {
+   "id": "arbor-day-cary-2027-03-20",
+   "title": "Arbor Day 2027",
+   "date": "2027-03-20",
+   "start": "11:00 AM",
+   "end": "2:00 PM",
+   "venue": "Downtown Cary Park",
+   "city": "Cary",
+   "cost": "Free",
+   "cost_condition": "Free native tree giveaway requires separate registration for Cary residents",
+   "url": "https://www.carync.gov/recreation-enjoyment/events/environmental-events/arbor-day/-fsiteid-1",
+   "indoor": false,
+   "tags": [
+    "free",
+    "nature",
+    "trees",
+    "family",
+    "outdoor",
+    "crafts"
+   ],
+   "description": "Cary celebrates Arbor Day with live music, local food, kids' activities, and environmental experts on native plants, healthy soils, and home gardening. Ask an arborist about your trees and register separately for the My Tree, Our Tree native tree giveaway.",
+   "image": "https://assets.simpleviewinc.com/simpleview/image/upload/crm/raleigh/Screenshot-2026-12-27-at-8.39.06-AM_2D4A3E69-C9C6-8293-E3463C9A93359481_2d4b666e-aa09-880d-9d7b4b32c35a4f82.png",
+   "category": "nature",
+   "ages": "All ages",
+   "why": "Free, outdoors, and full of kids' activities plus a chance to talk with arborists; the free tree giveaway requires separate registration for Cary residents, so sign up before the event.",
+   "verified_at": "2027-01-02",
+   "source_urls": [
+    "https://www.carync.gov/recreation-enjoyment/events/environmental-events/arbor-day/-fsiteid-1",
+    "https://www.visitraleigh.com/event/arbor-day-2027/113640/"
+   ]
+  },
+  {
+   "id": "knightdale-centennial-celebration-2027-03-20",
+   "title": "Knightdale Centennial Celebration",
+   "date": "2027-03-20",
+   "start": "10:00 AM",
+   "end": "3:00 PM",
+   "venue": "Knightdale Station Park",
+   "city": "Knightdale",
+   "cost": "Free",
+   "cost_condition": "",
+   "url": "https://www.knightdalenc.gov/event/knightdale-centennial-celebration",
+   "indoor": false,
+   "tags": [
+    "free",
+    "festival",
+    "community",
+    "music",
+    "food",
+    "family",
+    "outdoor"
+   ],
+   "description": "Knightdale marks 100 years of history, tradition, and community with a daylong celebration at Knightdale Station Park featuring live entertainment, food, activities, and special commemorations.",
+   "image": "https://assets.simpleviewinc.com/simpleview/image/upload/crm/raleigh/100_99CF3948-C61A-1B93-A64BD59C35B6DA87_99d3926a-9ce5-8989-60964e17cad1e470.png",
+   "category": "festivals",
+   "ages": "All ages",
+   "why": "A free, five-hour centennial party with live entertainment and food; it shares a March 20 date with Cary's Arbor Day, so pick one or split the afternoon.",
+   "verified_at": "2027-01-02",
+   "source_urls": [
+    "https://www.knightdalenc.gov/event/knightdale-centennial-celebration",
+    "https://www.visitraleigh.com/event/knightdale-centennial-celebration/113764/"
+   ]
+  },
+  {
+   "id": "live-and-local-hum-sub-2027-03-21",
+   "title": "Live and Local!: Hum Sub",
+   "date": "2027-03-21",
+   "start": "6:00 PM",
+   "end": "7:00 PM",
+   "venue": "DCP Great Lawn Pavilion",
+   "city": "Cary",
+   "cost": "Free",
+   "cost_condition": "Bring chairs or blankets; outside food allowed",
+   "url": "https://downtowncarypark.com/things-to-do/calendar/w_live-and-local-hum-sub",
+   "indoor": false,
+   "tags": [
+    "free",
+    "music",
+    "dance",
+    "culture",
+    "family",
+    "outdoor"
+   ],
+   "description": "Hum Sub presents an evening of Indian cultural performances at Downtown Cary Park, including Bharatnatyam and Kathak dance, a sitar ensemble, and a short martial arts demonstration. The show is free and suitable for all ages; bring chairs or blankets.",
+   "image": "https://assets.simpleviewinc.com/simpleview/image/upload/crm/raleigh/Screenshot-2026-11-22-at-7.46.47-AM_20F504CB-C8BB-5210-EE7322F2CEFB10C9_20f747c5-a351-ba42-ddd5543077477610.png",
+   "category": "arts",
+   "ages": "All ages",
+   "why": "A free, all-ages Sunday evening showcase of Indian dance and music; seating is on the lawn, so bring chairs or blankets and arrive early for a good spot.",
+   "verified_at": "2027-01-02",
+   "source_urls": [
+    "https://downtowncarypark.com/things-to-do/calendar/w_live-and-local-hum-sub",
+    "https://www.visitraleigh.com/event/live-and-local!-hum-sub/112880/"
+   ]
+  },
+  {
+   "id": "cinch-worlds-toughest-rodeo-2027-03-27",
+   "title": "CINCH World's Toughest Rodeo",
+   "date": "2027-03-27",
+   "start": "7:30 PM",
+   "end": "",
+   "venue": "Lenovo Center",
+   "city": "Raleigh",
+   "cost": "From $28",
+   "cost_condition": "Prices vary by seat on Ticketmaster; doors open 6 p.m. for free preshow with ticket",
+   "url": "https://www.lenovocenter.com/events/detail/wtr-ral27",
+   "indoor": true,
+   "tags": [
+    "rodeo",
+    "sports",
+    "animals",
+    "family",
+    "arena"
+   ],
+   "description": "Top cowboys and athletes compete in bull riding, bareback riding, saddle bronc riding, and more at Lenovo Center. Doors open at 6 p.m. for a free preshow with ticket where kids can meet cowboys, get autographs, and enjoy pony rides.",
+   "image": "https://assets.simpleviewinc.com/simpleview/image/upload/crm/raleigh/Screenshot-2026-12-02-at-11.05.58-AM_2B1F0A48-C361-6325-51F861A5EA7D6B18_2b24d3c8-fcdd-095c-ff1a27e80ecc3b03.png",
+   "category": "sports",
+   "ages": "All ages",
+   "why": "A big-arena rodeo with a free preshow and pony rides for ticketholders; tickets start around $28 and rise by seat, so check Ticketmaster before committing.",
+   "verified_at": "2027-01-02",
+   "source_urls": [
+    "https://www.lenovocenter.com/events/detail/wtr-ral27",
+    "https://www.visitraleigh.com/event/cinch-worlds-toughest-rodeo/113186/"
+   ]
+  },
+  {
+   "id": "reptiles-and-amphibians-2027-04-01",
+   "title": "Reptiles & Amphibians",
+   "date": "2027-04-01",
+   "start": "10:30 AM",
+   "end": "12:00 PM",
+   "venue": "Annie Louise Wilkerson Nature Preserve",
+   "city": "Raleigh",
+   "cost": "$4",
+   "cost_condition": "Ages 8-13; pre-registration required",
+   "url": "https://ncraleighweb.myvscloud.com/webtrac/web/iteminfo.html?Module=AR&FMID=566920159",
+   "indoor": null,
+   "tags": [
+    "nature",
+    "reptiles",
+    "amphibians",
+    "science",
+    "kids",
+    "outdoor",
+    "hands-on"
+   ],
+   "description": "Learn about the adaptations that help reptiles and amphibians survive, hike to a habitat to look and listen for evidence, and meet live animals up close. The program is for ages 8-13 and requires pre-registration.",
+   "image": "https://fun4raleighkids.com/images/jevents/6b2b099f57dd56.10658371.jpeg",
+   "category": "nature",
+   "ages": "8-13",
+   "why": "A $4 chance to meet live reptiles and amphibians with a preserve naturalist; it is limited to ages 8-13 and requires pre-registration.",
+   "verified_at": "2027-01-02",
+   "source_urls": [
+    "https://ncraleighweb.myvscloud.com/webtrac/web/iteminfo.html?Module=AR&FMID=566920159"
+   ]
+  },
+  {
+   "id": "nature-play-day-2027-04-02",
+   "title": "Nature Play Day",
+   "date": "2027-04-02",
+   "start": "10:00 AM",
+   "end": "12:00 PM",
+   "venue": "Annie Louise Wilkerson Nature Preserve",
+   "city": "Raleigh",
+   "cost": "Free",
+   "cost_condition": "Drop in between 10 a.m. and noon; adults must accompany children",
+   "url": "https://ncraleighweb.myvscloud.com/webtrac/web/iteminfo.html?Module=AR&FMID=567657015",
+   "indoor": false,
+   "tags": [
+    "free",
+    "nature",
+    "play",
+    "kids",
+    "drop-in",
+    "outdoor"
+   ],
+   "description": "Make time for imaginative play in nature: dig in the dirt, build a fairy home from natural materials, make mud pies, and more. Materials and guidance are provided, and families can drop in between 10 a.m. and noon; adults must accompany children.",
+   "image": "https://fun4raleighkids.com/images/jevents/6b2b0a0f282355.01133968.jpeg",
+   "category": "nature",
+   "ages": "All ages",
+   "why": "Free, drop-in, and unstructured outdoor play that suits toddlers and older kids alike; adults must stay and there is no registration, so come dressed for mess.",
+   "verified_at": "2027-01-02",
+   "source_urls": [
+    "https://ncraleighweb.myvscloud.com/webtrac/web/iteminfo.html?Module=AR&FMID=567657015"
+   ]
+  },
+  {
+   "id": "sunrise-scramble-2027-04-03",
+   "title": "Sunrise Scramble",
+   "date": "2027-04-03",
+   "start": "6:30 AM",
+   "end": "10:00 AM",
+   "venue": "Sertoma Amphitheatre",
+   "city": "Cary",
+   "cost": "Starting at $35",
+   "cost_condition": "5K $35, 10K $45, 15K $55 through Feb. 5; prices increase after; kids in strollers $5 for ages 4 and under",
+   "url": "https://www.sunrisescramblerace.com/Race/NC/Cary/SunriseScrambleRace",
+   "indoor": false,
+   "tags": [
+    "run",
+    "race",
+    "family",
+    "outdoor",
+    "sport",
+    "early"
+   ],
+   "description": "Choose a 5K, 10K, or 15K on one course at Fred G. Bond Metro Park, with 1.5 hours to finish your distance before the course closes. All participants get chip-timed results, and kids ages 4 and under can join the stroller race for $5.",
+   "image": "https://d368g9lw5ileu7.cloudfront.net/races/race113600-socialShareLargeImage.bQL0oL.png",
+   "category": "sports",
+   "ages": "All ages (stroller race ages 4 & under)",
+   "why": "A chip-timed race with 5K, 10K, and 15K options and a $5 stroller division; the 6:30 a.m. start is early, and prices rise after Feb. 5.",
+   "verified_at": "2027-01-02",
+   "source_urls": [
+    "https://www.sunrisescramblerace.com/Race/NC/Cary/SunriseScrambleRace"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,89 @@
+[
+ {
+  "title": "Cow Cuddles",
+  "url": "/event/cow-cuddles/32532/",
+  "categories_ids": [
+   "9",
+   "16",
+   "24"
+  ],
+  "dates": [
+   {
+    "date_at": "2027-01-02T17:00:00.000Z"
+   },
+   {
+    "date_at": "2027-01-03T17:00:00.000Z"
+   },
+   {
+    "date_at": "2027-02-01T17:00:00.000Z"
+   }
+  ],
+  "date_rule_sets": [
+   {
+    "is_all_day_event": false,
+    "start_time": "12:00:00",
+    "end_time": "16:00:00"
+   }
+  ],
+  "admission": "$25/ person | Kids 12 & under FREE",
+  "venue_name": "Brajboro Cow Sanctuary",
+  "venue_address": {
+   "city": "Chapel Hill"
+  },
+  "description": "<p>Come cuddle and feed the cows. A blast for kids!</p>",
+  "media": [
+   {
+    "url": "https://res.cloudinary.com/chapelhill/image/upload/cow.jpg"
+   }
+  ],
+  "primary_image_url": ""
+ },
+ {
+  "title": "Trivia at the Tap Room",
+  "url": "/event/trivia-at-the-tap-room/30507/",
+  "categories_ids": [
+   "17"
+  ],
+  "dates": [
+   {
+    "date_at": "2027-01-07T00:00:00.000Z"
+   }
+  ],
+  "date_rule_sets": [],
+  "admission": "Free",
+  "venue_name": "Lumina Theater",
+  "venue_address": {
+   "city": "Chapel Hill"
+  },
+  "description": "<p>Trivia.</p>",
+  "media": [],
+  "primary_image_url": ""
+ },
+ {
+  "title": "Adults Only Wine Walk",
+  "url": "/event/adults-only-wine-walk/99999/",
+  "categories_ids": [
+   "9"
+  ],
+  "dates": [
+   {
+    "date_at": "2027-01-09T18:00:00.000Z"
+   }
+  ],
+  "date_rule_sets": [
+   {
+    "is_all_day_event": false,
+    "start_time": "13:00:00",
+    "end_time": "16:00:00"
+   }
+  ],
+  "admission": "$30; ages 21+ only",
+  "venue_name": "Downtown",
+  "venue_address": {
+   "city": "Hillsborough"
+  },
+  "description": "<p>Wine walk for adults.</p>",
+  "media": [],
+  "primary_image_url": ""
+ }
+]
