@@ -1,0 +1,175 @@
+{
+ "weekend": {
+  "friday": "2027-01-01",
+  "sunday": "2027-01-03"
+ },
+ "timeZone": "America/New_York",
+ "comparison": [
+  {
+   "title": "ABC Craft and Learn",
+   "town": "Apex",
+   "venue": "Middle Creek Community Library",
+   "date": "Sun, Jan 3",
+   "time": "2:00 PM - 2:45 PM",
+   "age": "ages 3-5",
+   "price": "Free",
+   "free": true,
+   "indoor": true,
+   "url": "https://raleighmomclub.com/events/abc-craft-and-learn-middle-creek-community-library"
+  },
+  {
+   "title": "NC Chinese Lantern Festival - Cary, NC",
+   "town": "Cary",
+   "venue": "Koka Booth Amphitheatre",
+   "date": "Sun, Jan 3",
+   "time": "Check organizer for times",
+   "age": null,
+   "price": "Ticketed; ages 2 and under free",
+   "free": false,
+   "indoor": false,
+   "url": "https://raleighmomclub.com/events/nc-chinese-lantern-festival-cary"
+  },
+  {
+   "title": "Kwanzaa Finger Puppet Play at Cary Arts Center",
+   "town": "Cary",
+   "venue": "Cary Arts Center",
+   "date": "Sat, Jan 2",
+   "time": "Check organizer for times",
+   "age": null,
+   "price": "Check price",
+   "free": false,
+   "indoor": true,
+   "url": "https://raleighmomclub.com/events/kwanzaa-finger-puppet-play-at-cary-arts-center"
+  }
+ ],
+ "updatedAt": "2027-01-02T19:38:03.262Z",
+ "totals": {
+  "familyEvents": 142,
+  "free": 63
+ },
+ "picks": [
+  {
+   "rank": 1,
+   "day": "Saturday",
+   "title": "Kwanzaa Finger Puppet Play at Cary Arts Center",
+   "date": "Sat, Jan 2, 2027",
+   "startDate": "2027-01-02T17:00:00.000Z",
+   "time": "",
+   "venue": "Cary Arts Center",
+   "town": "Cary",
+   "free": false,
+   "price": "",
+   "note": null,
+   "image": null,
+   "url": "https://raleighmomclub.com/events/kwanzaa-finger-puppet-play-at-cary-arts-center"
+  },
+  {
+   "rank": 2,
+   "day": "Saturday",
+   "title": "Stories Told by Breath: Native American Voices in North Carolina",
+   "date": "Sat, Jan 2, 2027",
+   "startDate": "2027-01-02T15:00:00.000Z",
+   "time": "10am-5pm",
+   "venue": "Gregg Museum of Art & Design",
+   "town": "Raleigh",
+   "free": true,
+   "price": null,
+   "note": "Park for free in the museum lot and pair this with a treat on Hillsborough Stree",
+   "image": null,
+   "url": "https://raleighmomclub.com/events/stories-told-by-breath-dec-2"
+  },
+  {
+   "rank": 3,
+   "day": "Saturday",
+   "title": "A Creek in Carolina: Artworks by Bobby C. Martin",
+   "date": "Sat, Jan 2, 2027",
+   "startDate": "2027-01-02T15:00:00.000Z",
+   "time": "10am-5pm",
+   "venue": "Gregg Museum of Art & Design",
+   "town": "Raleigh",
+   "free": true,
+   "price": null,
+   "note": "Park for free in the museum lot and use the free lockers for heavy bags.",
+   "image": null,
+   "url": "https://raleighmomclub.com/events/a-creek-in-carolina"
+  },
+  {
+   "rank": 4,
+   "day": "Saturday",
+   "title": "Crafting Sanctuaries: Black Spaces of the Great Depression South",
+   "date": "Sat, Jan 2, 2027",
+   "startDate": "2027-01-02T15:00:00.000Z",
+   "time": "10am-5pm",
+   "venue": "Gregg Museum of Art & Design",
+   "town": "Raleigh",
+   "free": true,
+   "price": null,
+   "note": "Park for free in the museum lot and pair this with a walk to the rose garden.",
+   "image": null,
+   "url": "https://raleighmomclub.com/events/crafting-sanctuaries-black-spaces-of-the-great-depression-south"
+  },
+  {
+   "rank": 5,
+   "day": "Sunday",
+   "title": "NC Chinese Lantern Festival - Cary, NC",
+   "date": "Sun, Jan 3, 2027",
+   "startDate": "2027-01-03T17:00:00.000Z",
+   "time": "See website for details.",
+   "venue": "Koka Booth Amphitheatre",
+   "town": "Cary",
+   "free": false,
+   "price": "Ticketed; ages 2 and under free",
+   "note": null,
+   "image": null,
+   "url": "https://raleighmomclub.com/events/nc-chinese-lantern-festival-cary"
+  },
+  {
+   "rank": 6,
+   "day": "Sunday",
+   "title": "Andy's Downtown Cary Historic Walking Tour",
+   "date": "Sun, Jan 3, 2027",
+   "startDate": "2027-01-03T19:00:00.000Z",
+   "time": "Sun., 2-3pm",
+   "venue": "Esteamed Coffee",
+   "town": "Cary",
+   "free": false,
+   "price": "$15",
+   "note": "Wear comfy shoes for our stroll through historic downtown Cary.",
+   "image": null,
+   "url": "https://raleighmomclub.com/events/andys-downtown-cary-historic-walking-tour"
+  },
+  {
+   "rank": 7,
+   "day": "Sunday",
+   "title": "Wake Forest Guild of Artists Exhibit",
+   "date": "Sun, Jan 3, 2027",
+   "startDate": "2027-01-03T14:00:00.000Z",
+   "time": "9:00 AM - 9:00 PM",
+   "venue": "Wake Forest Community Library",
+   "town": "Wake Forest",
+   "free": true,
+   "price": null,
+   "note": null,
+   "image": null,
+   "url": "https://raleighmomclub.com/events/wake-forest-guild-of-artists-exhibit"
+  }
+ ],
+ "topFree": [
+  {
+   "title": "Stories Told by Breath: Native American Voices in North Carolina",
+   "day": "Saturday",
+   "url": "https://raleighmomclub.com/events/stories-told-by-breath-dec-2"
+  },
+  {
+   "title": "A Creek in Carolina: Artworks by Bobby C. Martin",
+   "day": "Saturday",
+   "url": "https://raleighmomclub.com/events/a-creek-in-carolina"
+  },
+  {
+   "title": "Crafting Sanctuaries: Black Spaces of the Great Depression South",
+   "day": "Saturday",
+   "url": "https://raleighmomclub.com/events/crafting-sanctuaries-black-spaces-of-the-great-depression-south"
+  }
+ ],
+ "page": "https://raleighmomclub.com/this-weekend"
+}

@@ -1,0 +1,303 @@
+{
+ "events": [
+  {
+   "id": 14322,
+   "global_id": "www.midtownmag.com?id=14322",
+   "global_id_lineage": [
+    "www.midtownmag.com?id=14322"
+   ],
+   "author": "5",
+   "status": "publish",
+   "date": "2026-12-11 09:47:13",
+   "date_utc": "2026-12-11 14:47:13",
+   "modified": "2026-12-11 10:10:10",
+   "modified_utc": "2026-12-11 15:10:10",
+   "url": "https://www.midtownmag.com/event/town-of-apex-science-night-agar-art/",
+   "rest_url": "https://www.midtownmag.com/wp-json/tribe/events/v1/events/14322",
+   "title": "Town of Apex Science Night &#8211; Agar Art",
+   "description": "<p class=\"p1\"><span class=\"s1\">Join the Town of Apex and Dr. Michael Taveirne, from NC State University, to learn about agar art, the practice of &#8216;painting&#8217; microorganisms, such as bacteria, on to nutrient-rich gel called agar to create colorful designs.</span></p>",
+   "excerpt": "",
+   "slug": "town-of-apex-science-night-agar-art",
+   "image": false,
+   "all_day": false,
+   "start_date": "2027-01-05 18:00:00",
+   "start_date_details": {
+    "year": "2027",
+    "month": "01",
+    "day": "05",
+    "hour": "18",
+    "minutes": "00",
+    "seconds": "00"
+   },
+   "end_date": "2027-01-05 18:00:00",
+   "end_date_details": {
+    "year": "2027",
+    "month": "01",
+    "day": "05",
+    "hour": "18",
+    "minutes": "00",
+    "seconds": "00"
+   },
+   "utc_start_date": "2027-01-05 23:00:00",
+   "utc_start_date_details": {
+    "year": "2027",
+    "month": "01",
+    "day": "05",
+    "hour": "23",
+    "minutes": "00",
+    "seconds": "00"
+   },
+   "utc_end_date": "2027-01-05 23:00:00",
+   "utc_end_date_details": {
+    "year": "2027",
+    "month": "01",
+    "day": "05",
+    "hour": "23",
+    "minutes": "00",
+    "seconds": "00"
+   },
+   "timezone": "America/New_York",
+   "timezone_abbr": "EST",
+   "cost": "",
+   "cost_details": {
+    "currency_symbol": "$",
+    "currency_code": "USD",
+    "currency_position": "prefix",
+    "values": []
+   },
+   "website": "https://www.cognitoforms.com/TownOfApex1/RSVPForScienceNightsAtFoxtail",
+   "show_map": false,
+   "show_map_link": true,
+   "hide_from_listings": false,
+   "sticky": false,
+   "featured": false,
+   "categories": [],
+   "tags": [],
+   "venue": {
+    "id": 14323,
+    "author": "5",
+    "status": "publish",
+    "date": "2026-12-11 09:47:14",
+    "date_utc": "2026-12-11 14:47:14",
+    "modified": "2026-12-11 09:47:14",
+    "modified_utc": "2026-12-11 14:47:14",
+    "url": "https://www.midtownmag.com/venue/foxtail-coffee/",
+    "venue": "Foxtail Coffee",
+    "slug": "foxtail-coffee",
+    "address": "76 Hunter Street",
+    "city": "Apex",
+    "province": "North Carolina",
+    "zip": "27502",
+    "stateprovince": "North Carolina",
+    "show_map": true,
+    "show_map_link": true,
+    "global_id": "www.midtownmag.com?id=14323",
+    "global_id_lineage": [
+     "www.midtownmag.com?id=14323"
+    ]
+   },
+   "organizer": [],
+   "custom_fields": []
+  },
+  {
+   "id": 14373,
+   "global_id": "www.midtownmag.com?id=14373",
+   "global_id_lineage": [
+    "www.midtownmag.com?id=14373"
+   ],
+   "author": "5",
+   "status": "publish",
+   "date": "2026-12-14 12:27:35",
+   "date_utc": "2026-12-14 17:27:35",
+   "modified": "2026-12-14 12:27:53",
+   "modified_utc": "2026-12-14 17:27:53",
+   "url": "https://www.midtownmag.com/event/winter-storytime/",
+   "rest_url": "https://www.midtownmag.com/wp-json/tribe/events/v1/events/14373",
+   "title": "Winter Storytime",
+   "description": "<p class=\"p1\"><span class=\"s1\">Chase away the winter blues with a morning of outdoor fun!</span></p>\n<p class=\"p1\"><span class=\"s1\">Winter Storytimes are a great way for families with preschool children to experience the garden. The program begins at the Bobby G. Wilder Visitor Center where we will get ready for a fun time outside together. Then, you&#8217;ll take a stroll with Children&#8217;s Pr",
+   "excerpt": "",
+   "slug": "winter-storytime",
+   "image": false,
+   "all_day": false,
+   "start_date": "2027-01-29 10:00:00",
+   "start_date_details": {
+    "year": "2027",
+    "month": "01",
+    "day": "29",
+    "hour": "10",
+    "minutes": "00",
+    "seconds": "00"
+   },
+   "end_date": "2027-01-29 10:00:00",
+   "end_date_details": {
+    "year": "2027",
+    "month": "01",
+    "day": "29",
+    "hour": "10",
+    "minutes": "00",
+    "seconds": "00"
+   },
+   "utc_start_date": "2027-01-29 15:00:00",
+   "utc_start_date_details": {
+    "year": "2027",
+    "month": "01",
+    "day": "29",
+    "hour": "15",
+    "minutes": "00",
+    "seconds": "00"
+   },
+   "utc_end_date": "2027-01-29 15:00:00",
+   "utc_end_date_details": {
+    "year": "2027",
+    "month": "01",
+    "day": "29",
+    "hour": "15",
+    "minutes": "00",
+    "seconds": "00"
+   },
+   "timezone": "America/New_York",
+   "timezone_abbr": "EST",
+   "cost": "",
+   "cost_details": {
+    "currency_symbol": "$",
+    "currency_code": "USD",
+    "currency_position": "prefix",
+    "values": []
+   },
+   "website": "https://jcra.ncsu.edu/events/details.php?ID=4481",
+   "show_map": true,
+   "show_map_link": true,
+   "hide_from_listings": false,
+   "sticky": false,
+   "featured": false,
+   "categories": [],
+   "tags": [],
+   "venue": {
+    "id": 2115,
+    "author": "6",
+    "status": "publish",
+    "date": "2023-03-21 11:11:20",
+    "date_utc": "2023-03-21 15:11:20",
+    "modified": "2023-03-21 11:11:20",
+    "modified_utc": "2023-03-21 15:11:20",
+    "url": "https://www.midtownmag.com/venue/jc-raulston-arboretum/",
+    "venue": "JC Raulston Arboretum",
+    "slug": "jc-raulston-arboretum",
+    "address": "4415 Beryl Road",
+    "city": "Raleigh",
+    "province": "NC",
+    "zip": "27606",
+    "stateprovince": "NC",
+    "show_map": true,
+    "show_map_link": true,
+    "global_id": "www.midtownmag.com?id=2115",
+    "global_id_lineage": [
+     "www.midtownmag.com?id=2115"
+    ]
+   },
+   "organizer": [],
+   "custom_fields": []
+  },
+  {
+   "id": 14510,
+   "global_id": "www.midtownmag.com?id=14510",
+   "global_id_lineage": [
+    "www.midtownmag.com?id=14510"
+   ],
+   "author": "5",
+   "status": "publish",
+   "date": "2026-12-21 10:14:06",
+   "date_utc": "2026-12-21 15:14:06",
+   "modified": "2026-12-21 10:14:15",
+   "modified_utc": "2026-12-21 15:14:15",
+   "url": "https://www.midtownmag.com/event/distillery-tours-at-boatman-spirits-co/",
+   "rest_url": "https://www.midtownmag.com/wp-json/tribe/events/v1/events/14510",
+   "title": "DISTILLERY TOURS at Boatman Spirits Co.",
+   "description": "<p class=\"p1\"><span class=\"s1\">Raleigh&#8217;s Boatman Spirits Co. offers distillery tours at 3, 4, 5 and 6 p.m. Saturdays. Tours include a tasting and cost $45. Book through OpenTable:\u00a0<a href=\"http://opentable.com/r/boatman-spirits-company-raleigh\"><span class=\"s2\">opentable.com/r/boatman-spirits-company-raleigh</span></a>. Boatman Spirits Co. is a craft cocktail bar, restaurant and distillery a",
+   "excerpt": "",
+   "slug": "distillery-tours-at-boatman-spirits-co",
+   "image": false,
+   "all_day": false,
+   "start_date": "2027-01-02 15:00:00",
+   "start_date_details": {
+    "year": "2027",
+    "month": "01",
+    "day": "02",
+    "hour": "15",
+    "minutes": "00",
+    "seconds": "00"
+   },
+   "end_date": "2027-01-02 15:00:00",
+   "end_date_details": {
+    "year": "2027",
+    "month": "01",
+    "day": "02",
+    "hour": "15",
+    "minutes": "00",
+    "seconds": "00"
+   },
+   "utc_start_date": "2027-01-02 20:00:00",
+   "utc_start_date_details": {
+    "year": "2027",
+    "month": "01",
+    "day": "02",
+    "hour": "20",
+    "minutes": "00",
+    "seconds": "00"
+   },
+   "utc_end_date": "2027-01-02 20:00:00",
+   "utc_end_date_details": {
+    "year": "2027",
+    "month": "01",
+    "day": "02",
+    "hour": "20",
+    "minutes": "00",
+    "seconds": "00"
+   },
+   "timezone": "America/New_York",
+   "timezone_abbr": "EST",
+   "cost": "",
+   "cost_details": {
+    "currency_symbol": "$",
+    "currency_code": "USD",
+    "currency_position": "prefix",
+    "values": []
+   },
+   "website": "https://www.opentable.com/r/boatman-spirits-company-raleigh",
+   "show_map": false,
+   "show_map_link": true,
+   "hide_from_listings": false,
+   "sticky": false,
+   "featured": false,
+   "categories": [],
+   "tags": [],
+   "venue": {
+    "id": 9977,
+    "author": "5",
+    "status": "publish",
+    "date": "2026-02-04 10:15:16",
+    "date_utc": "2026-02-04 15:15:16",
+    "modified": "2026-02-04 10:15:16",
+    "modified_utc": "2026-02-04 15:15:16",
+    "url": "https://www.midtownmag.com/venue/boatman-spirits/",
+    "venue": "Boatman Spirits",
+    "slug": "boatman-spirits",
+    "address": "713 Seaboard Station Dr.",
+    "city": "Raleigh",
+    "province": "NC",
+    "zip": "27604",
+    "stateprovince": "NC",
+    "show_map": true,
+    "show_map_link": true,
+    "global_id": "www.midtownmag.com?id=9977",
+    "global_id_lineage": [
+     "www.midtownmag.com?id=9977"
+    ]
+   },
+   "organizer": [],
+   "custom_fields": []
+  }
+ ],
+ "total": 3,
+ "total_pages": 1
+}
