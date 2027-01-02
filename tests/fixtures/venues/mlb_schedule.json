@@ -1,0 +1,302 @@
+{
+ "dates": [
+  {
+   "date": "2027-03-26",
+   "games": [
+    {
+     "gamePk": 860674,
+     "gameGuid": "9d6e950b-f23d-44e0-a473-12196ec43c05",
+     "link": "/api/v1.1/game/860674/feed/live",
+     "gameType": "R",
+     "season": "2027",
+     "gameDate": "2027-03-26T22:35:00Z",
+     "officialDate": "2027-03-26",
+     "status": {
+      "abstractGameState": "Preview",
+      "codedGameState": "S",
+      "detailedState": "Scheduled",
+      "statusCode": "S",
+      "startTimeTBD": false,
+      "abstractGameCode": "P"
+     },
+     "teams": {
+      "away": {
+       "team": {
+        "allStarStatus": "N",
+        "id": 556,
+        "name": "Nashville Sounds",
+        "link": "/api/v1/teams/556",
+        "season": 2027,
+        "venue": {
+         "id": 4715,
+         "name": "First Horizon Park",
+         "link": "/api/v1/venues/4715"
+        },
+        "teamCode": "nas",
+        "fileCode": "t556",
+        "abbreviation": "NAS",
+        "teamName": "Sounds",
+        "locationName": "Nashville",
+        "firstYearOfPlay": "1978",
+        "league": {
+         "id": 117,
+         "name": "International League",
+         "link": "/api/v1/league/117"
+        },
+        "division": {
+         "id": 221,
+         "name": "International League West",
+         "link": "/api/v1/divisions/221"
+        },
+        "sport": {
+         "id": 11,
+         "link": "/api/v1/sports/11",
+         "name": "Triple-A"
+        },
+        "shortName": "Nashville",
+        "parentOrgName": "Milwaukee Brewers",
+        "parentOrgId": 158,
+        "franchiseName": "Nashville",
+        "clubName": "Sounds",
+        "active": true
+       },
+       "leagueRecord": {
+        "wins": 0,
+        "losses": 0,
+        "ties": 0,
+        "pct": ".000"
+       },
+       "splitSquad": false,
+       "seriesNumber": 1
+      },
+      "home": {
+       "team": {
+        "allStarStatus": "N",
+        "id": 234,
+        "name": "Durham Bulls",
+        "link": "/api/v1/teams/234",
+        "season": 2027,
+        "venue": {
+         "id": 2541,
+         "name": "Durham Bulls Athletic Park",
+         "link": "/api/v1/venues/2541"
+        },
+        "teamCode": "drm",
+        "fileCode": "t234",
+        "abbreviation": "DUR",
+        "teamName": "Bulls",
+        "locationName": "Durham",
+        "firstYearOfPlay": "1945",
+        "league": {
+         "id": 117,
+         "name": "International League",
+         "link": "/api/v1/league/117"
+        },
+        "division": {
+         "id": 219,
+         "name": "International League East",
+         "link": "/api/v1/divisions/219"
+        },
+        "sport": {
+         "id": 11,
+         "link": "/api/v1/sports/11",
+         "name": "Triple-A"
+        },
+        "shortName": "Durham",
+        "parentOrgName": "Tampa Bay Rays",
+        "parentOrgId": 139,
+        "franchiseName": "Durham",
+        "clubName": "Bulls",
+        "active": true
+       },
+       "leagueRecord": {
+        "wins": 0,
+        "losses": 0,
+        "ties": 0,
+        "pct": ".000"
+       },
+       "splitSquad": false,
+       "seriesNumber": 1
+      }
+     },
+     "venue": {
+      "id": 2541,
+      "name": "Durham Bulls Athletic Park",
+      "link": "/api/v1/venues/2541",
+      "active": true,
+      "season": "2027"
+     },
+     "content": {
+      "link": "/api/v1/game/860674/content"
+     },
+     "gameNumber": 1,
+     "publicFacing": true,
+     "doubleHeader": "N",
+     "gamedayType": "E",
+     "tiebreaker": "N",
+     "calendarEventID": "44-860674-2027-03-26",
+     "seasonDisplay": "2027",
+     "dayNight": "night",
+     "scheduledInnings": 9,
+     "reverseHomeAwayStatus": false,
+     "inningBreakLength": 120,
+     "gamesInSeries": 3,
+     "seriesGameNumber": 1,
+     "seriesDescription": "Regular Season",
+     "recordSource": "S",
+     "ifNecessary": "N",
+     "ifNecessaryDescription": "Normal Game"
+    }
+   ]
+  },
+  {
+   "date": "2027-03-27",
+   "games": [
+    {
+     "gamePk": 860662,
+     "gameGuid": "ec0724fa-7a7d-445b-ae21-fdd01afe12a9",
+     "link": "/api/v1.1/game/860662/feed/live",
+     "gameType": "R",
+     "season": "2027",
+     "gameDate": "2027-03-27T22:35:00Z",
+     "officialDate": "2027-03-27",
+     "status": {
+      "abstractGameState": "Preview",
+      "codedGameState": "S",
+      "detailedState": "Scheduled",
+      "statusCode": "S",
+      "startTimeTBD": false,
+      "abstractGameCode": "P"
+     },
+     "teams": {
+      "away": {
+       "team": {
+        "allStarStatus": "N",
+        "id": 556,
+        "name": "Nashville Sounds",
+        "link": "/api/v1/teams/556",
+        "season": 2027,
+        "venue": {
+         "id": 4715,
+         "name": "First Horizon Park",
+         "link": "/api/v1/venues/4715"
+        },
+        "teamCode": "nas",
+        "fileCode": "t556",
+        "abbreviation": "NAS",
+        "teamName": "Sounds",
+        "locationName": "Nashville",
+        "firstYearOfPlay": "1978",
+        "league": {
+         "id": 117,
+         "name": "International League",
+         "link": "/api/v1/league/117"
+        },
+        "division": {
+         "id": 221,
+         "name": "International League West",
+         "link": "/api/v1/divisions/221"
+        },
+        "sport": {
+         "id": 11,
+         "link": "/api/v1/sports/11",
+         "name": "Triple-A"
+        },
+        "shortName": "Nashville",
+        "parentOrgName": "Milwaukee Brewers",
+        "parentOrgId": 158,
+        "franchiseName": "Nashville",
+        "clubName": "Sounds",
+        "active": true
+       },
+       "leagueRecord": {
+        "wins": 0,
+        "losses": 0,
+        "ties": 0,
+        "pct": ".000"
+       },
+       "splitSquad": false,
+       "seriesNumber": 1
+      },
+      "home": {
+       "team": {
+        "allStarStatus": "N",
+        "id": 234,
+        "name": "Durham Bulls",
+        "link": "/api/v1/teams/234",
+        "season": 2027,
+        "venue": {
+         "id": 2541,
+         "name": "Durham Bulls Athletic Park",
+         "link": "/api/v1/venues/2541"
+        },
+        "teamCode": "drm",
+        "fileCode": "t234",
+        "abbreviation": "DUR",
+        "teamName": "Bulls",
+        "locationName": "Durham",
+        "firstYearOfPlay": "1945",
+        "league": {
+         "id": 117,
+         "name": "International League",
+         "link": "/api/v1/league/117"
+        },
+        "division": {
+         "id": 219,
+         "name": "International League East",
+         "link": "/api/v1/divisions/219"
+        },
+        "sport": {
+         "id": 11,
+         "link": "/api/v1/sports/11",
+         "name": "Triple-A"
+        },
+        "shortName": "Durham",
+        "parentOrgName": "Tampa Bay Rays",
+        "parentOrgId": 139,
+        "franchiseName": "Durham",
+        "clubName": "Bulls",
+        "active": true
+       },
+       "leagueRecord": {
+        "wins": 0,
+        "losses": 0,
+        "ties": 0,
+        "pct": ".000"
+       },
+       "splitSquad": false,
+       "seriesNumber": 1
+      }
+     },
+     "venue": {
+      "id": 2541,
+      "name": "Durham Bulls Athletic Park",
+      "link": "/api/v1/venues/2541",
+      "active": true,
+      "season": "2027"
+     },
+     "content": {
+      "link": "/api/v1/game/860662/content"
+     },
+     "gameNumber": 1,
+     "publicFacing": true,
+     "doubleHeader": "N",
+     "gamedayType": "E",
+     "tiebreaker": "N",
+     "calendarEventID": "44-860662-2027-03-27",
+     "seasonDisplay": "2027",
+     "dayNight": "night",
+     "scheduledInnings": 9,
+     "reverseHomeAwayStatus": false,
+     "inningBreakLength": 120,
+     "gamesInSeries": 3,
+     "seriesGameNumber": 2,
+     "seriesDescription": "Regular Season",
+     "recordSource": "S",
+     "ifNecessary": "N",
+     "ifNecessaryDescription": "Normal Game"
+    }
+   ]
+  }
+ ]
+}
