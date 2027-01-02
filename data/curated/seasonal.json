@@ -1,0 +1,634 @@
+{
+  "events": [
+    {
+      "id": "galaxycon-raleigh-winter-edition-2027-01-09",
+      "title": "GalaxyCon Raleigh Winter Edition",
+      "date": "2027-01-09",
+      "start": "10:00 AM",
+      "end": "8:00 PM",
+      "venue": "Atlantic Union Bank Convention Center (Raleigh Convention Center)",
+      "city": "Raleigh",
+      "cost": "",
+      "cost_condition": "Ticket required; prices vary by day and pass type",
+      "url": "https://galaxycon.com/pages/galaxycon-raleigh-winter-edition",
+      "indoor": true,
+      "tags": [
+        "fandom",
+        "cosplay",
+        "comics",
+        "festival",
+        "family"
+      ],
+      "description": "A three-day festival of fandom with celebrity and voice-actor meet-and-greets, comic artists, cosplay, panels, gaming, wrestling and a big exhibit hall. Kids who dress up get photos with costumed fans and can browse the vendor floor for comics, toys and art.",
+      "image": "https://galaxycon.com/cdn/shop/files/Website_Image-Preview-1200x628-NEW.jpg?v=1792093408",
+      "category": "festivals",
+      "ages": "All ages",
+      "why": "A full indoor fan convention 20 minutes from home, but tickets are the priciest item of the weekend and autographs cost extra, so go Sunday for the calmest crowd.",
+      "verified_at": "2027-01-02",
+      "source_urls": [
+        "https://galaxycon.com/pages/galaxycon-raleigh-winter-edition",
+        "https://galaxycon.com/pages/galaxycon-raleigh-winter-edition-guests"
+      ]
+    },
+    {
+      "id": "galaxycon-raleigh-winter-edition-2027-01-10",
+      "title": "GalaxyCon Raleigh Winter Edition",
+      "date": "2027-01-10",
+      "start": "10:00 AM",
+      "end": "5:00 PM",
+      "venue": "Atlantic Union Bank Convention Center (Raleigh Convention Center)",
+      "city": "Raleigh",
+      "cost": "",
+      "cost_condition": "Ticket required; prices vary by day and pass type",
+      "url": "https://galaxycon.com/pages/galaxycon-raleigh-winter-edition",
+      "indoor": true,
+      "tags": [
+        "fandom",
+        "cosplay",
+        "comics",
+        "festival",
+        "family"
+      ],
+      "description": "The closing day of the three-day fan convention: celebrity and voice-actor signings, comic artists, cosplay, panels, gaming and an exhibit hall that stays open until 5 p.m. Kids can meet costumed characters and shop for comics and toys.",
+      "image": "https://galaxycon.com/cdn/shop/files/Website_Image-Preview-1200x628-NEW.jpg?v=1792093408",
+      "category": "festivals",
+      "ages": "All ages",
+      "why": "Sunday is the shortest and quietest day of the con and the exhibit hall closes at 5, which suits younger kids, but you still pay convention ticket prices.",
+      "verified_at": "2027-01-02",
+      "source_urls": [
+        "https://galaxycon.com/pages/galaxycon-raleigh-winter-edition"
+      ]
+    },
+    {
+      "id": "spring-haven-year-of-the-goat-2027-01-16",
+      "title": "Year of the Goat Morning at Spring Haven Farm",
+      "date": "2027-01-16",
+      "start": "10:00 AM",
+      "end": "1:00 PM",
+      "venue": "Spring Haven Farm",
+      "city": "Chapel Hill",
+      "cost": "",
+      "cost_condition": "Farm admission ticket required",
+      "url": "https://www.springhavenfarm.com/farm-events",
+      "indoor": false,
+      "tags": [
+        "animals",
+        "farm",
+        "lunar-new-year",
+        "family"
+      ],
+      "description": "A farm morning marking the Year of the Goat: breakfast from local vendors, live music, and the farm's goats, pigs, cows, donkeys and alpacas. Families can help feed the animals and spend the morning doing farm chores.",
+      "image": "https://static.wixstatic.com/media/6e7a40_f363d3c997b44690b27ca54cdce1b5d4~mv2.jpg",
+      "category": "nature",
+      "ages": "All ages",
+      "why": "A real farm morning where kids feed animals instead of just looking at them, though the January date means boots, coats and a 35-minute drive to Chapel Hill.",
+      "verified_at": "2027-01-02",
+      "source_urls": [
+        "https://www.springhavenfarm.com/farm-events"
+      ]
+    },
+    {
+      "id": "ncbg-schools-out-camp-winter-wonders-2027-01-19",
+      "title": "School's Out Camp: Winter Wonders at the Botanical Garden",
+      "date": "2027-01-19",
+      "start": "8:45 AM",
+      "end": "3:15 PM",
+      "venue": "North Carolina Botanical Garden",
+      "city": "Chapel Hill",
+      "cost": "",
+      "cost_condition": "Registration required",
+      "url": "https://ncbg.unc.edu/event/schools-out-camp-winter-wonders/",
+      "indoor": false,
+      "tags": [
+        "nature",
+        "camp",
+        "science",
+        "kids"
+      ],
+      "description": "A drop-off day camp for school-out days: campers learn the clever ways native plants and animals survive the cold, then head outside as nature detectives looking for signs of winter life. Led by the garden's youth education staff.",
+      "image": "",
+      "category": "nature",
+      "ages": "",
+      "why": "A hands-on outdoor camp that fills a school holiday, but it is drop-off, runs a full school day and needs advance registration.",
+      "verified_at": "2027-01-02",
+      "source_urls": [
+        "https://ncbg.unc.edu/calendar/",
+        "https://ncbg.unc.edu/event/schools-out-camp-winter-wonders/"
+      ]
+    },
+    {
+      "id": "yates-mill-history-hike-2027-01-23",
+      "title": "History Hike at Historic Yates Mill",
+      "date": "2027-01-23",
+      "start": "2:00 PM",
+      "end": "2:45 PM",
+      "venue": "Historic Yates Mill County Park",
+      "city": "Raleigh",
+      "cost": "Free",
+      "cost_condition": "Registration required for all participants",
+      "url": "https://www.wake.gov/departments-government/parks-recreation-open-space/all-parks-trails/historic-yates-mill-county-park/historic-yates-mill-programs-events/historic-yates-mill-public-programs",
+      "indoor": false,
+      "tags": [
+        "history",
+        "hike",
+        "free",
+        "family"
+      ],
+      "description": "A park-staff walk to the 1760s gristmill and the site of the miller's residence, with stories of the people who lived and worked on the land. Entirely outdoors, 45 minutes, best for ages 7 and up.",
+      "image": "",
+      "category": "nature",
+      "ages": "All ages",
+      "why": "A free 45-minute guided walk to a working 1760s gristmill, though the winter tour season means the mill itself is closed and it can be cancelled by weather.",
+      "verified_at": "2027-01-02",
+      "source_urls": [
+        "https://www.wake.gov/departments-government/parks-recreation-open-space/all-parks-trails/historic-yates-mill-county-park/historic-yates-mill-programs-events/historic-yates-mill-public-programs"
+      ]
+    },
+    {
+      "id": "oak-view-emancipation-day-tour-2027-01-30",
+      "title": "Emancipation Day Tour at Historic Oak View",
+      "date": "2027-01-30",
+      "start": "2:00 PM",
+      "end": "",
+      "venue": "Historic Oak View County Park",
+      "city": "Raleigh",
+      "cost": "Free",
+      "cost_condition": "Registration required for all participants",
+      "url": "https://www.wake.gov/departments-government/parks-recreation-open-space/all-parks-trails/historic-oak-view-county-park/historic-oak-view-programs-events/historic-oak-view-public-programs",
+      "indoor": false,
+      "tags": [
+        "history",
+        "black-history",
+        "free",
+        "family"
+      ],
+      "description": "A staff-led tour focused on the history of Emancipation Day and how the transition from slavery to freedom was experienced by Oak View's enslaved community, including how African American families celebrated their liberation and worked for freedom for their descendants. Free and open to all; recommended for fourth grade and up.",
+      "image": "",
+      "category": "community",
+      "ages": "",
+      "why": "A free, age-appropriate Black History Month tour on a working farm park with goats and chickens, but it is a seated-in-history walk rather than an activity, so it best suits kids 8 and up.",
+      "verified_at": "2027-01-02",
+      "source_urls": [
+        "https://www.wake.gov/departments-government/parks-recreation-open-space/all-parks-trails/historic-oak-view-county-park/historic-oak-view-programs-events/historic-oak-view-public-programs"
+      ]
+    },
+    {
+      "id": "ncbg-schools-out-camp-amphibians-2027-02-12",
+      "title": "School's Out Camp: Awesome Amphibians at the Botanical Garden",
+      "date": "2027-02-12",
+      "start": "8:45 AM",
+      "end": "5:00 PM",
+      "venue": "North Carolina Botanical Garden",
+      "city": "Chapel Hill",
+      "cost": "",
+      "cost_condition": "Registration required",
+      "url": "https://ncbg.unc.edu/event/schools-out-camp-awesome-amphibians/",
+      "indoor": false,
+      "tags": [
+        "nature",
+        "camp",
+        "animals",
+        "kids"
+      ],
+      "description": "A drop-off day camp exploring frogs, toads and salamanders: campers hunt the garden for amphibians, learn their life cycles and survival tricks, and meet some amphibians up close.",
+      "image": "",
+      "category": "nature",
+      "ages": "",
+      "why": "A full-day amphibian camp that turns a teacher workday into a nature day, but it is drop-off, needs registration, and runs until 5 p.m.",
+      "verified_at": "2027-01-02",
+      "source_urls": [
+        "https://ncbg.unc.edu/calendar/",
+        "https://ncbg.unc.edu/event/schools-out-camp-awesome-amphibians/"
+      ]
+    },
+    {
+      "id": "ncbg-winter-backyard-birds-workshop-2027-02-13",
+      "title": "Winter Backyard Birds Family Workshop",
+      "date": "2027-02-13",
+      "start": "10:00 AM",
+      "end": "11:30 AM",
+      "venue": "North Carolina Botanical Garden",
+      "city": "Chapel Hill",
+      "cost": "$10-$12",
+      "cost_condition": "Registration required; fee varies by membership",
+      "url": "https://ncbg.unc.edu/event/winter-backyard-birds-family-workshop/",
+      "indoor": false,
+      "tags": [
+        "nature",
+        "animals",
+        "birds",
+        "workshop",
+        "family"
+      ],
+      "description": "A family birding workshop: identify common winter birds such as the yellow-bellied sapsucker and Carolina chickadee by sight and sound, visit the garden's bird-feeding station for close-up views, and learn how to join the Great Backyard Bird Count.",
+      "image": "",
+      "category": "nature",
+      "ages": "All ages",
+      "why": "A small, hands-on birding class with real feeders to watch, at $10-$12 a person, and it doubles as training for the Great Backyard Bird Count later in February.",
+      "verified_at": "2027-01-02",
+      "source_urls": [
+        "https://ncbg.unc.edu/calendar/",
+        "https://ncbg.unc.edu/event/winter-backyard-birds-family-workshop/"
+      ]
+    },
+    {
+      "id": "ncbg-nature-tales-story-time-2027-02-26",
+      "title": "Nature Tales Story Time at the Botanical Garden",
+      "date": "2027-02-26",
+      "start": "10:00 AM",
+      "end": "11:00 AM",
+      "venue": "North Carolina Botanical Garden",
+      "city": "Chapel Hill",
+      "cost": "Free-$5",
+      "cost_condition": "$5 per child; free for members and SNAP families; registration required",
+      "url": "https://ncbg.unc.edu/event/nature-tales-story-time/2027-02-26/1/",
+      "indoor": false,
+      "tags": [
+        "nature",
+        "storytime",
+        "kids",
+        "outdoors"
+      ],
+      "description": "A monthly family program for children ages 3-7 with a grown-up: a nature-themed story comes to life through songs, hands-on exploration and a walk into the garden to look for tracks, scat and feathers.",
+      "image": "",
+      "category": "storytime",
+      "ages": "3-7",
+      "why": "A $5 outdoor story-and-walk hour built for 3-7 year olds, but it runs on a Friday morning and the afternoon repeat fills from the same registration.",
+      "verified_at": "2027-01-02",
+      "source_urls": [
+        "https://ncbg.unc.edu/calendar/",
+        "https://ncbg.unc.edu/event/nature-tales-story-time/2027-02-26/1/"
+      ],
+      "showtimes": [
+        {
+          "start": "10:00 AM",
+          "end": "11:00 AM",
+          "url": "https://ncbg.unc.edu/event/nature-tales-story-time/2027-02-26/1/"
+        },
+        {
+          "start": "3:30 PM",
+          "end": "4:30 PM",
+          "url": "https://ncbg.unc.edu/event/nature-tales-story-time/2027-02-26/2/"
+        }
+      ]
+    },
+    {
+      "id": "durham-spring-minicon-2027-03-06",
+      "title": "Durham Spring MiniCon",
+      "date": "2027-03-06",
+      "start": "10:00 AM",
+      "end": "5:00 PM",
+      "venue": "Durham Armory",
+      "city": "Durham",
+      "cost": "$5",
+      "cost_condition": "Children 11 and under free with a paid adult",
+      "url": "https://nccomicon.com/spring_minicon/",
+      "indoor": true,
+      "tags": [
+        "comics",
+        "cosplay",
+        "festival",
+        "family"
+      ],
+      "description": "A one-day comic convention from the people behind NC Comicon: comic books, collectibles, local comic artists, cosplay and vendors in the downtown Durham Armory.",
+      "image": "https://nccomicon.com/wp-content/uploads/2015/03/social-nccc.jpg",
+      "category": "festivals",
+      "ages": "All ages",
+      "why": "Five dollars gets kids in free with a paid adult and the hall is small enough for a two-hour visit, but the floor is dense and mostly aimed at comic collectors.",
+      "verified_at": "2027-01-02",
+      "source_urls": [
+        "https://nccomicon.com/spring_minicon/",
+        "https://www.eventbrite.com/e/durham-mini-comic-con-2027-tickets-2005045835067"
+      ]
+    },
+    {
+      "id": "run-the-peak-2027-03-06",
+      "title": "Run the Peak 5K/10K and Kids Super Hero Fun Run",
+      "date": "2027-03-06",
+      "start": "8:00 AM",
+      "end": "10:00 AM",
+      "venue": "Apex Town Hall Campus",
+      "city": "Apex",
+      "cost": "$10 kids fun run",
+      "cost_condition": "5K/10K $40-$60; all runners must register ahead",
+      "url": "https://apexnc.org/1929/Run-the-Peak",
+      "indoor": false,
+      "tags": [
+        "sports",
+        "run",
+        "family",
+        "outdoors"
+      ],
+      "description": "A downtown Apex race morning with a 10K, a 5K and a kids Super Hero Fun Run, plus live music and local vendors in the Town Hall parking lot. Kids can dress as superheroes for the quarter-mile run.",
+      "image": "",
+      "category": "sports",
+      "ages": "",
+      "why": "A cheap kids' fun run inside a real race morning, but the roads around downtown Apex close and the 5K/10K registration is $40 or more.",
+      "verified_at": "2027-01-02",
+      "source_urls": [
+        "https://apexnc.org/1929/Run-the-Peak",
+        "https://runthepeak.itsyourrace.com/event.aspx?id=16096"
+      ]
+    },
+    {
+      "id": "morrisville-holi-2027-03-13",
+      "title": "Holi Festival of Colors in Morrisville",
+      "date": "2027-03-13",
+      "start": "12:00 PM",
+      "end": "3:00 PM",
+      "venue": "Shiloh Park",
+      "city": "Morrisville",
+      "cost": "Free",
+      "cost_condition": "Free; food for purchase",
+      "url": "https://www.morrisvillenc.gov/Events-directory/Holi",
+      "indoor": false,
+      "tags": [
+        "holi",
+        "festival",
+        "cultural",
+        "outdoors",
+        "family"
+      ],
+      "description": "The town's Holi festival of colors: dancing, Holi powder, artisan vendors and food trucks on the grass at Shiloh Park. Kids throw colored powder and wear clothes they can get messy.",
+      "image": "",
+      "category": "festivals",
+      "ages": "All ages",
+      "why": "Free color-throwing and dancing ten minutes up the road, though the powder stains clothing, the park parking fills early, and a March rain date is not posted.",
+      "verified_at": "2027-01-02",
+      "source_urls": [
+        "https://www.morrisvillenc.gov/Events-directory/Holi",
+        "https://user-cjghrlw.cld.bz/Morrisville-PRCR-pring-Summer-2027-Program-Guide/4-5/"
+      ]
+    },
+    {
+      "id": "ncbg-nature-tales-story-time-2027-03-19",
+      "title": "Nature Tales Story Time at the Botanical Garden",
+      "date": "2027-03-19",
+      "start": "10:00 AM",
+      "end": "11:00 AM",
+      "venue": "North Carolina Botanical Garden",
+      "city": "Chapel Hill",
+      "cost": "Free-$5",
+      "cost_condition": "$5 per child; free for members and SNAP families; registration required",
+      "url": "https://ncbg.unc.edu/series/nature-tales-story-time/",
+      "indoor": false,
+      "tags": [
+        "nature",
+        "storytime",
+        "kids",
+        "outdoors"
+      ],
+      "description": "A monthly family hour for children ages 3-7 with a grown-up: a nature story with songs, then a walk outside to look for signs of the season. March's theme is the secret life of salamanders.",
+      "image": "",
+      "category": "storytime",
+      "ages": "3-7",
+      "why": "The same low-cost story-and-walk hour with a salamander theme, but it is a Friday morning program and space is capped by registration.",
+      "verified_at": "2027-01-02",
+      "source_urls": [
+        "https://ncbg.unc.edu/calendar/",
+        "https://ncbg.unc.edu/series/nature-tales-story-time/"
+      ],
+      "showtimes": [
+        {
+          "start": "10:00 AM",
+          "end": "11:00 AM",
+          "url": "https://ncbg.unc.edu/series/nature-tales-story-time/"
+        },
+        {
+          "start": "3:30 PM",
+          "end": "4:30 PM",
+          "url": "https://ncbg.unc.edu/series/nature-tales-story-time/"
+        }
+      ]
+    },
+    {
+      "id": "nhvr-hop-into-spring-2027-03-20",
+      "title": "Hop Into Spring Train Rides at New Hope Valley Railway",
+      "date": "2027-03-20",
+      "start": "10:00 AM",
+      "end": "11:00 AM",
+      "venue": "New Hope Valley Railway / North Carolina Railway Museum",
+      "city": "New Hill",
+      "cost": "",
+      "cost_condition": "Timed ticket required; 2027 fares go on sale in mid to late January",
+      "url": "https://www.triangletrain.com/schedule/",
+      "indoor": false,
+      "tags": [
+        "trains",
+        "seasonal",
+        "easter",
+        "family"
+      ],
+      "description": "The railway's spring run: an hour-long, eight-mile round trip through the pines of New Hill behind a historic locomotive, with an Easter Bunny visit and a wooden-egg I Spy hunt along the route. Rides depart at 10 a.m., 11:30 a.m. and 1 p.m.",
+      "image": "",
+      "category": "festivals",
+      "ages": "All ages",
+      "why": "A real train ride ten minutes from Holly Springs with a bunny and an egg hunt built in, but 2027 tickets have not gone on sale yet and the spring slots sell out fast.",
+      "verified_at": "2027-01-02",
+      "source_urls": [
+        "https://www.triangletrain.com/schedule/"
+      ],
+      "showtimes": [
+        {
+          "start": "10:00 AM",
+          "end": "11:00 AM",
+          "url": "https://www.triangletrain.com/schedule/"
+        },
+        {
+          "start": "11:30 AM",
+          "end": "12:30 PM",
+          "url": "https://www.triangletrain.com/schedule/"
+        },
+        {
+          "start": "1:00 PM",
+          "end": "2:00 PM",
+          "url": "https://www.triangletrain.com/schedule/"
+        }
+      ]
+    },
+    {
+      "id": "nhvr-hop-into-spring-2027-03-21",
+      "title": "Hop Into Spring Train Rides at New Hope Valley Railway",
+      "date": "2027-03-21",
+      "start": "1:30 PM",
+      "end": "2:30 PM",
+      "venue": "New Hope Valley Railway / North Carolina Railway Museum",
+      "city": "New Hill",
+      "cost": "",
+      "cost_condition": "Timed ticket required; 2027 fares go on sale in mid to late January",
+      "url": "https://www.triangletrain.com/schedule/",
+      "indoor": false,
+      "tags": [
+        "trains",
+        "seasonal",
+        "easter",
+        "family"
+      ],
+      "description": "The Sunday edition of Hop Into Spring: an hour-long ride through the pine woods of New Hill with an Easter Bunny visit and a wooden-egg I Spy hunt. Sunday rides depart at 1:30 p.m. and 3 p.m.",
+      "image": "",
+      "category": "festivals",
+      "ages": "All ages",
+      "why": "Two afternoon departures that fit a Sunday, but 2027 tickets are not on sale yet and the birthday caboose sells out first.",
+      "verified_at": "2027-01-02",
+      "source_urls": [
+        "https://www.triangletrain.com/schedule/"
+      ],
+      "showtimes": [
+        {
+          "start": "1:30 PM",
+          "end": "2:30 PM",
+          "url": "https://www.triangletrain.com/schedule/"
+        },
+        {
+          "start": "3:00 PM",
+          "end": "4:00 PM",
+          "url": "https://www.triangletrain.com/schedule/"
+        }
+      ]
+    },
+    {
+      "id": "hum-sub-holi-2027-03-20",
+      "title": "Hum Sub Holi 2027",
+      "date": "2027-03-20",
+      "start": "",
+      "end": "",
+      "venue": "Salem Middle School",
+      "city": "Apex",
+      "cost": "",
+      "cost_condition": "Check the organizer page for the schedule and fee",
+      "url": "https://humsub.org/event/holi-2027",
+      "indoor": false,
+      "tags": [
+        "holi",
+        "festival",
+        "cultural",
+        "family"
+      ],
+      "description": "The Triangle's large community Holi celebration: live music and performances, food trucks, color powder packets given out at the information booth, a photobooth and a designated powder-tossing area. Families sign a liability waiver before getting powder.",
+      "image": "",
+      "category": "festivals",
+      "ages": "All ages",
+      "why": "A bigger, more musical Holi than the town festivals, but the organizer has not posted start times yet and it is cancelled in rain.",
+      "verified_at": "2027-01-02",
+      "source_urls": [
+        "https://humsub.org/event/holi-2027",
+        "https://humsub.org/events"
+      ]
+    },
+    {
+      "id": "firstnc-wake-event-1-2027-03-20",
+      "title": "FIRST Robotics Wake County District Event #1",
+      "date": "2027-03-20",
+      "start": "",
+      "end": "",
+      "venue": "Heritage High School",
+      "city": "Wake Forest",
+      "cost": "",
+      "cost_condition": "Check the event page for the public agenda and times",
+      "url": "https://frc-events.firstinspires.org/2027/NCWAK",
+      "indoor": true,
+      "tags": [
+        "robotics",
+        "science",
+        "sports",
+        "free"
+      ],
+      "description": "Thirty-four high-school robotics teams from across North Carolina compete in a three-day FIRST Robotics district event, running student-built robots in a padded arena. Matches run in the gym with team pits nearby where kids can watch the robots being repaired.",
+      "image": "",
+      "category": "sports",
+      "ages": "",
+      "why": "Robot competition is loud, fast and genuinely exciting for kids, but the event page has not posted the public match schedule and it is a 35-minute drive to Wake Forest.",
+      "verified_at": "2027-01-02",
+      "source_urls": [
+        "https://frc-events.firstinspires.org/2027/NCWAK",
+        "https://frc-events.firstinspires.org/2027/district/FNC"
+      ]
+    },
+    {
+      "id": "firstnc-wake-event-1-2027-03-21",
+      "title": "FIRST Robotics Wake County District Event #1",
+      "date": "2027-03-21",
+      "start": "",
+      "end": "",
+      "venue": "Heritage High School",
+      "city": "Wake Forest",
+      "cost": "",
+      "cost_condition": "Check the event page for the public agenda and times",
+      "url": "https://frc-events.firstinspires.org/2027/NCWAK",
+      "indoor": true,
+      "tags": [
+        "robotics",
+        "science",
+        "sports",
+        "free"
+      ],
+      "description": "Finals day of the Wake County robotics district event: the top alliances from Saturday's qualifying matches run playoff rounds in the gym, with team pits and awards at the end.",
+      "image": "",
+      "category": "sports",
+      "ages": "",
+      "why": "Finals are the most exciting hour of a robotics event, but the public agenda times are not posted and the drive is 35 minutes.",
+      "verified_at": "2027-01-02",
+      "source_urls": [
+        "https://frc-events.firstinspires.org/2027/NCWAK"
+      ]
+    },
+    {
+      "id": "morrisville-peeps-in-the-park-2027-03-25",
+      "title": "Peeps in the Park in Morrisville",
+      "date": "2027-03-25",
+      "start": "5:00 PM",
+      "end": "7:00 PM",
+      "venue": "Morrisville Community Park",
+      "city": "Morrisville",
+      "cost": "Free",
+      "cost_condition": "Free; free parking across at Morrisville Elementary",
+      "url": "https://www.morrisvillenc.gov/Events-directory/Peeps-in-the-Park",
+      "indoor": false,
+      "tags": [
+        "easter",
+        "scavenger-hunt",
+        "free",
+        "family"
+      ],
+      "description": "A Peep-themed scavenger hunt: find all the hidden Peeps around the park to win a prize, plus face painting, candy, inflatables, music and food trucks. Three golden coins are hidden during the evening and each is worth a prize egg.",
+      "image": "",
+      "category": "festivals",
+      "ages": "All ages",
+      "why": "A free evening scavenger hunt with prizes that fills the school-night gap before Easter, but the official event page still shows last year's date and the 2027 date comes from the town's printed program guide.",
+      "verified_at": "2027-01-02",
+      "source_urls": [
+        "https://user-cjghrlw.cld.bz/Morrisville-PRCR-pring-Summer-2027-Program-Guide/4-5/",
+        "https://www.morrisvillenc.gov/Events-directory/Peeps-in-the-Park"
+      ]
+    },
+    {
+      "id": "firstnc-wake-event-2-2027-04-03",
+      "title": "FIRST Robotics Wake County District Event #2",
+      "date": "2027-04-03",
+      "start": "",
+      "end": "",
+      "venue": "Holly Springs High School",
+      "city": "Holly Springs",
+      "cost": "",
+      "cost_condition": "Check the event page for the public agenda and times",
+      "url": "https://frc-events.firstinspires.org/2027/NCWK2",
+      "indoor": true,
+      "tags": [
+        "robotics",
+        "science",
+        "sports",
+        "free"
+      ],
+      "description": "Thirty-two high-school robotics teams, including three from Holly Springs, run their student-built robots in qualifying matches at Holly Springs High School. Matches happen in the gym, with the team pits and robot repairs next door.",
+      "image": "",
+      "category": "sports",
+      "ages": "",
+      "why": "The same robot competition happens right in Holly Springs with local teams to cheer for, though it falls over Easter weekend and the public schedule is not posted yet.",
+      "verified_at": "2027-01-02",
+      "source_urls": [
+        "https://frc-events.firstinspires.org/2027/NCWK2",
+        "https://frc-events.firstinspires.org/2027/district/FNC"
+      ]
+    }
+  ]
+}
