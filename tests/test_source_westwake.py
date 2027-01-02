@@ -93,39 +93,6 @@ class WakeParksTests(unittest.TestCase):
                          ["2026-12-28", "2027-01-17"])
 
 
-class VisionCalendarTests(unittest.TestCase):
-    def test_cary_month_grid_rows_skip_meetings(self):
-        rows = westwake._vision_month_rows(
-            load("cary_calendar.html"), "cary", "https://www.carync.gov", "Cary",
-            "Cary, NC", START, END)
-        titles = {r["title"] for r in rows}
-        self.assertIn("NC Chinese Lantern Festival", titles)
-        self.assertNotIn("Town Council Work Session", titles)
-        lantern = next(r for r in rows if r["title"] == "NC Chinese Lantern Festival")
-        self.assertEqual(lantern["event_date"], "2027-01-04")
-        self.assertEqual(lantern["url"],
-                         "https://www.carync.gov/Home/Components/Calendar/Event/26995/1636"
-                         "?curm=1&cury=2027")
-        self.assertEqual(lantern["city"], "Cary")
-
-    def test_vision_rows_respect_the_date_window(self):
-        rows = westwake._vision_month_rows(
-            load("cary_calendar.html"), "cary", "https://www.carync.gov", "Cary",
-            "Cary, NC", date(2027, 2, 12), date(2027, 2, 15))
-        self.assertTrue(all("2027-02-12" <= r["event_date"] <= "2027-02-15" for r in rows))
-
-    def test_meeting_titles_never_make_it_through(self):
-        html = (
-            '<table><tr><td class="calendar_day" '
-            'aria-label="Scheduled events, Tuesday, January 5, 2027">'
-            '<div class="calendar_item"><span class="calendar_eventtime">7:00 PM</span>'
-            '<a class="calendar_eventlink" href="/x">Town Council Regular Meeting</a>'
-            '</div></td></tr></table>')
-        self.assertEqual(westwake._vision_month_rows(
-            html, "garner", "https://www.garnernc.gov", "Garner", "Garner, NC",
-            START, END), [])
-
-
 class EventsRaleighTests(unittest.TestCase):
     def test_detail_page_jsonld_becomes_a_row(self):
         row = westwake._events_raleigh_detail(
@@ -174,36 +141,6 @@ class EventsRaleighTests(unittest.TestCase):
         row = westwake._events_raleigh_detail(
             camp, "https://events.raleigh.com/events/x/apex/2027-01-11", "Apex")
         self.assertEqual((row["time_hint"], row["time_end"]), ("", ""))
-
-
-class MorrisvilleTests(unittest.TestCase):
-    def test_listing_rows_carry_date_address_and_tags(self):
-        items = westwake._morrisville_list(load("morrisville_list.html"))
-        titles = [i["title"] for i in items]
-        self.assertIn("Holi", titles)
-        holi = next(i for i in items if i["title"] == "Holi")
-        self.assertEqual(holi["date"].isoformat(), "2027-03-13")
-        self.assertIn("Shiloh Park", holi["address"])
-        self.assertIn("Kids & family", holi["tags"])
-        self.assertNotIn("Tagged as:", holi["tags"])
-        self.assertTrue(holi["url"].startswith("https://www.morrisvillenc.gov/"))
-
-    def test_detail_page_gives_time_and_cost(self):
-        self.assertEqual(
-            westwake._morrisville_detail(load("morrisville_detail.html")),
-            ("12:00 PM", "03:00 PM", "Free"))
-
-    def test_household_noise_is_dropped(self):
-        html = (
-            '<div class="list-item-container"><article>'
-            '<a href="https://www.morrisvillenc.gov/Events-directory/x">'
-            '<h2 class="list-item-title">Garbage and Recycling Holiday Schedule</h2>'
-            '<span class="list-item-block-date"><span class="part-date">5</span>'
-            '<span class="part-month">Jan</span><span class="part-year">2027</span></span>'
-            '<p class="tagged-as-list">Tagged as: Special Events</p>'
-            '</a></article></div>')
-        items = westwake._morrisville_list(html)
-        self.assertEqual(items[0]["title"], "Garbage and Recycling Holiday Schedule")
 
 
 if __name__ == "__main__":

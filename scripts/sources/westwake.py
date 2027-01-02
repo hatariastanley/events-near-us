@@ -27,18 +27,6 @@ def _fe():
     return fe
 
 
-def _browser_headers(fe):
-    """fe.UA plus the navigation hints Akamai needs on the town sites."""
-    headers = dict(fe.UA)
-    headers.update({
-        "Sec-Fetch-Mode": "navigate",
-        "Sec-Fetch-Site": "none",
-        "Sec-Fetch-User": "?1",
-        "Upgrade-Insecure-Requests": "1",
-    })
-    return headers
-
-
 def _soup(html):
     from bs4 import BeautifulSoup
     return BeautifulSoup(html, "html.parser")
@@ -260,85 +248,6 @@ def _events_raleigh():
 
 
 # ---------------------------------------------------------------------------
-# Town of Cary and Town of Garner — Vision Internet month grids
-# ---------------------------------------------------------------------------
-
-VISION_MEETING_RE = re.compile(
-    r"council|commission|board|meeting|session|hearing|committee|task force|"
-    r"advisory|budget|workshop for|training|interview|notice|election|"
-    r"closed|holiday|closure|closed", re.I)
-VISION_FAMILY_RE = re.compile(
-    r"kid|child|family|toddler|preschool|story|puppet|festival|fest\b|fair\b|"
-    r"circus|magic|lego|train|animal|zoo|farm|egg|hunt|science|craft|art\b|"
-    r"paint|dance|music|concert|movie|film|theat|show|hike|nature|garden|"
-    r"lantern|book|comic|game|sport|skate|swim|junior|youth|teen|"
-    r"celebration|parade|fun|play\b|explore|adventure|star|astronom|bird|"
-    r"wildlife|tree|plant|trail|walks?\b", re.I)
-VISION_DATE_RE = re.compile(
-    r"Scheduled events?,\s*(?:\w+day,\s*)?([A-Z][a-z]+)\s+(\d{1,2}),\s*(\d{4})")
-
-
-def _vision_month_rows(html, source, origin, city, venue_hint, start_date, end_date):
-    soup = _soup(html)
-    rows = []
-    for td in soup.select("td.calendar_day"):
-        label = td.get("aria-label") or ""
-        m = VISION_DATE_RE.search(label)
-        if not m:
-            continue
-        try:
-            d = datetime.strptime(f"{m.group(1)} {m.group(2)} {m.group(3)}", "%B %d %Y").date()
-        except ValueError:
-            continue
-        if not (start_date <= d <= end_date):
-            continue
-        for item in td.select(".calendar_item"):
-            a = item.select_one("a.calendar_eventlink")
-            if not a:
-                continue
-            title = eu.clean_title(a.get("title") or a.get_text(" ", strip=True))
-            if len(title) < 4 or VISION_MEETING_RE.search(title):
-                continue
-            if not VISION_FAMILY_RE.search(title):
-                continue
-            t_el = item.select_one(".calendar_eventtime")
-            t_text = eu.clean_text(t_el.get_text(" ", strip=True)) if t_el else ""
-            time_hint = t_text.upper().replace(".", "") if t_text else ""
-            href = a.get("href") or ""
-            rows.append(_row(
-                source, title, origin + href if href.startswith("/") else href,
-                venue_hint, city, d.isoformat(), time_hint=time_hint,
-                cost="", tags=[source], ages=eu.extract_ages(title),
-            ))
-    return rows
-
-
-def _vision_calendar(source, origin, base_path, city, venue_hint):
-    fe = _fe()
-    start_date, end_date = fe.get_date_range()
-    months = []
-    cur = start_date.replace(day=1)
-    while cur <= end_date:
-        months.append((cur.month, cur.year))
-        cur = (cur.replace(day=28) + timedelta(days=4)).replace(day=1)
-    rows, failed = [], 0
-    for month, year in months:
-        url = f"{origin}/{base_path}/-curm-{month}/-cury-{year}"
-        try:
-            html = fe._request(url, headers=_browser_headers(fe)).text
-        except Exception:
-            failed += 1
-            continue
-        rows.extend(_vision_month_rows(html, source, origin, city, venue_hint,
-                                       start_date, end_date))
-    if failed and failed < len(months):
-        fe.PARTIAL_SOURCES.add(source)
-    if not rows and failed == len(months):
-        raise RuntimeError(f"{source} calendar months all failed")
-    return rows
-
-
-# ---------------------------------------------------------------------------
 # Wake County parks — public program pages on wake.gov
 # ---------------------------------------------------------------------------
 
@@ -542,127 +451,6 @@ def _wakeparks():
 
 
 # ---------------------------------------------------------------------------
-# Town of Morrisville — OpenCities Events-directory listings
-# ---------------------------------------------------------------------------
-
-MORRISVILLE_LISTINGS = (
-    "https://www.morrisvillenc.gov/Events-directory",
-    "https://www.morrisvillenc.gov/Events-directory?dlv_OC+CL+Town+Events+Listing="
-    "%28dd_OC+Event+Categories%3DKids+%26+family%29%28dd_OC+Composite+Date%3D0d%29",
-)
-MORRISVILLE_KEEP_TAGS = ("kids & family", "special events",
-                         "exhibitions & festivals", "community events & fundraisers",
-                         "youth events", "sports")
-MORRISVILLE_DROP_TAGS = ("meetings", "seniors")
-MORRISVILLE_NOISE_RE = re.compile(
-    r"garbage|recycl|registration|workforce|closure|closed|holiday schedule|"
-    r"trash|yard waste|program guide", re.I)
-MORRISVILLE_DETAIL_CAP = 24
-MORRISVILLE_DETAIL_RE = re.compile(
-    r"Next date:\s*[A-Z][a-z]+,\s*[A-Z][a-z]+\s+\d{1,2},\s*\d{4}\s*\|\s*"
-    r"(\d{1,2}:\d{2}\s*[AP]M)\s*(?:to|-|\u2013)\s*(\d{1,2}:\d{2}\s*[AP]M)?")
-
-
-def _morrisville_list(html):
-    """(title, url, date, description, address, tags) from a listing page."""
-    soup = _soup(html)
-    out = []
-    for art in soup.select("div.list-item-container article, article"):
-        a = art.select_one("a[href]")
-        h2 = art.select_one(".list-item-title")
-        if not (a and h2):
-            continue
-        title = eu.clean_title(h2.get_text(" ", strip=True))
-        url = a.get("href", "")
-        date_el = art.select_one(".list-item-block-date")
-        if not date_el:
-            continue
-        day = (date_el.select_one(".part-date") or date_el).get_text(strip=True)
-        mon = (date_el.select_one(".part-month") or date_el).get_text(strip=True)
-        year = (date_el.select_one(".part-year") or date_el).get_text(strip=True)
-        try:
-            d = datetime.strptime(f"{mon} {day} {year}", "%b %d %Y").date()
-        except ValueError:
-            continue
-        desc_el = art.select_one(".list-item-block-desc")
-        addr_el = art.select_one(".list-item-address")
-        tags = [t.strip(" ,&\xa0") for t in
-                (art.select_one(".tagged-as-list").get_text("|", strip=True).split("|")
-                 if art.select_one(".tagged-as-list") else [])]
-        tags = [t for t in tags if t and t.lower().rstrip(":") != "tagged as"]
-        out.append({
-            "title": title, "url": url, "date": d,
-            "description": eu.clean_description(
-                desc_el.get_text(" ", strip=True) if desc_el else ""),
-            "address": eu.clean_text(addr_el.get_text(" ", strip=True) if addr_el else ""),
-            "tags": tags,
-        })
-    return out
-
-
-def _morrisville_detail(html):
-    """(time_hint, time_end, cost) from a Morrisville event page."""
-    text = eu.clean_text(_soup(html).get_text(" ", strip=True))
-    start = end = cost = ""
-    m = MORRISVILLE_DETAIL_RE.search(text)
-    if m:
-        start = m.group(1).upper().replace(".", "")
-        end = (m.group(2) or "").upper().replace(".", "")
-    cm = re.search(r"Event Snapshot\s*Cost\s*(Free|\$\s*\d+(?:\.\d{2})?)", text)
-    if cm:
-        cost = cm.group(1).replace(" ", "")
-    return start, end, cost
-
-
-def _morrisville():
-    """Morrisville town events (all + Kids & family views)."""
-    fe = _fe()
-    start_date, end_date = fe.get_date_range()
-    headers = _browser_headers(fe)
-    seen, items = set(), []
-    for url in MORRISVILLE_LISTINGS:
-        try:
-            html = fe._request(url, headers=headers).text
-        except Exception:
-            continue
-        for item in _morrisville_list(html):
-            if item["url"] in seen:
-                continue
-            seen.add(item["url"])
-            tags = {t.lower() for t in item["tags"]}
-            if tags & set(MORRISVILLE_DROP_TAGS):
-                continue
-            if not (tags & set(MORRISVILLE_KEEP_TAGS)):
-                continue
-            if not (start_date <= item["date"] <= end_date):
-                continue
-            if MORRISVILLE_NOISE_RE.search(item["title"]):
-                continue
-            items.append(item)
-    if not items:
-        raise RuntimeError("morrisville listing returned no family events")
-    items.sort(key=lambda i: i["date"])
-    rows = []
-    for n, item in enumerate(items):
-        start = end = cost = ""
-        if n < MORRISVILLE_DETAIL_CAP:
-            try:
-                html = fe._request(item["url"], headers=headers).text
-                start, end, cost = _morrisville_detail(html)
-            except Exception:
-                pass
-        address = item["address"]
-        venue = address.split(",")[0].strip() if address else "Morrisville"
-        rows.append(_row(
-            "morrisville", item["title"], item["url"], venue, "Morrisville",
-            item["date"].isoformat(), time_hint=start, time_end=end, cost=cost,
-            tags=item["tags"] or ["morrisville"], description=item["description"],
-            ages=eu.extract_ages(f"{item['title']} {item['description']}"),
-        ))
-    return rows
-
-
-# ---------------------------------------------------------------------------
 # Reused scrapers: CivicPlus town, The Events Calendar sites
 # ---------------------------------------------------------------------------
 
@@ -678,27 +466,8 @@ def _pittsboro():
     return [r for r in rows if not MEETING_RE.search(r.get("title", ""))]
 
 
-def _triangleland():
-    fe = _fe()
-    rows = fe.scrape_tec("triangleland", "https://www.triangleland.org")
-    keep = []
-    for row in rows:
-        text = f"{row.get('title', '')} {row.get('description', '')}"
-        if FAMILY_RE.search(text) or "hike" in text.lower() or "walk" in text.lower():
-            keep.append(row)
-    if not keep:
-        raise RuntimeError("triangleland returned no family events")
-    return keep
-
-
 SOURCES = {
     "eventsraleigh": _events_raleigh,
-    "cary": lambda: _vision_calendar(
-        "cary", "https://www.carync.gov", "connect-engage/calendar", "Cary", "Cary, NC"),
-    "garner": lambda: _vision_calendar(
-        "garner", "https://www.garnernc.gov", "about-us/calendar", "Garner", "Garner, NC"),
     "wakeparks": _wakeparks,
-    "morrisville": _morrisville,
     "pittsboro": _pittsboro,
-    "triangleland": _triangleland,
 }
