@@ -1,0 +1,86 @@
+[
+ {
+  "@context": "https://schema.org/",
+  "name": "North Carolina Central University At Norfolk State",
+  "url": null,
+  "homeTeam": {
+   "@type": "SportsTeam",
+   "sameAs": null,
+   "name": "North Carolina Central University"
+  },
+  "awayTeam": {
+   "@type": "SportsTeam",
+   "sameAs": null,
+   "name": "Norfolk State"
+  },
+  "startDate": "2027-01-02T14:00:00",
+  "endDate": "2027-01-02T14:00:00",
+  "eventStatus": null,
+  "location": {
+   "sameAs": null,
+   "image": null,
+   "@type": "Place",
+   "name": "Joseph Echols Hall",
+   "address": {
+    "streetAddress": "Norfolk, Va.",
+    "postalCode": null,
+    "addressLocality": null,
+    "addressRegion": null,
+    "addressCountry": null,
+    "@type": "PostalAddress"
+   },
+   "telephone": null,
+   "priceRange": null
+  },
+  "description": "North Carolina Central University At Norfolk State on 1/2/2027 2:00:00 PM",
+  "image": {
+   "url": "https://nccueaglepride.com/images/logos/site/site.png",
+   "width": 50,
+   "height": 50,
+   "@type": "ImageObject"
+  },
+  "@type": "SportsEvent"
+ },
+ {
+  "@context": "https://schema.org/",
+  "name": "North Carolina Central University Vs Coppin State",
+  "url": null,
+  "homeTeam": {
+   "@type": "SportsTeam",
+   "sameAs": null,
+   "name": "North Carolina Central University"
+  },
+  "awayTeam": {
+   "@type": "SportsTeam",
+   "sameAs": null,
+   "name": "Coppin State"
+  },
+  "startDate": "2027-01-09T17:00:00",
+  "endDate": "2027-01-09T17:00:00",
+  "eventStatus": null,
+  "location": {
+   "sameAs": null,
+   "image": null,
+   "@type": "Place",
+   "name": "McDougald-McLendon Arena",
+   "address": {
+    "streetAddress": "Durham, N.C.",
+    "postalCode": null,
+    "addressLocality": null,
+    "addressRegion": null,
+    "addressCountry": null,
+    "@type": "PostalAddress"
+   },
+   "telephone": null,
+   "priceRange": null
+  },
+  "description": "North Carolina Central University Vs Coppin State on 1/9/2027 5:00:00 PM",
+  "image": {
+   "url": "https://nccueaglepride.com/images/logos/site/site.png",
+   "width": 50,
+   "height": 50,
+   "@type": "ImageObject"
+  },
+  "@type": "SportsEvent"
+ }
+]

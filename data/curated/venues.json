@@ -1,0 +1,1103 @@
+{
+  "events": [
+    {
+      "id": "carolina-ballet-the-little-mermaid-2027-03-06",
+      "title": "Carolina Ballet: The Little Mermaid",
+      "date": "2027-03-06",
+      "start": "2:00 PM",
+      "end": "",
+      "venue": "Fletcher Opera Theater, Martin Marietta Center for the Performing Arts",
+      "city": "Raleigh",
+      "cost": "",
+      "cost_condition": "Tickets sold through Ticketmaster; prices vary by seat",
+      "url": "https://www.martinmariettacenter.com/events/detail/the-little-mermaid",
+      "indoor": true,
+      "tags": [
+        "ballet",
+        "dance",
+        "theater",
+        "family"
+      ],
+      "description": "Carolina Ballet's The Little Mermaid, choreographed by Zalman Raffael to an original score by Aaron Severini with backdrops by Rebecca Rebouché, follows a young mermaid drawn to the world above who becomes enamored with a human prince. The company bills it as fitting for audiences of all ages; the run is March 4-21 at Fletcher Opera Theater, with 2 p.m. and 7:30 p.m. shows on Saturdays and 2 p.m. Sundays.",
+      "image": "",
+      "category": "shows",
+      "ages": "",
+      "why": "A full-length story ballet designed for all ages, with a Saturday 2 p.m. matinee; tickets are sold through Ticketmaster, so book early for a weekend performance.",
+      "verified_at": "2027-01-02",
+      "source_urls": [
+        "https://www.martinmariettacenter.com/events/detail/the-little-mermaid"
+      ],
+      "showtimes": [
+        {
+          "start": "2:00 PM",
+          "end": "",
+          "url": "https://www.martinmariettacenter.com/events/detail/the-little-mermaid"
+        },
+        {
+          "start": "7:30 PM",
+          "end": "",
+          "url": "https://www.martinmariettacenter.com/events/detail/the-little-mermaid"
+        }
+      ]
+    },
+    {
+      "id": "carolina-theatre-family-saturday-amelia-earhart-2027-01-23",
+      "title": "Family Saturday: Vault Theatre presents Amelia Earhart",
+      "date": "2027-01-23",
+      "start": "11:00 AM",
+      "end": "",
+      "venue": "Carolina Theatre of Durham, Cinema One",
+      "city": "Durham",
+      "cost": "",
+      "cost_condition": "",
+      "url": "https://carolinatheatre.org/vault-theatre-presents-amelia-earhart/",
+      "indoor": true,
+      "tags": [
+        "theater",
+        "family",
+        "history",
+        "kids"
+      ],
+      "description": "Durham's Vault Theatre follows a curious reporter digging into the mystery of Amelia Earhart's disappearance, with headlines bursting to life, memories unfolding and Earhart reflecting on the flights that made her a global icon. It is part of the Carolina Theatre's Family Saturday Series, a curated program for all ages of affordable hour-long performances in Cinema One; this one plays Saturday at 11 a.m.",
+      "image": "https://carolinatheatre.org/wp-content/uploads/2026/06/26-27_FSS_VaultTheatreAmeliaEarhart_1440x810.png",
+      "category": "shows",
+      "ages": "",
+      "why": "A fast-paced history play built for young audiences on a Saturday morning; the theatre's Family Saturday page does not publish a ticket price, so check the box office when you book.",
+      "verified_at": "2027-01-02",
+      "source_urls": [
+        "https://carolinatheatre.org/vault-theatre-presents-amelia-earhart/",
+        "https://carolinatheatre.org/education-series/family-saturday/"
+      ]
+    },
+    {
+      "id": "carolina-theatre-family-saturday-cellogayageum-2027-02-06",
+      "title": "Family Saturday: CelloGayageum",
+      "date": "2027-02-06",
+      "start": "11:00 AM",
+      "end": "",
+      "venue": "Carolina Theatre of Durham, Cinema One",
+      "city": "Durham",
+      "cost": "",
+      "cost_condition": "",
+      "url": "https://carolinatheatre.org/cellogayageum/",
+      "indoor": true,
+      "tags": [
+        "music",
+        "family",
+        "kids",
+        "culture"
+      ],
+      "description": "Austrian cellist Sol Daniel Kim and Korean gayageum virtuoso Dayoung Yoon, who founded CelloGayageum in Berlin in 2016, pair Western cello with the 12-string Korean zither in original compositions rooted in Korean folk melodies. Their hour-long Family Saturday performance is part of the Carolina Theatre's all-ages series in Cinema One.",
+      "image": "https://carolinatheatre.org/wp-content/uploads/2026/06/26-27_FSS_CelloGayageum_1440x810-1.png",
+      "category": "shows",
+      "ages": "",
+      "why": "A rare live listen to the 12-string Korean gayageum alongside a cello, at an 11 a.m. Saturday slot; it is a listening-forward concert, so it fits kids who can sit through instrumental music, and the series page does not list a price.",
+      "verified_at": "2027-01-02",
+      "source_urls": [
+        "https://carolinatheatre.org/cellogayageum/",
+        "https://carolinatheatre.org/education-series/family-saturday/"
+      ]
+    },
+    {
+      "id": "carolina-theatre-family-saturday-harpsichord-diaries-2027-03-06",
+      "title": "Family Saturday: Harpsichord Diaries: A Musical Journey",
+      "date": "2027-03-06",
+      "start": "11:00 AM",
+      "end": "",
+      "venue": "Carolina Theatre of Durham, Cinema One",
+      "city": "Durham",
+      "cost": "",
+      "cost_condition": "",
+      "url": "https://carolinatheatre.org/harpsichord-diaries-a-musical-journey/",
+      "indoor": true,
+      "tags": [
+        "music",
+        "family",
+        "kids",
+        "theater"
+      ],
+      "description": "Harpsichordist Elaine Funaro, theater director Eric Love and animator Andrea Love tell the story of Elena, who finds a magical book in her grandmother's attic and meets talking harpsichords across five centuries of music. The hour-long show features Eric Love playing more than a dozen characters and projections of Andrea Love's illustrations.",
+      "image": "https://carolinatheatre.org/wp-content/uploads/2026/06/26-27_FSS_TheHarpsichordDiaries_1440x810.png",
+      "category": "shows",
+      "ages": "",
+      "why": "A one-hour, character-and-animation show that introduces early keyboard music to kids; it is built for children, though the harpsichord repertoire will be new to most families, and no ticket price is published on the series page.",
+      "verified_at": "2027-01-02",
+      "source_urls": [
+        "https://carolinatheatre.org/harpsichord-diaries-a-musical-journey/",
+        "https://carolinatheatre.org/education-series/family-saturday/"
+      ]
+    },
+    {
+      "id": "studio-ghibli-my-neighbor-totoro-2027-01-16",
+      "title": "Studio Ghibli Film Series: My Neighbor Totoro (dubbed)",
+      "date": "2027-01-16",
+      "start": "11:00 AM",
+      "end": "",
+      "venue": "Carolina Theatre of Durham, Cinema One",
+      "city": "Durham",
+      "cost": "$12; $10 children 12 and under",
+      "cost_condition": "Plus taxes and fees; $40 Studio Ghibli Season Pass sold at the box office",
+      "url": "https://carolinatheatre.org/my-neighbor-totoro-5/",
+      "indoor": true,
+      "tags": [
+        "film",
+        "family",
+        "kids",
+        "anime"
+      ],
+      "description": "Hayao Miyazaki's My Neighbor Totoro (1988, G, 86 min) follows sisters Satsuki and Mei, who move to the countryside and discover a family of gentle Totoros living in an ancient camphor tree that only children can see. Saturday's 11 a.m. screening is the English-dubbed version; the Wednesday 7 p.m. screening is in Japanese with English subtitles.",
+      "image": "https://carolinatheatre.org/wp-content/uploads/2026/11/My-Neighbor-Totoro-1440x810-1.jpg",
+      "category": "shows",
+      "ages": "",
+      "why": "A gentle, G-rated 86-minute classic in a real cinema at an 11 a.m. Saturday matinee; the dubbed screening is easier for early readers, and kids 12 and under get in for $10.",
+      "verified_at": "2027-01-02",
+      "source_urls": [
+        "https://carolinatheatre.org/my-neighbor-totoro-5/",
+        "https://carolinatheatre.org/series/studio-ghibli-film-series/"
+      ]
+    },
+    {
+      "id": "studio-ghibli-kikis-delivery-service-2027-02-20",
+      "title": "Studio Ghibli Film Series: Kiki's Delivery Service (dubbed)",
+      "date": "2027-02-20",
+      "start": "11:00 AM",
+      "end": "",
+      "venue": "Carolina Theatre of Durham, Cinema One",
+      "city": "Durham",
+      "cost": "$12; $10 children 12 and under",
+      "cost_condition": "Plus taxes and fees; $40 Studio Ghibli Season Pass sold at the box office",
+      "url": "https://carolinatheatre.org/kikis-delivery-service-3/",
+      "indoor": true,
+      "tags": [
+        "film",
+        "family",
+        "kids",
+        "anime"
+      ],
+      "description": "Kiki's Delivery Service (1989, G, 102 min) follows a young witch who leaves home with her chatty black cat, Jiji, to start a delivery service in a seaside town and loses her gift of flight in a moment of self-doubt. Saturday's 11 a.m. screening is English-dubbed; Wednesday 7 p.m. is in Japanese with English subtitles.",
+      "image": "https://carolinatheatre.org/wp-content/uploads/2026/11/Kikis-Delivery-Service-1440x810-1.jpg",
+      "category": "shows",
+      "ages": "",
+      "why": "A warm, G-rated 102-minute Ghibli favorite about a young witch finding her confidence; the dubbed Saturday matinee suits younger kids, though the 102-minute runtime asks a bit more of preschoolers.",
+      "verified_at": "2027-01-02",
+      "source_urls": [
+        "https://carolinatheatre.org/kikis-delivery-service-3/",
+        "https://carolinatheatre.org/series/studio-ghibli-film-series/"
+      ]
+    },
+    {
+      "id": "studio-ghibli-nausicaa-2027-03-20",
+      "title": "Studio Ghibli Film Series: Nausicaä of the Valley of the Wind (dubbed)",
+      "date": "2027-03-20",
+      "start": "11:00 AM",
+      "end": "",
+      "venue": "Carolina Theatre of Durham, Cinema One",
+      "city": "Durham",
+      "cost": "$12; $10 children 12 and under",
+      "cost_condition": "Plus taxes and fees; $40 Studio Ghibli Season Pass sold at the box office",
+      "url": "https://carolinatheatre.org/nausicaa-of-the-valley-of-the-wind-5/",
+      "indoor": true,
+      "tags": [
+        "film",
+        "family",
+        "kids",
+        "anime"
+      ],
+      "description": "Hayao Miyazaki's 1984 debut feature Nausicaä of the Valley of the Wind (PG, 116 min) is set in a future world poisoned by atmospheric toxins and swarming with giant insects, where a young princess tries to understand nature and stop a war. Saturday's 11 a.m. screening is English-dubbed; Wednesday 7 p.m. is in Japanese with English subtitles.",
+      "image": "https://carolinatheatre.org/wp-content/uploads/2026/11/Nausicaa-1440x810-1.jpg",
+      "category": "shows",
+      "ages": "",
+      "why": "A sweeping Miyazaki adventure with a strong young heroine; it is rated PG and runs 116 minutes with war and peril, so it suits kids around 8 and up better than little ones.",
+      "verified_at": "2027-01-02",
+      "source_urls": [
+        "https://carolinatheatre.org/nausicaa-of-the-valley-of-the-wind-5/",
+        "https://carolinatheatre.org/series/studio-ghibli-film-series/"
+      ]
+    },
+    {
+      "id": "dpac-wicked-2027-04-03",
+      "title": "WICKED at DPAC",
+      "date": "2027-04-03",
+      "start": "2:00 PM",
+      "end": "",
+      "venue": "DPAC (Durham Performing Arts Center)",
+      "city": "Durham",
+      "cost": "",
+      "cost_condition": "All guests require a ticket; children under 6 are not admitted; DPAC says the show is not recommended for anyone under 8",
+      "url": "https://www.dpacnc.com/events/detail/wicked-2027",
+      "indoor": true,
+      "tags": [
+        "broadway",
+        "theater",
+        "musical",
+        "family"
+      ],
+      "description": "The Broadway musical WICKED tells how the unlikely friendship between Elphaba and Glinda forms before Dorothy arrives in Oz, with songs including Defying Gravity, Popular and For Good. The tour plays DPAC March 31-April 18, 2027, with 2 p.m. and 7:30 p.m. shows on Saturday, April 3.",
+      "image": "https://www.dpacnc.com/assets/img/Wicked780x4002-54f0c91976.jpg",
+      "category": "shows",
+      "ages": "8+",
+      "why": "A full Broadway production an hour from home with a Saturday 2 p.m. matinee; DPAC says it is not recommended for anyone under 8 and does not admit children under 6, so it is a splurge for older kids.",
+      "verified_at": "2027-01-02",
+      "source_urls": [
+        "https://www.dpacnc.com/events/detail/wicked-2027"
+      ],
+      "showtimes": [
+        {
+          "start": "2:00 PM",
+          "end": "",
+          "url": "https://www.dpacnc.com/events/detail/wicked-2027"
+        },
+        {
+          "start": "7:30 PM",
+          "end": "",
+          "url": "https://www.dpacnc.com/events/detail/wicked-2027"
+        }
+      ]
+    },
+    {
+      "id": "museum-of-life-and-science-kids-night-out-2027-01-08",
+      "title": "Kids Night Out at the Museum of Life and Science",
+      "date": "2027-01-08",
+      "start": "5:30 PM",
+      "end": "8:30 PM",
+      "venue": "Museum of Life and Science",
+      "city": "Durham",
+      "cost": "$40 per child for museum members; $45 per child for general public",
+      "cost_condition": "Ages 5-10; must be potty-trained; registration required",
+      "url": "https://www.lifeandscience.org/explore/kids-night-out/",
+      "indoor": true,
+      "tags": [
+        "museum",
+        "science",
+        "kids",
+        "drop-off"
+      ],
+      "description": "A kids-only evening at the Museum of Life and Science: children eat pizza, play games, explore exhibits and work together on science experiments while parents get the night off. Each Kids Night Out runs 5:30-8:30 p.m. for ages 5-10 (must be potty-trained), with new activities each date; 2027 dates include January 8, February 5, March 12 and April 9.",
+      "image": "https://www.lifeandscience.org/wp-content/uploads/2022/07/22_Kids-Night-Out-900x600-1.jpg",
+      "category": "museums",
+      "ages": "5-10",
+      "why": "A Friday drop-off evening built for ages 5-10, with pizza and hands-on science while parents take the night off; it costs $40-$45 per child and requires registration.",
+      "verified_at": "2027-01-02",
+      "source_urls": [
+        "https://www.lifeandscience.org/explore/kids-night-out/"
+      ]
+    },
+    {
+      "id": "museum-of-life-and-science-kids-night-out-2027-02-05",
+      "title": "Kids Night Out at the Museum of Life and Science",
+      "date": "2027-02-05",
+      "start": "5:30 PM",
+      "end": "8:30 PM",
+      "venue": "Museum of Life and Science",
+      "city": "Durham",
+      "cost": "$40 per child for museum members; $45 per child for general public",
+      "cost_condition": "Ages 5-10; must be potty-trained; registration required",
+      "url": "https://www.lifeandscience.org/explore/kids-night-out/",
+      "indoor": true,
+      "tags": [
+        "museum",
+        "science",
+        "kids",
+        "drop-off"
+      ],
+      "description": "A kids-only evening at the Museum of Life and Science: children eat pizza, play games, explore exhibits and work together on science experiments while parents get the night off. Each Kids Night Out runs 5:30-8:30 p.m. for ages 5-10 (must be potty-trained), with new activities each date; 2027 dates include January 8, February 5, March 12 and April 9.",
+      "image": "https://www.lifeandscience.org/wp-content/uploads/2022/07/22_Kids-Night-Out-900x600-1.jpg",
+      "category": "museums",
+      "ages": "5-10",
+      "why": "A second Friday drop-off night for ages 5-10 with pizza and museum exploration; it costs $40-$45 per child and requires registration, so book ahead.",
+      "verified_at": "2027-01-02",
+      "source_urls": [
+        "https://www.lifeandscience.org/explore/kids-night-out/"
+      ]
+    },
+    {
+      "id": "museum-of-life-and-science-biotech-blast-2027-01-10",
+      "title": "Biotech Blast at the Museum of Life and Science",
+      "date": "2027-01-10",
+      "start": "10:00 AM",
+      "end": "3:00 PM",
+      "venue": "Museum of Life and Science",
+      "city": "Durham",
+      "cost": "Included with museum admission",
+      "cost_condition": "Museum admission $24 general, $19 ages 3-15; adults-only Biotech After Dark session 5:30-7 p.m. requires RSVP",
+      "url": "https://www.lifeandscience.org/explore/biotech-blast/",
+      "indoor": true,
+      "tags": [
+        "museum",
+        "science",
+        "kids",
+        "family"
+      ],
+      "description": "Celebrate biotechnology with the Museum of Life and Science: explore the Rainbow of Biotechnology and how it touches farming, painting, medicine and more, with activities, demonstrations and conversations with scientists and organizations working in the field. Runs Sunday, January 10, 10 a.m.-3 p.m. and is included with admission; an adults-only Biotech After Dark session follows 5:30-7 p.m.",
+      "image": "https://www.lifeandscience.org/wp-content/uploads/2021/12/25_Biotech-Blast_900x600.png",
+      "category": "museums",
+      "ages": "",
+      "why": "A full day of hands-on biotech demos and scientist chats included with regular museum admission; the 10 a.m.-3 p.m. block is a long outing, and the evening session is adults-only.",
+      "verified_at": "2027-01-02",
+      "source_urls": [
+        "https://www.lifeandscience.org/explore/biotech-blast/"
+      ]
+    },
+    {
+      "id": "museum-of-life-and-science-heartthrob-2027-02-14",
+      "title": "Heartthrob: What Makes Us Tick at the Museum of Life and Science",
+      "date": "2027-02-14",
+      "start": "10:00 AM",
+      "end": "2:00 PM",
+      "venue": "Museum of Life and Science",
+      "city": "Durham",
+      "cost": "Included with museum admission",
+      "cost_condition": "Museum admission $24 general, $19 ages 3-15",
+      "url": "https://www.lifeandscience.org/explore/heartthrob/",
+      "indoor": true,
+      "tags": [
+        "museum",
+        "science",
+        "kids",
+        "valentine"
+      ],
+      "description": "A Valentine's Day science day about the heart: hands-on activities on heart anatomy and function in the Main Building, heart-themed crafting, and Valentine's Day animal enrichment with chances to talk with the Animal Care Team and Butterfly House staff. Runs Sunday, February 14, 10 a.m.-2 p.m., included with admission.",
+      "image": "https://www.lifeandscience.org/wp-content/uploads/2022/02/26_HeartThrob_900x600.png",
+      "category": "museums",
+      "ages": "",
+      "why": "A themed science day mixing heart anatomy, crafts and animal enrichment that is included with museum admission; it lands on Valentine's Day, so plan around a holiday meal.",
+      "verified_at": "2027-01-02",
+      "source_urls": [
+        "https://www.lifeandscience.org/explore/heartthrob/"
+      ]
+    },
+    {
+      "id": "nasher-bilingual-story-time-2027-01-07",
+      "title": "Bilingual Story Time | Tiempo de Historias Bilingües",
+      "date": "2027-01-07",
+      "start": "10:30 AM",
+      "end": "11:30 AM",
+      "venue": "Nasher Museum of Art at Duke University",
+      "city": "Durham",
+      "cost": "Free",
+      "cost_condition": "Free for kids ages 1-5 and their adult caregivers",
+      "url": "https://nasher.duke.edu/event/bilingual-story-time-tiempo-de-historias-bilingues-jan-7/",
+      "indoor": true,
+      "tags": [
+        "storytime",
+        "art",
+        "bilingual",
+        "family",
+        "free"
+      ],
+      "description": "Durham County Library and the Nasher Museum host a monthly bilingual story time in the galleries: a story read in Spanish and English, a short discussion about an artwork and a related art-making activity. Free for kids ages 1-5 and their adult caregivers; sessions run on the first Thursday of each month at 10:30 and 11:00 a.m.",
+      "image": "https://nasher.duke.edu/wp-content/uploads/2025/02/nasher-caldwell-education-bilingual-storytime-003-copy-1024x681.jpg",
+      "category": "storytime",
+      "ages": "1-5",
+      "why": "A free bilingual gallery story time with art making for ages 1-5; it is pitched at toddlers and preschoolers, so older siblings will age out of the format quickly.",
+      "verified_at": "2027-01-02",
+      "source_urls": [
+        "https://nasher.duke.edu/event/bilingual-story-time-tiempo-de-historias-bilingues-jan-7/"
+      ]
+    },
+    {
+      "id": "nasher-bilingual-story-time-2027-02-04",
+      "title": "Bilingual Story Time | Tiempo de Historias Bilingües",
+      "date": "2027-02-04",
+      "start": "10:30 AM",
+      "end": "11:30 AM",
+      "venue": "Nasher Museum of Art at Duke University",
+      "city": "Durham",
+      "cost": "Free",
+      "cost_condition": "Free for kids ages 1-5 and their adult caregivers",
+      "url": "https://nasher.duke.edu/event/bilingual-story-time-tiempo-de-historias-bilingues-feb-4/",
+      "indoor": true,
+      "tags": [
+        "storytime",
+        "art",
+        "bilingual",
+        "family",
+        "free"
+      ],
+      "description": "Durham County Library and the Nasher Museum host a monthly bilingual story time in the galleries: a story read in Spanish and English, a short discussion about an artwork and a related art-making activity. Free for kids ages 1-5 and their adult caregivers; sessions run on the first Thursday of each month at 10:30 and 11:00 a.m.",
+      "image": "https://nasher.duke.edu/wp-content/uploads/2025/02/nasher-caldwell-education-bilingual-storytime-003-copy-1024x681.jpg",
+      "category": "storytime",
+      "ages": "1-5",
+      "why": "A free, bilingual story-and-art session in the museum galleries for ages 1-5; it runs twice on the first Thursday, so pick the 10:30 or 11 a.m. sitting.",
+      "verified_at": "2027-01-02",
+      "source_urls": [
+        "https://nasher.duke.edu/event/bilingual-story-time-tiempo-de-historias-bilingues-feb-4/"
+      ]
+    },
+    {
+      "id": "nasher-second-sundays-open-studio-2027-01-10",
+      "title": "Second Sundays: Open Studio at the Nasher Museum",
+      "date": "2027-01-10",
+      "start": "1:00 PM",
+      "end": "3:00 PM",
+      "venue": "Nasher Museum of Art at Duke University",
+      "city": "Durham",
+      "cost": "Free",
+      "cost_condition": "Nasher Museum admission is free for all",
+      "url": "https://nasher.duke.edu/event/open-studio-jan-10/",
+      "indoor": true,
+      "tags": [
+        "art",
+        "family",
+        "free",
+        "craft"
+      ],
+      "description": "An open studio session for families and friends at the Nasher Museum: the Community Classroom is stocked with a variety of art supplies and materials to experiment and play with. Runs Sunday, January 10, 1-3 p.m.",
+      "image": "https://nasher.duke.edu/wp-content/uploads/2025/02/web-nasher-caldwell-family-day-outsider-art-033-1024x681.jpg",
+      "category": "arts",
+      "ages": "",
+      "why": "A drop-in family art-making session with supplies provided and free museum admission; it is open studio rather than instructor-led, so kids who like free creative play get the most out of it.",
+      "verified_at": "2027-01-02",
+      "source_urls": [
+        "https://nasher.duke.edu/event/open-studio-jan-10/"
+      ]
+    },
+    {
+      "id": "ncma-whats-in-the-box-2027-01-06",
+      "title": "What's in the Box? at the North Carolina Museum of Art",
+      "date": "2027-01-06",
+      "start": "10:00 AM",
+      "end": "11:00 AM",
+      "venue": "North Carolina Museum of Art, East Building Studios",
+      "city": "Raleigh",
+      "cost": "$12 general admission; $10 member child",
+      "cost_condition": "Adults and siblings under 3 are free; for ages 3-5 with caregivers",
+      "url": "https://ncartmuseum.org/event/whats-in-the-box-10/",
+      "indoor": true,
+      "tags": [
+        "art",
+        "museum",
+        "preschool",
+        "family"
+      ],
+      "description": "A morning at the Museum for preschoolers: meet a work of art in the galleries, enjoy movement and play, and make art in the studios with stories, gallery play and art-making. Designed for 3- to 5-year-olds and their caregivers; adults and siblings under 3 are free.",
+      "image": "https://ncartmuseum.org/wp-content/uploads/2026/04/Whats-in-the-Box-scaled-1.jpg",
+      "category": "arts",
+      "ages": "3-5",
+      "why": "A guided gallery-and-studio session pitched at preschoolers, with adults and siblings under 3 free; it is a weekday-morning program for the youngest end of the age range.",
+      "verified_at": "2027-01-02",
+      "source_urls": [
+        "https://ncartmuseum.org/event/whats-in-the-box-10/"
+      ]
+    },
+    {
+      "id": "ncma-pop-up-art-quilt-collage-2027-01-24",
+      "title": "Pop-Up Art: Quilt Collage at the North Carolina Museum of Art",
+      "date": "2027-01-24",
+      "start": "12:00 PM",
+      "end": "3:00 PM",
+      "venue": "North Carolina Museum of Art, West Building",
+      "city": "Raleigh",
+      "cost": "Free",
+      "cost_condition": "No registration required",
+      "url": "https://ncartmuseum.org/event/pop-up-art-quilt-collage/",
+      "indoor": true,
+      "tags": [
+        "art",
+        "family",
+        "free",
+        "craft"
+      ],
+      "description": "Drop-in art making for all ages: create a mini paper quilt collage inspired by textile arts on view in the galleries, including Estelle Witherspoon's Housetop Nine-Block Variation. Runs Sunday, January 24, 12-3 p.m. in the West Building, free and no registration required.",
+      "image": "https://ncartmuseum.org/wp-content/uploads/2026/11/12.2022-2-SOULS-GROWN-DEEP-WITHERSPOON-Housetop.jpeg",
+      "category": "arts",
+      "ages": "",
+      "why": "Free drop-in art making for all ages with a 12-3 p.m. window that fits any weekend schedule; the paper-quilt craft is simple enough for younger kids.",
+      "verified_at": "2027-01-02",
+      "source_urls": [
+        "https://ncartmuseum.org/event/pop-up-art-quilt-collage/"
+      ]
+    },
+    {
+      "id": "ncma-book-buddies-2027-01-27",
+      "title": "Book Buddies Art + Book Club at the North Carolina Museum of Art",
+      "date": "2027-01-27",
+      "start": "4:00 PM",
+      "end": "5:00 PM",
+      "venue": "North Carolina Museum of Art, West Building",
+      "city": "Raleigh",
+      "cost": "Free",
+      "cost_condition": "Free with registration; register by January 20; not a drop-off program",
+      "url": "https://ncartmuseum.org/event/book-buddies-art-book-club/",
+      "indoor": true,
+      "tags": [
+        "books",
+        "art",
+        "kids",
+        "free"
+      ],
+      "description": "An after-school young readers book club co-led by Book Harvest and the NCMA: kids discuss a book and make art in the galleries, with all books and supplies provided. Best for kindergarten through third grade; copies of the book are available at the NCMA ticket desk from January 6, and registration closes January 20.",
+      "image": "https://ncartmuseum.org/wp-content/uploads/2026/11/Book-Buddies-Jan-and-Feb-2027-Photo-by-Cali-Stuckey-scaled.jpg",
+      "category": "arts",
+      "ages": "K-3rd grade",
+      "why": "A free after-school book club and gallery art session for K-3rd graders; it is not a drop-off program, and you must register by January 20 to get the book in time.",
+      "verified_at": "2027-01-02",
+      "source_urls": [
+        "https://ncartmuseum.org/event/book-buddies-art-book-club/"
+      ]
+    },
+    {
+      "id": "morehead-sensory-friendly-science-night-2027-01-30",
+      "title": "Sensory-Friendly Science Night at Morehead Planetarium",
+      "date": "2027-01-30",
+      "start": "6:00 PM",
+      "end": "8:00 PM",
+      "venue": "Morehead Planetarium and Science Center",
+      "city": "Chapel Hill",
+      "cost": "",
+      "cost_condition": "",
+      "url": "https://moreheadplanetarium.org/calendar/sensory-friendly-science-night-2/",
+      "indoor": true,
+      "tags": [
+        "science",
+        "planetarium",
+        "sensory-friendly",
+        "family"
+      ],
+      "description": "A Science for All evening at Morehead: interactive activities, fulldome theater shows, exhibits and science performances with changes made to fit various sensory sensitivities. Runs Saturday, January 30, 2027, 6-8 p.m. and is open to all ages.",
+      "image": "",
+      "category": "museums",
+      "ages": "",
+      "why": "A quieter, sensory-adjusted evening of planetarium shows and hands-on science for all ages; the calendar listing does not state a price, so check admission before you go.",
+      "verified_at": "2027-01-02",
+      "source_urls": [
+        "https://moreheadplanetarium.org/calendar/sensory-friendly-science-night-2/"
+      ]
+    },
+    {
+      "id": "jc-raulston-yeti-in-the-garden-2027-01-16",
+      "title": "There's a Yeti in the Garden! at the JC Raulston Arboretum",
+      "date": "2027-01-16",
+      "start": "9:00 AM",
+      "end": "5:00 PM",
+      "venue": "JC Raulston Arboretum at NC State University",
+      "city": "Raleigh",
+      "cost": "Free",
+      "cost_condition": "No registration; free parking at the arboretum and along Beryl Road",
+      "url": "https://jcra.ncsu.edu/events/details.php?ID=4506",
+      "indoor": false,
+      "tags": [
+        "nature",
+        "outdoors",
+        "free",
+        "kids",
+        "scavenger-hunt"
+      ],
+      "description": "A free self-guided winter scavenger hunt across the arboretum: two Yetis hide in the gardens, and finding the one with the treasure chest lets you scan a QR code for a special message and take or trade an item from the chest. The Yetis move to new hiding spots on Tuesdays and stay through February 7; the hunt runs during garden hours, 9 a.m.-5 p.m. weekends and 9 a.m.-4:30 p.m. weekdays, rain, snow or shine.",
+      "image": "",
+      "category": "nature",
+      "ages": "",
+      "why": "A free, outdoors, self-paced hunt for two hidden Yetis that works at any energy level; it is a walk rather than a scheduled program, so pick a dry day and expect muddy paths.",
+      "verified_at": "2027-01-02",
+      "source_urls": [
+        "https://jcra.ncsu.edu/events/details.php?ID=4506"
+      ]
+    },
+    {
+      "id": "durham-bulls-opening-night-2027-03-26",
+      "title": "Durham Bulls Opening Night vs. Nashville Sounds",
+      "date": "2027-03-26",
+      "start": "6:35 PM",
+      "end": "",
+      "venue": "Durham Bulls Athletic Park",
+      "city": "Durham",
+      "cost": "",
+      "cost_condition": "",
+      "url": "https://www.milb.com/durham/schedule/2027-03",
+      "indoor": false,
+      "tags": [
+        "baseball",
+        "sports",
+        "family",
+        "outdoor"
+      ],
+      "description": "The Durham Bulls open the 2027 season at home against the Nashville Sounds on Friday at 6:35 p.m., then play Saturday at 6:35 p.m. and Sunday at 5:05 p.m. before heading to Rochester.",
+      "image": "",
+      "category": "sports",
+      "ages": "",
+      "why": "Opening night of Triple-A baseball is a classic, low-cost family outing; the 6:35 p.m. first pitch makes it a late finish for young kids, and tickets and parking are sold through the team.",
+      "verified_at": "2027-01-02",
+      "source_urls": [
+        "https://www.milb.com/durham/schedule/2027-03"
+      ]
+    },
+    {
+      "id": "durham-bulls-vs-nashville-2027-03-28",
+      "title": "Durham Bulls vs. Nashville Sounds",
+      "date": "2027-03-28",
+      "start": "5:05 PM",
+      "end": "",
+      "venue": "Durham Bulls Athletic Park",
+      "city": "Durham",
+      "cost": "",
+      "cost_condition": "",
+      "url": "https://www.milb.com/durham/schedule/2027-03",
+      "indoor": false,
+      "tags": [
+        "baseball",
+        "sports",
+        "family",
+        "outdoor"
+      ],
+      "description": "Sunday afternoon baseball at Durham Bulls Athletic Park as the Bulls close their opening series against the Nashville Sounds at 5:05 p.m.",
+      "image": "",
+      "category": "sports",
+      "ages": "",
+      "why": "A 5:05 p.m. Sunday start is easier on young kids than a Friday night game, and it is the third game of opening weekend, so tickets are usually easier to find.",
+      "verified_at": "2027-01-02",
+      "source_urls": [
+        "https://www.milb.com/durham/schedule/2027-03"
+      ]
+    },
+    {
+      "id": "wilson-warbirds-opening-day-2027-04-02",
+      "title": "Wilson Warbirds Opening Day vs. Augusta GreenJackets",
+      "date": "2027-04-02",
+      "start": "7:05 PM",
+      "end": "",
+      "venue": "Wilson Ballpark",
+      "city": "Wilson",
+      "cost": "",
+      "cost_condition": "",
+      "url": "https://www.milb.com/wilson/schedule/2027-04",
+      "indoor": false,
+      "tags": [
+        "baseball",
+        "sports",
+        "family",
+        "outdoor"
+      ],
+      "description": "The Wilson Warbirds open their 2027 home schedule on Friday, April 2, against the Augusta GreenJackets at 7:05 p.m., with games Saturday at 7:05 p.m. and Sunday at 2:05 p.m. The team's Opening Day page tells fans to stick around after the game for a postgame promotion.",
+      "image": "",
+      "category": "sports",
+      "ages": "",
+      "why": "Single-A Opening Day in a small ballpark is an easy, low-cost family outing; Wilson is about 45 minutes from Holly Springs, so treat it as a day trip and watch early-April weather.",
+      "verified_at": "2027-01-02",
+      "source_urls": [
+        "https://www.milb.com/wilson/schedule/2027-04"
+      ]
+    },
+    {
+      "id": "nc-courage-home-opener-2027-02-13",
+      "title": "NC Courage Home Opener vs. Denver Summit FC",
+      "date": "2027-02-13",
+      "start": "3:00 PM",
+      "end": "",
+      "venue": "First Horizon Stadium at WakeMed Soccer Park",
+      "city": "Cary",
+      "cost": "",
+      "cost_condition": "",
+      "url": "https://www.nccourage.com/schedule",
+      "indoor": false,
+      "tags": [
+        "soccer",
+        "sports",
+        "family",
+        "outdoor"
+      ],
+      "description": "The North Carolina Courage open the 2027 NWSL season at home against Denver Summit FC on Saturday, February 13, at 3 p.m. at First Horizon Stadium; they also host Boston Legacy FC on March 20 at 7 p.m. and Gotham FC on March 31 at 7 p.m.",
+      "image": "",
+      "category": "sports",
+      "ages": "",
+      "why": "A 3 p.m. Saturday kickoff 12 miles from Holly Springs is one of the most affordable pro sports outings in the Triangle; early-February weather can be cold or wet, so dress in layers.",
+      "verified_at": "2027-01-02",
+      "source_urls": [
+        "https://www.nccourage.com/schedule"
+      ]
+    },
+    {
+      "id": "nc-courage-vs-boston-legacy-2027-03-20",
+      "title": "NC Courage vs. Boston Legacy FC",
+      "date": "2027-03-20",
+      "start": "7:00 PM",
+      "end": "",
+      "venue": "First Horizon Stadium at WakeMed Soccer Park",
+      "city": "Cary",
+      "cost": "",
+      "cost_condition": "",
+      "url": "https://www.nccourage.com/schedule",
+      "indoor": false,
+      "tags": [
+        "soccer",
+        "sports",
+        "family",
+        "outdoor"
+      ],
+      "description": "The Courage host Boston Legacy FC on Saturday, March 20, at 7 p.m. at First Horizon Stadium.",
+      "image": "",
+      "category": "sports",
+      "ages": "",
+      "why": "A Saturday evening NWSL match close to home; a 7 p.m. kickoff plus 90 minutes and halftime makes it a later night for the youngest kids.",
+      "verified_at": "2027-01-02",
+      "source_urls": [
+        "https://www.nccourage.com/schedule"
+      ]
+    },
+    {
+      "id": "governors-cup-unc-vs-nc-state-hockey-2027-01-26",
+      "title": "Governor's Cup: UNC Tar Heels Hockey vs. NC State IcePack",
+      "date": "2027-01-26",
+      "start": "7:00 PM",
+      "end": "",
+      "venue": "Lenovo Center",
+      "city": "Raleigh",
+      "cost": "",
+      "cost_condition": "Tickets via Ticketmaster; doors open 6 p.m.",
+      "url": "https://www.lenovocenter.com/events/detail/governors-cup-3",
+      "indoor": true,
+      "tags": [
+        "hockey",
+        "sports",
+        "college",
+        "indoor"
+      ],
+      "description": "The annual Governor's Cup college hockey rivalry between the UNC Tar Heels and the NC State IcePack comes to Lenovo Center on Tuesday, January 26, at 7 p.m. Doors open at 6 p.m.",
+      "image": "",
+      "category": "sports",
+      "ages": "",
+      "why": "A college hockey rivalry in a big arena, usually cheaper and rowdier than an NHL game; it is a Tuesday night, so it means a late school night.",
+      "verified_at": "2027-01-02",
+      "source_urls": [
+        "https://www.lenovocenter.com/events/detail/governors-cup-3"
+      ]
+    },
+    {
+      "id": "pwhl-takeover-tour-2027-02-06",
+      "title": "PWHL Takeover Tour: San Jose Sea Lions vs. Minnesota Frost",
+      "date": "2027-02-06",
+      "start": "12:30 PM",
+      "end": "",
+      "venue": "Lenovo Center",
+      "city": "Raleigh",
+      "cost": "",
+      "cost_condition": "",
+      "url": "https://www.lenovocenter.com/events/detail/pwhltakeover-2",
+      "indoor": true,
+      "tags": [
+        "hockey",
+        "sports",
+        "women",
+        "family",
+        "indoor"
+      ],
+      "description": "The Professional Women's Hockey League's Takeover Tour stops at Lenovo Center for one of its 24 regular-season tour games, San Jose Sea Lions vs. Minnesota Frost, on Saturday, February 6, at 12:30 p.m. It is the tour's second visit to Raleigh after a March 2025 game.",
+      "image": "",
+      "category": "sports",
+      "ages": "",
+      "why": "A rare chance to see the top women's pro hockey league in Raleigh, with a 12:30 p.m. Saturday start that leaves the evening free; tickets are sold through Ticketmaster.",
+      "verified_at": "2027-01-02",
+      "source_urls": [
+        "https://www.lenovocenter.com/events/detail/pwhltakeover-2"
+      ]
+    },
+    {
+      "id": "carolina-hurricanes-vs-anaheim-ducks-2027-01-23",
+      "title": "Carolina Hurricanes vs. Anaheim Ducks",
+      "date": "2027-01-23",
+      "start": "7:00 PM",
+      "end": "",
+      "venue": "Lenovo Center",
+      "city": "Raleigh",
+      "cost": "",
+      "cost_condition": "",
+      "url": "https://www.lenovocenter.com/events/detail/annaheim-ducks-vs-carolina-hurricanes",
+      "indoor": true,
+      "tags": [
+        "hockey",
+        "sports",
+        "nhl",
+        "indoor"
+      ],
+      "description": "The Carolina Hurricanes host the Anaheim Ducks on Saturday, January 23, at 7 p.m. at Lenovo Center. Doors open at 5:30 p.m.",
+      "image": "",
+      "category": "sports",
+      "ages": "",
+      "why": "A Saturday-night NHL game with a full arena atmosphere; tickets are sold through Ticketmaster and a 7 p.m. puck drop plus traffic makes it a late night for younger kids.",
+      "verified_at": "2027-01-02",
+      "source_urls": [
+        "https://www.lenovocenter.com/events/detail/annaheim-ducks-vs-carolina-hurricanes"
+      ]
+    },
+    {
+      "id": "duke-vs-north-carolina-basketball-2027-02-13",
+      "title": "Duke Men's Basketball vs. North Carolina",
+      "date": "2027-02-13",
+      "start": "5:30 PM",
+      "end": "",
+      "venue": "Cameron Indoor Stadium",
+      "city": "Durham",
+      "cost": "",
+      "cost_condition": "",
+      "url": "https://goduke.com/game-center/25815",
+      "indoor": true,
+      "tags": [
+        "basketball",
+        "sports",
+        "college",
+        "indoor"
+      ],
+      "description": "Duke hosts North Carolina in ACC men's basketball on Saturday, February 13, at 5:30 p.m. at Cameron Indoor Stadium; the game is scheduled to air on ABC.",
+      "image": "",
+      "category": "sports",
+      "ages": "",
+      "why": "One of college basketball's biggest rivalries in the sport's most famous gym; tickets are extremely hard to get and expensive, so treat it as a bucket-list splurge rather than a casual family outing.",
+      "verified_at": "2027-01-02",
+      "source_urls": [
+        "https://goduke.com/game-center/25815"
+      ]
+    },
+    {
+      "id": "nc-state-womens-basketball-vs-duke-2027-01-03",
+      "title": "NC State Women's Basketball vs. Duke",
+      "date": "2027-01-03",
+      "start": "3:00 PM",
+      "end": "",
+      "venue": "James T. Valvano Arena at William Neal Reynolds Coliseum",
+      "city": "Raleigh",
+      "cost": "$41+",
+      "cost_condition": "Starting price shown on the NC State game center; varies by seat",
+      "url": "https://gopack.com/game-center/24801",
+      "indoor": true,
+      "tags": [
+        "basketball",
+        "sports",
+        "college",
+        "indoor"
+      ],
+      "description": "NC State's women's basketball team hosts Duke in ACC play on Sunday, January 3, at 3 p.m. at Reynolds Coliseum on NC State's campus.",
+      "image": "",
+      "category": "sports",
+      "ages": "",
+      "why": "ACC women's basketball at a smaller on-campus arena with Sunday-afternoon timing; the game center lists tickets from $41, usually an easier get than men's games.",
+      "verified_at": "2027-01-02",
+      "source_urls": [
+        "https://gopack.com/game-center/24801"
+      ]
+    },
+    {
+      "id": "nc-state-gymnastics-vs-unc-2027-02-05",
+      "title": "NC State Gymnastics vs. UNC",
+      "date": "2027-02-05",
+      "start": "6:00 PM",
+      "end": "",
+      "venue": "James T. Valvano Arena at William Neal Reynolds Coliseum",
+      "city": "Raleigh",
+      "cost": "",
+      "cost_condition": "",
+      "url": "https://gopack.com/sports/womens-gymnastics/schedule",
+      "indoor": true,
+      "tags": [
+        "gymnastics",
+        "sports",
+        "college",
+        "indoor"
+      ],
+      "description": "NC State's gymnastics team hosts UNC in an ACC meet on Friday, February 5, at 6 p.m. at Reynolds Coliseum; other home meets include Cal on January 23 at 5 p.m. and Pitt on February 21 at 4 p.m.",
+      "image": "",
+      "category": "sports",
+      "ages": "",
+      "why": "College gymnastics is fast-moving, loud and usually cheap, and a good first arena sport for kids; the Friday 6 p.m. start is a manageable weeknight outing.",
+      "verified_at": "2027-01-02",
+      "source_urls": [
+        "https://gopack.com/sports/womens-gymnastics/schedule"
+      ]
+    },
+    {
+      "id": "repticon-raleigh-2027-02-27",
+      "title": "Repticon Raleigh",
+      "date": "2027-02-27",
+      "start": "9:00 AM",
+      "end": "4:00 PM",
+      "venue": "NC State Fairgrounds Exposition Center",
+      "city": "Raleigh",
+      "cost": "$20 adult super ticket; $7 ages 5-12; ages 4 and under free",
+      "cost_condition": "Super ticket good both days; Saturday all day $15 adult, Saturday after 1 p.m. $12, Sunday $15; tickets sold online only",
+      "url": "https://repticon.com/north-carolina/raleigh",
+      "indoor": true,
+      "tags": [
+        "animals",
+        "expo",
+        "family",
+        "indoor"
+      ],
+      "description": "A reptile and exotic animal expo with independent exhibitors showing live animals plus cages, supplies and feeders; ask exhibitors before touching any animal, and guests may bring up to two of their own animals. Runs Saturday 9 a.m.-4 p.m. and Sunday 10 a.m.-4 p.m. at the Exposition Center at the NC State Fairgrounds, 4285 Trinity Road; the show returns April 3-4.",
+      "image": "",
+      "category": "festivals",
+      "ages": "",
+      "why": "Kids can see exotic reptiles up close and sometimes hold non-venomous animals; tickets are sold online only and the aisles get crowded, so keep close watch on little ones.",
+      "verified_at": "2027-01-02",
+      "source_urls": [
+        "https://repticon.com/north-carolina/raleigh"
+      ]
+    },
+    {
+      "id": "kids-exchange-consignment-sale-2027-02-13",
+      "title": "Kids Exchange Consignment Sale",
+      "date": "2027-02-13",
+      "start": "9:00 AM",
+      "end": "4:00 PM",
+      "venue": "Jim Graham Building, NC State Fairgrounds",
+      "city": "Raleigh",
+      "cost": "Free",
+      "cost_condition": "Free admission Friday and Saturday; Sunday is Half Price Day; KX Eve Sale Thursday 5-8 p.m. is $30",
+      "url": "https://kxconsignment.com/schedule-location/",
+      "indoor": true,
+      "tags": [
+        "shopping",
+        "consignment",
+        "family",
+        "indoor"
+      ],
+      "description": "A giant kids' consignment sale filling the Jim Graham Building at the NC State Fairgrounds with gently used children's clothes, toys, cribs and gear. Public sale hours are Friday 9 a.m.-6 p.m., Saturday 9 a.m.-4 p.m. and Sunday 9 a.m.-5 p.m. (Half Price Day); admission is free on all three public days.",
+      "image": "",
+      "category": "community",
+      "ages": "",
+      "why": "A one-stop kids' consignment sale with free admission Friday through Sunday; it is shopping rather than an activity, so bring a list and set a budget.",
+      "verified_at": "2027-01-02",
+      "source_urls": [
+        "https://kxconsignment.com/schedule-location/"
+      ]
+    },
+    {
+      "id": "dixie-deer-classic-2027-03-06",
+      "title": "Dixie Deer Classic",
+      "date": "2027-03-06",
+      "start": "9:00 AM",
+      "end": "7:00 PM",
+      "venue": "NC State Fairgrounds",
+      "city": "Raleigh",
+      "cost": "$15; 12 and under free",
+      "cost_condition": "$15 covers all three days; Friday only $10 for military, first responders, youth 12-18 and 65+",
+      "url": "https://www.dixiedeerclassic.org/",
+      "indoor": true,
+      "tags": [
+        "outdoors",
+        "expo",
+        "family",
+        "kids"
+      ],
+      "description": "A three-day outdoors expo with trophy whitetail displays, a call-makers competition, the Carolina DockDogs dog competition, a venison chili cookoff and a free kids' scavenger hunt with youth activities. Hours are Friday 11 a.m.-8 p.m., Saturday 9 a.m.-7 p.m. and Sunday 9 a.m.-4 p.m. across the Agri-Supply Exposition Building, Dorton Arena, Jim Graham Building and outdoor space at the NC State Fairgrounds.",
+      "image": "",
+      "category": "festivals",
+      "ages": "",
+      "why": "The free kids' scavenger hunt and youth activities plus the DockDogs competition make this a genuinely kid-friendly outdoors show; it is hunting-focused and the $15 ticket covers all three days, so you can come back for more.",
+      "verified_at": "2027-01-02",
+      "source_urls": [
+        "https://www.dixiedeerclassic.org/"
+      ]
+    },
+    {
+      "id": "greater-raleigh-boat-show-2027-01-23",
+      "title": "Greater Raleigh Boat Show",
+      "date": "2027-01-23",
+      "start": "9:00 AM",
+      "end": "6:00 PM",
+      "venue": "Jim Graham Building, NC State Fairgrounds",
+      "city": "Raleigh",
+      "cost": "$12 adults; $10 seniors 65+ and military; 12 and under free",
+      "cost_condition": "Ticket good all three days; parking at the fairgrounds is free",
+      "url": "https://raleighboatshow.com",
+      "indoor": true,
+      "tags": [
+        "boats",
+        "expo",
+        "family",
+        "indoor"
+      ],
+      "description": "Eighteen regional dealers show more than 200 boats inside the Jim Graham Building, and families are invited to climb aboard and compare pontoons, ski boats and fishing boats. Show hours are Friday 10 a.m.-7 p.m., Saturday 9 a.m.-6 p.m. and Sunday 10 a.m.-5 p.m.; kids 12 and under are free with an adult, parking is free, and tickets are good all three days.",
+      "image": "",
+      "category": "festivals",
+      "ages": "",
+      "why": "Kids can climb aboard boats and admission is free for ages 12 and under; it is a shopping-oriented show, so it is best for families who already like boats or want a cheap indoor outing.",
+      "verified_at": "2027-01-02",
+      "source_urls": [
+        "https://raleighboatshow.com"
+      ]
+    },
+    {
+      "id": "nc-collectors-roadshow-2027-01-03",
+      "title": "NC Collector's Roadshow: Sports Cards, Pokémon, Vintage Toys and More",
+      "date": "2027-01-03",
+      "start": "10:00 AM",
+      "end": "3:00 PM",
+      "venue": "Agri-Supply Exposition Center, NC State Fairgrounds",
+      "city": "Raleigh",
+      "cost": "$5 general admission; $7 weekend pass; 10 and under free",
+      "cost_condition": "Cash and credit accepted; advance tickets sold on the organizer's website",
+      "url": "https://www.ncagr.gov/divisions/ncstatefair/events",
+      "indoor": true,
+      "tags": [
+        "collectibles",
+        "expo",
+        "family",
+        "indoor"
+      ],
+      "description": "A collectibles show with more than 400 tables of sports cards, Pokémon, vintage toys, diecast cars and trading card games from dealers across the Southeast, plus refreshments on site. Saturday runs 9 a.m.-4 p.m. and Sunday 10 a.m.-3 p.m. at the Agri-Supply Exposition Center.",
+      "image": "",
+      "category": "festivals",
+      "ages": "",
+      "why": "A treasure hunt for kids who collect Pokémon cards or toy cars, with free admission for ages 10 and under; it is a shopping show, so bring a budget and set expectations.",
+      "verified_at": "2027-01-02",
+      "source_urls": [
+        "https://www.ncagr.gov/divisions/ncstatefair/events"
+      ]
+    },
+    {
+      "id": "capital-quilters-guild-quilt-show-2027-03-20",
+      "title": "Capital Quilters Guild Quilt Show 2027",
+      "date": "2027-03-20",
+      "start": "9:00 AM",
+      "end": "5:00 PM",
+      "venue": "Kerr Scott Building, NC State Fairgrounds",
+      "city": "Raleigh",
+      "cost": "$10; 10 and under free",
+      "cost_condition": "Cash and credit accepted",
+      "url": "https://www.ncagr.gov/divisions/ncstatefair/events",
+      "indoor": true,
+      "tags": [
+        "quilts",
+        "crafts",
+        "family",
+        "indoor"
+      ],
+      "description": "A judged show featuring more than 150 quilts made by Capital Quilters Guild members, plus a vendor mall and a boutique. Runs Saturday and Sunday, March 20-21, 9 a.m.-5 p.m. in the Kerr Scott Building; admission is $10 and ages 10 and under are free.",
+      "image": "",
+      "category": "arts",
+      "ages": "",
+      "why": "More than 150 quilts make a gentle, colorful outing and kids 10 and under get in free; it is a static show, so pair it with something active for restless kids.",
+      "verified_at": "2027-01-02",
+      "source_urls": [
+        "https://www.ncagr.gov/divisions/ncstatefair/events"
+      ]
+    },
+    {
+      "id": "nc-state-vet-school-open-house-2027-03-06",
+      "title": "NC State College of Veterinary Medicine Annual Open House",
+      "date": "2027-03-06",
+      "start": "9:00 AM",
+      "end": "3:00 PM",
+      "venue": "NC State College of Veterinary Medicine",
+      "city": "Raleigh",
+      "cost": "Free",
+      "cost_condition": "No tickets or registration; free parking and shuttles; rain or shine; leave personal pets at home",
+      "url": "https://cvm.ncsu.edu/outreach/open-house/",
+      "indoor": true,
+      "tags": [
+        "animals",
+        "science",
+        "free",
+        "university",
+        "kids"
+      ],
+      "description": "The vet school and veterinary hospital open their doors for a free, rain-or-shine open house: bring a stuffed animal to the Teddy Bear Clinic to be stitched up, milk a cow at the dairy, watch equine and dog demonstrations, and follow a self-guided tour with more than 20 stops and hands-on activities simulating veterinary medicine. Runs Saturday, March 6, 9 a.m.-3 p.m.",
+      "image": "https://cvm.ncsu.edu/wp-content/uploads/sites/444/2025/02/24025-open-house-2024-16x9-051-1.jpg",
+      "category": "community",
+      "ages": "",
+      "why": "A free, hands-on veterinary open house with a Teddy Bear Clinic, cow milking and dog demos that kids will remember; it is a one-day, very popular event, so arrive early for parking and bring a stuffed animal.",
+      "verified_at": "2027-01-02",
+      "source_urls": [
+        "https://cvm.ncsu.edu/outreach/open-house/"
+      ]
+    }
+  ]
+}

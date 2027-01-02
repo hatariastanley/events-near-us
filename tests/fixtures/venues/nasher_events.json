@@ -1,0 +1,498 @@
+[
+ {
+  "title": "Bilingual Story Time | Tiempo de Historias Biling\u00fces",
+  "url": "https://nasher.duke.edu/event/bilingual-story-time-tiempo-de-historias-bilingues-jan-7/",
+  "start_date": "2027-01-07 10:30:00",
+  "end_date": "2027-01-07 11:30:00",
+  "cost": "",
+  "description": "",
+  "excerpt": "<p>Bilingual Story Time, For Families, Bilingual Story Time, EduEvents, For Families</p>",
+  "image": false,
+  "venue": {
+   "id": 542,
+   "author": "43",
+   "status": "publish",
+   "date": "2017-11-07 14:49:04",
+   "date_utc": "2017-11-07 19:49:04",
+   "modified": "2017-11-07 14:49:04",
+   "modified_utc": "2017-11-07 19:49:04",
+   "url": "https://nasher.duke.edu/venue/the-nasher-museum-of-art-at-duke-university/",
+   "venue": "The Nasher Museum of Art at Duke University",
+   "slug": "the-nasher-museum-of-art-at-duke-university",
+   "address": "2001 Campus Drive",
+   "city": "Durham",
+   "country": "United States",
+   "state": "NC",
+   "zip": "27705",
+   "stateprovince": "NC",
+   "geo_lat": 35.9990359,
+   "geo_lng": -78.9290359,
+   "show_map": true,
+   "show_map_link": true,
+   "global_id": "nasher.duke.edu?id=542",
+   "global_id_lineage": [
+    "nasher.duke.edu?id=542"
+   ]
+  },
+  "categories": [
+   {
+    "name": "Bilingual Story Time",
+    "slug": "bilingual-story-time",
+    "term_group": 0,
+    "term_taxonomy_id": 50,
+    "taxonomy": "tribe_events_cat",
+    "description": "",
+    "parent": 0,
+    "count": 26,
+    "filter": "raw",
+    "id": 50,
+    "urls": {
+     "self": "https://nasher.duke.edu/wp-json/tribe/events/v1/categories/50",
+     "collection": "https://nasher.duke.edu/wp-json/tribe/events/v1/categories"
+    }
+   },
+   {
+    "name": "For Families",
+    "slug": "for-families",
+    "term_group": 0,
+    "term_taxonomy_id": 6,
+    "taxonomy": "tribe_events_cat",
+    "description": "",
+    "parent": 0,
+    "count": 64,
+    "filter": "raw",
+    "id": 6,
+    "urls": {
+     "self": "https://nasher.duke.edu/wp-json/tribe/events/v1/categories/6",
+     "collection": "https://nasher.duke.edu/wp-json/tribe/events/v1/categories"
+    }
+   }
+  ],
+  "tags": [
+   {
+    "name": "Bilingual Story Time",
+    "slug": "bilingual-story-time",
+    "term_group": 0,
+    "term_taxonomy_id": 51,
+    "taxonomy": "post_tag",
+    "description": "",
+    "parent": 0,
+    "count": 22,
+    "filter": "raw",
+    "id": 51,
+    "urls": {
+     "self": "https://nasher.duke.edu/wp-json/tribe/events/v1/tags/51",
+     "collection": "https://nasher.duke.edu/wp-json/tribe/events/v1/tags"
+    }
+   },
+   {
+    "name": "EduEvents",
+    "slug": "eduevents",
+    "term_group": 0,
+    "term_taxonomy_id": 1605,
+    "taxonomy": "post_tag",
+    "description": "",
+    "parent": 0,
+    "count": 129,
+    "filter": "raw",
+    "id": 1605,
+    "urls": {
+     "self": "https://nasher.duke.edu/wp-json/tribe/events/v1/tags/1605",
+     "collection": "https://nasher.duke.edu/wp-json/tribe/events/v1/tags"
+    }
+   },
+   {
+    "name": "For Families",
+    "slug": "for-families",
+    "term_group": 0,
+    "term_taxonomy_id": 489,
+    "taxonomy": "post_tag",
+    "description": "",
+    "parent": 0,
+    "count": 23,
+    "filter": "raw",
+    "id": 489,
+    "urls": {
+     "self": "https://nasher.duke.edu/wp-json/tribe/events/v1/tags/489",
+     "collection": "https://nasher.duke.edu/wp-json/tribe/events/v1/tags"
+    }
+   }
+  ]
+ },
+ {
+  "title": "Gallery Guide Tour: In Your Dreams",
+  "url": "https://nasher.duke.edu/event/gallery-guide-tour-in-your-dreams/",
+  "start_date": "2027-01-07 18:00:00",
+  "end_date": "2027-01-07 19:00:00",
+  "cost": "",
+  "description": "",
+  "excerpt": "<p>Thursdays at the Nasher, Tours, gallery guide, Gallery Guide Tour, Thursdays at the Nasher, tour</p>",
+  "image": false,
+  "venue": {
+   "id": 542,
+   "author": "43",
+   "status": "publish",
+   "date": "2017-11-07 14:49:04",
+   "date_utc": "2017-11-07 19:49:04",
+   "modified": "2017-11-07 14:49:04",
+   "modified_utc": "2017-11-07 19:49:04",
+   "url": "https://nasher.duke.edu/venue/the-nasher-museum-of-art-at-duke-university/",
+   "venue": "The Nasher Museum of Art at Duke University",
+   "slug": "the-nasher-museum-of-art-at-duke-university",
+   "address": "2001 Campus Drive",
+   "city": "Durham",
+   "country": "United States",
+   "state": "NC",
+   "zip": "27705",
+   "stateprovince": "NC",
+   "geo_lat": 35.9990359,
+   "geo_lng": -78.9290359,
+   "show_map": true,
+   "show_map_link": true,
+   "global_id": "nasher.duke.edu?id=542",
+   "global_id_lineage": [
+    "nasher.duke.edu?id=542"
+   ]
+  },
+  "categories": [
+   {
+    "name": "Thursdays at the Nasher",
+    "slug": "thursdays-at-the-nasher",
+    "term_group": 0,
+    "term_taxonomy_id": 1250,
+    "taxonomy": "tribe_events_cat",
+    "description": "",
+    "parent": 0,
+    "count": 125,
+    "filter": "raw",
+    "id": 1250,
+    "urls": {
+     "self": "https://nasher.duke.edu/wp-json/tribe/events/v1/categories/1250",
+     "collection": "https://nasher.duke.edu/wp-json/tribe/events/v1/categories"
+    }
+   },
+   {
+    "name": "Tours",
+    "slug": "tours",
+    "term_group": 0,
+    "term_taxonomy_id": 49,
+    "taxonomy": "tribe_events_cat",
+    "description": "",
+    "parent": 0,
+    "count": 35,
+    "filter": "raw",
+    "id": 49,
+    "urls": {
+     "self": "https://nasher.duke.edu/wp-json/tribe/events/v1/categories/49",
+     "collection": "https://nasher.duke.edu/wp-json/tribe/events/v1/categories"
+    }
+   }
+  ],
+  "tags": [
+   {
+    "name": "gallery guide",
+    "slug": "gallery-guide",
+    "term_group": 0,
+    "term_taxonomy_id": 47,
+    "taxonomy": "post_tag",
+    "description": "",
+    "parent": 0,
+    "count": 8,
+    "filter": "raw",
+    "id": 47,
+    "urls": {
+     "self": "https://nasher.duke.edu/wp-json/tribe/events/v1/tags/47",
+     "collection": "https://nasher.duke.edu/wp-json/tribe/events/v1/tags"
+    }
+   },
+   {
+    "name": "Gallery Guide Tour",
+    "slug": "gallery-guide-tour",
+    "term_group": 0,
+    "term_taxonomy_id": 1668,
+    "taxonomy": "post_tag",
+    "description": "",
+    "parent": 0,
+    "count": 13,
+    "filter": "raw",
+    "id": 1668,
+    "urls": {
+     "self": "https://nasher.duke.edu/wp-json/tribe/events/v1/tags/1668",
+     "collection": "https://nasher.duke.edu/wp-json/tribe/events/v1/tags"
+    }
+   },
+   {
+    "name": "Thursdays at the Nasher",
+    "slug": "thursdays-at-the-nasher",
+    "term_group": 0,
+    "term_taxonomy_id": 1461,
+    "taxonomy": "post_tag",
+    "description": "",
+    "parent": 0,
+    "count": 35,
+    "filter": "raw",
+    "id": 1461,
+    "urls": {
+     "self": "https://nasher.duke.edu/wp-json/tribe/events/v1/tags/1461",
+     "collection": "https://nasher.duke.edu/wp-json/tribe/events/v1/tags"
+    }
+   },
+   {
+    "name": "tour",
+    "slug": "tour",
+    "term_group": 0,
+    "term_taxonomy_id": 388,
+    "taxonomy": "post_tag",
+    "description": "",
+    "parent": 0,
+    "count": 65,
+    "filter": "raw",
+    "id": 388,
+    "urls": {
+     "self": "https://nasher.duke.edu/wp-json/tribe/events/v1/tags/388",
+     "collection": "https://nasher.duke.edu/wp-json/tribe/events/v1/tags"
+    }
+   }
+  ]
+ },
+ {
+  "title": "Second Sundays: Open Studio",
+  "url": "https://nasher.duke.edu/event/open-studio-jan-10/",
+  "start_date": "2027-01-10 13:00:00",
+  "end_date": "2027-01-10 15:00:00",
+  "cost": "",
+  "description": "",
+  "excerpt": "<p>For Families, Second Sunday, EduEvents, Family Day</p>",
+  "image": false,
+  "venue": {
+   "id": 542,
+   "author": "43",
+   "status": "publish",
+   "date": "2017-11-07 14:49:04",
+   "date_utc": "2017-11-07 19:49:04",
+   "modified": "2017-11-07 14:49:04",
+   "modified_utc": "2017-11-07 19:49:04",
+   "url": "https://nasher.duke.edu/venue/the-nasher-museum-of-art-at-duke-university/",
+   "venue": "The Nasher Museum of Art at Duke University",
+   "slug": "the-nasher-museum-of-art-at-duke-university",
+   "address": "2001 Campus Drive",
+   "city": "Durham",
+   "country": "United States",
+   "state": "NC",
+   "zip": "27705",
+   "stateprovince": "NC",
+   "geo_lat": 35.9990359,
+   "geo_lng": -78.9290359,
+   "show_map": true,
+   "show_map_link": true,
+   "global_id": "nasher.duke.edu?id=542",
+   "global_id_lineage": [
+    "nasher.duke.edu?id=542"
+   ]
+  },
+  "categories": [
+   {
+    "name": "For Families",
+    "slug": "for-families",
+    "term_group": 0,
+    "term_taxonomy_id": 6,
+    "taxonomy": "tribe_events_cat",
+    "description": "",
+    "parent": 0,
+    "count": 64,
+    "filter": "raw",
+    "id": 6,
+    "urls": {
+     "self": "https://nasher.duke.edu/wp-json/tribe/events/v1/categories/6",
+     "collection": "https://nasher.duke.edu/wp-json/tribe/events/v1/categories"
+    }
+   },
+   {
+    "name": "Second Sunday",
+    "slug": "second-sunday",
+    "term_group": 0,
+    "term_taxonomy_id": 1683,
+    "taxonomy": "tribe_events_cat",
+    "description": "",
+    "parent": 0,
+    "count": 20,
+    "filter": "raw",
+    "id": 1683,
+    "urls": {
+     "self": "https://nasher.duke.edu/wp-json/tribe/events/v1/categories/1683",
+     "collection": "https://nasher.duke.edu/wp-json/tribe/events/v1/categories"
+    }
+   }
+  ],
+  "tags": [
+   {
+    "name": "EduEvents",
+    "slug": "eduevents",
+    "term_group": 0,
+    "term_taxonomy_id": 1605,
+    "taxonomy": "post_tag",
+    "description": "",
+    "parent": 0,
+    "count": 129,
+    "filter": "raw",
+    "id": 1605,
+    "urls": {
+     "self": "https://nasher.duke.edu/wp-json/tribe/events/v1/tags/1605",
+     "collection": "https://nasher.duke.edu/wp-json/tribe/events/v1/tags"
+    }
+   },
+   {
+    "name": "Family Day",
+    "slug": "family-day",
+    "term_group": 0,
+    "term_taxonomy_id": 88,
+    "taxonomy": "post_tag",
+    "description": "",
+    "parent": 0,
+    "count": 41,
+    "filter": "raw",
+    "id": 88,
+    "urls": {
+     "self": "https://nasher.duke.edu/wp-json/tribe/events/v1/tags/88",
+     "collection": "https://nasher.duke.edu/wp-json/tribe/events/v1/tags"
+    }
+   }
+  ]
+ },
+ {
+  "title": "Gallery Guide Tour: Drawing in the Galleries",
+  "url": "https://nasher.duke.edu/event/gallery-guide-tour-drawing-in-the-galleries/",
+  "start_date": "2027-01-14 18:00:00",
+  "end_date": "2027-01-14 19:00:00",
+  "cost": "",
+  "description": "",
+  "excerpt": "<p>Thursdays at the Nasher, Tours, gallery guide, Gallery Guide Tour, Thursdays at the Nasher, tour</p>",
+  "image": false,
+  "venue": {
+   "id": 542,
+   "author": "43",
+   "status": "publish",
+   "date": "2017-11-07 14:49:04",
+   "date_utc": "2017-11-07 19:49:04",
+   "modified": "2017-11-07 14:49:04",
+   "modified_utc": "2017-11-07 19:49:04",
+   "url": "https://nasher.duke.edu/venue/the-nasher-museum-of-art-at-duke-university/",
+   "venue": "The Nasher Museum of Art at Duke University",
+   "slug": "the-nasher-museum-of-art-at-duke-university",
+   "address": "2001 Campus Drive",
+   "city": "Durham",
+   "country": "United States",
+   "state": "NC",
+   "zip": "27705",
+   "stateprovince": "NC",
+   "geo_lat": 35.9990359,
+   "geo_lng": -78.9290359,
+   "show_map": true,
+   "show_map_link": true,
+   "global_id": "nasher.duke.edu?id=542",
+   "global_id_lineage": [
+    "nasher.duke.edu?id=542"
+   ]
+  },
+  "categories": [
+   {
+    "name": "Thursdays at the Nasher",
+    "slug": "thursdays-at-the-nasher",
+    "term_group": 0,
+    "term_taxonomy_id": 1250,
+    "taxonomy": "tribe_events_cat",
+    "description": "",
+    "parent": 0,
+    "count": 125,
+    "filter": "raw",
+    "id": 1250,
+    "urls": {
+     "self": "https://nasher.duke.edu/wp-json/tribe/events/v1/categories/1250",
+     "collection": "https://nasher.duke.edu/wp-json/tribe/events/v1/categories"
+    }
+   },
+   {
+    "name": "Tours",
+    "slug": "tours",
+    "term_group": 0,
+    "term_taxonomy_id": 49,
+    "taxonomy": "tribe_events_cat",
+    "description": "",
+    "parent": 0,
+    "count": 35,
+    "filter": "raw",
+    "id": 49,
+    "urls": {
+     "self": "https://nasher.duke.edu/wp-json/tribe/events/v1/categories/49",
+     "collection": "https://nasher.duke.edu/wp-json/tribe/events/v1/categories"
+    }
+   }
+  ],
+  "tags": [
+   {
+    "name": "gallery guide",
+    "slug": "gallery-guide",
+    "term_group": 0,
+    "term_taxonomy_id": 47,
+    "taxonomy": "post_tag",
+    "description": "",
+    "parent": 0,
+    "count": 8,
+    "filter": "raw",
+    "id": 47,
+    "urls": {
+     "self": "https://nasher.duke.edu/wp-json/tribe/events/v1/tags/47",
+     "collection": "https://nasher.duke.edu/wp-json/tribe/events/v1/tags"
+    }
+   },
+   {
+    "name": "Gallery Guide Tour",
+    "slug": "gallery-guide-tour",
+    "term_group": 0,
+    "term_taxonomy_id": 1668,
+    "taxonomy": "post_tag",
+    "description": "",
+    "parent": 0,
+    "count": 13,
+    "filter": "raw",
+    "id": 1668,
+    "urls": {
+     "self": "https://nasher.duke.edu/wp-json/tribe/events/v1/tags/1668",
+     "collection": "https://nasher.duke.edu/wp-json/tribe/events/v1/tags"
+    }
+   },
+   {
+    "name": "Thursdays at the Nasher",
+    "slug": "thursdays-at-the-nasher",
+    "term_group": 0,
+    "term_taxonomy_id": 1461,
+    "taxonomy": "post_tag",
+    "description": "",
+    "parent": 0,
+    "count": 35,
+    "filter": "raw",
+    "id": 1461,
+    "urls": {
+     "self": "https://nasher.duke.edu/wp-json/tribe/events/v1/tags/1461",
+     "collection": "https://nasher.duke.edu/wp-json/tribe/events/v1/tags"
+    }
+   },
+   {
+    "name": "tour",
+    "slug": "tour",
+    "term_group": 0,
+    "term_taxonomy_id": 388,
+    "taxonomy": "post_tag",
+    "description": "",
+    "parent": 0,
+    "count": 65,
+    "filter": "raw",
+    "id": 388,
+    "urls": {
+     "self": "https://nasher.duke.edu/wp-json/tribe/events/v1/tags/388",
+     "collection": "https://nasher.duke.edu/wp-json/tribe/events/v1/tags"
+    }
+   }
+  ]
+ }
+]

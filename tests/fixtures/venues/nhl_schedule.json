@@ -1,0 +1,284 @@
+{
+ "games": [
+  {
+   "id": 2026020659,
+   "season": 20262027,
+   "gameType": 2,
+   "gameDate": "2027-01-02",
+   "venue": {
+    "default": "Lenovo Center"
+   },
+   "neutralSite": false,
+   "startTimeUTC": "2027-01-03T00:00:00Z",
+   "easternUTCOffset": "-05:00",
+   "venueUTCOffset": "-05:00",
+   "venueTimezone": "US/Eastern",
+   "gameState": "FUT",
+   "gameScheduleState": "OK",
+   "tvBroadcasts": [
+    {
+     "id": 754,
+     "market": "H",
+     "countryCode": "US",
+     "network": "HHN",
+     "sequenceNumber": 207
+    },
+    {
+     "id": 784,
+     "market": "H",
+     "countryCode": "US",
+     "network": "WRAL",
+     "sequenceNumber": 212
+    },
+    {
+     "id": 646,
+     "market": "H",
+     "countryCode": "US",
+     "network": "CARNHL",
+     "sequenceNumber": 434
+    },
+    {
+     "id": 521,
+     "market": "A",
+     "countryCode": "US",
+     "network": "SCRIPPS",
+     "sequenceNumber": 657
+    }
+   ],
+   "awayTeam": {
+    "id": 18,
+    "commonName": {
+     "default": "Predators"
+    },
+    "placeName": {
+     "default": "Nashville"
+    },
+    "placeNameWithPreposition": {
+     "default": "Nashville",
+     "fr": "de Nashville"
+    },
+    "abbrev": "NSH",
+    "logo": "https://assets.nhle.com/logos/nhl/svg/NSH_light.svg",
+    "darkLogo": "https://assets.nhle.com/logos/nhl/svg/NSH_dark.svg",
+    "awaySplitSquad": false,
+    "radioLink": "https://d2igy0yla8zi0u.cloudfront.net/NSH/20262027/NSH-radio.m3u8"
+   },
+   "homeTeam": {
+    "id": 12,
+    "commonName": {
+     "default": "Hurricanes"
+    },
+    "placeName": {
+     "default": "Carolina",
+     "fr": "Caroline"
+    },
+    "placeNameWithPreposition": {
+     "default": "Carolina",
+     "fr": "de la Caroline"
+    },
+    "abbrev": "CAR",
+    "logo": "https://assets.nhle.com/logos/nhl/svg/CAR_light.svg",
+    "darkLogo": "https://assets.nhle.com/logos/nhl/svg/CAR_dark.svg",
+    "homeSplitSquad": false,
+    "radioLink": "https://d2igy0yla8zi0u.cloudfront.net/CAR/20262027/CAR-radio.m3u8",
+    "hotelLink": "https://cmchotels.com/hurricanes/",
+    "hotelDesc": "CMC Hotels"
+   },
+   "periodDescriptor": {
+    "number": 1,
+    "periodType": "REG",
+    "maxRegulationPeriods": 3
+   },
+   "ticketsLink": "https://www.ticketmaster.com/event/2D0064F4BCE0CFCC?brand=carolinahurricanes&artistid=805908&wt.mc_id=NHL_TEAM_CAR_SCHEDULE_GM19&utm_source=NHL.com&utm_medium=client&utm_campaign=NHL_TEAM_CAR&utm_content=SCHEDULE_GM19",
+   "ticketsLinkFr": "https://www.ticketmaster.com/event/2D0064F4BCE0CFCC?brand=carolinahurricanes&artistid=805908&wt.mc_id=NHL_TEAM_CAR_SCHEDULE_GM19&utm_source=NHL.com&utm_medium=client&utm_campaign=NHL_TEAM_CAR&utm_content=SCHEDULE_GM19",
+   "gameCenterLink": "/gamecenter/nsh-vs-car/2027/01/02/2026020659"
+  },
+  {
+   "id": 2026020681,
+   "season": 20262027,
+   "gameType": 2,
+   "gameDate": "2027-01-05",
+   "venue": {
+    "default": "Lenovo Center"
+   },
+   "neutralSite": false,
+   "startTimeUTC": "2027-01-06T00:00:00Z",
+   "easternUTCOffset": "-05:00",
+   "venueUTCOffset": "-05:00",
+   "venueTimezone": "US/Eastern",
+   "gameState": "FUT",
+   "gameScheduleState": "OK",
+   "tvBroadcasts": [
+    {
+     "id": 754,
+     "market": "H",
+     "countryCode": "US",
+     "network": "HHN",
+     "sequenceNumber": 207
+    },
+    {
+     "id": 646,
+     "market": "H",
+     "countryCode": "US",
+     "network": "CARNHL",
+     "sequenceNumber": 434
+    },
+    {
+     "id": 650,
+     "market": "A",
+     "countryCode": "US",
+     "network": "BN+",
+     "sequenceNumber": 203
+    },
+    {
+     "id": 649,
+     "market": "A",
+     "countryCode": "US",
+     "network": "STLNHL",
+     "sequenceNumber": 437
+    }
+   ],
+   "awayTeam": {
+    "id": 19,
+    "commonName": {
+     "default": "Blues"
+    },
+    "placeName": {
+     "default": "St. Louis"
+    },
+    "placeNameWithPreposition": {
+     "default": "St. Louis",
+     "fr": "de St. Louis"
+    },
+    "abbrev": "STL",
+    "logo": "https://assets.nhle.com/logos/nhl/svg/STL_light.svg",
+    "darkLogo": "https://assets.nhle.com/logos/nhl/svg/STL_dark.svg",
+    "awaySplitSquad": false,
+    "promoLink": "",
+    "promoDesc": "",
+    "radioLink": "https://d2igy0yla8zi0u.cloudfront.net/STL/20262027/STL-radio.m3u8",
+    "airlineLink": "",
+    "airlineDesc": "",
+    "hotelLink": "",
+    "hotelDesc": ""
+   },
+   "homeTeam": {
+    "id": 12,
+    "commonName": {
+     "default": "Hurricanes"
+    },
+    "placeName": {
+     "default": "Carolina",
+     "fr": "Caroline"
+    },
+    "placeNameWithPreposition": {
+     "default": "Carolina",
+     "fr": "de la Caroline"
+    },
+    "abbrev": "CAR",
+    "logo": "https://assets.nhle.com/logos/nhl/svg/CAR_light.svg",
+    "darkLogo": "https://assets.nhle.com/logos/nhl/svg/CAR_dark.svg",
+    "homeSplitSquad": false,
+    "promoLink": "https://hurricanes.spinzo.com/star-wars-night-canes-vs-blues-2027-01-05-DRJRY?group=star-wars-k6f2&_gl=1*e880sh*_ga*MTEwODYzNzA5OC4xNzkxODE5MzAw*_ga_93ZV6892NM*czE3OTE4MTY2MjMkbzE5NyRnMSR0MTc5MTgyMTMyMSRqMTAkbDAkaDY0ODcxMjI3Nw..",
+    "promoDesc": "Star Wars Ticket Pack",
+    "radioLink": "https://d2igy0yla8zi0u.cloudfront.net/CAR/20262027/CAR-radio.m3u8",
+    "airlineLink": "",
+    "airlineDesc": "",
+    "hotelLink": "https://cmchotels.com/hurricanes/",
+    "hotelDesc": "CMC Hotels"
+   },
+   "periodDescriptor": {
+    "number": 1,
+    "periodType": "REG",
+    "maxRegulationPeriods": 3
+   },
+   "ticketsLink": "https://www.ticketmaster.com/event/2D0064F4BCE5CFDC?brand=carolinahurricanes&artistid=805908&wt.mc_id=NHL_TEAM_CAR_SCHEDULE_GM20&utm_source=NHL.com&utm_medium=client&utm_campaign=NHL_TEAM_CAR&utm_content=SCHEDULE_GM20",
+   "ticketsLinkFr": "https://www.ticketmaster.com/event/2D0064F4BCE5CFDC?brand=carolinahurricanes&artistid=805908&wt.mc_id=NHL_TEAM_CAR_SCHEDULE_GM20&utm_source=NHL.com&utm_medium=client&utm_campaign=NHL_TEAM_CAR&utm_content=SCHEDULE_GM20",
+   "gameCenterLink": "/gamecenter/stl-vs-car/2027/01/05/2026020681"
+  },
+  {
+   "id": 2026020712,
+   "season": 20262027,
+   "gameType": 2,
+   "gameDate": "2027-01-09",
+   "venue": {
+    "default": "KeyBank Center"
+   },
+   "neutralSite": false,
+   "startTimeUTC": "2027-01-10T00:00:00Z",
+   "easternUTCOffset": "-05:00",
+   "venueUTCOffset": "-05:00",
+   "venueTimezone": "America/New_York",
+   "gameState": "FUT",
+   "gameScheduleState": "OK",
+   "tvBroadcasts": [
+    {
+     "id": 754,
+     "market": "A",
+     "countryCode": "US",
+     "network": "HHN",
+     "sequenceNumber": 207
+    },
+    {
+     "id": 646,
+     "market": "A",
+     "countryCode": "US",
+     "network": "CARNHL",
+     "sequenceNumber": 434
+    },
+    {
+     "id": 28,
+     "market": "H",
+     "countryCode": "US",
+     "network": "MSG-B",
+     "sequenceNumber": 405
+    }
+   ],
+   "awayTeam": {
+    "id": 12,
+    "commonName": {
+     "default": "Hurricanes"
+    },
+    "placeName": {
+     "default": "Carolina",
+     "fr": "Caroline"
+    },
+    "placeNameWithPreposition": {
+     "default": "Carolina",
+     "fr": "de la Caroline"
+    },
+    "abbrev": "CAR",
+    "logo": "https://assets.nhle.com/logos/nhl/svg/CAR_light.svg",
+    "darkLogo": "https://assets.nhle.com/logos/nhl/svg/CAR_dark.svg",
+    "awaySplitSquad": false,
+    "radioLink": "https://d2igy0yla8zi0u.cloudfront.net/CAR/20262027/CAR-radio.m3u8"
+   },
+   "homeTeam": {
+    "id": 7,
+    "commonName": {
+     "default": "Sabres"
+    },
+    "placeName": {
+     "default": "Buffalo"
+    },
+    "placeNameWithPreposition": {
+     "default": "Buffalo",
+     "fr": "de Buffalo"
+    },
+    "abbrev": "BUF",
+    "logo": "https://assets.nhle.com/logos/nhl/svg/BUF_light.svg",
+    "darkLogo": "https://assets.nhle.com/logos/nhl/svg/BUF_dark.svg",
+    "homeSplitSquad": false,
+    "radioLink": "https://d2igy0yla8zi0u.cloudfront.net/BUF/20262027/BUF-radio.m3u8"
+   },
+   "periodDescriptor": {
+    "number": 1,
+    "periodType": "REG",
+    "maxRegulationPeriods": 3
+   },
+   "ticketsLink": "https://www.ticketmaster.com/event/000064EFCA967CF2?brand=sabres&artistid=805906&wt.mc_id=NHL_TEAM_BUF_SCHEDULE_GM21&utm_source=NHL.com&utm_medium=client&utm_campaign=NHL_TEAM_BUF&utm_content=SCHEDULE_GM21",
+   "ticketsLinkFr": "https://www.ticketmaster.com/event/000064EFCA967CF2?brand=sabres&artistid=805906&wt.mc_id=NHL_TEAM_BUF_SCHEDULE_GM21&utm_source=NHL.com&utm_medium=client&utm_campaign=NHL_TEAM_BUF&utm_content=SCHEDULE_GM21",
+   "gameCenterLink": "/gamecenter/car-vs-buf/2027/01/09/2026020712"
+  }
+ ]
+}

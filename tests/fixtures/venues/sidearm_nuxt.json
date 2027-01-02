@@ -1,0 +1,54 @@
+[
+ {
+  "date": 1,
+  "time": 2,
+  "location": 3,
+  "location_indicator": 4,
+  "at_vs": 5,
+  "opponent": {
+   "title": 10
+  },
+  "facility": {
+   "title": 11
+  },
+  "event_image": 8,
+  "game_center_link": 9
+ },
+ "2027-01-06T19:00:00",
+ "7 PM",
+ "Raleigh, NC",
+ "H",
+ "vs",
+ null,
+ null,
+ "https://gopack.com/images/2024/2/2/Wolf_Head_Logo.png",
+ "/game-center/24862",
+ "Pitt",
+ "Lenovo Center",
+ {
+  "date": 13,
+  "time": 14,
+  "location": 15,
+  "location_indicator": 16,
+  "at_vs": 17,
+  "opponent": {
+   "title": 22
+  },
+  "facility": {
+   "title": 23
+  },
+  "event_image": 20,
+  "game_center_link": 21
+ },
+ "2027-01-23T12:00:00",
+ "12 PM",
+ "Raleigh, NC",
+ "H",
+ "vs",
+ null,
+ null,
+ "https://gopack.com/images/2024/2/2/Wolf_Head_Logo.png",
+ "/game-center/24866",
+ "Wake Forest",
+ "Lenovo Center"
+]
